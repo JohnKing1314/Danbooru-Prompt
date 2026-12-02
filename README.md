@@ -4,7 +4,7 @@
 
 ### 现代化二次元 AI 绘画提示词编排、角色立绘库与本地同步工作台
 
-**零依赖 · 纯原生 · 极速离线 · Node / Python 双引擎实时落盘 · 适配 WebUI / NovelAI / ComfyUI / Anima**
+**零依赖 · 纯原生 · 极速离线 · Node / Python 双引擎 · 适配 WebUI / ComfyUI / Anima，如有问题请联系813143570@qq.com**
 
 [![Version](https://img.shields.io/badge/version-V1.1-blue.svg?style=flat-square)](update.md)
 [![Node](https://img.shields.io/badge/node-%3E%3D18.0.0-339933.svg?style=flat-square&logo=node.js)](https://nodejs.org/)

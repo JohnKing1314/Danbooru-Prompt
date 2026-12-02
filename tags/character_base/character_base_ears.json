@@ -1,58 +1,49 @@
 {
   "id": "ears",
-  "name": "耳朵",
+  "name": "耳朵和角",
   "icon": "🦊",
   "parentId": "character_base",
   "level": 2,
-  "order": 6,
+  "order": 8,
   "file": "character_base/character_base_ears.json",
-  "updatedAt": "2026-11-22T12:39:36.666Z",
+  "updatedAt": "2026-12-02T06:01:47.827Z",
   "children": [],
   "tags": [
     {
-      "en": "animal ears",
-      "zh": "兽耳",
+      "en": "bat ears",
+      "zh": "蝙蝠耳",
+      "desc": "人类角色头上的蝙蝠状兽耳",
+      "kw": "蝙蝠耳朵 / 蝙蝠兽耳 / 蝠耳 / 蝙蝠耳娘特征 / 兽耳 / 动物耳 / コウモリ耳",
+      "count": 4843,
       "rating": "g",
-      "nsfw": false,
-      "count": 1816292,
-      "desc": "角色头部有真实或假的动物耳朵",
-      "kw": "动物耳朵 / 兽耳角色 / 兽耳娘 / 毛茸茸耳朵 / 动物耳 / 兽耳属性 / 兽娘耳 / 兽耳发型 / kemonomimi / pokemon ears / 獣娘 / 獣耳"
-    },
-    {
-      "en": "animal ear fluff",
-      "zh": "兽耳绒毛",
-      "rating": "g",
-      "nsfw": false,
-      "count": 379662,
-      "desc": "兽耳内侧突出的绒毛",
-      "kw": "兽耳毛 / 兽耳内绒毛 / 耳朵绒毛 / 兽耳毛绒 / 动物耳朵绒毛 / 耳内绒毛 / 毛茸茸"
-    },
-    {
-      "en": "fox ears",
-      "zh": "狐耳",
-      "rating": "g",
-      "nsfw": false,
-      "count": 226507,
-      "desc": "长而尖、颜色较浅的狐耳",
-      "kw": "狐狸耳朵 / 狐狸耳 / 狐耳朵 / 狐狸耳饰 / 狐耳兽耳 / 兽耳 / kitsunemimi / きつね耳 / キツネ耳 / きつねみみ"
+      "nsfw": false
     },
     {
       "en": "cat ears",
       "zh": "猫耳",
-      "rating": "g",
-      "nsfw": false,
-      "count": 419405,
       "desc": "角色长有或佩戴猫耳；不用于真实猫",
-      "kw": "猫耳朵 / 猫咪耳朵 / 猫耳饰 / 猫耳发饰 / 猫耳头饰 / 兽耳 / 头饰 / nekomimi / catears / ネコミミ / ねこみみ"
+      "kw": "猫耳朵 / 猫咪耳朵 / 猫耳饰 / 猫耳发饰 / 猫耳头饰 / 兽耳 / 头饰 / nekomimi / catears / ネコミミ / ねこみみ",
+      "count": 419405,
+      "rating": "g",
+      "nsfw": false
     },
     {
-      "en": "rabbit ears",
-      "zh": "兔耳",
+      "en": "cow ears",
+      "zh": "牛耳",
+      "desc": "牛耳或牛耳造型饰品",
+      "kw": "牛耳朵 / 牛耳饰品 / 奶牛耳 / 动物耳 / 兽耳 / ox ears / ushimimi",
+      "count": 28427,
       "rating": "g",
-      "nsfw": false,
-      "count": 334794,
-      "desc": "角色长有或戴着兔耳。",
-      "kw": "兔耳朵 / 兔子耳朵 / 兔耳头饰 / 假兔耳 / 真兔耳 / 兽耳 / 动物耳 / bunny ears / bunny ear / rabbit ear / うさぎ耳"
+      "nsfw": false
+    },
+    {
+      "en": "dog ears",
+      "zh": "狗耳",
+      "desc": "长着或戴着狗耳",
+      "kw": "犬耳 / 狗狗耳朵 / 狗耳朵 / 犬系耳 / 狗耳兽耳 / 兽耳 / inumimi / dog ear / african wild dog ears",
+      "count": 93684,
+      "rating": "g",
+      "nsfw": false
     },
     {
       "en": "elf ears",
@@ -61,13 +52,184 @@
       "nsfw": false
     },
     {
-      "en": "pointy ears",
-      "zh": "尖耳",
+      "en": "fox ears",
+      "zh": "狐耳",
+      "desc": "长而尖、颜色较浅的狐耳",
+      "kw": "狐狸耳朵 / 狐狸耳 / 狐耳朵 / 狐狸耳饰 / 狐耳兽耳 / 兽耳 / kitsunemimi / きつね耳 / キツネ耳 / きつねみみ",
+      "count": 226507,
       "rating": "g",
-      "nsfw": false,
-      "count": 621964,
-      "desc": "末端尖的耳朵，常见于精灵、瓦肯人或兽耳角色",
-      "kw": "尖耳朵 / 精灵耳 / 精灵耳朵 / 尖尖耳 / 兽耳 / 尖耳廓 / 长耳 / 尖长耳 / pointed ears / pointy ear / elf ears / elven ears"
+      "nsfw": false
+    },
+    {
+      "en": "owl ears",
+      "zh": "猫头鹰耳朵",
+      "desc": "部分猫头鹰头顶形似耳朵的羽簇。",
+      "kw": "猫头鹰耳 / 鸮耳 / 羽角 / 耳羽 / 角羽 / 猫头鹰耳羽 / 兽耳 / 幻想耳朵",
+      "count": 1769,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "pig ears",
+      "zh": "猪耳",
+      "desc": "角色长着猪的耳朵",
+      "kw": "猪的耳朵 / 猪耳特性 / 兽耳 / 头饰 / 动物耳 / 豚耳",
+      "count": 1485,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "bear ears",
+      "zh": "熊耳",
+      "desc": "熊那样小而圆的耳朵",
+      "kw": "熊耳朵 / 熊的耳朵 / 圆耳朵 / 兽耳 / 动物耳 / 毛茸茸 / くまみみ",
+      "count": 16580,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "bird ears",
+      "zh": "鸟耳",
+      "desc": "具有鸟类特征的兽耳或羽毛耳",
+      "kw": "鸟类耳朵 / 羽毛耳 / 羽耳 / 鸟兽耳 / 禽耳 / 动物耳 / 幻想",
+      "count": 10854,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "deer ears",
+      "zh": "鹿耳",
+      "desc": "角色长着鹿的动物耳朵",
+      "kw": "鹿耳朵 / 驯鹿耳 / 麋鹿耳 / 鹿耳兽耳 / 兽耳 / 动物耳 / reindeer ears",
+      "count": 8347,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "goat ears",
+      "zh": "山羊耳",
+      "desc": "山羊形状的兽耳",
+      "kw": "羊耳 / 山羊耳朵 / 羊耳朵 / 兽耳 / 动物耳 / 幻想 / ヤギ耳",
+      "count": 6630,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "hair ears",
+      "zh": "发耳",
+      "desc": "头发形成的假兽耳",
+      "kw": "头发假兽耳 / 头发耳朵 / 发型兽耳 / 头发做的兽耳 / 假兽耳发型 / 发丝兽耳 / 耳状发 / 耳状发",
+      "count": 6761,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "lion ears",
+      "zh": "狮耳",
+      "desc": "狮子形状的兽耳",
+      "kw": "狮子兽耳 / 狮兽耳 / 狮子耳饰 / 狮子耳型 / 兽耳 / 动物耳 / 獅子耳",
+      "count": 15512,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "tied ears",
+      "zh": "系起的兽耳",
+      "desc": "动物耳朵被扎起或束在一起",
+      "kw": "绑起的兽耳 / 扎起的兽耳 / 束起的兽耳 / 捆起的兽耳 / 被绑的兽耳 / 耳朵被扎 / 兽耳被绑 / 系住耳朵",
+      "count": 987,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "wolf ears",
+      "zh": "狼耳",
+      "desc": "长在角色头上的狼耳",
+      "kw": "狼耳朵 / 野狼耳 / 灰狼耳 / 兽耳 / 动物耳 / coyote ears / ookamimimi",
+      "count": 119505,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "drawn ears",
+      "zh": "画上去的耳朵",
+      "desc": "在角色脸上画出的动物耳朵（非真实）。",
+      "kw": "画出来的耳朵 / 画的动物耳朵 / 画上的耳朵 / 手绘耳朵 / 假耳朵 / 耳朵 / 绘画风格 / 画的耳朵",
+      "count": 2837,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "horse ears",
+      "zh": "马耳",
+      "desc": "马一样细长的兽耳",
+      "kw": "马耳朵 / 马兽耳 / 兽耳 / 动物耳朵 / 马娘 / 馬耳",
+      "count": 248981,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "hyena ears",
+      "zh": "鬣狗耳朵",
+      "desc": "形状像鬣狗的兽耳",
+      "kw": "鬣狗耳 / 鬣狗兽耳 / 土狼耳朵 / 兽耳 / 动物耳",
+      "count": 2530,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "large ears",
+      "zh": "大耳朵",
+      "desc": "明显大于正常尺寸的耳朵",
+      "kw": "大耳 / 巨耳 / 大耳廓 / 耳朵 / big ears",
+      "count": 2749,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "moose ears",
+      "zh": "驼鹿耳朵",
+      "desc": "角色长有驼鹿造型的兽耳。",
+      "kw": "驼鹿耳 / 驼鹿兽耳 / 驼鹿造型耳朵 / 驼鹿耳兽耳 / 麋鹿耳 / 兽耳 / 动物耳",
+      "count": 848,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "mouse ears",
+      "zh": "鼠耳",
+      "desc": "角色长有或佩戴的圆形鼠耳。",
+      "kw": "老鼠耳 / 鼠耳朵 / 米老鼠耳 / 圆耳 / 小圆耳 / 老鼠耳朵 / 兽耳 / rat ears / nezumimi / ねずみみ",
+      "count": 36776,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "otter ears",
+      "zh": "水獭耳",
+      "desc": "基于水獭的兽耳。",
+      "kw": "水獭耳朵 / 水獭兽耳 / 水獭耳装饰 / 水獭耳兽耳 / 水獭耳朵兽耳 / 兽耳 / 动物耳",
+      "count": 1419,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "panda ears",
+      "zh": "熊猫耳",
+      "desc": "类似熊猫的兽耳。",
+      "kw": "熊猫兽耳 / 兽耳 / 动物耳",
+      "count": 3303,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "robot ears",
+      "zh": "机器人耳",
+      "desc": "天线状或其他机械部件形状的机器耳",
+      "kw": "机器耳 / 天线耳 / 机械性耳朵 / 机械部件耳 / 机器耳朵 / 天线状耳朵 / 机械耳状物 / メカ耳 / ロボ耳 / 機械耳",
+      "count": 9848,
+      "rating": "g",
+      "nsfw": false
     },
     {
       "en": "round ears",
@@ -76,560 +238,886 @@
       "nsfw": false
     },
     {
-      "en": "bear ears",
-      "zh": "熊耳",
-      "rating": "g",
-      "nsfw": false,
-      "count": 16580,
-      "desc": "熊那样小而圆的耳朵",
-      "kw": "熊耳朵 / 熊的耳朵 / 圆耳朵 / 兽耳 / 动物耳 / 毛茸茸 / くまみみ"
-    },
-    {
-      "en": "wolf ears",
-      "zh": "狼耳",
-      "rating": "g",
-      "nsfw": false,
-      "count": 119505,
-      "desc": "长在角色头上的狼耳",
-      "kw": "狼耳朵 / 野狼耳 / 灰狼耳 / 兽耳 / 动物耳 / coyote ears / ookamimimi"
-    },
-    {
-      "en": "dog ears",
-      "zh": "狗耳",
-      "rating": "g",
-      "nsfw": false,
-      "count": 93684,
-      "desc": "长着或戴着狗耳",
-      "kw": "犬耳 / 狗狗耳朵 / 狗耳朵 / 犬系耳 / 狗耳兽耳 / 兽耳 / inumimi / dog ear / african wild dog ears"
-    },
-    {
-      "en": "mouse ears",
-      "zh": "鼠耳",
-      "rating": "g",
-      "nsfw": false,
-      "count": 36776,
-      "desc": "角色长有或佩戴的圆形鼠耳。",
-      "kw": "老鼠耳 / 鼠耳朵 / 米老鼠耳 / 圆耳 / 小圆耳 / 老鼠耳朵 / 兽耳 / rat ears / nezumimi / ねずみみ"
-    },
-    {
-      "en": "horse ears",
-      "zh": "马耳",
-      "rating": "g",
-      "nsfw": false,
-      "count": 248981,
-      "desc": "马一样细长的兽耳",
-      "kw": "马耳朵 / 马兽耳 / 兽耳 / 动物耳朵 / 马娘 / 馬耳"
-    },
-    {
-      "en": "axolotl ears",
-      "zh": "蝾螈耳",
-      "rating": "g",
-      "nsfw": false,
-      "count": 185,
-      "desc": "形似美西螈外鳃的兽耳。",
-      "kw": "六角恐龙耳 / 墨西哥钝口螈耳 / 美西螈鳃耳 / 六角恐龙鳃耳 / 钝口螈耳 / 蝾螈耳朵 / 动物耳 / 耳朵"
-    },
-    {
-      "en": "bat ears",
-      "zh": "蝙蝠耳",
-      "rating": "g",
-      "nsfw": false,
-      "count": 4843,
-      "desc": "人类角色头上的蝙蝠状兽耳",
-      "kw": "蝙蝠耳朵 / 蝙蝠兽耳 / 蝠耳 / 蝙蝠耳娘特征 / 兽耳 / 动物耳 / コウモリ耳"
-    },
-    {
-      "en": "cow ears",
-      "zh": "牛耳",
-      "rating": "g",
-      "nsfw": false,
-      "count": 28427,
-      "desc": "牛耳或牛耳造型饰品",
-      "kw": "牛耳朵 / 牛耳饰品 / 奶牛耳 / 动物耳 / 兽耳 / ox ears / ushimimi"
-    },
-    {
-      "en": "deer ears",
-      "zh": "鹿耳",
-      "rating": "g",
-      "nsfw": false,
-      "count": 8347,
-      "desc": "角色长着鹿的动物耳朵",
-      "kw": "鹿耳朵 / 驯鹿耳 / 麋鹿耳 / 鹿耳兽耳 / 兽耳 / 动物耳 / reindeer ears"
-    },
-    {
-      "en": "ferret ears",
-      "zh": "雪貂耳",
-      "rating": "g",
-      "nsfw": false,
-      "count": 932,
-      "desc": "角色长有雪貂形状的兽耳",
-      "kw": "雪貂兽耳 / 貂耳 / 兽耳 / 动物耳 / ferretmimi"
-    },
-    {
-      "en": "goat ears",
-      "zh": "山羊耳",
-      "rating": "g",
-      "nsfw": false,
-      "count": 6630,
-      "desc": "山羊形状的兽耳",
-      "kw": "羊耳 / 山羊耳朵 / 羊耳朵 / 兽耳 / 动物耳 / 幻想 / ヤギ耳"
-    },
-    {
-      "en": "lion ears",
-      "zh": "狮耳",
-      "rating": "g",
-      "nsfw": false,
-      "count": 15512,
-      "desc": "狮子形状的兽耳",
-      "kw": "狮子兽耳 / 狮兽耳 / 狮子耳饰 / 狮子耳型 / 兽耳 / 动物耳 / 獅子耳"
-    },
-    {
-      "en": "monkey ears",
-      "zh": "猴耳",
-      "rating": "g",
-      "nsfw": false,
-      "count": 2260,
-      "desc": "角色长着一对猴耳而非普通人耳",
-      "kw": "猴子耳朵 / 猿耳 / 类人猿耳朵 / 兽耳 / 动物耳"
-    },
-    {
-      "en": "panda ears",
-      "zh": "熊猫耳",
-      "rating": "g",
-      "nsfw": false,
-      "count": 3303,
-      "desc": "类似熊猫的兽耳。",
-      "kw": "熊猫兽耳 / 兽耳 / 动物耳"
-    },
-    {
-      "en": "pig ears",
-      "zh": "猪耳",
-      "rating": "g",
-      "nsfw": false,
-      "count": 1485,
-      "desc": "角色长着猪的耳朵",
-      "kw": "猪的耳朵 / 猪耳特性 / 兽耳 / 头饰 / 动物耳 / 豚耳"
-    },
-    {
-      "en": "raccoon ears",
-      "zh": "浣熊耳",
-      "rating": "g",
-      "nsfw": false,
-      "count": 20982,
-      "desc": "模仿浣熊或狸猫耳朵的兽耳",
-      "kw": "狸猫耳朵 / 狸耳 / 浣熊兽耳 / 狸猫兽耳 / 小浣熊耳 / 浣熊耳兽耳 / 动物耳朵 / tanuki ears / tanukimimi"
-    },
-    {
       "en": "sheep ears",
       "zh": "羊耳",
-      "rating": "g",
-      "nsfw": false,
-      "count": 7533,
       "desc": "人类角色身上的绵羊样兽耳",
-      "kw": "绵羊耳 / 羊耳朵 / 绵羊耳朵 / 兽耳羊 / 羊兽耳 / 兽耳 / 动物耳"
-    },
-    {
-      "en": "squirrel ears",
-      "zh": "松鼠耳",
+      "kw": "绵羊耳 / 羊耳朵 / 绵羊耳朵 / 兽耳羊 / 羊兽耳 / 兽耳 / 动物耳",
+      "count": 7533,
       "rating": "g",
-      "nsfw": false,
-      "count": 6467,
-      "desc": "角色长有松鼠的耳朵",
-      "kw": "松鼠兽耳 / 松鼠的耳朵 / 兽耳 / 动物耳"
-    },
-    {
-      "en": "tiger ears",
-      "zh": "虎耳",
-      "rating": "g",
-      "nsfw": false,
-      "count": 26103,
-      "desc": "长在人身上的老虎耳朵",
-      "kw": "老虎耳朵 / 老虎耳 / 虎耳朵 / 兽耳 / 动物耳 / トラ耳"
-    },
-    {
-      "en": "floppy ears",
-      "zh": "垂耳",
-      "rating": "g",
-      "nsfw": false,
-      "count": 18512,
-      "desc": "无力垂下、无法自行竖起的动物长耳",
-      "kw": "耷拉耳 / 趴耳 / 塌耳 / 软垂耳 / 垂耳朵 / 耷拉耳朵 / 无力垂耳 / 垂耳兽耳 / 垂れ耳"
-    },
-    {
-      "en": "hair ears",
-      "zh": "发耳",
-      "rating": "g",
-      "nsfw": false,
-      "count": 6761,
-      "desc": "头发形成的假兽耳",
-      "kw": "头发假兽耳 / 头发耳朵 / 发型兽耳 / 头发做的兽耳 / 假兽耳发型 / 发丝兽耳 / 耳状发 / 耳状发"
-    },
-    {
-      "en": "long pointy ears",
-      "zh": "长尖耳",
-      "rating": "g",
-      "nsfw": false,
-      "count": 52279,
-      "desc": "明显长于一般的尖耳",
-      "kw": "长尖耳朵 / 尖长耳朵 / 长精灵耳 / 类似精灵的长耳 / 长耳尖 / 耳朵 / 精灵特征"
-    },
-    {
-      "en": "robot ears",
-      "zh": "机器人耳",
-      "rating": "g",
-      "nsfw": false,
-      "count": 9848,
-      "desc": "天线状或其他机械部件形状的机器耳",
-      "kw": "机器耳 / 天线耳 / 机械性耳朵 / 机械部件耳 / 机器耳朵 / 天线状耳朵 / 机械耳状物 / メカ耳 / ロボ耳 / 機械耳"
-    },
-    {
-      "en": "ears down",
-      "zh": "耳朵下垂",
-      "rating": "g",
-      "nsfw": false,
-      "count": 9977,
-      "desc": "通常竖立的兽耳因情绪而垂下",
-      "kw": "垂耳 / 耷拉耳朵 / 耳朵耷拉 / 兽耳下垂 / 动物耳朵下垂 / 垂耳状态 / 耳朵向下 / 耳朵低下"
-    },
-    {
-      "en": "one ear down",
-      "zh": "折耳",
-      "rating": "g",
-      "nsfw": false,
-      "count": 1860,
-      "desc": "兽耳一侧竖起另一侧下垂。",
-      "kw": "单耳耷拉 / 一只耳朵下垂 / 单耳垂落 / 兽耳一侧下垂 / 不对称兽耳 / 耳朵 / 动物特征 / single ear down / unaligned ears"
-    },
-    {
-      "en": "ears through headwear",
-      "zh": "耳穿头饰",
-      "rating": "g",
-      "nsfw": false,
-      "count": 21807,
-      "desc": "兽耳从帽子等头饰中穿出",
-      "kw": "兽耳穿过帽子 / 耳朵从头饰穿出 / 动物耳穿头饰 / 耳朵穿孔头饰 / 耳朵穿过头饰 / 头饰特征"
-    },
-    {
-      "en": "ears under headwear",
-      "zh": "头饰下的耳朵",
-      "rating": "g",
-      "nsfw": false,
-      "count": 450,
-      "desc": "兽耳被头饰部分或完全遮住",
-      "kw": "帽子压耳 / 头饰压住兽耳 / 被头饰遮住的耳朵 / 耳朵 / 头饰"
-    },
-    {
-      "en": "notched ear",
-      "zh": "缺口耳",
-      "rating": "s",
-      "nsfw": false,
-      "count": 7440,
-      "desc": "耳朵因旧伤出现缺口，常见于流浪猫",
-      "kw": "耳朵缺口 / 耳朵有缺口 / 耳缘缺口 / 耳朵破损 / 耳朵撕裂 / 缺耳角 / 耳朵 / 动物特征 / torn ear / chipped ear / broken ear"
-    },
-    {
-      "en": "lipstick mark on ear",
-      "zh": "耳上的唇印",
-      "rating": "g",
-      "nsfw": false,
-      "count": 13
-    },
-    {
-      "en": "ear focus",
-      "zh": "耳朵特写",
-      "rating": "g",
-      "nsfw": false,
-      "count": 186,
-      "desc": "画面重点强调耳朵",
-      "kw": "耳部特写 / 耳朵焦点 / 耳朵重点 / 特写镜头 / 耳朵 / 焦点 / ears focus / ear"
-    },
-    {
-      "en": "alpaca ears",
-      "zh": "羊驼耳",
-      "rating": "g",
-      "count": 1395,
-      "desc": "模仿羊驼长耳朵的兽耳。",
-      "kw": "羊驼耳朵 / 羊驼兽耳 / 羊驼耳型兽耳 / 羊驼长耳 / 兽耳 / 动物耳"
-    },
-    {
-      "en": "anteater ears",
-      "zh": "食蚁兽耳朵",
-      "rating": "g",
-      "count": 513,
-      "desc": "模仿食蚁兽的兽耳",
-      "kw": "食蚁兽兽耳 / 食蚁兽耳 / 仿食蚁兽耳朵 / 食蚁兽特征耳 / 兽耳 / 动物特征"
-    },
-    {
-      "en": "beaver ears",
-      "zh": "海狸耳",
-      "rating": "g",
-      "count": 537,
-      "desc": "海狸那样圆小的兽耳",
-      "kw": "海狸耳朵 / 河狸耳 / 河狸耳朵 / 海狸兽耳 / 河狸兽耳 / 兽耳 / 动物耳"
-    },
-    {
-      "en": "bird ears",
-      "zh": "鸟耳",
-      "rating": "g",
-      "count": 10854,
-      "desc": "具有鸟类特征的兽耳或羽毛耳",
-      "kw": "鸟类耳朵 / 羽毛耳 / 羽耳 / 鸟兽耳 / 禽耳 / 动物耳 / 幻想"
-    },
-    {
-      "en": "chipmunk ears",
-      "zh": "花栗鼠耳朵",
-      "rating": "g",
-      "count": 809,
-      "desc": "花栗鼠样式的兽耳",
-      "kw": "花栗鼠兽耳 / 花鼠耳 / 花栗鼠耳 / 兽耳 / 动物耳朵"
-    },
-    {
-      "en": "colored inner animal ears",
-      "zh": "动物耳内上色",
-      "rating": "g",
-      "count": 10694,
-      "desc": "兽耳内侧呈现不自然的颜色",
-      "kw": "兽耳内侧着色 / 动物耳朵内侧上色 / 耳朵内有颜色 / 彩色兽耳内侧 / 兽耳内里上色 / 动物耳彩色内里 / 兽耳内侧上色 / 有色内耳"
-    },
-    {
-      "en": "dragon ears",
-      "zh": "龙耳",
-      "rating": "g",
-      "count": 2038,
-      "desc": "龙女或龙男头上的耳朵。",
-      "kw": "龙耳朵 / 龙角耳 / 龙族耳朵 / 龙人耳 / 龙耳廓 / 动物耳 / 幻想"
-    },
-    {
-      "en": "drawn ears",
-      "zh": "画上去的耳朵",
-      "rating": "g",
-      "count": 2837,
-      "desc": "在角色脸上画出的动物耳朵（非真实）。",
-      "kw": "画出来的耳朵 / 画的动物耳朵 / 画上的耳朵 / 手绘耳朵 / 假耳朵 / 耳朵 / 绘画风格 / 画的耳朵"
-    },
-    {
-      "en": "droopy ears",
-      "zh": "垂耳",
-      "rating": "g",
-      "count": 3001,
-      "desc": "天生向下耷拉的动物耳朵。",
-      "kw": "下垂耳 / 耷拉耳 / 耷拉耳朵 / 垂耳朵 / 软垂耳 / 耳朵 / 动物特征"
-    },
-    {
-      "en": "ears through hood",
-      "zh": "耳朵穿出兜帽",
-      "rating": "g",
-      "count": 1509,
-      "desc": "兽耳从兜帽中穿出",
-      "kw": "兜帽挖洞露耳 / 耳朵从兜帽穿出 / 兽耳穿出帽子 / 帽子露耳 / 兜帽露出耳朵 / 兜帽开洞耳朵 / 帽子外露耳朵 / 耳朵穿过兜帽"
-    },
-    {
-      "en": "ears visible through hair",
-      "zh": "耳朵透过头发可见",
-      "rating": "g",
-      "count": 1500,
-      "desc": "耳朵透过头发隐约可见",
-      "kw": "发间露耳 / 耳朵透发 / 透过头发看到耳朵 / 发下耳朵 / 头发间露出耳朵 / 耳廓可见 / 耳朵 / 发型特征"
-    },
-    {
-      "en": "giraffe ears",
-      "zh": "长颈鹿耳朵",
-      "rating": "g",
-      "count": 690,
-      "desc": "长颈鹿形状的兽耳",
-      "kw": "长颈鹿兽耳 / 长颈鹿耳 / 长颈鹿形状耳朵 / 长颈鹿动物耳 / 长颈鹿兽耳造型 / 长颈鹿耳朵装饰 / 长颈鹿耳饰 / 长颈鹿可爱耳朵"
-    },
-    {
-      "en": "hamster ears",
-      "zh": "仓鼠耳朵",
-      "rating": "g",
-      "count": 643,
-      "desc": "仓鼠形状的兽耳",
-      "kw": "仓鼠耳 / 仓鼠兽耳 / 鼠耳 / 仓鼠耳朵形 / 小仓鼠耳 / 兽耳 / 头饰"
-    },
-    {
-      "en": "hippopotamus ears",
-      "zh": "河马耳朵",
-      "rating": "g",
-      "count": 600,
-      "desc": "河马造型的兽耳",
-      "kw": "河马兽耳 / 河马耳 / 河马造型耳朵 / 河马拟人耳朵 / 河马耳饰 / 动物耳"
-    },
-    {
-      "en": "hyena ears",
-      "zh": "鬣狗耳朵",
-      "rating": "g",
-      "count": 2530,
-      "desc": "形状像鬣狗的兽耳",
-      "kw": "鬣狗耳 / 鬣狗兽耳 / 土狼耳朵 / 兽耳 / 动物耳"
-    },
-    {
-      "en": "implied extra ears",
-      "zh": "暗示额外耳朵",
-      "rating": "g",
-      "count": 1207,
-      "desc": "兽耳角色暗示还藏着人类耳朵",
-      "kw": "暗示还有耳朵 / 暗示隐藏耳朵 / 暗示第二对耳朵 / 暗示人类耳朵 / 耳机遮耳 / 暗示额外的耳朵 / 耳朵 / 兽耳 / pointless headphones"
-    },
-    {
-      "en": "jackal ears",
-      "zh": "胡狼耳",
-      "rating": "g",
-      "count": 5004,
-      "desc": "胡狼形状的兽耳",
-      "kw": "豺耳 / 豺狼耳 / 胡狼耳朵 / 豺狼耳朵 / 胡狼兽耳 / 豺狼兽耳 / 动物耳"
-    },
-    {
-      "en": "jaguar ears",
-      "zh": "美洲豹耳",
-      "rating": "g",
-      "count": 2563,
-      "desc": "美洲豹形状的兽耳",
-      "kw": "美洲豹耳朵 / 美洲豹兽耳 / 美洲豹耳兽耳 / 豹耳（美洲豹） / 美洲豹兽人耳 / 兽耳 / 动物耳"
-    },
-    {
-      "en": "komainu ears",
-      "zh": "狛犬耳",
-      "rating": "g",
-      "count": 1271,
-      "desc": "角色拥有基于狛犬的动物耳朵。",
-      "kw": "兽耳 / 日本风"
-    },
-    {
-      "en": "large ears",
-      "zh": "大耳朵",
-      "rating": "g",
-      "count": 2749,
-      "desc": "明显大于正常尺寸的耳朵",
-      "kw": "大耳 / 巨耳 / 大耳廓 / 耳朵 / big ears"
-    },
-    {
-      "en": "leopard ears",
-      "zh": "豹耳",
-      "rating": "g",
-      "count": 1425,
-      "desc": "豹子形状的兽耳。",
-      "kw": "豹耳朵 / 豹兽耳 / 豹子耳朵 / 花豹耳 / 豹耳装饰 / 兽耳 / 动物耳"
-    },
-    {
-      "en": "lop rabbit ears",
-      "zh": "垂耳兔耳",
-      "rating": "g",
-      "count": 3553,
-      "desc": "向下垂落的兔耳",
-      "kw": "垂耳兔耳朵 / 垂耳兔的耳朵 / 折耳兔耳 / 垂耳兔耳造型 / 下垂兔耳 / 兔耳 / 头饰"
-    },
-    {
-      "en": "mechanical ears",
-      "zh": "机械耳朵",
-      "rating": "g",
-      "count": 3905,
-      "desc": "外形仿照真实耳朵的机械耳",
-      "kw": "机械耳 / 金属耳朵 / 机械仿生耳 / 机械式耳朵 / 机耳 / 机械 / 耳朵 / 科幻 / メカ耳"
-    },
-    {
-      "en": "mismatched animal ear colors",
-      "zh": "不匹配的兽耳颜色",
-      "rating": "g",
-      "count": 660,
-      "desc": "角色两侧兽耳颜色不同。",
-      "kw": "不同色兽耳 / 异色兽耳 / 两侧兽耳颜色不同 / 不对称兽耳"
-    },
-    {
-      "en": "moose ears",
-      "zh": "驼鹿耳朵",
-      "rating": "g",
-      "count": 848,
-      "desc": "角色长有驼鹿造型的兽耳。",
-      "kw": "驼鹿耳 / 驼鹿兽耳 / 驼鹿造型耳朵 / 驼鹿耳兽耳 / 麋鹿耳 / 兽耳 / 动物耳"
-    },
-    {
-      "en": "no animal ears",
-      "zh": "没有动物耳朵",
-      "rating": "g",
-      "count": 341,
-      "desc": "通常有兽耳的角色未被画出兽耳",
-      "kw": "无兽耳 / 无动物耳 / 缺少兽耳 / 没画兽耳 / 无兽耳化 / 未画出兽耳 / 耳朵 / 否"
-    },
-    {
-      "en": "otter ears",
-      "zh": "水獭耳",
-      "rating": "g",
-      "count": 1419,
-      "desc": "基于水獭的兽耳。",
-      "kw": "水獭耳朵 / 水獭兽耳 / 水獭耳装饰 / 水獭耳兽耳 / 水獭耳朵兽耳 / 兽耳 / 动物耳"
-    },
-    {
-      "en": "owl ears",
-      "zh": "猫头鹰耳朵",
-      "rating": "g",
-      "count": 1769,
-      "desc": "部分猫头鹰头顶形似耳朵的羽簇。",
-      "kw": "猫头鹰耳 / 鸮耳 / 羽角 / 耳羽 / 角羽 / 猫头鹰耳羽 / 兽耳 / 幻想耳朵"
-    },
-    {
-      "en": "panther ears",
-      "zh": "黑豹耳朵",
-      "rating": "g",
-      "count": 5638,
-      "desc": "黑豹的耳朵，即黑色的豹耳",
-      "kw": "黑豹耳 / 豹耳 / 黑色豹耳 / 黑豹兽耳 / 黑豹耳饰 / 兽耳"
-    },
-    {
-      "en": "red panda ears",
-      "zh": "小熊猫耳",
-      "rating": "g",
-      "count": 1543,
-      "desc": "以小熊猫为原型的兽耳",
-      "kw": "红熊猫耳朵 / 小熊猫兽耳 / 红熊猫兽耳 / 小熊猫耳朵 / 兽耳 / 动物耳"
-    },
-    {
-      "en": "snow leopard ears",
-      "zh": "雪豹耳",
-      "rating": "g",
-      "count": 3534,
-      "desc": "基于雪豹的兽耳",
-      "kw": "雪豹耳朵 / 雪豹兽耳 / 雪豹耳兽耳 / 兽耳 / 动物耳"
+      "nsfw": false
     },
     {
       "en": "tapir ears",
       "zh": "貘耳",
-      "rating": "g",
-      "count": 1979,
       "desc": "以貘为原型的兽耳。",
-      "kw": "貘耳朵 / 貘兽耳 / 马来貘耳朵 / 貘耳兽耳 / 貘的耳朵 / 兽耳 / 动物耳"
+      "kw": "貘耳朵 / 貘兽耳 / 马来貘耳朵 / 貘耳兽耳 / 貘的耳朵 / 兽耳 / 动物耳",
+      "count": 1979,
+      "rating": "g",
+      "nsfw": false
     },
     {
-      "en": "tied ears",
-      "zh": "系起的兽耳",
+      "en": "tiger ears",
+      "zh": "虎耳",
+      "desc": "长在人身上的老虎耳朵",
+      "kw": "老虎耳朵 / 老虎耳 / 虎耳朵 / 兽耳 / 动物耳 / トラ耳",
+      "count": 26103,
       "rating": "g",
-      "count": 987,
-      "desc": "动物耳朵被扎起或束在一起",
-      "kw": "绑起的兽耳 / 扎起的兽耳 / 束起的兽耳 / 捆起的兽耳 / 被绑的兽耳 / 耳朵被扎 / 兽耳被绑 / 系住耳朵"
+      "nsfw": false
     },
     {
-      "en": "very long ears",
-      "zh": "超长耳朵",
+      "en": "alpaca ears",
+      "zh": "羊驼耳",
+      "desc": "模仿羊驼长耳朵的兽耳。",
+      "kw": "羊驼耳朵 / 羊驼兽耳 / 羊驼耳型兽耳 / 羊驼长耳 / 兽耳 / 动物耳",
+      "count": 1395,
       "rating": "g",
-      "count": 1179,
-      "desc": "长到至少与头部等长的耳朵",
-      "kw": "极长耳朵 / 长耳 / 长耳朵 / 特长耳朵 / 大长耳朵 / 耳朵很长 / 极长的耳朵 / 耳朵"
+      "nsfw": false
     },
     {
-      "en": "visible ears",
-      "zh": "露出耳朵",
+      "en": "animal ears",
+      "zh": "兽耳",
+      "desc": "角色头部有真实或假的动物耳朵",
+      "kw": "动物耳朵 / 兽耳角色 / 兽耳娘 / 毛茸茸耳朵 / 动物耳 / 兽耳属性 / 兽娘耳 / 兽耳发型 / kemonomimi / pokemon ears / 獣娘 / 獣耳",
+      "count": 1816292,
       "rating": "g",
-      "count": 529,
-      "desc": "头发或帽子未遮挡，能看到角色的耳朵",
-      "kw": "露耳 / 可见耳朵 / 外露耳朵 / 耳朵露出 / 耳朵可见 / 耳朵 / 人物特征"
+      "nsfw": false
+    },
+    {
+      "en": "beaver ears",
+      "zh": "海狸耳",
+      "desc": "海狸那样圆小的兽耳",
+      "kw": "海狸耳朵 / 河狸耳 / 河狸耳朵 / 海狸兽耳 / 河狸兽耳 / 兽耳 / 动物耳",
+      "count": 537,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "dragon ears",
+      "zh": "龙耳",
+      "desc": "龙女或龙男头上的耳朵。",
+      "kw": "龙耳朵 / 龙角耳 / 龙族耳朵 / 龙人耳 / 龙耳廓 / 动物耳 / 幻想",
+      "count": 2038,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "droopy ears",
+      "zh": "垂耳",
+      "desc": "天生向下耷拉的动物耳朵。",
+      "kw": "下垂耳 / 耷拉耳 / 耷拉耳朵 / 垂耳朵 / 软垂耳 / 耳朵 / 动物特征",
+      "count": 3001,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "ferret ears",
+      "zh": "雪貂耳",
+      "desc": "角色长有雪貂形状的兽耳",
+      "kw": "雪貂兽耳 / 貂耳 / 兽耳 / 动物耳 / ferretmimi",
+      "count": 932,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "floppy ears",
+      "zh": "垂耳",
+      "desc": "无力垂下、无法自行竖起的动物长耳",
+      "kw": "耷拉耳 / 趴耳 / 塌耳 / 软垂耳 / 垂耳朵 / 耷拉耳朵 / 无力垂耳 / 垂耳兽耳 / 垂れ耳",
+      "count": 18512,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "jackal ears",
+      "zh": "胡狼耳",
+      "desc": "胡狼形状的兽耳",
+      "kw": "豺耳 / 豺狼耳 / 胡狼耳朵 / 豺狼耳朵 / 胡狼兽耳 / 豺狼兽耳 / 动物耳",
+      "count": 5004,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "jaguar ears",
+      "zh": "美洲豹耳",
+      "desc": "美洲豹形状的兽耳",
+      "kw": "美洲豹耳朵 / 美洲豹兽耳 / 美洲豹耳兽耳 / 豹耳（美洲豹） / 美洲豹兽人耳 / 兽耳 / 动物耳",
+      "count": 2563,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "monkey ears",
+      "zh": "猴耳",
+      "desc": "角色长着一对猴耳而非普通人耳",
+      "kw": "猴子耳朵 / 猿耳 / 类人猿耳朵 / 兽耳 / 动物耳",
+      "count": 2260,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "pointy ears",
+      "zh": "尖耳",
+      "desc": "末端尖的耳朵，常见于精灵、瓦肯人或兽耳角色",
+      "kw": "尖耳朵 / 精灵耳 / 精灵耳朵 / 尖尖耳 / 兽耳 / 尖耳廓 / 长耳 / 尖长耳 / pointed ears / pointy ear / elf ears / elven ears",
+      "count": 621964,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "rabbit ears",
+      "zh": "兔耳",
+      "desc": "角色长有或戴着兔耳。",
+      "kw": "兔耳朵 / 兔子耳朵 / 兔耳头饰 / 假兔耳 / 真兔耳 / 兽耳 / 动物耳 / bunny ears / bunny ear / rabbit ear / うさぎ耳",
+      "count": 334794,
+      "rating": "g",
+      "nsfw": false
     },
     {
       "en": "weasel ears",
       "zh": "鼬鼠耳朵",
-      "rating": "g",
-      "count": 2505,
       "desc": "模仿鼬的动物耳朵",
-      "kw": "鼬耳 / 黄鼠狼耳朵 / 鼬鼠耳 / 黄鼬耳 / 兽耳 / 动物耳 / stoat ears"
+      "kw": "鼬耳 / 黄鼠狼耳朵 / 鼬鼠耳 / 黄鼬耳 / 兽耳 / 动物耳 / stoat ears",
+      "count": 2505,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "axolotl ears",
+      "zh": "蝾螈耳",
+      "desc": "形似美西螈外鳃的兽耳。",
+      "kw": "六角恐龙耳 / 墨西哥钝口螈耳 / 美西螈鳃耳 / 六角恐龙鳃耳 / 钝口螈耳 / 蝾螈耳朵 / 动物耳 / 耳朵",
+      "count": 185,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "giraffe ears",
+      "zh": "长颈鹿耳朵",
+      "desc": "长颈鹿形状的兽耳",
+      "kw": "长颈鹿兽耳 / 长颈鹿耳 / 长颈鹿形状耳朵 / 长颈鹿动物耳 / 长颈鹿兽耳造型 / 长颈鹿耳朵装饰 / 长颈鹿耳饰 / 长颈鹿可爱耳朵",
+      "count": 690,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "hamster ears",
+      "zh": "仓鼠耳朵",
+      "desc": "仓鼠形状的兽耳",
+      "kw": "仓鼠耳 / 仓鼠兽耳 / 鼠耳 / 仓鼠耳朵形 / 小仓鼠耳 / 兽耳 / 头饰",
+      "count": 643,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "komainu ears",
+      "zh": "狛犬耳",
+      "desc": "角色拥有基于狛犬的动物耳朵。",
+      "kw": "兽耳 / 日本风",
+      "count": 1271,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "leopard ears",
+      "zh": "豹耳",
+      "desc": "豹子形状的兽耳。",
+      "kw": "豹耳朵 / 豹兽耳 / 豹子耳朵 / 花豹耳 / 豹耳装饰 / 兽耳 / 动物耳",
+      "count": 1425,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "panther ears",
+      "zh": "黑豹耳朵",
+      "desc": "黑豹的耳朵，即黑色的豹耳",
+      "kw": "黑豹耳 / 豹耳 / 黑色豹耳 / 黑豹兽耳 / 黑豹耳饰 / 兽耳",
+      "count": 5638,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "raccoon ears",
+      "zh": "浣熊耳",
+      "desc": "模仿浣熊或狸猫耳朵的兽耳",
+      "kw": "狸猫耳朵 / 狸耳 / 浣熊兽耳 / 狸猫兽耳 / 小浣熊耳 / 浣熊耳兽耳 / 动物耳朵 / tanuki ears / tanukimimi",
+      "count": 20982,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "visible ears",
+      "zh": "露出耳朵",
+      "desc": "头发或帽子未遮挡，能看到角色的耳朵",
+      "kw": "露耳 / 可见耳朵 / 外露耳朵 / 耳朵露出 / 耳朵可见 / 耳朵 / 人物特征",
+      "count": 529,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "anteater ears",
+      "zh": "食蚁兽耳朵",
+      "desc": "模仿食蚁兽的兽耳",
+      "kw": "食蚁兽兽耳 / 食蚁兽耳 / 仿食蚁兽耳朵 / 食蚁兽特征耳 / 兽耳 / 动物特征",
+      "count": 513,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "chipmunk ears",
+      "zh": "花栗鼠耳朵",
+      "desc": "花栗鼠样式的兽耳",
+      "kw": "花栗鼠兽耳 / 花鼠耳 / 花栗鼠耳 / 兽耳 / 动物耳朵",
+      "count": 809,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "squirrel ears",
+      "zh": "松鼠耳",
+      "desc": "角色长有松鼠的耳朵",
+      "kw": "松鼠兽耳 / 松鼠的耳朵 / 兽耳 / 动物耳",
+      "count": 6467,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "no animal ears",
+      "zh": "没有动物耳朵",
+      "desc": "通常有兽耳的角色未被画出兽耳",
+      "kw": "无兽耳 / 无动物耳 / 缺少兽耳 / 没画兽耳 / 无兽耳化 / 未画出兽耳 / 耳朵 / 否",
+      "count": 341,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "very long ears",
+      "zh": "超长耳朵",
+      "desc": "长到至少与头部等长的耳朵",
+      "kw": "极长耳朵 / 长耳 / 长耳朵 / 特长耳朵 / 大长耳朵 / 耳朵很长 / 极长的耳朵 / 耳朵",
+      "count": 1179,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "lop rabbit ears",
+      "zh": "垂耳兔耳",
+      "desc": "向下垂落的兔耳",
+      "kw": "垂耳兔耳朵 / 垂耳兔的耳朵 / 折耳兔耳 / 垂耳兔耳造型 / 下垂兔耳 / 兔耳 / 头饰",
+      "count": 3553,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "mechanical ears",
+      "zh": "机械耳朵",
+      "desc": "外形仿照真实耳朵的机械耳",
+      "kw": "机械耳 / 金属耳朵 / 机械仿生耳 / 机械式耳朵 / 机耳 / 机械 / 耳朵 / 科幻 / メカ耳",
+      "count": 3905,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "long pointy ears",
+      "zh": "长尖耳",
+      "desc": "明显长于一般的尖耳",
+      "kw": "长尖耳朵 / 尖长耳朵 / 长精灵耳 / 类似精灵的长耳 / 长耳尖 / 耳朵 / 精灵特征",
+      "count": 52279,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "hippopotamus ears",
+      "zh": "河马耳朵",
+      "desc": "河马造型的兽耳",
+      "kw": "河马兽耳 / 河马耳 / 河马造型耳朵 / 河马拟人耳朵 / 河马耳饰 / 动物耳",
+      "count": 600,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "snow leopard ears",
+      "zh": "雪豹耳",
+      "desc": "基于雪豹的兽耳",
+      "kw": "雪豹耳朵 / 雪豹兽耳 / 雪豹耳兽耳 / 兽耳 / 动物耳",
+      "count": 3534,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "implied extra ears",
+      "zh": "暗示额外耳朵",
+      "desc": "兽耳角色暗示还藏着人类耳朵",
+      "kw": "暗示还有耳朵 / 暗示隐藏耳朵 / 暗示第二对耳朵 / 暗示人类耳朵 / 耳机遮耳 / 暗示额外的耳朵 / 耳朵 / 兽耳 / pointless headphones",
+      "count": 1207,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "red panda ears",
+      "zh": "小熊猫耳",
+      "desc": "以小熊猫为原型的兽耳",
+      "kw": "红熊猫耳朵 / 小熊猫兽耳 / 红熊猫兽耳 / 小熊猫耳朵 / 兽耳 / 动物耳",
+      "count": 1543,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "colored inner animal ears",
+      "zh": "动物耳内上色",
+      "desc": "兽耳内侧呈现不自然的颜色",
+      "kw": "兽耳内侧着色 / 动物耳朵内侧上色 / 耳朵内有颜色 / 彩色兽耳内侧 / 兽耳内里上色 / 动物耳彩色内里 / 兽耳内侧上色 / 有色内耳",
+      "count": 10694,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "ears down",
+      "zh": "耳朵下垂",
+      "desc": "通常竖立的兽耳因情绪而垂下",
+      "kw": "垂耳 / 耷拉耳朵 / 耳朵耷拉 / 兽耳下垂 / 动物耳朵下垂 / 垂耳状态 / 耳朵向下 / 耳朵低下",
+      "count": 9977,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "one ear down",
+      "zh": "折耳",
+      "desc": "兽耳一侧竖起另一侧下垂。",
+      "kw": "单耳耷拉 / 一只耳朵下垂 / 单耳垂落 / 兽耳一侧下垂 / 不对称兽耳 / 耳朵 / 动物特征 / single ear down / unaligned ears",
+      "count": 1860,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "notched ear",
+      "zh": "缺口耳",
+      "desc": "耳朵因旧伤出现缺口，常见于流浪猫",
+      "kw": "耳朵缺口 / 耳朵有缺口 / 耳缘缺口 / 耳朵破损 / 耳朵撕裂 / 缺耳角 / 耳朵 / 动物特征 / torn ear / chipped ear / broken ear",
+      "count": 7440,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "animal ear fluff",
+      "zh": "兽耳绒毛",
+      "desc": "兽耳内侧突出的绒毛",
+      "kw": "兽耳毛 / 兽耳内绒毛 / 耳朵绒毛 / 兽耳毛绒 / 动物耳朵绒毛 / 耳内绒毛 / 毛茸茸",
+      "count": 379662,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "ears through hood",
+      "zh": "耳朵穿出兜帽",
+      "desc": "兽耳从兜帽中穿出",
+      "kw": "兜帽挖洞露耳 / 耳朵从兜帽穿出 / 兽耳穿出帽子 / 帽子露耳 / 兜帽露出耳朵 / 兜帽开洞耳朵 / 帽子外露耳朵 / 耳朵穿过兜帽",
+      "count": 1509,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "ears under headwear",
+      "zh": "头饰下的耳朵",
+      "desc": "兽耳被头饰部分或完全遮住",
+      "kw": "帽子压耳 / 头饰压住兽耳 / 被头饰遮住的耳朵 / 耳朵 / 头饰",
+      "count": 450,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "ears through headwear",
+      "zh": "耳穿头饰",
+      "desc": "兽耳从帽子等头饰中穿出",
+      "kw": "兽耳穿过帽子 / 耳朵从头饰穿出 / 动物耳穿头饰 / 耳朵穿孔头饰 / 耳朵穿过头饰 / 头饰特征",
+      "count": 21807,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "ears visible through hair",
+      "zh": "耳朵透过头发可见",
+      "desc": "耳朵透过头发隐约可见",
+      "kw": "发间露耳 / 耳朵透发 / 透过头发看到耳朵 / 发下耳朵 / 头发间露出耳朵 / 耳廓可见 / 耳朵 / 发型特征",
+      "count": 1500,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "mismatched animal ear colors",
+      "zh": "不匹配的兽耳颜色",
+      "desc": "角色两侧兽耳颜色不同。",
+      "kw": "不同色兽耳 / 异色兽耳 / 两侧兽耳颜色不同 / 不对称兽耳",
+      "count": 660,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "skin-covered horns",
+      "zh": "皮肤覆盖的角",
+      "desc": "颜色与角色肤色相同、像被皮肤覆盖的角",
+      "kw": "肤色角 / 肌肤覆盖的角 / 皮角 / 肤角质 / 鬼角 / 角 / 身体部位 / 肌角",
+      "count": 21647,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "eastern dragon horns",
+      "zh": "东方龙角",
+      "desc": "东方龙头上形似鹿角的角",
+      "kw": "中国龙角 / 龙角(东方龙) / 神龙角 / 东方龙角(鹿角状) / 龙角 / 中国风 / 龙角",
+      "count": 6674,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "forward-facing horns",
+      "zh": "朝前角",
+      "desc": "朝头前方生长的角",
+      "kw": "前向角 / 朝前生长的角 / 前伸角 / 向前角 / 向前长的角 / 角 / 动物特征 / forward facing horns / front-facing horns",
+      "count": 926,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "red horns",
+      "zh": "红色角",
+      "desc": "头部红色的角",
+      "kw": "红角 / 红色犄角 / 红犄角 / 角 / 幻想",
+      "count": 28125,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "aqua horns",
+      "zh": "水色角",
+      "desc": "水色（蓝绿色）的角",
+      "kw": "水蓝色角 / 浅蓝色角 / 蓝绿色角 / 青绿色角 / 水色之角 / 角 / 饰品",
+      "count": 1021,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "blue horns",
+      "zh": "蓝色的角",
+      "desc": "角色头上长有蓝色的角",
+      "kw": "蓝角 / 蓝色犄角 / 蓝犄角 / 蓝色角 / 角 / 幻想特征",
+      "count": 6972,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "gold horns",
+      "zh": "金色角",
+      "desc": "呈金色的角或犄角",
+      "kw": "金角 / 金色犄角 / 金色兽角 / 金色恶魔角 / 金犄角 / 金色角状物 / 头饰 / 角状物",
+      "count": 748,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "grey horns",
+      "zh": "灰角",
+      "desc": "颜色为灰色的角",
+      "kw": "灰色角 / 灰色犄角 / 灰犄角 / 灰色牛角 / 灰色魔角 / 角 / grey horn",
+      "count": 5991,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "pink horns",
+      "zh": "粉红色的角",
+      "desc": "角色头上粉色的角",
+      "kw": "粉色角 / 粉角 / 粉红角 / 粉色犄角 / 粉红色犄角 / 粉红牛角 / 角 / 幻想特征",
+      "count": 3938,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "black horns",
+      "zh": "黑色角",
+      "desc": "长在头上的黑色犄角。",
+      "kw": "黑角 / 黑色犄角 / 黑犄角 / 黑色牛角 / 角 / 幻想",
+      "count": 71418,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "brown horns",
+      "zh": "棕色角",
+      "desc": "棕色的角，长在头上或头侧",
+      "kw": "棕色犄角 / 褐色角 / 褐色犄角 / 咖啡色角 / 茶色角 / 棕角 / 角 / 兽角",
+      "count": 9154,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "green horns",
+      "zh": "绿角",
+      "desc": "头顶长出的绿色犄角。",
+      "kw": "绿色的角 / 绿犄角 / 绿色犄角 / 绿色角 / 角",
+      "count": 2693,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "white horns",
+      "zh": "白角",
+      "desc": "生长在头部的白色角",
+      "kw": "白色角 / 白色兽角 / 白兽角 / 角 / 幻想角",
+      "count": 11115,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "orange horns",
+      "zh": "橙色角",
+      "desc": "角色头上长出的橙色角",
+      "kw": "橙色的角 / 橘色角 / 橙色犄角 / 橘色犄角 / 橙角 / 角 / 饰品 / 橙色",
+      "count": 1535,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "purple horns",
+      "zh": "紫色的角",
+      "desc": "长在头上的紫色兽角或恶魔角",
+      "kw": "紫色兽角 / 紫色恶魔角 / 紫角 / 紫色龙角 / 紫色头角 / 紫色角 / 角 / 幻想",
+      "count": 5932,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "yellow horns",
+      "zh": "黄角",
+      "desc": "呈黄色的角，多长在头部。",
+      "kw": "黄色角 / 黄色犄角 / 黄色牛角 / 角",
+      "count": 7996,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "gradient horns",
+      "zh": "渐变角",
+      "desc": "颜色呈渐变的角",
+      "kw": "渐变色角 / 渐变色的角 / 彩色渐变角 / 角 / 恶魔角",
+      "count": 2467,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "two-tone horns",
+      "zh": "双色角",
+      "desc": "由两种明显不同颜色构成的角",
+      "kw": "两色角 / 异色角 / 双色犄角 / 两种颜色角 / 角 / 特征",
+      "count": 3407,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "multicolored horns",
+      "zh": "彩色角",
+      "desc": "角上有多种颜色，多长在头部。",
+      "kw": "多色角 / 五彩角 / 花色角 / 混色角 / 彩色犄角 / 多色犄角 / 幻想",
+      "count": 8022,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "goatee",
+      "zh": "山羊胡",
+      "desc": "仅下巴处留的一撮胡须",
+      "kw": "山羊须 / 山羊胡子 / 颏须 / 下巴胡 / 胡须 / 面部毛发 / 山羊鬚",
+      "count": 31431,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "antlers",
+      "zh": "鹿角",
+      "desc": "鹿科动物的骨质角",
+      "kw": "枝角 / 骨质角 / 兽角 / 角 / 动物特征",
+      "count": 32889,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "deer antlers",
+      "zh": "鹿角",
+      "desc": "鹿娘或鹿男头上的鹿角。",
+      "kw": "鹿犄角 / 鹿角头饰 / 鹿角装饰 / 鹿茸 / 鹿角状 / 头饰 / 动物角",
+      "count": 6909,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "cow horns",
+      "zh": "牛角",
+      "desc": "牛或公牛头上的角",
+      "kw": "公牛角 / 牛犄角 / 牛角装饰 / 牛角状 / 动物角 / 牛娘特征 / ox horns",
+      "count": 26165,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "low horns",
+      "zh": "低位角",
+      "desc": "从头部下方而非头顶长出的角",
+      "kw": "低角 / 下方角 / 下位角 / 头部下方的角 / 角",
+      "count": 991,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "oni horns",
+      "zh": "鬼角",
+      "desc": "日本鬼怪角色常见的角状特征",
+      "kw": "日本风 / 发饰 / 角",
+      "count": 4107,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "cone horns",
+      "zh": "锥形角",
+      "desc": "圆锥形状的角，常见于鬼",
+      "kw": "圆锥形角 / 锥角 / 尖锥角 / 圆锥角 / 角",
+      "count": 6531,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "goat horns",
+      "zh": "山羊角",
+      "desc": "形状像山羊、多朝上弯曲的角。",
+      "kw": "羊角 / 山羊犄角 / 山羊式角 / 山羊角形 / 羊犄角 / 山羊弯角 / 角 / 魔幻特征",
+      "count": 17029,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "huge horns",
+      "zh": "巨大的角",
+      "desc": "比角色头部还大的巨角。",
+      "kw": "巨角 / 大角 / 巨大的犄角 / 超大角 / 大犄角 / 硕大的角 / 巨大角 / 角",
+      "count": 1083,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "long horns",
+      "zh": "长角",
+      "desc": "长度明显超出正常的角，可向前或向后延伸。",
+      "kw": "长犄角 / 长尖角 / 长弯角 / 长兽角 / 大长角 / 延伸角 / 角 / 兽角",
+      "count": 2046,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "tree horns",
+      "zh": "树枝角",
+      "desc": "像树枝一样分叉的角，可能长叶开花",
+      "kw": "树枝状角 / 树角 / 木角 / 枝角 / 分叉角 / 枝叶角 / 角 / 幻想 / branch antlers / branch horns / tree antlers",
+      "count": 1311,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "demon horns",
+      "zh": "恶魔角",
+      "desc": "恶魔角色头上的角。",
+      "kw": "魔角 / 鬼角 / 恶魔的角 / 魔鬼角 / 恶魔头上的角 / 犄角 / 恶魔犄角 / 小恶魔角 / devil horns",
+      "count": 148822,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "fiery horns",
+      "zh": "火焰角",
+      "desc": "由火焰构成或冒火的角",
+      "kw": "火焰之角 / 火焰犄角 / 火焰双角 / 火角 / 炎角 / 燃烧的角 / 烈焰角 / 幻想 / fire horns / fiery horn / burning horns",
+      "count": 2611,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "large horns",
+      "zh": "大角",
+      "desc": "相对头部明显偏大的角。",
+      "kw": "巨角 / 大犄角 / 大型角 / 巨型角 / 角类",
+      "count": 1427,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "sheep horns",
+      "zh": "羊角",
+      "desc": "绵羊或公羊的卷曲状角",
+      "kw": "绵羊角 / 公羊角 / 盘羊角 / 卷曲羊角 / 动物角 / 角 / ram horns",
+      "count": 13812,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "small horns",
+      "zh": "小角",
+      "desc": "比常见角小得多、易被误认作发饰的角",
+      "kw": "短角 / 小号角 / 迷你角 / 小犄角 / 小角饰 / 角 / 动物角 / short horns",
+      "count": 7613,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "curled horns",
+      "zh": "卷曲的角",
+      "desc": "像羊角那样卷成环状的角",
+      "kw": "卷角 / 弯角 / 盘角 / 螺旋角 / 羊角 / 卷曲角 / 角 / 魔物特征 / curled horn",
+      "count": 28123,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "curved horns",
+      "zh": "弯角",
+      "desc": "像水牛角那样弯曲的角。",
+      "kw": "弯曲的角 / 弧形角 / 弯犄角 / 水牛角状弯角 / 角 / 魔物特征",
+      "count": 1397,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "dragon horns",
+      "zh": "龙角",
+      "desc": "龙头部生长出的角",
+      "kw": "龙之角 / 龙头角 / 龙犄角 / 龙角装饰 / 幻想生物 / 角",
+      "count": 80100,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "uneven horns",
+      "zh": "不对称角",
+      "desc": "同款式的角左右长短或大小不同。",
+      "kw": "大小不一的角 / 左右不对称的角 / 长短不一的角 / 不对称犄角 / 偏差角 / 不对称的角 / 不齐角 / 角",
+      "count": 7181,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "chipped horns",
+      "zh": "缺损的角",
+      "desc": "边缘缺损或崩裂的角",
+      "kw": "缺角 / 缺口角 / 崩裂的角 / 碎裂的角 / 有缺口的角 / 破损的角 / 断角",
+      "count": 737,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "crystal horns",
+      "zh": "水晶角",
+      "desc": "由水晶材质构成、质地透明的角",
+      "kw": "水晶触角 / 水晶鹿角 / 透明角 / 水晶犄角 / 钻石角 / 水晶制品角 / 角 / 幻想 / crystal horn",
+      "count": 600,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "giraffe horns",
+      "zh": "长颈鹿角",
+      "desc": "类似长颈鹿的角。",
+      "kw": "长颈鹿的角 / 长颈鹿短角 / 长颈鹿触角 / 长颈鹿茸角 / 长颈鹿角状突起 / 长颈鹿头顶角 / 角 / 动物特征",
+      "count": 617,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "glowing horns",
+      "zh": "发光的角",
+      "desc": "一根或数根发光的角",
+      "kw": "发光角 / 角发光 / 发光犄角 / 光角 / 荧光角 / 发亮角 / 角 / 发光",
+      "count": 2175,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "striped horns",
+      "zh": "条纹角",
+      "desc": "带有异色条纹的角",
+      "kw": "条纹犄角 / 条纹状的角 / 有条纹的角 / 斑纹角 / 角 / 头饰",
+      "count": 5922,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "multiple horns",
+      "zh": "多角",
+      "desc": "角色有超过两只角",
+      "kw": "复数角 / 多根角 / 超过两只角 / 三个角以上 / 多角角色 / 多只角 / 身体部位",
+      "count": 11649,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "mechanical horns",
+      "zh": "机械角",
+      "desc": "看起来像机械或电子装置的角。",
+      "kw": "机械式角 / 机甲角 / 机器角 / 机械犄角 / 机械角饰 / 机械 / 科幻 / 角",
+      "count": 7046,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "mismatched horns",
+      "zh": "不匹配的角",
+      "desc": "两角颜色或设计不同，长度不同另计",
+      "kw": "不对称角 / 异色角 / 双角不同 / 角不一致 / 角 / 幻想特征",
+      "count": 980,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "asymmetrical horns",
+      "zh": "不对称的角",
+      "desc": "左右角的样式、长短或颜色不同",
+      "kw": "不对称角 / 不对称犄角 / 左右不对称的角 / 角不对称 / 角 / 头角",
+      "count": 9748,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "no horns",
+      "zh": "没有角",
+      "desc": "本有角的角色没有画角",
+      "kw": "无角 / 没角 / no horn",
+      "count": 468,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "horns",
+      "zh": "犄角",
+      "desc": "头上的角状突起",
+      "kw": "兽角 / 头角 / 角状突起 / 有角人 / 角娘 / 角っ子 / 角っ娘",
+      "count": 712276,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "moth antennae",
+      "zh": "飞蛾触角",
+      "desc": "角色长有绒毛状的飞蛾触角",
+      "kw": "蛾触角 / 蛾子触角 / 羽状触角 / 羽毛状触角 / 触角 / 昆虫 / moth ears",
+      "count": 1042,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "antennae",
+      "zh": "触角",
+      "desc": "昆虫等头部的触角。",
+      "kw": "触须 / 昆虫触角 / 昆虫触须 / 虫角 / 头须 / 天线 / antenna / ヽノ",
+      "count": 29946,
+      "rating": "g",
+      "nsfw": false
     }
   ]
 }

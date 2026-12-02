@@ -1,0 +1,33 @@
+{
+  "id": "body_state_group",
+  "name": "体液",
+  "icon": "💧",
+  "level": 1,
+  "order": 5,
+  "file": "body_state_group/body_state_group.json",
+  "subDir": "body_state_group",
+  "updatedAt": "2026-12-02T06:01:47.876Z",
+  "children": [
+    {
+      "id": "sweat_tears_saliva",
+      "name": "汗泪唾液与呼吸",
+      "icon": "💦",
+      "order": 1,
+      "file": "body_state_group/body_state_group_sweat_tears_saliva.json"
+    },
+    {
+      "id": "injury_blood",
+      "name": "伤痕与战斗血迹",
+      "icon": "🩸",
+      "order": 2,
+      "file": "body_state_group/body_state_group_injury_blood.json"
+    },
+    {
+      "id": "bodily_fluids",
+      "name": "乳汁爱液与精液",
+      "icon": "🥛",
+      "order": 3,
+      "file": "body_state_group/body_state_group_bodily_fluids.json"
+    }
+  ]
+}

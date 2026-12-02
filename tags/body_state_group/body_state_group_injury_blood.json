@@ -1,0 +1,977 @@
+{
+  "id": "injury_blood",
+  "name": "伤痕与战斗血迹",
+  "icon": "🩸",
+  "parentId": "body_state_group",
+  "level": 2,
+  "order": 2,
+  "file": "body_state_group/body_state_group_injury_blood.json",
+  "updatedAt": "2026-12-02T06:01:47.878Z",
+  "children": [],
+  "tags": [
+    {
+      "en": "guro",
+      "zh": "猎奇",
+      "desc": "以血腥、残虐、极端暴力为主题的风格。",
+      "kw": "血腥 / 重口 / 血腥猎奇 / 残虐 / 残酷 / 血醒 / 断肢 / 内脏 / gore / 内臓 / グロ",
+      "count": 7792,
+      "rating": "g",
+      "nsfw": false,
+      "gore": true
+    },
+    {
+      "en": "scar",
+      "zh": "伤疤",
+      "desc": "伤口、烧伤等愈合后皮肤上留下的痕迹",
+      "kw": "疤痕 / 伤痕 / 疤 / 伤迹 / 刀疤 / 伤口疤痕 / 烧伤疤 / BDSM / scars / 傷跡",
+      "count": 176802,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "burn scar",
+      "zh": "烧伤疤痕",
+      "desc": "严重烧伤愈合后留下的不规则疤痕",
+      "kw": "烧伤瘢痕 / 烫伤疤痕 / 火伤疤痕 / 灼伤疤痕 / 疤痕 / 火伤 / 火伤痕",
+      "count": 7330,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "cross scar",
+      "zh": "交叉疤痕",
+      "desc": "十字或X形状的疤痕",
+      "kw": "十字疤痕 / 十字伤 / X形疤痕 / 交叉伤疤 / 十字刀疤 / 疤痕 / 伤痕 / x scar",
+      "count": 9109,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "surgical scar",
+      "zh": "手术疤痕",
+      "desc": "手术后留下的通常带缝合痕迹的长疤",
+      "kw": "手术伤疤 / 手术后疤痕 / 开刀疤痕 / 缝合疤痕 / 手术切口疤痕 / 术后疤痕 / 疤痕 / 手术",
+      "count": 592,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "multiple scars",
+      "zh": "多处疤痕",
+      "desc": "身上有多处疤痕。",
+      "kw": "多处伤疤 / 多个疤痕 / 浑身伤痕 / 多处伤痕 / 许多疤痕 / 疤痕累累 / 伤疤 / 身体标记",
+      "count": 6963,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "self-harm scar",
+      "zh": "自残疤痕",
+      "desc": "过去自残行为留下的疤痕，常见于手腕等处。",
+      "kw": "自伤疤痕 / 割腕疤痕 / 自残伤疤 / 自伤痕迹 / 手腕割痕 / 自残伤痕 / 伤疤 / 身体标记 / wrist cutting scar",
+      "count": 1974,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "mastectomy scar",
+      "zh": "乳房切除疤痕",
+      "desc": "乳房全部或部分切除手术留下的胸部疤痕",
+      "kw": "乳腺切除疤痕 / 平胸手术疤痕 / 胸部手术疤痕 / 切胸疤痕 / 乳房切除术疤痕 / 疤痕 / 医疗 / top surgery scar",
+      "count": 484,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "blood",
+      "zh": "血液",
+      "desc": "流出体外的红色血液。",
+      "kw": "流血 / 出血 / 血迹 / 鲜血 / 血渍 / 血痕 / 血腥 / 流血注意 / 血腥",
+      "count": 197301,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "blood drip",
+      "zh": "滴血",
+      "desc": "血液滴落的画面",
+      "kw": "血液滴落 / 流血滴落 / 血滴 / 滴落的血 / 血迹 / 伤口 / dripping blood",
+      "count": 2224,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "blood halo",
+      "zh": "血色光环",
+      "desc": "由血液构成的光环",
+      "kw": "血光环 / 血液光环 / 血迹光环 / 红色光环 / 鲜血光环 / 血之光环 / 光环 / 血腥效果",
+      "count": 1232,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "blood tofu",
+      "zh": "血豆腐",
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "blood spray",
+      "zh": "血液喷溅",
+      "desc": "血液喷涌而出的画面",
+      "kw": "喷血 / 血溅 / 血花飞溅 / 血液飞溅 / 血雾 / 血柱 / 血沫飞溅 / 溅血 / 血飞沫 / 血しぶき / 血飛沫",
+      "count": 987,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "blood stain",
+      "zh": "血迹",
+      "desc": "血渗进布料等材质后留下的暗红印记",
+      "kw": "血渍 / 血污 / 血痕 / 血印 / 血斑 / 暗红印记 / 血染痕迹 / 污渍 / blood stains / bloodstains / bloodstain",
+      "count": 3993,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "blood trail",
+      "zh": "血痕",
+      "desc": "沿路径连续延伸的血迹拖痕",
+      "kw": "血迹 / 血痕拖尾 / 血路 / 血线 / 血滴痕迹 / 血迹轨迹 / 拖血痕 / 血液",
+      "count": 513,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "wiping blood",
+      "zh": "擦血",
+      "desc": "擦去血迹，通常来自伤口",
+      "kw": "擦拭血迹 / 擦去血液 / 擦掉血 / 抹血 / 擦拭血渍 / 擦干血迹 / 拭血 / 揩血",
+      "count": 714,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "blood sucking",
+      "zh": "吸血",
+      "desc": "吸吮血液的行为",
+      "kw": "吸食血液 / 吮血 / 饮血 / 吸血行为 / 血腥",
+      "count": 197,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "pool of blood",
+      "zh": "血泊",
+      "desc": "地面上的大片血液，暗示惨案",
+      "kw": "血池 / 血滩 / 血液积成的一滩 / 一滩血 / 血泊中的血液 / 血流满地 / 血迹 / 恐怖 / blood pool / puddle of blood / 血だまり / 血の海",
+      "count": 2337,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "blood splatter",
+      "zh": "溅血",
+      "desc": "飞溅在表面的血迹",
+      "kw": "血溅 / 鲜血飞溅 / 喷溅血 / 血迹飞溅 / 血花四溅 / 溅血效果 / 血浆飞溅 / 血液喷溅 / blood spatter / スプラッタ / スプラッター",
+      "count": 12671,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "iron blood (emblem)",
+      "zh": "铁血（标志）",
+      "desc": "碧蓝航线中铁血阵营的徽记。",
+      "kw": "铁血阵营徽记 / 铁血徽章 / 碧蓝航线铁血标志 / 铁血 (徽章) / 徽章 / 军事 / 标志",
+      "count": 656,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "blood elf (warcraft)",
+      "zh": "血精灵",
+      "desc": "《魔兽》系列中眼睛发光的血精灵",
+      "kw": "魔兽血精灵 / 血精灵族 / WOW血精灵 / 血精灵 (魔兽世界) / 魔兽世界 / 种族 / blood elf / bloodelf",
+      "count": 425,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "blue blood",
+      "zh": "蓝色血液",
+      "desc": "呈蓝色而非红色的血液。",
+      "kw": "蓝血 / 蓝色血 / 蓝血人 / 血液蓝色 / 血液 / 液体",
+      "count": 1096,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "pink blood",
+      "zh": "粉红色的血",
+      "desc": "呈粉红色而非红色的血，常用于淡化血腥",
+      "kw": "粉红血 / 粉色血液 / 粉血 / 粉红血液 / 粉红色血液 / 血迹 / 幻想",
+      "count": 4333,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "black blood",
+      "zh": "黑血",
+      "desc": "颜色为黑色的血液",
+      "kw": "黑色血液 / 黑红色血液 / 墨色血 / 血液 / 效果",
+      "count": 727,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "yellow blood",
+      "zh": "黄色的血",
+      "desc": "画成黄色而非红色的血",
+      "kw": "黄色血液 / 黄血 / 金色血液 / 血液 / 特殊效果",
+      "count": 767,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "colored blood",
+      "zh": "异色血液",
+      "desc": "非正常红色的异色血液",
+      "kw": "异色血 / 彩色血液 / 非红血液 / 颜色血液 / 异色血迹",
+      "count": 8119,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "bruise",
+      "zh": "淤青",
+      "desc": "钝击致皮下毛细血管破裂形成的淤血斑",
+      "kw": "瘀青 / 青紫 / 乌青 / 紫斑 / 挫伤 / 皮下淤血 / 瘀伤 / 伤痕 / bruises / bruised / 青痣",
+      "count": 13859,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "amputee",
+      "zh": "截肢者",
+      "desc": "缺失部分或全部肢体的角色",
+      "kw": "截肢 / 断肢者 / 肢体残缺者 / 缺肢者 / 肢体缺失 / 少肢 / 断肢 / 残疾 / missing limb / 只脚 / 四肢欠损 / 欠损少女",
+      "count": 11218,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "triple amputee",
+      "zh": "三肢截断",
+      "desc": "因伤或病失去三条肢体（部分或全部）的角色",
+      "kw": "三肢截肢 / 失去三肢 / 三肢缺失 / 三重截肢 / 三肢截肢者 / 截肢 / 身体状态",
+      "count": 332,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "quadruple amputee",
+      "zh": "四肢截肢",
+      "desc": "四肢均被截肢的人。",
+      "kw": "四肢切断 / 四肢缺失 / 四肢全无 / 四肢被截 / 四肢欠损 / 四肢截断者 / 残疾 / 达磨 / 四肢欠損 / 達磨",
+      "count": 1466,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "ganguro",
+      "zh": "黑辣妹",
+      "desc": "深肤色、漂浅头发的辣妹亚文化风格",
+      "kw": "黑皮辣妹 / 黑肤辣妹 / 黑脸辣妹 / 109辣妹 / 黑妹 / 黑皮 / 晒黑辣妹 / 金发黑皮 / kuro gyaru / ガングロ",
+      "count": 1518,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "bleeding",
+      "zh": "流血",
+      "desc": "伤口流出血的状态",
+      "kw": "出血中 / 流血中 / 鲜血直流 / 受伤",
+      "count": 8617,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "nosebleed",
+      "zh": "流鼻血",
+      "desc": "鼻子流血，可因兴奋或受伤",
+      "kw": "鼻子出血 / 鼻出血 / 出鼻血 / 鼻血直流 / 流鼻红 / 鼻血中 / 兴奋 / nose bleed / blood from nose / bloody nose / はなぢ",
+      "count": 18652,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "aroused nosebleed",
+      "zh": "兴奋鼻血",
+      "desc": "因性兴奋而夸张地流鼻血",
+      "kw": "性奋鼻血 / 兴奋流鼻血 / 喷鼻血 / 刺激鼻血 / 热血鼻血 / 鼻血 / 兴奋 / 表情",
+      "count": 2095,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "mutilation",
+      "zh": "残肢",
+      "desc": "角色身体被破坏成碎块的残毁表现",
+      "kw": "身体残毁 / 肢解 / 碎尸 / 毁伤 / 残害 / 断碎 / 身体残破 / 残毁表现 / 性器破壊",
+      "count": 172,
+      "rating": "g",
+      "nsfw": false,
+      "gore": true
+    },
+    {
+      "en": "deep wound",
+      "zh": "深伤口",
+      "desc": "深到露出皮下组织的严重伤口",
+      "kw": "深伤 / 严重伤口 / 深可见骨的伤口 / 重创 / 深创 / 伤痕 / 暴力 / wound / 伤口 / 重伤 / 傷口",
+      "count": 1024,
+      "rating": "q",
+      "nsfw": true
+    },
+    {
+      "en": "hemokinesis",
+      "zh": "血液操控",
+      "desc": "以魔法或超能力操控血液",
+      "kw": "血液控制 / 血魔法 / 控血术 / 血液操纵 / 血之操控 / 御血能力 / 超能力 / 血控 / blood magic / blood manipulation",
+      "count": 796,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "scar on arm",
+      "zh": "手臂伤疤",
+      "desc": "位于手臂上的伤疤。",
+      "kw": "胳膊上的伤疤 / 手臂疤痕 / 手臂伤痕 / 臂上疤痕 / 疤痕 / 手臂 / 身体标记 / arm scar",
+      "count": 14497,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "scar on leg",
+      "zh": "腿部疤痕",
+      "desc": "位于腿上的疤痕。",
+      "kw": "腿上的伤疤 / 腿伤疤 / 腿部伤疤 / 大腿疤痕 / 小腿疤痕 / 腿疤 / 疤痕 / 腿部 / leg scar",
+      "count": 4219,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "scar on back",
+      "zh": "背部的伤疤",
+      "desc": "位于背部的伤疤",
+      "kw": "背部伤痕 / 背上疤痕 / 背伤疤 / 背后的伤疤 / 疤痕 / 伤痕",
+      "count": 1828,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "scar on face",
+      "zh": "面部伤疤",
+      "desc": "位于面部任意位置的伤疤",
+      "kw": "脸上伤疤 / 面疤 / 脸疤 / 面部疤痕 / 脸部疤痕 / 疤痕 / 伤痕 / facial scar",
+      "count": 112153,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "scar on hand",
+      "zh": "手上的伤疤",
+      "desc": "位于手部的伤疤。",
+      "kw": "手部伤疤 / 手背疤痕 / 手上有疤 / 手部疤痕 / 手上的疤痕 / 疤痕 / 伤痕",
+      "count": 2689,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "scar on neck",
+      "zh": "脖子伤疤",
+      "desc": "位于脖子上的伤疤",
+      "kw": "颈部伤疤 / 脖子的疤痕 / 脖子疤痕 / 颈疤 / 脖颈疤痕 / 喉咙疤痕 / 颈部疤痕 / 颈子上伤疤 / neck scar",
+      "count": 5590,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "scar on nose",
+      "zh": "鼻部疤痕",
+      "desc": "位于鼻子上的伤疤",
+      "kw": "鼻子伤疤 / 鼻梁伤疤 / 鼻上疤痕 / 鼻部伤疤 / 鼻子上的疤 / 鼻部伤痕 / 鼻梁上的伤疤 / 伤疤 / nose scar",
+      "count": 9775,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "scar on tail",
+      "zh": "尾巴伤疤",
+      "desc": "位于尾巴上的伤疤",
+      "kw": "尾巴上的伤疤 / 尾疤 / 尾巴伤痕 / 尾部伤疤 / 尾巴有疤 / 尾部的伤痕 / 伤疤 / 尾巴标记",
+      "count": 1373,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "scar on cheek",
+      "zh": "脸颊伤疤",
+      "desc": "位于脸颊上的伤疤",
+      "kw": "脸颊疤痕 / 脸上疤痕 / 面颊伤疤 / 颊疤 / 疤痕 / 面部 / 伤痕 / cheek scar",
+      "count": 26529,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "scar on chest",
+      "zh": "胸部疤痕",
+      "desc": "位于胸部的伤疤。",
+      "kw": "胸口伤疤 / 胸前疤痕 / 胸疤 / 胸部伤疤 / 胸口疤 / 胸口伤痕 / 伤疤 / 身体标记 / chest scar",
+      "count": 13193,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "scar on mouth",
+      "zh": "嘴上的疤痕",
+      "desc": "位于嘴部的伤疤。",
+      "kw": "嘴部疤痕 / 唇边疤痕 / 嘴角疤痕 / 嘴上伤疤 / 嘴唇疤痕 / 口部疤痕 / 唇部疤痕 / 嘴角伤疤 / mouth scar",
+      "count": 3426,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "scar on thigh",
+      "zh": "大腿伤疤",
+      "desc": "角色大腿上带有的伤疤或疤痕。",
+      "kw": "大腿疤痕 / 大腿疤 / 腿上伤疤 / 腿疤 / 大腿伤痕 / 腿部疤痕 / 伤疤 / scar on thighs",
+      "count": 545,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "scar on breast",
+      "zh": "乳房伤疤",
+      "desc": "角色乳房上带有伤疤。",
+      "kw": "胸部疤痕 / 乳房上的伤痕 / 胸部伤疤 / 乳房疤痕 / 胸部伤痕 / 身体伤痕 / 胸疤 / scar on breasts",
+      "count": 918,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "scar on breasts",
+      "zh": "胸部伤痕",
+      "desc": "位于角色胸部某处的伤疤",
+      "kw": "伤疤 / 身体标记",
+      "count": 735,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "scar on stomach",
+      "zh": "腹部疤痕",
+      "desc": "位于腹部的伤疤",
+      "kw": "腹部伤疤 / 肚子上的疤痕 / 小腹疤痕 / 肚皮疤痕 / 腹伤疤 / 伤疤",
+      "count": 4915,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "scar on forehead",
+      "zh": "额头疤痕",
+      "desc": "位于额头上的伤疤或疤痕。",
+      "kw": "额头伤疤 / 额头上的伤疤 / 前额疤痕 / 额头的疤 / 额头疤 / 额头伤痕 / 面部疤痕 / 伤痕 / forehead scar",
+      "count": 6888,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "scar on shoulder",
+      "zh": "肩部伤疤",
+      "desc": "位于肩部的伤疤。",
+      "kw": "肩膀上的疤 / 肩伤疤 / 肩膀疤痕 / 肩部疤痕 / 肩上的伤疤 / 伤疤 / 疤痕",
+      "count": 2831,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "blood on arm",
+      "zh": "手臂沾血",
+      "desc": "手臂表面沾有血迹。",
+      "kw": "手臂上的血 / 手臂有血 / 胳膊沾血 / 手臂血迹 / 血染手臂 / 血迹 / 受伤 / bloody arm",
+      "count": 3641,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "blood on leg",
+      "zh": "腿上的血",
+      "desc": "腿部表面沾有血迹",
+      "kw": "腿部血迹 / 腿上沾血 / 腿部沾血 / 腿部有血 / 腿上有血 / 腿上血痕 / 腿部血渍 / 腿上血污 / bloody leg",
+      "count": 2258,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "blood on body",
+      "zh": "身上有血",
+      "desc": "身体大部分被血迹覆盖",
+      "kw": "全身是血 / 身体沾血 / 血迹斑斑 / 浑身是血 / 身上沾满血 / 血迹 / 伤痕 / 暴力",
+      "count": 1037,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "blood on face",
+      "zh": "脸上的血",
+      "desc": "脸上沾有血迹，多因受伤或飞溅",
+      "kw": "面部血迹 / 脸上有血 / 脸带血 / 脸部溅血 / 面部带血 / 满脸血 / 脸染血 / 脸上带血 / bloody face",
+      "count": 63463,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "blood on hand",
+      "zh": "手上血迹",
+      "desc": "手指或手掌沾有血迹",
+      "kw": "手上的血 / 手沾血 / 血手 / 沾血的手 / 手指血迹 / 手掌血迹 / 血染的手 / 血迹 / blood on fingers / blood on hands / bloody fingers / bloody hands",
+      "count": 19063,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "blood on neck",
+      "zh": "脖子上的血",
+      "desc": "脖子周围沾有血迹",
+      "kw": "颈部血迹 / 脖子上有血 / 脖子沾血 / 颈部沾血 / 脖子出血 / 颈上血迹 / 颈间血 / 血迹",
+      "count": 1498,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "blood on wall",
+      "zh": "墙上血迹",
+      "desc": "墙面溅上或留下血迹",
+      "kw": "墙上的血 / 墙上血 / 墙壁血迹 / 墙上溅血 / 血溅墙壁 / 墙上有血 / 血腥墙壁 / 血迹 / bloody wall",
+      "count": 1206,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "blood on cheek",
+      "zh": "脸颊上的血",
+      "desc": "脸颊上沾有血迹",
+      "kw": "脸上有血 / 脸颊沾血 / 脸颊血迹 / 脸颊带血 / 脸沾血 / 血迹 / 脸部",
+      "count": 535,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "blood on chest",
+      "zh": "胸前血迹",
+      "desc": "胸口部位沾有血迹。",
+      "kw": "胸口血迹 / 胸部血 / 血染胸前 / 胸口有血 / 胸前有血 / 胸上血迹 / 胸前的血 / 血迹 / bloody chest",
+      "count": 1625,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "blood on hands",
+      "zh": "手上有血",
+      "desc": "手上沾有血迹，可能来自受伤或其他来源。",
+      "kw": "血迹 / 恐怖",
+      "count": 4777,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "blood on knife",
+      "zh": "刀上血迹",
+      "desc": "刀刃或刀身沾有血迹。",
+      "kw": "刀上有血 / 刀子上的血 / 刀身沾血 / 染血的刀 / 带血的刀 / 血染刀身 / 刀身血迹 / 刀上的血 / blood-stained knife / bloody knife",
+      "count": 3667,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "blood on mouth",
+      "zh": "嘴上有血",
+      "desc": "嘴唇周围沾有血迹。",
+      "kw": "嘴角有血 / 嘴边流血 / 嘴唇染血 / 满嘴是血 / 嘴角血迹 / 嘴上沾血 / 口腔有血 / 唇边有血",
+      "count": 968,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "blood on gloves",
+      "zh": "手套上的血迹",
+      "desc": "手套上沾有血迹",
+      "kw": "手套沾血 / 手套上的血 / 沾血手套 / 血手套 / 手套带血 / 手套血迹 / 血液手套",
+      "count": 718,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "blood on ground",
+      "zh": "地面上的血",
+      "desc": "地面上的血迹或血泊",
+      "kw": "地上血迹 / 地面血迹 / 地上的血 / 地面血泊 / 血迹在地面 / 血迹 / 地面 / bloody ground / blood on floor",
+      "count": 2991,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "blood on weapon",
+      "zh": "武器上有血",
+      "desc": "刀剑等武器表面沾有血迹。",
+      "kw": "武器沾血 / 兵器血迹 / 刀剑染血 / 武器带血 / 血染兵器 / 血迹 / 武器 / 战斗 / bloody sword / bloody weapon",
+      "count": 11358,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "blood on breasts",
+      "zh": "乳房上的血液",
+      "desc": "乳房上沾有血迹。",
+      "kw": "胸部血迹 / 乳房血迹 / 乳房上有血 / 胸前血液 / 血沾在乳房上 / 乳房沾血 / 血染乳房 / 胸上的血 / bloody breasts",
+      "count": 1470,
+      "rating": "q",
+      "nsfw": true
+    },
+    {
+      "en": "blood on clothes",
+      "zh": "衣服上的血",
+      "desc": "衣物上沾有血迹。",
+      "kw": "衣服沾血 / 血染衣服 / 血衣 / 衣物沾血 / 衣服有血 / 衣服染血 / 衣服上血 / 血污衣物 / blood-stained clothes / bloody clothes",
+      "count": 37014,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "blood on bandages",
+      "zh": "染血的绷带",
+      "desc": "绷带上沾有血迹",
+      "kw": "绷带沾血 / 绷带染血 / 绷带血渍 / 血染绷带 / 绷带上的血迹 / 伤口 / 血迹 / bloody bandages",
+      "count": 2033,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "dripping eye",
+      "zh": "眼球滴落",
+      "desc": "眼球像要滴出眼窝的夸张表现",
+      "kw": "眼球流出 / 滴眼 / 眼睛滴落 / 眼球下垂 / 眼球融化 / 融化眼睛 / 滴泪的眼睛 / 泪眼",
+      "count": 506,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "scar across eye",
+      "zh": "横跨眼睛的伤疤",
+      "desc": "伤疤横过单只眼睛，常致部分失明。",
+      "kw": "眼部伤疤 / 眼上疤痕 / 穿过眼睛的疤 / 眼伤疤 / 眼睛疤痕 / 眼上伤疤 / 伤疤 / 面部特征 / eye scar",
+      "count": 42084,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "hole in face",
+      "zh": "面部空洞",
+      "desc": "脸部位置出现空洞。",
+      "kw": "脸上空洞 / 面部有洞 / 脸洞 / 脸部洞口 / 脸部缺失 / 面部缺失 / 伤口",
+      "count": 265,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "stitched face",
+      "zh": "缝合的脸",
+      "desc": "脸上有大面积缝线",
+      "kw": "脸部缝合 / 脸上缝线 / 缝线脸 / 缝补的脸 / 缝合脸 / 恐怖 / 怪物",
+      "count": 6189,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "bloody wings",
+      "zh": "染血之翼",
+      "desc": "翅膀沾满鲜血的样子。",
+      "kw": "血翅膀 / 带血翅膀 / 染血翅膀 / 血羽翼 / 沾血羽翼 / 鲜血翅膀 / 染血的翅膀 / 翅膀 / blood on wings",
+      "count": 347,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "blood in hair",
+      "zh": "发间血迹",
+      "desc": "沾在头发上的血",
+      "kw": "头发上的血液 / 头发有血 / 头发沾血 / 血在头发上 / 发丝带血 / 头发染血 / 头发里的血迹 / 血迹 / blood on hair / bloody hair",
+      "count": 4313,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "blood in mouth",
+      "zh": "口中流血",
+      "desc": "口腔内或嘴角可见血液",
+      "kw": "嘴里有血 / 嘴内有血 / 口内出血 / 口腔出血 / 嘴角流血 / 嘴含血 / 血在嘴里 / 口中含血",
+      "count": 1008,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "bruise on arm",
+      "zh": "手臂淤青",
+      "desc": "手臂上出现的淤青",
+      "kw": "手臂瘀青 / 胳膊淤青 / 手臂瘀伤 / 手上淤青 / 胳膊瘀青 / 手臂上的淤青 / 手臂伤痕 / 淤伤",
+      "count": 606,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "bruise on leg",
+      "zh": "腿上淤青",
+      "desc": "腿部出现的淤青斑",
+      "kw": "腿部淤青 / 腿部瘀青 / 腿上淤伤 / 腿部淤伤 / 腿青紫 / 腿部青紫 / 腿淤痕 / 腿瘀青",
+      "count": 618,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "bruise on face",
+      "zh": "脸上瘀伤",
+      "desc": "脸上的淤伤，常伴红肿",
+      "kw": "脸上淤青 / 面部瘀伤 / 面部淤青 / 脸部瘀伤 / 脸部淤青 / 脸上有淤青 / 脸颊淤青 / 脸瘀伤",
+      "count": 4408,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "dismemberment",
+      "zh": "肢解",
+      "desc": "肢体被切断或与身体分离。",
+      "kw": "四肢切断 / 分尸 / 截肢 / 断肢 / 肢体切断 / 血腥 / 暴力",
+      "count": 674,
+      "rating": "g",
+      "nsfw": false,
+      "gore": true
+    },
+    {
+      "en": "licking blood",
+      "zh": "舔血",
+      "desc": "舔手上的血或武器上的血",
+      "kw": "舔食血液 / 舔掉血 / 舔舐血迹 / 舔血渍 / 舔血痕 / 舔舐血液 / 用舌头舔血 / 动作",
+      "count": 508,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "bandaid on arm",
+      "zh": "手臂贴着创可贴",
+      "desc": "手臂上贴有创可贴",
+      "kw": "手臂创可贴 / 胳膊上贴创可贴 / 手臂上贴创可贴 / 手臂贴创可贴 / 手臂有创可贴 / OK绷在手臂上 / 手臂贴OK绷 / 手臂上的绷带 / bandaid on elbow",
+      "count": 6120,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "bandaid on ear",
+      "zh": "耳朵贴创可贴",
+      "desc": "耳朵上贴着创可贴",
+      "kw": "耳部创可贴 / 耳上创可贴 / 耳朵有创可贴 / 耳朵创可贴 / 创可贴 / 伤口",
+      "count": 214,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "bandaid on hand",
+      "zh": "手部创可贴",
+      "desc": "手上贴着创可贴",
+      "kw": "手指创可贴 / 手上创口贴 / 手贴创可贴 / 手上贴着创可贴 / 手上有创可贴 / 手上OK绷 / 手部OK绷 / bandaid on finger",
+      "count": 4331,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "bandaid on head",
+      "zh": "头顶创可贴",
+      "desc": "头顶贴着创可贴",
+      "kw": "头上创可贴 / 头顶贴创可贴 / 头部创可贴 / 脑门创可贴 / 头上的创可贴 / 创可贴 / 绷带 / 伤口",
+      "count": 1640,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "bandaid on knee",
+      "zh": "膝盖贴创可贴",
+      "desc": "膝盖上有创可贴。",
+      "kw": "膝盖上贴创可贴 / 膝盖贴着创可贴 / 膝上创可贴 / 膝盖上的创可贴 / 绷带 / 医疗 / 膝绊创膏 / 膝絆創膏",
+      "count": 12211,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "bandaid on neck",
+      "zh": "脖子上贴着创可贴",
+      "desc": "脖子上贴着创可贴",
+      "kw": "脖子上的创可贴 / 颈部创可贴 / 脖子贴创可贴 / 颈部创口贴 / 脖子贴OK绷 / 创可贴 / 伤痕",
+      "count": 1543,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "bandaid on finger",
+      "zh": "手指创可贴",
+      "desc": "手指上贴着创可贴",
+      "kw": "手指创口贴 / 指头创可贴 / 手指上贴创可贴 / 指头贴创可贴 / 手指OK绷 / 手指胶布 / 手指上的创可贴 / 创可贴",
+      "count": 1017,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "bandaid on stomach",
+      "zh": "肚子上的创可贴",
+      "desc": "肚子上贴着创可贴",
+      "kw": "腹部创可贴 / 肚皮上的创可贴 / 肚子上贴创可贴 / 医疗用品 / 伤口",
+      "count": 641,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "bandaid on forehead",
+      "zh": "额头贴创可贴",
+      "desc": "额头上贴着创可贴",
+      "kw": "额头创可贴 / 额头贴胶布 / 额头贴创口贴 / 额头上创可贴 / 额头有创可贴 / 额头上的绷带 / 绷带",
+      "count": 2082,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "bandaid on shoulder",
+      "zh": "肩膀贴创可贴",
+      "desc": "肩膀上贴着创可贴",
+      "kw": "肩膀上贴创可贴 / 肩部创可贴 / 肩膀有创可贴 / 肩贴创可贴 / 创可贴在肩 / 肩上的绷带 / 绷带 / 医疗用品",
+      "count": 990,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "bandaged chest",
+      "zh": "包扎的胸部",
+      "desc": "绷带缠绕在胸部。",
+      "kw": "绷带裹胸 / 缠胸绷带 / 胸部绷带 / 绷带缠胸 / 裹胸布 / 包扎胸部 / 裹胸绷带 / 绷带",
+      "count": 3599,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "double amputee",
+      "zh": "双肢残缺",
+      "desc": "因伤或病失去两条肢体（双臂、双腿或一臂一腿）的角色",
+      "kw": "双肢截肢者 / 双重截肢 / 双肢截肢 / 双侧截肢者 / 两肢截除者 / 双残肢 / 残疾 / 身体状态",
+      "count": 1492,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "bloodshot eyes",
+      "zh": "充血眼",
+      "desc": "眼白充血发红的眼睛",
+      "kw": "血丝眼 / 红眼 / 眼白充血 / 布满血丝的眼 / 血丝眼睛 / 眼睛 / 充血 / bloodshot eye",
+      "count": 2059,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "stitched mouth",
+      "zh": "缝合嘴",
+      "desc": "用缝线缝住的嘴，常呈X形。",
+      "kw": "缝合的嘴 / 缝嘴 / 缝线嘴 / 线缝嘴 / 缝合口 / X形缝嘴 / 针线缝嘴 / 恐怖",
+      "count": 1944,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "scars all over",
+      "zh": "布满伤疤",
+      "desc": "身体多处遍布伤疤",
+      "kw": "满身伤疤 / 全身伤疤 / 伤疤累累 / 多处伤疤 / 疤痕遍布 / 全身伤痕 / 创伤痕迹 / too many scars",
+      "count": 1668,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "patchwork skin",
+      "zh": "缝合皮肤",
+      "desc": "皮肤像拼布一样被多处缝合的角色。",
+      "kw": "补丁皮肤 / 拼皮皮肤 / 多块缝合皮肤 / 拼接皮肤 / 碎布皮肤 / 怪物 / 恐怖",
+      "count": 4184,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "bandaged wrist",
+      "zh": "手腕绷带",
+      "desc": "手腕缠着绷带，未及手肘",
+      "kw": "绷带手腕 / 手腕缠绷带 / 腕部绷带 / 手缠绷带 / 手腕绑绷带 / 缠绷带的手腕 / 绷带 / 手部",
+      "count": 3029,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "blood from eyes",
+      "zh": "血从眼里流出",
+      "desc": "从眼睛流出血液或血泪",
+      "kw": "血泪 / 眼中流血 / 泣血 / 流血泪 / 眼流鲜血 / 血泪痕 / 眼睛出血 / 眼流血 / blood tears / crying blood / bloody tears / 血涙",
+      "count": 5167,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "blood from mouth",
+      "zh": "嘴角流血",
+      "desc": "从嘴角流出的血。",
+      "kw": "口中流血 / 嘴流血 / 嘴角出血 / 嘴里流血 / 吐血 / 口吐鲜血 / 唇边流血 / 流血 / mouthbleed / bloody mouth / 口からの血",
+      "count": 13311,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "blood from forehead",
+      "zh": "额头流血",
+      "desc": "从额头流下的血",
+      "kw": "额头出血 / 额角流血 / 前额流血 / 脑门流血 / 额头淌血 / 额部流血 / 受伤 / 血迹 / bleeding from forehead",
+      "count": 1689,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "bandaged fingers",
+      "zh": "手指缠绷带",
+      "desc": "手指缠有绷带，手背未缠",
+      "kw": "手指绑绷带 / 手指裹绷带 / 绷带手指 / 指部绷带 / 手指受伤缠绷带 / 缠绷带的手指 / 绷带 / 手部",
+      "count": 1596,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "scar across eyebrow",
+      "zh": "眉毛伤疤",
+      "desc": "位于眉毛处的横向伤疤",
+      "kw": "眉疤 / 眉毛上的伤疤 / 眉毛处伤疤 / 横跨眉毛的伤疤 / 眉毛疤 / 眉上疤痕 / 眉毛疤痕 / 面部疤痕 / scar through eyebrow",
+      "count": 939,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "knights of blood uniform (sao)",
+      "zh": "血盟骑士团制服（刀剑神域）",
+      "desc": "《刀剑神域》血盟骑士团的制服",
+      "kw": "血盟骑士团制服 / 血盟骑士团服 / KoB制服 / 血盟骑士团服装 / SAO血盟骑士团制服 / 血盟骑士团衣装 / 血盟骑士团制服 (刀剑神域) / 制服",
+      "count": 715,
+      "rating": "g",
+      "nsfw": false,
+      "isPhrase": true
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <defs>
+    <linearGradient id="bg_ico_import" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#122e2d" stop-opacity="0.92"/>
+      <stop offset="100%" stop-color="#0d1b22" stop-opacity="0.96"/>
+    </linearGradient>
+    <radialGradient id="glow_ico_import" cx="24%" cy="18%" r="72%">
+      <stop offset="0%" stop-color="#34d399" stop-opacity="0.46"/>
+      <stop offset="55%" stop-color="#34d399" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#0d1b22" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="sheen_ico_import" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.42"/>
+      <stop offset="48%" stop-color="#ffffff" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="stroke_ico_import" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.58"/>
+      <stop offset="50%" stop-color="#34d399" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0.16"/>
+    </linearGradient>
+  </defs>
+  <rect x="3" y="3" width="58" height="58" rx="16" fill="url(#bg_ico_import)"/>
+  <rect x="3" y="3" width="58" height="58" rx="16" fill="url(#glow_ico_import)"/>
+  <path d="M19 4h26c8.2 0 15 6.8 15 15v5c-10 4.5-21 6.5-28 6.5S14 28.5 4 24v-5C4 10.8 10.8 4 19 4z" fill="url(#sheen_ico_import)"/>
+  <rect x="3.75" y="3.75" width="56.5" height="56.5" rx="15.25" fill="none" stroke="url(#stroke_ico_import)" stroke-width="1.6"/>
+  <g stroke-linecap="round" stroke-linejoin="round">
+    <path d="M17 37v8a3 3 0 0 0 3 3h24a3 3 0 0 0 3-3v-8" fill="#34d399" fill-opacity="0.16" stroke="#f8fafc" stroke-width="2.6"/>
+    <line x1="32" y1="15" x2="32" y2="36" stroke="#6ee7b7" stroke-width="2.7"/>
+    <polyline points="24,28.5 32,36.5 40,28.5" fill="none" stroke="#f8fafc" stroke-width="2.7"/>
+  </g>
+</svg>

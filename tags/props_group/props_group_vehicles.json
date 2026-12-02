@@ -1,0 +1,562 @@
+{
+  "id": "vehicles",
+  "name": "载具与机械",
+  "icon": "🚗",
+  "parentId": "props_group",
+  "level": 2,
+  "order": 5,
+  "file": "props_group/props_group_vehicles.json",
+  "updatedAt": "2026-12-02T06:01:47.894Z",
+  "children": [],
+  "tags": [
+    {
+      "en": "bus",
+      "zh": "公共汽车",
+      "desc": "大型客运公共汽车",
+      "kw": "公交车 / 公交 / 巴士 / 大巴 / 公车 / 客车 / 车辆 / 交通工具 / バス",
+      "count": 1792,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "car",
+      "zh": "汽车",
+      "desc": "四轮陆上客运汽车",
+      "kw": "轿车 / 小汽车 / 机动车 / 车辆 / 四轮车 / 私家车 / 科技 / 交通工具 / cars / 外车 / 改造车 / 自动车",
+      "count": 30450,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "sports car",
+      "zh": "跑车",
+      "desc": "强调驾驶性能与乐趣的跑车",
+      "kw": "运动型汽车 / 运动轿车 / 性能车 / 超级跑车 / 高性能跑车 / supercar / 超级跑车 / 超跑",
+      "count": 3758,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "red car",
+      "zh": "红色汽车",
+      "desc": "车身涂装为红色的汽车",
+      "kw": "红色轿车 / 红色车 / 红色小汽车 / 红色跑车 / 车辆 / 汽车 / 交通工具",
+      "count": 1029,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "blue car",
+      "zh": "蓝色汽车",
+      "desc": "车身涂装为蓝色的汽车",
+      "kw": "蓝车 / 蓝色轿车 / 蓝色跑车 / 蓝汽车 / 蓝色车辆 / 蓝色车子 / 车辆 / 交通工具",
+      "count": 737,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "black car",
+      "zh": "黑色汽车",
+      "desc": "黑色的汽车，可作背景或载具",
+      "kw": "黑色轿车 / 黑车 / 黑色小车 / 黑色跑车 / 黑色车辆 / 黑色汽车背景 / 车辆 / 汽车",
+      "count": 509,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "white car",
+      "zh": "白色汽车",
+      "desc": "车身漆成白色的汽车",
+      "kw": "白车 / 白色轿车 / 白色车辆 / 白色车 / 车辆 / 交通工具",
+      "count": 811,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "yellow car",
+      "zh": "黄色汽车",
+      "desc": "车身涂成黄色的汽车",
+      "kw": "黄车 / 黄色轿车 / 黄色车子 / 黄汽车 / 黄色车辆 / 黄色小汽车 / 汽车 / 车辆",
+      "count": 517,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "ufo",
+      "zh": "不明飞行物",
+      "desc": "目击报告中的外星飞船，常呈碟形",
+      "kw": "飞碟 / UFO / 幽浮 / 外星飞船 / 不明飞行体 / 科幻 / 未确认飞行物体",
+      "count": 4012,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "van",
+      "zh": "面包车",
+      "desc": "厢式货车或载客面包车",
+      "kw": "厢型车 / 箱型车 / 小巴 / 客货两用车 / 商务车 / 休旅车 / 多功能车 / 车辆 / minivan / バン / ミニバン",
+      "count": 1566,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "boat",
+      "zh": "小船",
+      "desc": "载人较少的小型船",
+      "kw": "小舟 / 木船 / 划艇 / 船 / 舟 / 船只 / 交通工具",
+      "count": 9480,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "banana boat",
+      "zh": "香蕉船",
+      "desc": "香蕉形状的充气水上浮艇",
+      "kw": "香蕉船艇 / 香蕉充气艇 / 香蕉橡皮艇 / 充气香蕉船 / 香蕉水上浮艇 / 水上游乐 / 玩具",
+      "count": 553,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "cart",
+      "zh": "推车",
+      "desc": "人力推拉的小型载货车",
+      "kw": "手推车 / 载货推车 / 平板推车 / 板车 / 车辆 / 工具",
+      "count": 1346,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "shopping cart",
+      "zh": "购物车",
+      "desc": "超市常用的带轮金属购物车。",
+      "kw": "手推车 / 超市推车 / 购物推车 / 推车 / 卖场推车 / 购物 / 道具 / grocery cart / shopping trolley / ショッピングカート",
+      "count": 1686,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "ship",
+      "zh": "轮船",
+      "desc": "大型远洋船只，不包括潜艇",
+      "kw": "船 / 大船 / 舰船 / 海船 / 舰艇 / 船只 / 交通工具 / ships",
+      "count": 8549,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "pirate ship",
+      "zh": "海盗船",
+      "desc": "海盗用于抢劫船只的船",
+      "kw": "海贼船 / 海盗舰船 / 海盗帆船 / 船只 / 海盗风 / 冒险 / 海賊船 / かいぞくせん",
+      "count": 545,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "rocket ship",
+      "zh": "火箭飞船",
+      "desc": "尖头带尾翼的管状太空火箭船",
+      "kw": "火箭 / 太空火箭 / 火箭船 / 宇宙飞船玤 / rocketship",
+      "count": 405,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "tank",
+      "zh": "坦克",
+      "desc": "带厚重装甲与履带的军用车辆",
+      "kw": "战车 / 主战坦克 / 装甲战车 / 坦克车 / 军事 / 车辆 / tanks / main battle tank / 戦车 / 架空戦车",
+      "count": 10754,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "taxi",
+      "zh": "出租车",
+      "desc": "按里程收费、载客前往目的地的营运汽车",
+      "kw": "的士 / 计程车 / 出租汽车 / 的士车 / 计程出租车 / 车辆 / 交通工具 / タクシー",
+      "count": 546,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "mecha",
+      "zh": "机甲",
+      "desc": "大型机器人或机械载具，常见于科幻题材。",
+      "kw": "机械 / 机器人 / 巨型机器人 / 机战 / 铁人 / 机动装甲 / 萝卜 / 机械人 / mech / メカ / ロボット / オリメカ",
+      "count": 56620,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "one-eyed mecha",
+      "zh": "独眼机甲",
+      "desc": "设计有独眼式单眼的机甲",
+      "kw": "独眼机器人 / 单眼机甲 / 独眼机械 / 独眼萝卜 / 单眼机械人 / 独眼机体 / 独眼巨人 / 机甲特征",
+      "count": 4428,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "sedan",
+      "zh": "轿车",
+      "desc": "一种三厢式乘用车，发动机舱、乘客舱和行李舱各自独立。",
+      "kw": "车辆 / 交通工具 / 三厢车",
+      "count": 930,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "train",
+      "zh": "列车",
+      "desc": "在轨道上连接成列运送乘客或货物的车辆。",
+      "kw": "火车 / 电车 / 轨道列车 / 铁路车辆 / 铁道列车 / 交通工具 / 女性専用车両 / 気动车 / 货物列车 / 铁道",
+      "count": 6592,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "multiple unit train",
+      "zh": "动车组",
+      "desc": "由一节以上车厢组成、可统一控制的动车组",
+      "kw": "动车 / 多单元列车 / 动力分散列车 / 多节动车组 / 火车 / 交通工具 / 気動車",
+      "count": 800,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "truck",
+      "zh": "卡车",
+      "desc": "运输货物的机动车辆",
+      "kw": "货车 / 载重汽车 / 大卡车 / 卡車 / 货运车 / 车辆 / lorry / 货物自动车 / トラック / 貨物自動車",
+      "count": 3538,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "box truck",
+      "zh": "厢式货车",
+      "desc": "带方形货厢的卡车",
+      "kw": "箱式货车 / 厢货 / 箱货 / 厢式卡车 / 箱式卡车 / 封闭货车 / 厢型货车 / 货厢卡车",
+      "count": 642,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "kei truck",
+      "zh": "轻型小货车",
+      "desc": "日本轻型规格的小货车",
+      "kw": "轻卡 / 微型卡车 / 轻型卡车 / 轻自动车 / 轻型货车 / K-Car / 车辆 / 日本车 / 軽自動車 / 軽トラック",
+      "count": 671,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "food truck",
+      "zh": "餐车",
+      "desc": "在车上售卖食物的流动餐车。",
+      "kw": "食品车 / 美食车 / 流动餐车 / 小吃车 / 贩卖食物卡车 / 车辆 / ice cream truck",
+      "count": 375,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "semi truck",
+      "zh": "半挂卡车",
+      "desc": "带拖挂拖车的大型商用卡车。",
+      "kw": "半挂车 / 牵引卡车 / 拖挂卡车 / 半拖挂卡车 / 货柜车 / 拖头 / 集卡 / 卡车 / セミトレーラー",
+      "count": 316,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "pickup truck",
+      "zh": "皮卡",
+      "desc": "带敞开货斗的轻型皮卡",
+      "kw": "皮卡车 / 轻型皮卡 / 敞篷货车 / 轻卡 / 货斗车 / 小货车 / 汽车 / 越野车 / ピックアップトラック / 軽トラ / 軽トラック",
+      "count": 1170,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "wagon",
+      "zh": "四轮货车",
+      "desc": "无动力的四轮载货马车或推车",
+      "kw": "马车 / 载货马车 / 四轮车 / 运货马车 / 货车 / 推车 / 四轮载货车 / 交通工具 / ワゴン",
+      "count": 502,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "sleigh",
+      "zh": "雪橇",
+      "desc": "在冰雪上由马或驯鹿拉行的敞篷雪车",
+      "kw": "马拉雪橇 / 雪车 / 鹿拉雪橇 / 敞篷雪橇 / 雪爬犁 / 交通工具 / 圣诞",
+      "count": 945,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "bicycle",
+      "zh": "自行车",
+      "desc": "两轮人力脚踏自行车。",
+      "kw": "脚踏车 / 单车 / 脚踏自行车 / 铁马 / 交通工具 / bike / 自転车 / 自転車 / ママチャリ",
+      "count": 9215,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "renault",
+      "zh": "雷诺",
+      "desc": "法国汽车厂商雷诺及其车型。",
+      "kw": "雷诺汽车 / 雷诺车 / 法国雷诺 / 雷诺牌 / 雷诺汽车公司 / 汽车 / 品牌",
+      "count": 170,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "scooter",
+      "zh": "滑板车",
+      "desc": "带脚踏平台的二轮小型摩托车",
+      "kw": "踏板摩托车 / 速克达 / 小绵羊 / 小型机车 / 踏板车 / 轻便摩托车 / 女装摩托车 / 小摩托 / 机车 / スクーター",
+      "count": 2563,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "aircraft",
+      "zh": "飞机",
+      "desc": "各种真实或虚构的飞行器",
+      "kw": "飞行器 / 航空器 / 飞行工具 / 飞行载具 / 载具 / 航空机 / 航空機",
+      "count": 25745,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "airplane",
+      "zh": "飞机",
+      "desc": "靠固定机翼产生升力的飞行器。",
+      "kw": "固定翼飞机 / 军用飞机 / 民航机 / 客机 / 飞机（固定翼） / 科技 / 飞行器 / 航空器 / plane / planes / aeroplane / airplanes",
+      "count": 17770,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "carriage",
+      "zh": "马车",
+      "desc": "马拉的载客车辆。",
+      "kw": "载客马车 / 四轮马车 / 两轮马车 / 交通工具 / 古风 / 馬車",
+      "count": 675,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "sailboat",
+      "zh": "帆船",
+      "desc": "利用风帆驱动的小型船只。",
+      "kw": "小帆船 / 风帆船 / 单桅帆船 / 游艇帆船 / 帆船模型 / 船只 / 交通工具",
+      "count": 829,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "ambulance",
+      "zh": "救护车",
+      "desc": "运送重伤病者去医院的急救车辆",
+      "kw": "急救车 / 救护车辆 / 急救车救护车 / 120车 / 车辆 / 医疗设备 / 救急车 / 救急車",
+      "count": 196,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "submarine",
+      "zh": "潜艇",
+      "desc": "可在水下航行的舰艇",
+      "kw": "潜水艇 / 潜水舰 / 水底舰艇 / 军舰 / 载具 / 潜水艦",
+      "count": 808,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "fire truck",
+      "zh": "消防车",
+      "desc": "配备水带云梯的消防车辆",
+      "kw": "救火车 / 火警车 / 消防车辆 / 灭火车 / 科技 / 车辆 / firetruck / fire engine",
+      "count": 107,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "helicopter",
+      "zh": "直升机",
+      "desc": "靠旋翼产生升力飞行的航空器。",
+      "kw": "直升飞机 / 旋翼机 / 直升灰机 / 武装直升机 / 民用直升机 / 军用直升机 / 救援直升机 / 运输直升机 / ヘリコプター",
+      "count": 2824,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "locomotive",
+      "zh": "火车头",
+      "desc": "提供牵引动力的火车头。",
+      "kw": "机车 / 火车机车 / 牵引机车 / 铁路机车 / 轨道机车 / 机关车 / 火车 / 交通工具 / 机関车 / 機関車 / 기관차",
+      "count": 1265,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "steam locomotive",
+      "zh": "蒸汽机车",
+      "desc": "以蒸汽机为动力的火车头",
+      "kw": "蒸汽火车 / 蒸汽火车头 / 蒸汽机关车 / 火车 / 交通工具 / 蒸気机関车 / 蒸気機関車 / 증기기관차",
+      "count": 859,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "motorcycle",
+      "zh": "摩托车",
+      "desc": "两轮跨骑式摩托车。",
+      "kw": "机车 / 摩托 / 重机 / 电单车 / 两轮摩托 / 跨骑摩托 / 档车 / 交通工具 / motorbike / バイク / オートバイ",
+      "count": 13062,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "police car",
+      "zh": "警车",
+      "desc": "警察巡逻和出警使用的汽车。",
+      "kw": "巡逻车 / 警用汽车 / 警察车 / 公安警车 / 车辆 / 警察 / パトカー / パトロールカー",
+      "count": 1302,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "tank shell",
+      "zh": "坦克炮弹",
+      "desc": "坦克发射的大型爆炸弹丸",
+      "kw": "坦克弹 / 战车炮弹 / 坦克炮弹丸 / 坦克主炮弹 / 坦克炮弹药 / 武器 / 军事 / 炮弹 / 炮弾 / 砲弾",
+      "count": 609,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "skateboard",
+      "zh": "滑板",
+      "desc": "带四个小轮、可站上滑行的短板",
+      "kw": "四轮滑板 / 双翘滑板 / 单翘滑板 / 双翘板 / 单翘板 / 街头滑板 / 滑板板 / 运动器材 / スケボー",
+      "count": 3282,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "spacecraft",
+      "zh": "宇宙飞船",
+      "desc": "为太空飞行设计的载具，科幻作品中常见。",
+      "kw": "航天器 / 太空船 / 宇宙飞行器 / 宇宙战舰 / 太空载具 / 飞船 / 星际飞船 / 科技 / spaceship / space ship / space craft / 宇宙戦舰",
+      "count": 7689,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "wheelchair",
+      "zh": "轮椅",
+      "desc": "行动不便者使用的代步轮椅。",
+      "kw": "轮椅车 / 折叠轮椅 / 电动轮椅 / 行动不便用车 / 辅助器具 / 交通工具 / 车椅子 / 車椅子 / 車いす / 車イス",
+      "count": 3727,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "convertible",
+      "zh": "敞篷车",
+      "desc": "车顶可收起或拆卸的汽车",
+      "kw": "敞篷汽车 / 开篷车 / 敞篷跑车 / 敞篷轿车 / 折叠顶车 / 软顶敞篷车 / 汽车 / 车辆 / オープンカー / カブリオレ / コンバーチブル / オープンカーの日",
+      "count": 1148,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "fighter jet",
+      "zh": "喷气式战斗机",
+      "desc": "喷气式军用战斗机",
+      "kw": "战斗机 / 喷气战斗机 / 歼击机 / 战机 / 飞机 / 军事 / jet fighter / 戦闘机 / ジェット戦闘機 / 戦闘機",
+      "count": 3817,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "ship turret",
+      "zh": "舰炮塔",
+      "desc": "军舰上可旋转的装甲炮塔",
+      "kw": "舰炮 / 炮塔 / 军舰炮塔 / 舰用炮塔 / 舰载炮塔 / 武器 / 军事",
+      "count": 21780,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "tank turret",
+      "zh": "坦克炮塔",
+      "desc": "安装在坦克等装甲车辆上、容纳主炮和乘员的旋转炮塔。",
+      "kw": "战车炮塔 / 坦克炮台 / 装甲炮塔 / 战车炮台 / 坦克旋转炮塔 / 坦克 / 军事装备",
+      "count": 1121,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "jet airliner",
+      "zh": "喷气客机",
+      "desc": "用于商业航班的大型喷气客机",
+      "kw": "喷气式客机 / 喷气飞机 / 客机 / 大型客机 / 喷气式飞机 / 旅客機 / 商用客机 / 民航飞机 / jumbo jet / airliner / jetliner / 旅客機",
+      "count": 624,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "ship's wheel",
+      "zh": "舵轮",
+      "desc": "船和艇上的辐条式舵轮",
+      "kw": "船舵 / 船用舵轮 / 舵盘 / 船舵轮 / 航海舵轮 / 帆船舵轮 / 轮舵 / 驾驶舵轮 / 舵輪",
+      "count": 696,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "inflatable raft",
+      "zh": "充气筏",
+      "desc": "休闲用的充气筏",
+      "kw": "充气船 / 橡皮艇 / 橡皮筏 / 充气橡皮艇 / 充气橡皮筏 / 休闲充气筏 / 充气浮舟 / 充气艇",
+      "count": 1458,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "aircraft carrier",
+      "zh": "航空母舰",
+      "desc": "带平坦飞行甲板的航空母舰",
+      "kw": "航母 / 空母 / 军舰 / 航空母艦",
+      "count": 746,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "evangelion (mecha)",
+      "zh": "福音战士机体",
+      "desc": "《新世纪福音战士》中对抗使徒的巨大人形兵器。",
+      "kw": "新世纪福音战士机体 / 福音战士机甲 / 使徒对抗机体 / 人形兵器机体 / 初号机 (机甲) / 科幻 / 机械 / eva",
+      "count": 1657,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "heavenly boat maanna",
+      "zh": "天舟玛安娜",
+      "desc": "《Fate/Grand Order》中伊什塔尔的飞船兼巨弓",
+      "kw": "天舟曼达 / 天堂船玛安娜 / 天舟玛安娜号 / 伊什塔尔天舟 / 天舟玛安娜飞船 / 天之舟马安娜 / 角色 / 人物 / 天舟マアンナ",
+      "count": 775,
+      "rating": "g",
+      "nsfw": false
+    }
+  ]
+}

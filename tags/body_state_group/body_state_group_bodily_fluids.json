@@ -1,0 +1,337 @@
+{
+  "id": "bodily_fluids",
+  "name": "乳汁爱液与精液",
+  "icon": "🥛",
+  "parentId": "body_state_group",
+  "level": 2,
+  "order": 3,
+  "file": "body_state_group/body_state_group_bodily_fluids.json",
+  "updatedAt": "2026-12-02T06:01:47.880Z",
+  "children": [],
+  "tags": [
+    {
+      "en": "cum",
+      "zh": "精液",
+      "desc": "男性射出的精液。",
+      "kw": "精子 / 白浊 / 精 / 雄汁 / 射精 / 性行为 / 体液 / cumshot / semen / sperm / 정액",
+      "count": 352998,
+      "rating": "q",
+      "nsfw": true
+    },
+    {
+      "en": "cum drip",
+      "zh": "精液滴落",
+      "rating": "q",
+      "nsfw": true
+    },
+    {
+      "en": "cum pool",
+      "zh": "精液池",
+      "desc": "精液在地面淌成一小滩",
+      "kw": "一滩精液 / 精液水洼 / 精液滩 / 精液积成的小池 / 精液 / 液体 / cumpool / cum puddle",
+      "count": 6986,
+      "rating": "q",
+      "nsfw": true
+    },
+    {
+      "en": "cum silk",
+      "zh": "精液拉丝",
+      "rating": "q",
+      "nsfw": true
+    },
+    {
+      "en": "cum bubble",
+      "zh": "精液泡",
+      "desc": "由精液形成的气泡",
+      "kw": "精液气泡 / 精液泡泡 / 精泡 / 精子泡 / 体液 / 效果",
+      "count": 1043,
+      "rating": "q",
+      "nsfw": true
+    },
+    {
+      "en": "cum puddle",
+      "zh": "精液水洼",
+      "desc": "滴落在平坦表面上的精液水洼。若精液多到可以涉足或部分浸没其中，请参见精液浴。",
+      "kw": "性行为 / 精液 / 体液",
+      "count": 7069,
+      "rating": "q",
+      "nsfw": true
+    },
+    {
+      "en": "cum string",
+      "zh": "精液丝",
+      "desc": "两点之间拉出的精液丝",
+      "kw": "拉丝精液 / 精液桥 / 精液连线 / 拉丝 / 精液黏连 / 精液丝线 / 精子拉丝 / cumstring / cum trail / ザーメンブリッジ",
+      "count": 12673,
+      "rating": "q",
+      "nsfw": true
+    },
+    {
+      "en": "cum overflow",
+      "zh": "精液溢出",
+      "desc": "阴茎还插着时精液从穴口溢出。",
+      "kw": "精液外溢 / 溢出精液 / 精液流出 / 精液满溢 / 精液 / overflow / 精液溢出（插入） / 溢れ精液",
+      "count": 42482,
+      "rating": "e",
+      "nsfw": true
+    },
+    {
+      "en": "excessive cum",
+      "zh": "超量射精",
+      "desc": "远超常理的巨量精液",
+      "kw": "巨量射精 / 大量精液 / 过量射精 / 精液过多 / 超多精液 / 过度射精 / 极大量精液 / 精液 / 大量射精 / 大量挟射 / 过量精液",
+      "count": 4259,
+      "rating": "e",
+      "nsfw": true
+    },
+    {
+      "en": "precum",
+      "zh": "前列腺液",
+      "desc": "性兴奋时从阴茎流出的透明润滑液。",
+      "kw": "尿道球腺液 / 先走液 / 我慢汁 / 前液 / 兴奋液 / 预射液 / 先精 / ガマン汁 / 先走り汁 / カウパー",
+      "count": 25065,
+      "rating": "q",
+      "nsfw": true
+    },
+    {
+      "en": "lactation",
+      "zh": "泌乳",
+      "desc": "女性乳房分泌乳汁",
+      "kw": "母乳 / 产乳 / 喷乳 / 流奶 / 出奶 / 乳汁分泌 / 奶水 / 哺乳 / milking / milk breasts / lactating / 榨乳",
+      "count": 29150,
+      "rating": "q",
+      "nsfw": true
+    },
+    {
+      "en": "forced lactation",
+      "zh": "强制泌乳",
+      "desc": "因刺激或药物而非自愿地泌乳",
+      "kw": "强制挤乳 / 强制挤奶 / 强制出奶 / 被迫泌乳 / 强制榨乳 / 非自愿泌乳 / 强制哺乳 / 泌乳",
+      "count": 472,
+      "rating": "q",
+      "nsfw": true
+    },
+    {
+      "en": "projectile lactation",
+      "zh": "喷乳",
+      "desc": "母乳在空中喷射成流",
+      "kw": "射乳 / 母乳喷射 / 乳汁喷射 / 喷奶 / 射奶 / 飙奶 / 喷射母乳 / 噴乳",
+      "count": 3409,
+      "rating": "q",
+      "nsfw": true
+    },
+    {
+      "en": "cum in cup",
+      "zh": "杯中精液",
+      "desc": "装着精液的杯子",
+      "kw": "精液杯 / 装满精液的杯子 / 盛精液的杯 / 精液玻璃杯 / 精液 / 容器 / cum in glass / ザーメンジョッキ",
+      "count": 966,
+      "rating": "q",
+      "nsfw": true
+    },
+    {
+      "en": "cum on ass",
+      "zh": "臀上精液",
+      "desc": "精液射在臀部表面，未进入体内。",
+      "kw": "精液在屁股上 / 屁股精液 / 臀部有精液 / 精液沾在屁股 / 射在臀部 / 臀部射精 / 精液 / 体液 / semen on ass",
+      "count": 11330,
+      "rating": "q",
+      "nsfw": true
+    },
+    {
+      "en": "cum on back",
+      "zh": "背部精液",
+      "desc": "角色背部沾着精液。",
+      "kw": "背部射精 / 背上沾精 / 射后背 / 精液在背上 / 背后射精 / 背上精液 / 射精 / 背部 / 背射",
+      "count": 1118,
+      "rating": "q",
+      "nsfw": true
+    },
+    {
+      "en": "cum on body",
+      "zh": "身上沾有精液",
+      "desc": "精液直接接触并附着在身体皮肤上。",
+      "kw": "射在身上 / 精液在身上 / 身体上有精液 / 精液涂身 / 精液覆盖身体 / 射满身体 / 精液沾身 / 身上精液 / cum on hips / cum on arm / cum on arms / semen on body",
+      "count": 131989,
+      "rating": "q",
+      "nsfw": true
+    },
+    {
+      "en": "cum on face",
+      "zh": "脸上精液",
+      "rating": "q",
+      "nsfw": true
+    },
+    {
+      "en": "cum on feet",
+      "zh": "足部精液",
+      "desc": "精液沾染在脚部或脚背。",
+      "kw": "脚上精液 / 精液在脚上 / 足射 / 射脚 / 脚部射精 / 脚背射精 / 脚上射精 / 精液涂脚",
+      "count": 3841,
+      "rating": "q",
+      "nsfw": true
+    },
+    {
+      "en": "cum on food",
+      "zh": "食物精液",
+      "desc": "精液落在或射在食物上的情景",
+      "kw": "精液在食物上 / 射食物 / 食物上有精液 / 精液沾食物 / 食物 / 体液",
+      "count": 413,
+      "rating": "q",
+      "nsfw": true
+    },
+    {
+      "en": "cum on hair",
+      "zh": "头发上精液",
+      "desc": "精液沾在头发上",
+      "kw": "精液在头发上 / 射在头发 / 沾在头发上 / 头发沾精 / 体液 / cum in hair / semen on hair / 髪射",
+      "count": 30453,
+      "rating": "q",
+      "nsfw": true
+    },
+    {
+      "en": "cum on hands",
+      "zh": "射在手上",
+      "desc": "精液沾在手掌或手指上。",
+      "kw": "射在手里 / 精液沾在手上 / 精液在手上 / 手上的精液 / 射精在手上 / 精液淋手 / 精液 / 体液 / cum in hands / 掌受け",
+      "count": 3690,
+      "rating": "q",
+      "nsfw": true
+    },
+    {
+      "en": "cum on breasts",
+      "zh": "胸部精液",
+      "desc": "精液沾在女性乳房上。",
+      "kw": "胸部射精 / 精液在胸上 / 精液涂胸 / 精液沾满胸部 / 胸射 / 乳射 / 精液覆盖胸部 / 射在奶子上 / cum on tits / cum between breasts / semen on breasts",
+      "count": 55642,
+      "rating": "q",
+      "nsfw": true
+    },
+    {
+      "en": "cum on clothes",
+      "zh": "衣物上精液",
+      "desc": "精液沾在衣物外表面",
+      "kw": "衣服上的精液 / 精液沾衣 / 精液在衣服上 / 精液 / 污秽 / cum on clothing / cum inside clothes / cum inside thighhigh / cum on buruma",
+      "count": 17057,
+      "rating": "q",
+      "nsfw": true
+    },
+    {
+      "en": "cum on stomach",
+      "zh": "腹部精液",
+      "desc": "精液沾在角色腹部",
+      "kw": "腹部射精 / 精液在肚子上 / 射在小腹 / 肚子上有精液 / 小腹射精 / 射精 / 腹部 / 腹部上的精液",
+      "count": 6877,
+      "rating": "q",
+      "nsfw": true
+    },
+    {
+      "en": "cum on pectorals",
+      "zh": "胸上精液",
+      "desc": "精液沾在男性胸肌上。",
+      "kw": "射在胸肌上 / 胸肌上精液 / 精液在胸肌上 / 男性胸肌精液 / 胸肌上有精液 / 精液沾在胸肌 / 胸肌精液 / 胸肌射精 / semen on pecs / 男性胸肌上的精液",
+      "count": 1443,
+      "rating": "q",
+      "nsfw": true
+    },
+    {
+      "en": "precum drip",
+      "zh": "前列腺液滴落",
+      "desc": "前列腺液从阴茎滴落。",
+      "kw": "先走汁滴落 / 前列腺液滴 / 淫液滴落 / 前液滴落 / 兴奋液滴 / 阴茎滴液 / 尿道球腺液滴落 / 爱液滴落 / 滴落的先走汁",
+      "count": 2934,
+      "rating": "q",
+      "nsfw": true
+    },
+    {
+      "en": "pussy juice",
+      "zh": "爱液",
+      "desc": "女性兴奋时阴道分泌的润滑液。",
+      "kw": "淫水 / 阴道液 / 花蜜 / 蜜汁 / 淫液 / 白浆 / 骚水 / 淫汁 / pussy juice drip / vaginal juices / wet pussy / pussyjuice",
+      "count": 158258,
+      "rating": "q",
+      "nsfw": true
+    },
+    {
+      "en": "pussy juice stain",
+      "zh": "爱液污渍",
+      "desc": "衣物上被爱液浸湿的痕迹",
+      "kw": "淫液污渍 / 爱液痕迹 / 淫水渍 / 阴道分泌物污渍 / 爱液湿痕 / 液体污渍",
+      "count": 7355,
+      "rating": "q",
+      "nsfw": true
+    },
+    {
+      "en": "pussy juice trail",
+      "zh": "爱液拉丝",
+      "desc": "阴道分泌物形成的连接细丝",
+      "kw": "淫液拉丝 / 爱液丝线 / 淫水拉丝 / 爱液银丝 / 淫液丝线 / 阴道分泌物拉丝 / 爱液拉线 / 爱液痕迹 / pussy juice string",
+      "count": 7434,
+      "rating": "q",
+      "nsfw": true
+    },
+    {
+      "en": "pussy juice puddle",
+      "zh": "爱液积洼",
+      "desc": "爱液在表面聚成水滩。",
+      "kw": "爱液滩 / 淫水滩 / 爱液积成水洼 / 爱液聚集 / 淫水聚集 / 体液 / 液体",
+      "count": 3523,
+      "rating": "q",
+      "nsfw": true
+    },
+    {
+      "en": "precum string",
+      "zh": "前列腺液拉丝",
+      "desc": "在两点之间拉成丝的前列腺液",
+      "kw": "先走汁拉丝 / 前列腺液丝 / 前液拉丝 / 爱液拉丝 / 淫液拉丝 / 体液 / 色情 / precum trail",
+      "count": 822,
+      "rating": "q",
+      "nsfw": true
+    },
+    {
+      "en": "excessive pussy juice",
+      "zh": "大量爱液",
+      "desc": "异常大量分泌的女性爱液",
+      "kw": "爱液泛滥 / 爱液过多 / 淫水过多 / 大量淫水 / 爱液满溢 / 爱液横流 / 极多爱液",
+      "count": 1102,
+      "rating": "q",
+      "nsfw": true
+    },
+    {
+      "en": "precum through clothes",
+      "zh": "隔着衣服渗出前列腺液",
+      "desc": "前列腺液多到透过衣物渗出。",
+      "kw": "前列腺液透衣 / 先走汁透衣服 / 先走汁浸透衣物 / 隔着裤子渗前列腺液 / 前列腺液渗透衣物 / 透过衣服的预射精 / 精液 / 成人 / 渗透衣服的先走汁",
+      "count": 977,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "lactation through clothes",
+      "zh": "隔衣泌乳",
+      "desc": "乳汁透过衣服渗出。",
+      "kw": "衣上泌乳 / 衣服渗乳 / 乳汁透过衣服 / 衣服湿乳 / 泌乳 / 乳汁 / 服越し母乳",
+      "count": 2118,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "breast milk in container",
+      "zh": "容器装母乳",
+      "desc": "装在容器中的母乳，或用于饮用",
+      "kw": "容器中的母乳 / 母乳装瓶 / 瓶装母乳 / 母乳在容器里 / 杯中的母乳 / 母乳 / 容器",
+      "count": 1248,
+      "rating": "q",
+      "nsfw": true
+    },
+    {
+      "en": "lactating into container",
+      "zh": "泌乳入容器",
+      "desc": "将乳汁挤入容器中",
+      "kw": "挤奶入容器 / 乳汁挤入容器 / 挤乳入杯 / 挤乳入瓶 / 挤乳入碗 / 母乳挤入容器 / 哺乳到容器中 / 乳汁 / lactating into cup / lactating into bottle / lactating into bowl",
+      "count": 526,
+      "rating": "q",
+      "nsfw": true
+    }
+  ]
+}

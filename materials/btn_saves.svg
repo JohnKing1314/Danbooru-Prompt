@@ -1,17 +1,32 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
   <defs>
-    <linearGradient id="g_btn_saves" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#3b82f6"/>
-      <stop offset="100%" stop-color="#4f46e5"/>
+    <linearGradient id="bg_btn_saves" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#162745" stop-opacity="0.92"/>
+      <stop offset="100%" stop-color="#0f172a" stop-opacity="0.96"/>
     </linearGradient>
-    <filter id="s_btn_saves" x="-10%" y="-10%" width="120%" height="120%">
-      <feDropShadow dx="0" dy="2" stdDeviation="2" flood-color="#000" flood-opacity="0.28"/>
-    </filter>
+    <radialGradient id="glow_btn_saves" cx="24%" cy="18%" r="72%">
+      <stop offset="0%" stop-color="#60a5fa" stop-opacity="0.46"/>
+      <stop offset="55%" stop-color="#60a5fa" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#0f172a" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="sheen_btn_saves" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.42"/>
+      <stop offset="48%" stop-color="#ffffff" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="stroke_btn_saves" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.58"/>
+      <stop offset="50%" stop-color="#60a5fa" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0.16"/>
+    </linearGradient>
   </defs>
-  <rect x="3" y="3" width="58" height="58" rx="16" fill="url(#g_btn_saves)" stroke="rgba(255,255,255,0.38)" stroke-width="2"/>
-  <g filter="url(#s_btn_saves)">
-    <path d="M15 13h28l6 6v32a3 3 0 0 1-3 3H15a3 3 0 0 1-3-3V16a3 3 0 0 1 3-3z" fill="rgba(255,255,255,0.16)" stroke="#fff" stroke-width="3.4" stroke-linejoin="round"/>
-          <rect x="21" y="13" width="18" height="12" rx="2" fill="#fff"/>
-          <rect x="20" y="34" width="24" height="17" rx="3" fill="none" stroke="#fff" stroke-width="3.2"/>
+  <rect x="3" y="3" width="58" height="58" rx="16" fill="url(#bg_btn_saves)"/>
+  <rect x="3" y="3" width="58" height="58" rx="16" fill="url(#glow_btn_saves)"/>
+  <path d="M19 4h26c8.2 0 15 6.8 15 15v5c-10 4.5-21 6.5-28 6.5S14 28.5 4 24v-5C4 10.8 10.8 4 19 4z" fill="url(#sheen_btn_saves)"/>
+  <rect x="3.75" y="3.75" width="56.5" height="56.5" rx="15.25" fill="none" stroke="url(#stroke_btn_saves)" stroke-width="1.6"/>
+  <g stroke-linecap="round" stroke-linejoin="round">
+    <path d="M17 15h24l8 8v23a3 3 0 0 1-3 3H17a3 3 0 0 1-3-3V18a3 3 0 0 1 3-3z" fill="#60a5fa" fill-opacity="0.18" stroke="#f8fafc" stroke-width="2.6"/>
+    <rect x="22" y="15.5" width="15" height="9.5" rx="1.8" fill="#bfdbfe" fill-opacity="0.45" stroke="#f8fafc" stroke-width="2"/>
+    <rect x="21" y="33.5" width="22" height="15" rx="2.5" fill="none" stroke="#93c5fd" stroke-width="2.3"/>
   </g>
 </svg>

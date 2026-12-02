@@ -1,12 +1,12 @@
 {
   "id": "props_group",
-  "name": "道具",
+  "name": "道具与生物",
   "icon": "🎒",
   "level": 1,
-  "order": 5,
+  "order": 6,
   "file": "props_group/props_group.json",
   "subDir": "props_group",
-  "updatedAt": "2026-11-18T05:36:30.197Z",
+  "updatedAt": "2026-12-02T06:01:47.881Z",
   "children": [
     {
       "id": "food",
@@ -17,31 +17,52 @@
     },
     {
       "id": "items",
-      "name": "物品",
+      "name": "日常物品",
       "icon": "📦",
       "order": 2,
       "file": "props_group/props_group_items.json"
     },
     {
       "id": "tools",
-      "name": "工具",
+      "name": "工具与乐器",
       "icon": "🔧",
       "order": 3,
       "file": "props_group/props_group_tools.json"
     },
     {
-      "id": "restraints",
-      "name": "刑具",
-      "icon": "⛓",
+      "id": "weapons",
+      "name": "武器与军火",
+      "icon": "⚔️",
       "order": 4,
+      "file": "props_group/props_group_weapons.json"
+    },
+    {
+      "id": "vehicles",
+      "name": "载具与机械",
+      "icon": "🚗",
+      "order": 5,
+      "file": "props_group/props_group_vehicles.json"
+    },
+    {
+      "id": "restraints",
+      "name": "拘束具与刑具",
+      "icon": "⛓",
+      "order": 6,
       "file": "props_group/props_group_restraints.json"
     },
     {
       "id": "sex_toys",
       "name": "性玩具",
       "icon": "🔞",
-      "order": 5,
+      "order": 7,
       "file": "props_group/props_group_sex_toys.json"
+    },
+    {
+      "id": "animals_creatures",
+      "name": "动物与幻想生物",
+      "icon": "🐾",
+      "order": 8,
+      "file": "props_group/props_group_animals_creatures.json"
     }
   ]
 }

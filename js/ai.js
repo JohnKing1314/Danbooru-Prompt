@@ -16,29 +16,89 @@
 
   let LIB = null;
 
+  function cleanAutoEntry(item) {
+    if (!item) return '';
+    if (typeof item === 'object') return String(item.en || '').trim();
+    const s = String(item).trim();
+    const idx = s.indexOf('|');
+    return (idx >= 0 ? s.slice(0, idx) : s).trim();
+  }
+
+  function parseAutoList(raw) {
+    if (Array.isArray(raw)) {
+      return raw.map(cleanAutoEntry).filter(Boolean);
+    }
+    return String(raw || '').split(';').map(cleanAutoEntry).filter(Boolean);
+  }
+
   function buildLibrary() {
     if (LIB) return LIB;
     const tags = [];
     const seen = new Set();
     const cats = [];
-    (window.PG_TAGS || []).forEach(cat => {
-      cats.push({ id: cat.id, name: cat.name, icon: cat.icon });
-      String(cat.tags || '').split('\n').forEach(line => {
-        const t = line.trim();
-        if (!t) return;
-        const i = t.indexOf('|');
-        const en = (i < 0 ? t : t.slice(0, i)).trim();
-        const zh = i < 0 ? '' : t.slice(i + 1).trim();
-        const k = norm(en);
-        if (!en || seen.has(k)) return;
-        seen.add(k);
-        tags.push({ en, zh, key: k, cat: cat.id, catName: cat.name });
+    const extMajors = (window.PG_TAG_FS && Array.isArray(window.PG_TAG_FS.majors) && window.PG_TAG_FS.majors.length)
+      ? window.PG_TAG_FS.majors
+      : (Array.isArray(window.__EXT_TAG_TREE__) && window.__EXT_TAG_TREE__.length ? window.__EXT_TAG_TREE__ : null);
+    if (extMajors) {
+      extMajors.forEach(maj => {
+        (maj.children || []).forEach(sub => {
+          cats.push({ id: sub.id, name: sub.name || sub.id, icon: sub.icon || maj.icon || '' });
+          (sub.tags || []).forEach(t => {
+            if (!t) return;
+            const en = String(typeof t === 'string' ? t.split('|')[0] : (t.en || '')).trim();
+            const zh = String(typeof t === 'string' ? (t.split('|')[1] || '') : (t.zh || '')).trim();
+            const k = norm(en);
+            if (!en || seen.has(k)) return;
+            seen.add(k);
+            tags.push({ en, zh, key: k, cat: sub.id, catName: sub.name || sub.id });
+          });
+        });
       });
-    });
-    const chars = (window.PG_CHARACTERS || []).map(c => ({
-      name: c.name, tag: c.tag, zh: c.charZh || c.name, game: c.game,
-      auto: String(c.auto || '').split(';').map(s => s.trim()).filter(Boolean)
-    }));
+    } else {
+      (window.PG_TAGS || []).forEach(cat => {
+        cats.push({ id: cat.id, name: cat.name, icon: cat.icon });
+        String(cat.tags || '').split('\n').forEach(line => {
+          const t = line.trim();
+          if (!t) return;
+          const i = t.indexOf('|');
+          const en = (i < 0 ? t : t.slice(0, i)).trim();
+          const zh = i < 0 ? '' : t.slice(i + 1).trim();
+          const k = norm(en);
+          if (!en || seen.has(k)) return;
+          seen.add(k);
+          tags.push({ en, zh, key: k, cat: cat.id, catName: cat.name });
+        });
+      });
+    }
+    const chars = [];
+    const charSeen = new Set();
+    const pushChar = (c, fallbackGame) => {
+      if (!c) return;
+      const tag = String(c.tag || '').trim();
+      const name = String(c.name || c.charZh || tag).trim();
+      const dedupKey = norm(tag || name);
+      if (!dedupKey || charSeen.has(dedupKey)) return;
+      charSeen.add(dedupKey);
+      chars.push({
+        name,
+        tag,
+        zh: String(c.charZh || name).trim(),
+        game: String(c.game || fallbackGame || '').trim(),
+        auto: parseAutoList(c.auto)
+      });
+    };
+    const extCharMajors = (window.PG_TAG_FS && Array.isArray(window.PG_TAG_FS.charMajors) && window.PG_TAG_FS.charMajors.length)
+      ? window.PG_TAG_FS.charMajors
+      : (Array.isArray(window.__EXT_CHAR_TREE__) && window.__EXT_CHAR_TREE__.length ? window.__EXT_CHAR_TREE__ : null);
+    if (extCharMajors) {
+      extCharMajors.forEach(maj => {
+        (maj.children || []).forEach(sub => {
+          const arr = sub.characters || sub.chars || sub.items || [];
+          arr.forEach(c => pushChar(c, sub.name || sub.id));
+        });
+      });
+    }
+    (window.PG_CHARACTERS || []).forEach(c => pushChar(c, ''));
     LIB = {
       tags, chars, cats,
       byKey: new Map(tags.map(t => [t.key, t])),
@@ -785,6 +845,12 @@ ${catalogSummary()}
     const lines = [];
     let charTag = '';
     let autoTags = [];
+    lastWikiErr = '';
+    lastDbrErr = '';
+    lastBaikeErr = '';
+    lastAiErr = '';
+    lastVisErr = '';
+    const srcStart = lookupSources.length;
 
     /* 0) 本地角色库：命中就是最权威的（这是用户自己维护的库） */
     const locals = charMatch(name, aliases, game);
@@ -798,13 +864,16 @@ ${catalogSummary()}
       lines.push('用法：角色标签 「' + c.tag + '」 原样写进 positive，再从这里挑需要的项，不需要联网补。');
       lookupSources.push({ type: 'local', tag: c.name, posts: 0, total: autoTags.length, url: '' });
       const text0 = lines.join(NL);
-      cachePut((slugifyName(name) || name) + '|' + slugifyName(game), { text: text0 });
+      cachePut((slugifyName(name) || name) + '|' + slugifyName(game), { text: text0, sources: lookupSources.slice(srcStart) });
       return text0;
     }
 
     const ck = (slugifyName(name) || name) + '|' + (slugifyName(game) || '');
     const cached = cacheGet(ck);
-    if (cached && cached.text) return cached.text + NL + '（7 天内查过的缓存；换个别名可以强制重查）';
+    if (cached && cached.text) {
+      if (Array.isArray(cached.sources)) cached.sources.forEach(s => lookupSources.push(s));
+      return cached.text + NL + '（7 天内查过的缓存；换个别名可以强制重查）';
+    }
 
     /* 并行去拿「图 + 简介」：百度百科（中文名最准）和 AniList（英文名最准） */
     const hasCn = hasCJK(name);
@@ -961,7 +1030,7 @@ ${catalogSummary()}
     }
 
     const text = lines.join(NL);
-    cachePut(ck, { text: text });
+    cachePut(ck, { text: text, sources: lookupSources.slice(srcStart) });
     return text;
   }
 
@@ -1203,28 +1272,35 @@ ${catalogSummary()}
 
     /* 轮次/次数用完时的最后一搏：只给 finish 一个工具，逼它交稿 */
     async function finalPush() {
-      const lastUser = convo.filter(m => m.role === 'user').slice(-2);
-      const msgs = [{ role: 'system', content: systemPrompt({ online }) }]
-        .concat(lastUser)
-        .concat([{
-          role: 'user',
-          content: '不要再检索了，现在就用已有的了解直接调用 finish：把最合适的标签放进 positive（10~22 个），reply 说明你选了什么。'
-        }]);
+      const msgs = convo.slice(0, 1).concat(convo.slice(-14)).concat([{
+        role: 'user',
+        content: '不要再检索了，现在就用上面已经查到的标签和资料直接调用 finish：把最合适的标签放进 positive（10~22 个），reply 说明你选了什么。'
+      }]);
       const onlyFinish = toolList.filter(t => t.function.name === 'finish');
       try {
-        const resp = await fetch(base + '/chat/completions', {
+        const reqBody = {
+          model,
+          messages: msgs,
+          tools: onlyFinish,
+          tool_choice: { type: 'function', function: { name: 'finish' } },
+          temperature: 0.3,
+          max_tokens: online ? 2000 : 1400
+        };
+        let resp = await fetch(base + '/chat/completions', {
           method: 'POST',
           headers: { 'Content-Type': 'application/json', Authorization: 'Bearer ' + apiKey },
-          body: JSON.stringify({
-            model,
-            messages: msgs,
-            tools: onlyFinish,
-            tool_choice: { type: 'function', function: { name: 'finish' } },
-            temperature: 0.3,
-            max_tokens: online ? 2000 : 1400
-          })
+          body: JSON.stringify(reqBody)
         });
-        const raw = await resp.text();
+        let raw = await resp.text();
+        if (!resp.ok) {
+          reqBody.tool_choice = 'auto';
+          resp = await fetch(base + '/chat/completions', {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json', Authorization: 'Bearer ' + apiKey },
+            body: JSON.stringify(reqBody)
+          });
+          raw = await resp.text();
+        }
         if (!resp.ok) return null;
         const data = JSON.parse(raw);
         trackUsage(data, maxRounds);
@@ -1291,6 +1367,10 @@ ${catalogSummary()}
           return done(fin);
         }
 
+        if (toolCalls >= maxCalls) {
+          convo.push({ role: 'tool', tool_call_id: call.id, content: '工具调用次数已达上限，请直接调用 finish 提交结果。' });
+          continue;
+        }
         toolCalls++;
         let result;
         if (name === 'search_tags') {
@@ -1304,21 +1384,20 @@ ${catalogSummary()}
             asked[key] = true;
           }
         } else if (name === 'lookup_character') {
-          lookups++;
-          try {
-            result = await toolLookupCharacter(args);
-          } catch (e) {
-            result = '查证失败（网络问题）：' + String((e && e.message) || e) + '。请如实告诉用户没查到，不要编造。';
+          if (!online) {
+            result = '当前为不联网快速模式，禁止调用 lookup_character。请直接基于本地词库与用户描述调用 finish。';
+          } else {
+            lookups++;
+            try {
+              result = await toolLookupCharacter(args);
+            } catch (e) {
+              result = '查证失败（网络问题）：' + String((e && e.message) || e) + '。请如实告诉用户没查到，不要编造。';
+            }
           }
-        } else if (name === 'finish') {
-          result = '同上';
         } else {
           result = '未知工具：' + name + '。只能用 search_tags / lookup_character / finish。';
         }
         convo.push({ role: 'tool', tool_call_id: call.id, content: result });
-
-        /* 工具调用次数超了：这一轮跑完就不再给新机会，直接走最后提交 */
-        if (toolCalls >= maxCalls) break;
       }
       if (toolCalls >= maxCalls && round < maxRounds - 1) {
         const fin = await finalPush();

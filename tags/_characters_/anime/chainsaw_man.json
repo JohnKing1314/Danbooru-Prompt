@@ -2,7 +2,7 @@
   "id": "chainsaw_man",
   "name": "电锯人",
   "parentId": "anime",
-  "order": 16,
+  "order": 19,
   "file": "anime/chainsaw_man.json",
   "characters": [
     {
@@ -11,8 +11,8 @@
       "name": "电次",
       "tag": "denji (chainsaw man)",
       "charZh": "电次（电锯人）",
-      "auto": "blonde hair|金发;red eyes|红瞳;sneakers|运动鞋;pistol|手枪",
-      "subName": ""
+      "isNew": false,
+      "auto": "blonde hair|金发;red eyes|红瞳;sneakers|运动鞋;pistol|手枪"
     },
     {
       "game": "电锯人",
@@ -20,8 +20,8 @@
       "name": "帕瓦",
       "tag": "power (chainsaw man)",
       "charZh": "帕瓦（电锯人）",
-      "auto": "blonde hair|金发;bangs|刘海;small breasts|小胸",
-      "subName": ""
+      "isNew": false,
+      "auto": "blonde hair|金发;bangs|刘海;small breasts|小胸"
     },
     {
       "game": "电锯人",
@@ -29,8 +29,8 @@
       "name": "玛奇玛",
       "tag": "makima (chainsaw man)",
       "charZh": "玛奇玛（电锯人）",
-      "auto": "red hair|红发;braid|麻花辫;blunt bangs|齐刘海;chain|锁链",
-      "subName": ""
+      "isNew": false,
+      "auto": "red hair|红发;braid|麻花辫;blunt bangs|齐刘海;chain|锁链"
     },
     {
       "game": "电锯人",
@@ -38,8 +38,8 @@
       "name": "早川秋",
       "tag": "hayakawa aki",
       "charZh": "早川秋（电锯人）",
-      "auto": "black hair|黑发;long hair|长发;braid|麻花辫;green eyes|绿瞳;uniform|制服;ear piercing|耳钉",
-      "subName": ""
+      "isNew": false,
+      "auto": "black hair|黑发;long hair|长发;braid|麻花辫;green eyes|绿瞳;uniform|制服;ear piercing|耳钉"
     },
     {
       "game": "电锯人",
@@ -47,8 +47,8 @@
       "name": "蕾塞",
       "tag": "reze (chainsaw man)",
       "charZh": "蕾塞（电锯人）",
-      "auto": "black hair|黑发;short hair|短发;green eyes|绿瞳",
-      "subName": ""
+      "isNew": false,
+      "auto": "black hair|黑发;short hair|短发;green eyes|绿瞳"
     },
     {
       "game": "电锯人",
@@ -56,9 +56,8 @@
       "name": "娜由塔",
       "tag": "nayuta (chainsaw man)",
       "charZh": "娜由塔（电锯人）",
-      "auto": "black hair|黑发;long hair|长发;red eyes|红瞳",
-      "subName": ""
+      "isNew": false,
+      "auto": "black hair|黑发;long hair|长发;red eyes|红瞳"
     }
-  ],
-  "count": 6
+  ]
 }

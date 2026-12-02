@@ -1,0 +1,2102 @@
+{
+  "id": "animals_creatures",
+  "name": "动物与幻想生物",
+  "icon": "🐾",
+  "parentId": "props_group",
+  "level": 2,
+  "order": 8,
+  "file": "props_group/props_group_animals_creatures.json",
+  "updatedAt": "2026-12-02T06:01:47.898Z",
+  "children": [],
+  "tags": [
+    {
+      "en": "ant",
+      "zh": "蚂蚁",
+      "desc": "成群筑巢、有触角与颚的社会性昆虫",
+      "kw": "蚁 / 黑蚂蚁 / 红蚂蚁 / 蚂蚁昆虫 / 昆虫 / 动物 / ants / 蟻",
+      "count": 771,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "bee",
+      "zh": "蜜蜂",
+      "desc": "采花蜜、能蜇人的蜜蜂",
+      "kw": "蜂 / 蜜蜂科昆虫 / 蜂类 / 昆虫 / 动物",
+      "count": 1742,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "bug",
+      "zh": "虫子",
+      "desc": "昆虫或节肢类小虫。",
+      "kw": "虫 / 昆虫 / 小虫 / 爬虫 / 虫类 / 昆虫类 / 甲虫 / 飞虫 / bugs / insects / insect / 虫奸",
+      "count": 102844,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "cat",
+      "zh": "猫",
+      "desc": "家猫或与猫相关的形象",
+      "kw": "猫咪 / 猫猫 / 喵星人 / 小猫 / 猫科 / 动物 / cats / neko / 哈基米 / 猫化",
+      "count": 122193,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "tabby cat",
+      "zh": "虎斑猫",
+      "desc": "家猫皮毛花纹，额头有M形纹路，身上有条纹或斑点。",
+      "kw": "虎纹猫 / 虎斑纹猫 / 狸花猫 / 斑纹猫 / 虎斑花猫 / 有条纹的猫 / M纹猫 / 猫咪 / striped cat / トラネコ / トラ猫",
+      "count": 1318,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "calico cat",
+      "zh": "三花猫",
+      "desc": "白、橙、黑三色毛的猫",
+      "kw": "三色猫 / 三毛猫 / 花猫（三花色） / 玳瑁白猫 / 猫咪 / 宠物",
+      "count": 2335,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "tuxedo cat",
+      "zh": "燕尾服猫",
+      "desc": "上黑下白、像穿燕尾服的猫",
+      "kw": "礼服猫 / 黑白猫 / 奶牛猫 / 穿礼服的猫 / 白胸黑猫 / 黑背白腹猫 / 白手套黑猫 / 猫咪",
+      "count": 1162,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "siamese cat",
+      "zh": "暹罗猫",
+      "desc": "原产泰国、灰身黑脸蓝眼的暹罗猫",
+      "kw": "泰国猫 / 暹罗猫种 / 暹罗短毛猫 / 暹罗猫品种 / 猫 / 宠物猫 / シャム猫",
+      "count": 528,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "multiple cats",
+      "zh": "多只猫",
+      "desc": "画面中有一只以上的猫",
+      "kw": "多猫 / 多只猫咪 / 好几只猫 / 复数猫 / 群猫 / 动物 / 猫咪 / 群体",
+      "count": 733,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "too many cats",
+      "zh": "猫太多",
+      "desc": "画面中至少有六只猫。",
+      "kw": "超多猫 / 好多猫 / 一大堆猫 / 六只以上猫 / 群猫 / 猫太多了 / 猫 / 多猫",
+      "count": 807,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "red cat",
+      "zh": "红色的猫",
+      "desc": "毛色基本为红色的猫",
+      "kw": "红猫 / 赤猫 / 红色猫咪 / 红毛猫 / 红色皮毛猫",
+      "count": 133,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "blue cat",
+      "zh": "蓝色的猫",
+      "desc": "毛色主要为蓝色的猫",
+      "kw": "蓝猫 / 蓝色猫 / 蓝色猫咪 / 蓝毛猫 / 猫 / 动物",
+      "count": 355,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "grey cat",
+      "zh": "灰猫",
+      "desc": "毛色为灰色的猫",
+      "kw": "灰色猫 / 灰色猫咪 / 蓝灰猫 / 灰毛猫 / 猫 / 动物 / 灰色",
+      "count": 2264,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "pink cat",
+      "zh": "粉红色的猫",
+      "desc": "毛色大多或全部为粉色的猫。",
+      "kw": "粉猫 / 粉色猫咪 / 粉毛猫 / 粉色的猫 / 粉红猫 / 粉色猫 / 动物 / 猫咪",
+      "count": 488,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "black cat",
+      "zh": "黑猫",
+      "desc": "毛色纯黑的猫，日本视其为吉祥",
+      "kw": "玄猫 / 黑色猫 / 猫咪 / 动物 / black cat (animal) / 黒猫",
+      "count": 21607,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "brown cat",
+      "zh": "棕色猫",
+      "desc": "毛色以棕色为主的猫。",
+      "kw": "褐猫 / 棕色猫咪 / 棕猫 / 咖啡色猫 / 棕毛猫 / 棕色皮毛的猫 / 猫 / 动物",
+      "count": 1503,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "green cat",
+      "zh": "绿猫",
+      "desc": "毛色主要为绿色的猫。",
+      "kw": "绿色猫 / 绿色猫咪 / 绿毛猫 / 绿猫猫 / 猫 / 动物",
+      "count": 183,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "white cat",
+      "zh": "白猫",
+      "desc": "毛色全白的猫，常与招财猫联系在一起",
+      "kw": "白色猫 / 全白猫 / 白色猫咪 / 白毛猫 / 猫 / 动物 / 白い猫",
+      "count": 10269,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "orange cat",
+      "zh": "橘猫",
+      "desc": "毛色基本为橙色的猫",
+      "kw": "橙色猫 / 橙猫 / 橘色猫 / 黄猫 / 姜黄猫 / 猫咪 / 动物",
+      "count": 1758,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "purple cat",
+      "zh": "紫色猫",
+      "desc": "毛色为紫色的猫",
+      "kw": "紫猫 / 紫色猫咪 / 紫毛猫 / 动物 / 猫",
+      "count": 532,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "yellow cat",
+      "zh": "黄猫",
+      "desc": "毛色大部分或全部为黄色的猫",
+      "kw": "黄色猫 / 黄色猫咪 / 黄毛猫 / 纯黄猫 / 黄猫猫 / 黄色小猫 / 金黄色猫 / 猫",
+      "count": 521,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "cow",
+      "zh": "牛",
+      "desc": "农用四足家畜牛，常指母牛",
+      "kw": "母牛 / 奶牛 / 乳牛 / 荷斯坦牛 / 动物 / ウシ / うし / ホルスタイン",
+      "count": 2454,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "dog",
+      "zh": "狗",
+      "desc": "犬科哺乳动物",
+      "kw": "犬 / 狗狗 / 小狗 / 犬只 / 家犬 / 犬类 / 动物 / dogs / doggy / イヌ / 犬姦",
+      "count": 44573,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "multiple dogs",
+      "zh": "多只狗",
+      "desc": "画面中出现一只以上的狗。",
+      "kw": "多只犬 / 群狗 / 狗群 / 多只狗狗 / 多犬 / 若干只狗 / 一群狗 / 多条狗 / pack of dogs",
+      "count": 358,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "too many dogs",
+      "zh": "狗太多",
+      "desc": "图中出现数量异常多的狗。",
+      "kw": "太多狗 / 大量狗 / 狗过多 / 超多狗 / 狗群 / 多狗",
+      "count": 113,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "bernese mountain dog",
+      "zh": "伯恩山犬",
+      "desc": "源自瑞士伯尔尼的大型犬伯恩山犬",
+      "kw": "伯尔尼山犬 / 伯恩山 / 伯恩山犬种 / 狗 / 牧羊犬",
+      "count": 184,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "white dog",
+      "zh": "白狗",
+      "desc": "毛色为白色的狗",
+      "kw": "白色的狗 / 白色犬只 / 白毛狗 / 动物 / 宠物",
+      "count": 1354,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "fox",
+      "zh": "狐狸",
+      "desc": "犬科狐狸，通常指赤狐。",
+      "kw": "狐 / 赤狐 / 野狐 / 狐狸动物 / 狐属 / 动物 / foxes / キツネ / きつね",
+      "count": 11938,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "koi",
+      "zh": "锦鲤",
+      "desc": "观赏用的彩色锦鲤",
+      "kw": "观赏锦鲤 / 花鲤 / 彩色鲤鱼 / 中国风 / 鱼类 / koi (fish) / 鯉 / こい / コイ",
+      "count": 1867,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "owl",
+      "zh": "猫头鹰",
+      "desc": "夜行性猛禽猫头鹰",
+      "kw": "鸮 / 枭 / 夜猫子 / 猫头鸟 / 动物 / 鸟类 / フクロウ / ふくろう",
+      "count": 5870,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "barn owl",
+      "zh": "仓鸮",
+      "desc": "面部扁平呈心形的仓鸮。",
+      "kw": "谷仓猫头鹰 / 猴面鹰 / 马厩猫头鹰 / 谷仓鸮 / 猫头鹰 / 鸟类",
+      "count": 129,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "snowy owl",
+      "zh": "雪鸮",
+      "desc": "分布于北极的大型白色猫头鹰。",
+      "kw": "雪猫头鹰 / 北极猫头鹰 / 白猫头鹰 / 雪枭 / 白鸮 / arctic owl",
+      "count": 111,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "pet",
+      "zh": "宠物",
+      "desc": "被当作宠物饲养或对待的动物或角色",
+      "kw": "爱宠 / 宠兽 / 家养宠物 / 宠物角色 / 动物",
+      "count": 2134,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "pig",
+      "zh": "猪",
+      "desc": "猪这种动物，也指猪造型的玩偶物品",
+      "kw": "猪猪 / 猪崽 / 小猪 / 家猪 / 猪动物 / 动物 / 家畜 / pigs / piglet / 豚 / ぶた",
+      "count": 4767,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "pug",
+      "zh": "巴哥犬",
+      "desc": "原产中国、短吻皱脸的犬种",
+      "kw": "哈巴狗 / 八哥犬 / 巴哥 / 哈巴犬 / 巴哥狗 / 狗 / 动物 / パグ",
+      "count": 271,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "bear",
+      "zh": "熊",
+      "desc": "体型硕大、有爪牙的熊",
+      "kw": "狗熊 / 熊类 / 熊科 / 大熊 / 熊瞎子 / 动物 / 哺乳动物 / 野兽 / クマ / くま / 熊さん / クマさん",
+      "count": 8198,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "polar bear",
+      "zh": "北极熊",
+      "desc": "生活在北极地区、毛皮白色的熊",
+      "kw": "白熊 / 白极熊 / 熊科动物 / 极地动物 / polarbear / ホッキョクグマ / 白くま / シロクマ",
+      "count": 1523,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "bird",
+      "zh": "鸟",
+      "desc": "长有羽毛翅膀的鸟类。",
+      "kw": "鸟类 / 鸟儿 / 小鸟 / 飞鸟 / 雀鸟 / 野鸟 / 鸟雀 / 动物 / birds / 观鸟 / 鳥 / 擬鳥化",
+      "count": 154676,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "simple bird",
+      "zh": "简笔鸟",
+      "desc": "远处简化的飞鸟形象",
+      "kw": "简化鸟 / 简笔画鸟 / 简单鸟 / 小鸟剪影 / 飞鸟简笔 / 远处简笔鸟 / 鸟 / 动物",
+      "count": 3589,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "too many birds",
+      "zh": "鸟太多",
+      "desc": "画面中鸟多到数不清",
+      "kw": "好多鸟 / 成群的鸟 / 漫天飞鸟 / 鸟群 / 无数只鸟 / 鸟过多 / 过多的鸟 / 大量鸟类",
+      "count": 615,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "red bird",
+      "zh": "红鸟",
+      "desc": "羽毛呈红色的鸟类",
+      "kw": "红色小鸟 / 红色鸟 / 红色的鸟 / 红色羽毛鸟 / 红羽鸟 / 鸟类 / 动物",
+      "count": 162,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "blue bird",
+      "zh": "蓝鸟",
+      "desc": "泛指羽毛呈蓝色的鸟，非特指蓝鸲。",
+      "kw": "蓝色的鸟 / 蓝色小鸟 / 蓝色鸟儿 / 青鸟 / 蓝羽鸟 / 鸟类 / 动物 / 青い鳥",
+      "count": 1713,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "grey bird",
+      "zh": "灰色的鸟",
+      "desc": "羽毛呈灰色的鸟",
+      "kw": "灰鸟 / 灰色小鸟 / 灰色羽毛的鸟 / 灰羽鸟 / 灰色鸟类 / 灰毛鸟 / 灰鸟羽毛 / 鸟类",
+      "count": 110,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "black bird",
+      "zh": "黑鸟",
+      "desc": "黑色的鸟，多为乌鸦或渡鸦",
+      "kw": "黑色的鸟 / 乌鸦 / 渡鸦 / 黑色鸟类 / 鸟类 / 动物",
+      "count": 2241,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "brown bird",
+      "zh": "棕色小鸟",
+      "desc": "羽毛为棕色的鸟类泛指，并非特定物种。",
+      "kw": "棕色鸟 / 棕鸟 / 褐色小鸟 / 棕色羽毛鸟 / 褐色鸟 / 褐色鸟类 / 野生鸟",
+      "count": 149,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "green bird",
+      "zh": "绿色小鸟",
+      "desc": "整体羽毛呈绿色的小鸟。",
+      "kw": "绿鸟 / 绿色的鸟 / 绿羽鸟 / 小型绿鸟 / 翠绿小鸟 / 鸟类 / 动物",
+      "count": 279,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "white bird",
+      "zh": "白鸟",
+      "desc": "羽毛为白色的鸟，如白鸽白鹭",
+      "kw": "白色鸟 / 白色的鸟 / 白羽鸟 / 鸟类 / 动物",
+      "count": 6563,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "yellow bird",
+      "zh": "黄色小鸟",
+      "desc": "黄色的小鸟",
+      "kw": "黄鸟 / 黄色雏鸟 / 黄羽小鸟 / 黄色的鸟 / 鸟类 / 动物",
+      "count": 897,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "crow",
+      "zh": "乌鸦",
+      "desc": "全身黑色的鸦科鸟类，统称乌鸦",
+      "kw": "鸦 / 乌鸦鸟 / 黑乌鸦 / 渡鸦 / 小乌鸦 / 寒鸦 / 乌鸦科 / 鸦科鸟类 / raven (animal) / カラス",
+      "count": 9854,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "deer",
+      "zh": "鹿",
+      "desc": "长有鹿角的偶蹄哺乳动物。",
+      "kw": "鹿类动物 / 鹿科动物 / 动物 / 哺乳动物 / シカ",
+      "count": 3460,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "dove",
+      "zh": "白鸽",
+      "desc": "白色或近乎白色的鸽类，常象征和平。",
+      "kw": "鸽子 / 白鸽子 / 和平鸽 / 鸟类 / 动物 / doves / white dove / 鸽子（白色） / 白鴿",
+      "count": 5666,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "duck",
+      "zh": "鸭子",
+      "desc": "鸭科水禽总称。",
+      "kw": "鸭 / 家鸭 / 鸭鸭 / 小鸭子 / 绿头鸭 / 野鸭 / 母鸭 / 鸟类 / 鴨 / カモ / マガモ / アヒル",
+      "count": 7165,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "fish",
+      "zh": "鱼",
+      "desc": "有鳞、用鳃呼吸的水生动物",
+      "kw": "鱼类 / 鱼儿 / 鱼只 / 游鱼 / 动物 / 淡水鱼 / 鱼奸 / 魚 / さかな",
+      "count": 52562,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "flying fish",
+      "zh": "飞鱼",
+      "desc": "能跃出水面滑翔的海洋鱼类，也指画中飞行的鱼。",
+      "kw": "燕鳐 / 飞鱼属 / 会飞的鱼 / 鱼类 / 海洋生物 / 空の魚 / トビウオ",
+      "count": 1902,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "tropical fish",
+      "zh": "热带鱼",
+      "desc": "生活在温暖水域、色彩鲜艳的鱼类",
+      "kw": "热带观赏鱼 / 鱼类 / 热帯鱼 / 熱帯魚",
+      "count": 2265,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "school of fish",
+      "zh": "鱼群",
+      "desc": "大量同类鱼成群游动",
+      "kw": "一群鱼 / 鱼群游动 / 成群鱼 / 鱼群效应 / 鱼类 / 动物群 / 魚群",
+      "count": 1113,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "frog",
+      "zh": "青蛙",
+      "desc": "无尾目两栖动物，短身长后腿，常见绿色青蛙。",
+      "kw": "蛙 / 田鸡 / 蛙类 / 绿蛙 / 蛙科动物 / 动物 / 两栖类 / frogs / カエル",
+      "count": 16873,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "goat",
+      "zh": "山羊",
+      "desc": "有后弯角和胡须的家畜山羊",
+      "kw": "家山羊 / 动物 / 羊类 / ヤギ",
+      "count": 1925,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "hawk",
+      "zh": "鹰",
+      "desc": "鹰科的中型昼行性猛禽。",
+      "kw": "老鹰 / 苍鹰 / 鹰隼 / 鹰科猛禽 / 鹰类 / 鸟类 / 动物 / 鷹",
+      "count": 1089,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "lion",
+      "zh": "狮子",
+      "desc": "雄狮有鬃毛的大型猫科动物。",
+      "kw": "狮 / 非洲狮 / 草原狮 / 雄狮 / 猫科 / 猛兽 / ライオン / 獅子 / 사자",
+      "count": 3613,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "lynx",
+      "zh": "猞猁",
+      "desc": "短尾、耳尖有黑毛簇的野生猫科猞猁",
+      "kw": "欧亚猞猁 / 猞猁狲 / 大山猫 / 林猫 / 猞猁猫 / 大猞猁 / 猫科 / 野生动物",
+      "count": 137,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "moth",
+      "zh": "飞蛾",
+      "desc": "与蝴蝶近缘、多在夜间活动的飞蛾",
+      "kw": "蛾子 / 蛾 / 昆虫 / moths / 蛾",
+      "count": 2291,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "slug",
+      "zh": "鼻涕虫",
+      "desc": "没有外壳的陆生软体动物。",
+      "kw": "蛞蝓 / 蜒蚰 / 动物 / 软体动物 / ナメクジ",
+      "count": 960,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "swan",
+      "zh": "天鹅",
+      "desc": "大型水鸟，长颈，多白色羽衣。",
+      "kw": "白鸟 / 鹄 / 白天鹅 / 天鹅鸟 / 大天鹅 / 小天鹅 / 疣鼻天鹅 / 鸟类 / 白鳥 / 백조",
+      "count": 930,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "tuna",
+      "zh": "金枪鱼",
+      "desc": "体型大、游速快的海洋鱼类金枪鱼。",
+      "kw": "鲔鱼 / 吞拿鱼 / 鱼类 / 海鲜 / 鮪 / まぐろ / ツナ / 다랑어",
+      "count": 855,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "wolf",
+      "zh": "狼",
+      "desc": "即灰狼，分布于北半球的犬科动物",
+      "kw": "灰狼 / 大灰狼 / 野狼 / 动物 / 野兽 / オオカミ",
+      "count": 11091,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "worm",
+      "zh": "蠕虫",
+      "desc": "画面中出现蚯蚓或虫子",
+      "kw": "软体虫 / 虫子 / 蠕虫类 / 环节动物 / worms",
+      "count": 1228,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "chick",
+      "zh": "小鸡",
+      "desc": "幼鸟，尤指小鸡",
+      "kw": "雏鸡 / 鸡雏 / 小鸡仔 / 鸡仔 / 幼鸟 / 雏鸟 / 动物 / chicks / baby bird / ひよこ / ヒヨコ",
+      "count": 8580,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "coral",
+      "zh": "珊瑚",
+      "desc": "分泌钙质骨架的海洋无脊椎动物。",
+      "kw": "珊瑚虫 / 珊瑚礁 / 石珊瑚 / 软珊瑚 / 珊瑚色 / 饰品 / corals / サンゴ",
+      "count": 4479,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "eagle",
+      "zh": "雕",
+      "desc": "大型猛禽，视野锐利、翼展宽广。",
+      "kw": "老鹰 / 鹰 / 苍鹰 / 猛禽 / 鸟类 / 动物",
+      "count": 2654,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "bald eagle",
+      "zh": "白头海雕",
+      "desc": "北美的猛禽，成鸟头尾白色。",
+      "kw": "白头鹰 / 美洲海雕 / 白头鹫 / 美国国鸟 / 美洲鹰 / 白頭鷲 / 鸟类 / ハクトウワシ / 白頭鷲",
+      "count": 809,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "finch",
+      "zh": "雀类",
+      "desc": "燕雀科小型鸟类的泛称。",
+      "kw": "雀鸟 / 燕雀 / 小型雀鸟 / 小型燕雀 / 雀科小鸟 / 雀 / 鸟类 / 动物",
+      "count": 372,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "flock",
+      "zh": "鸟群",
+      "desc": "成群结队活动或飞行的同种鸟类",
+      "kw": "群鸟 / 飞鸟群 / 一群鸟 / 鸟群飞行 / 鸟群活动 / 鸟群集结 / 动物群 / 鸟类",
+      "count": 2888,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "goose",
+      "zh": "鹅",
+      "desc": "鸭科的大型水禽鹅",
+      "kw": "家鹅 / 大鹅 / 白鹅 / 灰鹅 / 雁鹅 / 鹅只 / 鸟类 / 动物 / ガチョウ",
+      "count": 676,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "heron",
+      "zh": "苍鹭",
+      "desc": "鹭科的长腿涉禽，难辨种类时使用",
+      "kw": "鹭 / 鹭鸟 / 长腿水鸟 / 青鹭 / 鹭科鸟类 / 鸟类 / 动物",
+      "count": 170,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "horse",
+      "zh": "马",
+      "desc": "马，常用于骑乘、赛马或劳役的大型四足动物",
+      "kw": "马匹 / 骏马 / 马儿 / 马兽 / 马型 / 动物 / horses / 马奸 / 馬 / ウマ",
+      "count": 15581,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "white horse",
+      "zh": "白马",
+      "desc": "全身毛色包括鬃毛均为白色的马",
+      "kw": "白色马 / 白毛马 / 马 / 动物 / 白馬 / 백마",
+      "count": 840,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "husky",
+      "zh": "哈士奇",
+      "desc": "耐寒的雪橇犬哈士奇",
+      "kw": "西伯利亚雪橇犬 / 二哈 / 哈士奇犬 / 狗 / 动物",
+      "count": 580,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "koala",
+      "zh": "考拉",
+      "desc": "澳大利亚的有袋类动物，又称树袋熊",
+      "kw": "树袋熊 / 无尾熊 / 考拉熊 / 动物 / 哺乳动物 / 袋熊 / コアラ",
+      "count": 568,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "macaw",
+      "zh": "金刚鹦鹉",
+      "desc": "长尾、大喙的彩色金刚鹦鹉。",
+      "kw": "金刚鹦鹉类 / 金刚鹦鹉鸟 / 金刚鹦鹉属 / 大型金刚鹦鹉 / 彩色金刚鹦鹉 / 鸟类 / 鹦鹉 / 金刚鹦哥 / コンゴウインコ / 金剛鸚哥",
+      "count": 277,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "scarlet macaw",
+      "zh": "绯红金刚鹦鹉",
+      "desc": "红黄蓝三色的大型金刚鹦鹉",
+      "kw": "红金刚鹦鹉 / 金刚鹦哥 / 红色金刚鹦鹉 / 鸟类 / 金刚鹦鹉 / 红黄蓝鹦鹉",
+      "count": 106,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "otter",
+      "zh": "水獭",
+      "desc": "半水生、身细长、脚有蹼的鼬科哺乳动物。",
+      "kw": "獭 / 海獭 / 江獭 / 水獭属 / 动物 / カワウソ / かわうそ",
+      "count": 1442,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "panda",
+      "zh": "熊猫",
+      "desc": "中国原产的黑白大熊猫",
+      "kw": "大熊猫 / 大熊貓 / 猫熊 / 动物 / 哺乳动物 / giant panda / パンダ / 熊貓",
+      "count": 4895,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "red panda",
+      "zh": "小熊猫",
+      "desc": "小熊猫，外形似浣熊的树栖哺乳动物。",
+      "kw": "红熊猫 / 红猫熊 / 小猫熊 / 九节狼 / 动物 / レッサーパンダ",
+      "count": 664,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "puppy",
+      "zh": "小狗",
+      "desc": "幼年的狗",
+      "kw": "幼犬 / 小狗崽 / 狗宝宝 / 奶狗 / 动物 / 宠物 / puppies / 子犬 / こいぬ",
+      "count": 1617,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "shark",
+      "zh": "鲨鱼",
+      "desc": "海洋中大型肉食性软骨鱼类鲨鱼",
+      "kw": "鲨 / 鲛 / 鲛鲨 / 沙鱼 / 鲛鱼 / 动物 / 海洋生物 / 鮫 / サメ / ザメ",
+      "count": 5498,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "sheep",
+      "zh": "绵羊",
+      "desc": "毛厚、雄羊有弯角的绵羊。",
+      "kw": "羊 / 绵羊儿 / 白羊 / 羊咩咩 / 毛羊 / 绵羊羊 / 动物 / 未 / ひつじ",
+      "count": 7227,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "snail",
+      "zh": "蜗牛",
+      "desc": "背着螺旋状外壳、可缩入壳中的软体动物",
+      "kw": "陆生蜗牛 / 带壳蜗牛 / 软体蜗牛 / 腹足类 / 软体动物 / 无脊椎动物",
+      "count": 2490,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "snake",
+      "zh": "蛇",
+      "desc": "细长无四肢的爬行动物",
+      "kw": "蛇类 / 长虫 / 动物 / 爬行动物 / snakes / 蛇奸 / ヘビ / へび",
+      "count": 32217,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "giant snake",
+      "zh": "巨蛇",
+      "desc": "远超现实体型的巨蛇",
+      "kw": "大蛇 / 巨型蛇 / 巨蟒 / 超大蛇 / 怪物 / 蛇类 / 动物",
+      "count": 528,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "white snake",
+      "zh": "白蛇",
+      "desc": "体色为白色的蛇，常象征神圣或妖异。",
+      "kw": "白色蛇 / 白蛇精 / 白蟒 / 白蛇妖 / 蛇类 / 动物",
+      "count": 4789,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "squid",
+      "zh": "乌贼",
+      "desc": "生活在海中的头足类动物，包括鱿鱼、乌贼等。",
+      "kw": "鱿鱼 / 墨鱼 / 枪乌贼 / 花枝 / 透抽 / 小管 / 管鱿 / 软丝 / 烏賊 / イカ / いか",
+      "count": 2827,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "tiger",
+      "zh": "老虎",
+      "desc": "猫科中体型最大的大型猫科动物，产于亚洲。",
+      "kw": "虎 / 大虫 / 猛虎 / 虎兽 / 斑斓虎 / 猫 / 猫科动物 / 大猫",
+      "count": 6773,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "white tiger",
+      "zh": "白虎（动物）",
+      "desc": "毛色为白色的老虎，注意与成人用词区分。",
+      "kw": "白色老虎 / 白化虎 / 白毛虎 / 白虎动物 / 白老虎 / 白化老虎 / 白虎 / 老虎 / 白虎",
+      "count": 1762,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "whale",
+      "zh": "鲸鱼",
+      "desc": "大型海洋哺乳动物，有水平尾鳍和喷气孔",
+      "kw": "鲸 / 鲸类 / 大鲸鱼 / 巨鲸 / 鲸豚 / 动物 / 海洋生物 / 鯨 / くじら / クジラ",
+      "count": 3840,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "flying whale",
+      "zh": "飞鲸",
+      "desc": "在空中飞行或漂浮的鲸鱼",
+      "kw": "飞天鲸鱼 / 空中鲸鱼 / 飞翔鲸鱼 / 浮空鲸 / 鲸鱼飞天 / 鲸鱼 / 幻想生物 / 空の鯨",
+      "count": 559,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "animal",
+      "zh": "动物",
+      "desc": "现实存在或存在过的动物。",
+      "kw": "兽 / 真实动物 / 野生动物 / 四足动物 / 哺乳动物 / 宠物动物 / 动物类 / 走兽 / animals / animal art / animalart / animalillustration",
+      "count": 149611,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "sleeping animal",
+      "zh": "睡着的动物",
+      "desc": "正在睡觉的动物，常为宠物或野兽",
+      "kw": "睡觉的动物 / 正在睡觉的动物 / 熟睡的动物 / 睡觉动物 / 动物睡觉 / 睡着的兽 / 睡兽 / 入睡的动物",
+      "count": 583,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "beagle",
+      "zh": "比格犬",
+      "desc": "短腿、平滑短毛的小型猎犬。",
+      "kw": "小猎犬 / 贝高犬 / 米格鲁犬 / 比格尔犬 / 小猎兔犬 / 比格猎犬 / 狗 / 动物",
+      "count": 153,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "beetle",
+      "zh": "甲虫",
+      "desc": "前翅硬化成鞘翅的甲虫",
+      "kw": "甲壳虫 / 甲虫类 / 鞘翅目昆虫 / 硬壳虫 / 昆虫 / 动物 / 鞘翅目",
+      "count": 1509,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "rhinoceros beetle",
+      "zh": "独角仙",
+      "desc": "头胸部生有突角的犀金龟科甲虫",
+      "kw": "双叉犀金龟 / 兜虫 / 犀金龟 / 独角仙甲虫 / 独角仙虫 / 甲虫 / 昆虫 / カブトムシ",
+      "count": 598,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "borzoi",
+      "zh": "俄罗斯猎狼犬",
+      "desc": "脸很长的俄罗斯猎狼犬",
+      "kw": "俄国猎狼犬 / 波索尔犬 / 苏俄猎狼犬 / 俄罗斯灵缇 / 俄罗斯灰狗 / 犬类 / 猎犬",
+      "count": 145,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "cicada",
+      "zh": "蝉",
+      "desc": "夏天鸣叫的昆虫蝉",
+      "kw": "知了 / 蝉虫 / 蜩 / 蝉鸣 / 夏日蝉 / 鸣蝉 / 昆虫 / セミ / ヒグラシ",
+      "count": 505,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "falcon",
+      "zh": "隼",
+      "desc": "翅尖细长、飞行迅速的猛禽，如游隼",
+      "kw": "隼鸟 / 猎隼 / 游隼 / 鹰隼 / 隼科 / 隼类 / 鸟类 / 动物 / 鷹 / ハヤブサ",
+      "count": 599,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "ferret",
+      "zh": "雪貂",
+      "desc": "体形细长的家养雪貂。",
+      "kw": "貂 / 蒙眼貂 / 宠物貂 / 白貂 / 貂鼠 / 白鼬 / 鼬鼠 / フェレット",
+      "count": 1614,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "jackal",
+      "zh": "豺",
+      "desc": "犬科犬属的中型野生动物，又称胡狼",
+      "kw": "胡狼 / 豺狼 / 亚洲胡狼 / 金豺 / 动物 / 野兽",
+      "count": 188,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "jaguar",
+      "zh": "美洲豹",
+      "desc": "分布于美洲的大型猫科动物，身披环状斑点",
+      "kw": "美洲虎 / 美洲豹猫 / 捷豹 / 猫 / 大型猫科",
+      "count": 203,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "kitten",
+      "zh": "小猫",
+      "desc": "不到一岁的幼猫。",
+      "kw": "幼猫 / 小猫咪 / 猫崽 / 奶猫 / 小奶猫 / 猫 / 动物 / 幼兽 / kittens / 子猫",
+      "count": 1293,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "lizard",
+      "zh": "蜥蜴",
+      "desc": "身体细长覆鳞的爬行动物",
+      "kw": "四脚蛇 / 蜥蜴类 / 蜥蜴目 / 四脚爬虫 / 动物 / 爬行动物 / トカゲ",
+      "count": 2073,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "magpie",
+      "zh": "喜鹊",
+      "desc": "鸦科鸟类，黑白羽色，常见于欧亚大陆",
+      "kw": "鹊鸟 / 报喜鸟 / 花喜鹊 / 普通喜鹊 / 鸟类 / 动物",
+      "count": 142,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "monkey",
+      "zh": "猴子",
+      "desc": "有尾巴的灵长类动物，不包括猿",
+      "kw": "猴 / 猕猴 / 猴类 / 小猴 / 动物 / 猿 / さる / サル",
+      "count": 3564,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "parrot",
+      "zh": "鹦鹉",
+      "desc": "喙呈钩状、善于模仿人声的鸟类",
+      "kw": "鹦哥 / 鸚鵡 / 鸚哥 / 动物 / 鸟类 / 音呼 / オウム",
+      "count": 1651,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "pigeon",
+      "zh": "鸽子",
+      "desc": "城市中常见的灰色鸽子",
+      "kw": "灰鸽 / 家鸽 / 野鸽 / 城市鸽 / 普通鸽 / 灰鸽子 / 鸟类 / 动物 / 鸽子（灰色） / 鸽子(灰色)",
+      "count": 2039,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "piglet",
+      "zh": "小猪",
+      "desc": "幼年的猪、野猪或疣猪",
+      "kw": "仔猪 / 猪崽 / 小猪仔 / 幼猪 / 小乳猪 / 野猪幼崽 / 小猪皮杰 / 动物 / 仔豚 / 子豚 / こぶた",
+      "count": 624,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "poodle",
+      "zh": "贵宾犬",
+      "desc": "源自德国、以卷曲毛皮著称的犬种。",
+      "kw": "贵妇犬 / 贵宾狗 / 贵妇狗 / 卷毛贵宾犬 / 犬类 / 宠物",
+      "count": 177,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "rabbit",
+      "zh": "兔子",
+      "desc": "长耳短尾的小型哺乳动物，包括兔与野兔。",
+      "kw": "兔 / 野兔 / 家兔 / 兔兔 / 长耳兔 / 小兔子 / 兔儿 / 动物 / rabbits / bunny / 兎 / 菟",
+      "count": 39516,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "angora rabbit",
+      "zh": "安哥拉兔",
+      "desc": "长毛的安哥拉兔",
+      "kw": "安哥拉长毛兔 / 安哥拉兔种 / 长毛兔 / 安哥拉兔兔 / 兔子 / 动物 / アンゴラウサギ",
+      "count": 1484,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "white rabbit (animal)",
+      "zh": "白兔",
+      "desc": "白色毛皮的家兔，红眼白兔可能是白化",
+      "kw": "白色兔子 / 小白兔 / 白化兔 / 白兔（动物） / 动物 / 兔子",
+      "count": 1748,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "ratite",
+      "zh": "走禽",
+      "desc": "鸵鸟、鸸鹋等胸骨扁平不会飞的大型鸟类。",
+      "kw": "平胸鸟 / 平胸类 / 不会飞的平胸鸟 / 走禽类 / 鸟类",
+      "count": 142,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "serval",
+      "zh": "薮猫",
+      "desc": "长腿大耳的非洲野生猫科动物",
+      "kw": "非洲薮猫 / 动物 / 猫科 / サーバルキャット",
+      "count": 273,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "spider",
+      "zh": "蜘蛛",
+      "desc": "八条腿的捕食性蛛形纲动物",
+      "kw": "蛛蛛 / 八脚蜘蛛 / 蜘蛛类 / 蛛 / 动物 / 昆虫",
+      "count": 3968,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "toucan",
+      "zh": "巨嘴鸟",
+      "desc": "南美洲产的大型巨嘴鸟类。",
+      "kw": "大嘴鸟 / 鵎鵼 / 巨喙鸟 / 托哥巨嘴鸟 / 南美巨嘴鸟 / 鸟类 / 动物 / オオハシ",
+      "count": 394,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "turtle",
+      "zh": "乌龟",
+      "desc": "行动缓慢、背有甲壳的龟类",
+      "kw": "龟 / 海龟 / 陆龟 / 淡水龟 / 王八 / 龟类 / 动物 / 爬行动物 / カメ / 亀",
+      "count": 4236,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "bulldog",
+      "zh": "斗牛犬",
+      "desc": "面部多皱、鼻短的斗牛犬",
+      "kw": "牛头犬 / 英国斗牛犬 / 老虎狗 / 牛犬 / 叭喇狗 / 狗 / 动物",
+      "count": 130,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "catfish",
+      "zh": "鲶鱼",
+      "desc": "嘴边有须的鲶鱼。",
+      "kw": "鲇鱼 / 塘鲺 / 鲶鱼科 / 胡子鲶 / 土鲶 / 鱼类 / 动物 / ナマズ",
+      "count": 324,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "cheetah",
+      "zh": "猎豹",
+      "desc": "陆地上奔跑最快的斑点猫科动物",
+      "kw": "印度豹 / 猎豹亚种 / 非洲猎豹 / 猫科 / 动物 / 猛兽",
+      "count": 160,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "chicken",
+      "zh": "鸡",
+      "desc": "家禽鸡，供肉用或蛋用",
+      "kw": "家鸡 / 动物 / 鸟类 / chickens / 鶏 / にわとり / チキン",
+      "count": 6433,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "chocobo",
+      "zh": "陆行鸟",
+      "desc": "《最终幻想》系列中似鸡的大型坐骑陆行鸟",
+      "kw": "陆行鸟(最终幻想) / FF陆行鸟 / 鸟坐骑 / 最终幻想陆行鸟 / 黄色陆行鸟 / 陆行鸟坐骑 / 跑鸟 / 幻想生物 / チョコボ",
+      "count": 1746,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "dolphin",
+      "zh": "海豚",
+      "desc": "体形光滑、吻部尖长的大型海兽",
+      "kw": "海猪 / 动物 / 海洋生物 / 生物 / dolphins / イルカ / いるか",
+      "count": 3092,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "firefly",
+      "zh": "萤火虫",
+      "desc": "夜晚发光的萤火虫昆虫本身",
+      "kw": "萤 / 萤火 / 流萤 / 夜光虫 / 萤火虫昆虫 / 火萤 / 昆虫 / 发光 / ホタル / 蛍",
+      "count": 532,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "giraffe",
+      "zh": "长颈鹿",
+      "desc": "脖子极长的非洲草原动物长颈鹿",
+      "kw": "麒麟鹿 / 非洲长颈鹿 / 长脖子鹿 / 长颈鹿属 / 长颈鹿动物 / 动物 / キリン科 / キリン / ジラフ",
+      "count": 725,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "hamster",
+      "zh": "仓鼠",
+      "desc": "有颊囊和短尾的小型啮齿宠物",
+      "kw": "腮鼠 / 搬仓鼠 / 金丝熊 / 小仓鼠 / 仓鼠科 / 动物 / 宠物 / ハムスター",
+      "count": 4394,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "ladybug",
+      "zh": "瓢虫",
+      "desc": "甲壳有黑斑的小型瓢虫。",
+      "kw": "七星瓢虫 / 花大姐 / 花媳妇 / 红点瓢虫 / 瓢虫甲虫 / 昆虫 / 甲虫 / 天道虫 / てんとう虫 / てんとうむし / テントウムシ",
+      "count": 1660,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "leopard",
+      "zh": "豹",
+      "desc": "身上带黑色斑点的豹",
+      "kw": "豹子 / 花豹 / 金钱豹 / 猫 / 大型猫科 / 斑点猫 / ヒョウ",
+      "count": 369,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "snow leopard",
+      "zh": "雪豹",
+      "desc": "大型猫科动物雪豹",
+      "kw": "艾叶豹 / 草豹 / 猫 / 豹子 / 大猫",
+      "count": 417,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "octopus",
+      "zh": "章鱼",
+      "desc": "有八条腕足的海洋头足类动物。",
+      "kw": "八爪鱼 / 八带鱼 / 鱆鱼 / 八足鱼 / 动物 / 海生物 / タコ / 蛸",
+      "count": 7214,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "umbrella octopus",
+      "zh": "伞章鱼",
+      "desc": "触腕间有蹼膜相连、头部有小鳍的章鱼。",
+      "kw": "小飞象章鱼 / 面蛸 / 烙饼章鱼 / 伞形章鱼 / 雨伞章鱼 / 章鱼 / 海生物 / dumbo octopus / flapjack octopus / メンダコ",
+      "count": 629,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "ostrich",
+      "zh": "鸵鸟",
+      "desc": "非洲产、颈长腿粗、不能飞的鸵鸟",
+      "kw": "非洲鸵鸟 / 鸵鸟科 / 大鸵鸟 / 鸵鸟动物 / 鸟类 / 动物 / common ostrich / 驼鸟 / 駝鳥 / ダチョウ",
+      "count": 529,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "peacock",
+      "zh": "孔雀",
+      "desc": "尾羽带眼状斑纹、可开屏的孔雀",
+      "kw": "孔雀鸟 / 蓝孔雀 / 开屏孔雀 / 雄孔雀 / 鸟类 / 动物 / クジャク",
+      "count": 562,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "peafowl",
+      "zh": "孔雀",
+      "desc": "雉科孔雀类鸟的统称，含雄雌",
+      "kw": "孔雀鸟 / 蓝孔雀 / 绿孔雀 / 孔雀属 / 公孔雀 / 母孔雀 / peacock / 尾羽展开",
+      "count": 602,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "pelican",
+      "zh": "鹈鹕",
+      "desc": "喙下带喉囊、能吞下大块猎物的鹈鹕",
+      "kw": "塘鹅 / 淘河 / 鹈鹕鸟 / 布袋鸟 / 塘鹅鸟 / 鹕 / 伽蓝鸟 / 淘河鸟",
+      "count": 187,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "penguin",
+      "zh": "企鹅",
+      "desc": "直立行走、黑白羽毛且不会飞的鸟类",
+      "kw": "企鹅鸟 / 企鹅动物 / 企鹅形象 / 企鹅角色 / 企鹅动漫角色 / 企鹅族 / 动物 / penguins / ペンギン / ペンギン目 / ペンギン科",
+      "count": 9915,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "emperor penguin",
+      "zh": "帝企鹅",
+      "desc": "南极体型最大的帝企鹅",
+      "kw": "皇帝企鹅 / 帝王企鹅 / 企鹅 / 动物 / コウテイペンギン",
+      "count": 455,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "humboldt penguin",
+      "zh": "洪堡企鹅",
+      "desc": "分布在智利和秘鲁沿岸、脸上有白带纹的洪堡企鹅",
+      "kw": "洪氏企鹅 / 秘鲁企鹅 / 汉波德企鹅 / 洪堡企鹅属 / 企鹅 / 动物 / フンボルトペンギン",
+      "count": 160,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "rooster",
+      "zh": "公鸡",
+      "desc": "成年的雄性鸡",
+      "kw": "雄鸡 / 大公鸡 / 鸡公 / 报晓鸡 / 动物 / 鸟类 / 鸡 / 雄鶏 / おんどり",
+      "count": 818,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "seagull",
+      "zh": "海鸥",
+      "desc": "鸥科海鸟，常见于港口与海滨",
+      "kw": "鸥鸟 / 海鸥鸟 / 大海鸥 / 银鸥 / 鸟类 / 动物 / seagulls / gull / かもめ",
+      "count": 7366,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "sparrow",
+      "zh": "麻雀",
+      "desc": "小型雀鸟，也泛指外形相似的小鸟",
+      "kw": "家雀 / 树麻雀 / 雀鸟 / 家雀儿 / 鸟类 / 小鸟 / 雀 / すずめ",
+      "count": 1521,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "java sparrow",
+      "zh": "爪哇禾雀",
+      "desc": "原产印尼的小型鸣禽，常作宠物。",
+      "kw": "文鸟 / 禾雀 / 灰文鸟 / 爪哇文鸟 / 爪哇雀 / 爪哇麻雀 / 鸟类 / 动物",
+      "count": 224,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "eurasian tree sparrow",
+      "zh": "树麻雀",
+      "desc": "脸颊有黑斑的欧亚常见麻雀",
+      "kw": "麻雀 / 家雀 / 欧亚树麻雀 / 树雀 / 老家贼 / 鸟类 / 动物 / スズメ / すずめ / 雀",
+      "count": 626,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "white java sparrow",
+      "zh": "白文鸟",
+      "desc": "全身白色的文鸟",
+      "kw": "白色文鸟 / 白爪哇禾雀 / 白色爪哇禾雀 / 白文鸟（爪哇禾雀） / 鸟类 / 动物",
+      "count": 156,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "vulture",
+      "zh": "秃鹫",
+      "desc": "以腐肉为食的秃鹫类猛禽。",
+      "kw": "兀鹫 / 秃鹰 / 鹫 / 秃鹫科 / 腐食鹰 / 鸟类 / 猛禽",
+      "count": 117,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "bluebird",
+      "zh": "蓝鸲",
+      "desc": "鸫科蓝鸲属鸟类，羽毛蓝色或蓝配橙胸。",
+      "kw": "蓝知更鸟 / 蓝鸟 / 蓝色小鸟 / 蓝鹟 / 蓝鸫 / 鸟类 / 动物 / ルリツグミ",
+      "count": 389,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "capybara",
+      "zh": "水豚",
+      "desc": "世界上体型最大的啮齿动物。",
+      "kw": "卡皮巴拉 / 水豚鼠 / 南美水豚 / 动物 / 哺乳动物 / capy / カピバラ",
+      "count": 624,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "cockatoo",
+      "zh": "凤头鹦鹉",
+      "desc": "澳洲产的大型鹦鹉",
+      "kw": "美冠鹦鹉 / 凤头鹦鹉科 / 白凤头鹦鹉 / 鸟类 / 鹦鹉",
+      "count": 160,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "creature",
+      "zh": "小生物",
+      "desc": "小巧、非怪物感的虚构生物或吉祥物，常作宠物",
+      "kw": "小型生物 / 迷你生物 / 虚构生物 / 幻想生物 / 吉祥物生物 / 小怪物 / 小异兽 / 小精灵生物 / creatures / mascot creature / クリーチャー",
+      "count": 34110,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "dinosaur",
+      "zh": "恐龙",
+      "desc": "已灭绝的恐龙类爬行动物。",
+      "kw": "恐龙类 / 恐龙动物 / 史前恐龙 / 恐龙角色 / 史前生物 / 爬行动物 / 古生物 / 恐竜 / 恐龍 / 공룡",
+      "count": 4118,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "duckling",
+      "zh": "小鸭",
+      "desc": "刚孵化不久的幼鸭。",
+      "kw": "小鸭子 / 幼鸭 / 鸭宝宝 / 小黄鸭 / 雏鸭 / 小鸭崽 / 鸭子 / 动物",
+      "count": 1408,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "elephant",
+      "zh": "大象",
+      "desc": "长有象鼻与象牙的最大陆生动物。",
+      "kw": "象 / 巨象 / 非洲象 / 亚洲象 / 陆上巨兽 / 动物 / 野生动物 / ゾウ / 코끼리",
+      "count": 1442,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "flamingo",
+      "zh": "火烈鸟",
+      "desc": "长腿长颈、粉红色的涉禽火烈鸟",
+      "kw": "红鹳 / 火鹤 / 红鹤 / 火烈鸟属 / 鸟类 / 动物 / フラミンゴ",
+      "count": 611,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "goldfish",
+      "zh": "金鱼",
+      "desc": "常在水族箱或池中饲养的观赏鱼金鱼。",
+      "kw": "金鱼儿 / 观赏金鱼 / 鱼类 / 动物 / 金魚 / きんぎょ",
+      "count": 5623,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "hedgehog",
+      "zh": "刺猬",
+      "desc": "背部长满尖刺的小型哺乳动物",
+      "kw": "刺猬子 / 刺球 / 猬 / 动物 / 小刺猬 / ハリネズミ",
+      "count": 1883,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "parakeet",
+      "zh": "长尾小鹦鹉",
+      "desc": "长尾的小型鹦鹉",
+      "kw": "长尾鹦鹉 / 小长尾鹦鹉 / 小型长尾鹦鹉 / 鹦鹉 / 鸟类 / インコ",
+      "count": 329,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "parasite",
+      "zh": "寄生虫",
+      "desc": "寄生在宿主体内或体表的生物",
+      "kw": "寄生生物 / 寄生体 / 寄生物 / 寄生者 / 寄生兽 / 生物 / 怪物 / 寄生",
+      "count": 564,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "reindeer",
+      "zh": "驯鹿",
+      "desc": "生活在寒带和山地的驯鹿",
+      "kw": "圣诞驯鹿 / 拉雪橇的鹿 / 圣诞老人的鹿 / 雪橇驯鹿 / 寒带驯鹿 / 北极驯鹿 / 动物 / 圣诞 / トナカイ",
+      "count": 1733,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "seahorse",
+      "zh": "海马",
+      "desc": "头似马、身有骨板、尾可卷曲的小型海鱼。",
+      "kw": "海马鱼 / 龙落子 / 海马动物 / 马头鱼 / 动物 / 海生生物 / タツノオトシゴ",
+      "count": 510,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "shoebill",
+      "zh": "鲸头鹳",
+      "desc": "非洲大型涉禽，鸟喙宽大",
+      "kw": "鲸面鹳 / 靴嘴鹳 / 宽嘴鹳 / 鲸头鹳鸟 / 鲸头鹳(兽娘动物园) / 鸟类 / 动物 / shoe-billed stork / ハシビロコウ",
+      "count": 221,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "squirrel",
+      "zh": "松鼠",
+      "desc": "尾巴蓬松、以坚果为食的啮齿动物松鼠",
+      "kw": "小松鼠 / 树松鼠 / 灰松鼠 / 红松鼠 / 松鼠科动物 / 动物 / 栗鼠 / リス",
+      "count": 4297,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "starfish",
+      "zh": "海星",
+      "desc": "星形的海洋生物，非鱼类",
+      "kw": "星鱼 / 海盘车 / 海星动物 / 海底星 / 海星生物 / 海星类 / 海星图案 / 海星角色 / ヒトデ",
+      "count": 9814,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "angelfish",
+      "zh": "神仙鱼",
+      "desc": "身体呈三角形、鳍细长的观赏鱼，俗称神仙鱼或天使鱼。",
+      "kw": "天使鱼 / 燕鱼 / 神仙鱼属 / 淡水神仙鱼 / 海水神仙鱼 / 鱼类 / 海洋生物 / エンゼルフィッシュ",
+      "count": 751,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "butterfly",
+      "zh": "蝴蝶",
+      "desc": "鳞翅目的日间飞行昆虫",
+      "kw": "蝶 / 彩蝶 / 蛱蝶 / 蝴蝶昆虫 / 蝴蝶翅膀 / 昆虫 / 动物 / butterflies / 蝶々",
+      "count": 78918,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "glowing butterfly",
+      "zh": "发光蝴蝶",
+      "desc": "身体或翅膀明显发光的蝴蝶",
+      "kw": "发光的蝴蝶 / 荧光蝴蝶 / 发光蝶 / 蝴蝶 / 发光 / 特效",
+      "count": 2738,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "red butterfly",
+      "zh": "红色蝴蝶",
+      "desc": "翅膀为红色的蝴蝶",
+      "kw": "红蝴蝶 / 红蝶 / 赤蝴蝶 / 红色蝴蝶翅膀 / 蝴蝶 / 昆虫 / 红色",
+      "count": 2267,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "blue butterfly",
+      "zh": "蓝蝴蝶",
+      "desc": "翅膀为蓝色的蝴蝶。",
+      "kw": "蓝色蝴蝶 / 蓝翅蝴蝶 / 蓝色蝶 / 昆虫 / 装饰",
+      "count": 14433,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "pink butterfly",
+      "zh": "粉红色的蝴蝶",
+      "desc": "翅膀呈粉色的蝴蝶",
+      "kw": "粉色蝴蝶 / 粉蝴蝶 / 粉红色蝴蝶 / 桃色蝴蝶 / 粉红蝴蝶 / 蝴蝶 / 粉蝶 / 昆虫",
+      "count": 1430,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "black butterfly",
+      "zh": "黑色的蝴蝶",
+      "desc": "翅膀颜色为黑色的蝴蝶。",
+      "kw": "黑色蝴蝶 / 墨蝶 / 玄蝶 / 黑蝴蝶 / 蝴蝶 / 昆虫 / 图案",
+      "count": 954,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "green butterfly",
+      "zh": "绿色蝴蝶",
+      "desc": "翅膀呈绿色的蝴蝶",
+      "kw": "绿蝴蝶 / 青蝴蝶 / 绿色凤蝶 / 绿纹蝴蝶 / 蝴蝶 / 昆虫",
+      "count": 832,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "white butterfly",
+      "zh": "白色蝴蝶",
+      "desc": "翅膀呈白色的蝴蝶",
+      "kw": "白蝶 / 白蝴蝶 / 白色凤蝶 / 白粉蝶 / 白蝴蝶翅膀 / 昆虫",
+      "count": 3380,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "orange butterfly",
+      "zh": "橙色蝴蝶",
+      "desc": "翅膀呈橙色的蝴蝶",
+      "kw": "橙蝴蝶 / 橘色蝴蝶 / 橙色的蝴蝶 / 橙蝶 / 橘色凤蝶 / 蝴蝶 / 昆虫",
+      "count": 670,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "purple butterfly",
+      "zh": "紫色蝴蝶",
+      "desc": "紫色的蝴蝶，常在花丛或背景中出现",
+      "kw": "紫蝶 / 紫蝴蝶 / 紫色彩蝶 / 紫色凤蝶 / 蝴蝶 / 昆虫",
+      "count": 3228,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "yellow butterfly",
+      "zh": "黄色蝴蝶",
+      "desc": "翅膀呈黄色的蝴蝶。",
+      "kw": "黄蝴蝶 / 黄蝶 / 金黄色蝴蝶 / 昆虫 / 蝴蝶",
+      "count": 2817,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "chihuahua",
+      "zh": "吉娃娃",
+      "desc": "原产墨西哥的吉娃娃犬",
+      "kw": "吉娃娃犬 / 奇瓦瓦犬 / 墨西哥吉娃娃 / 吉娃娃狗 / 茶杯吉娃娃 / 吉娃娃品种 / 狗 / 宠物 / チワワ",
+      "count": 245,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "clownfish",
+      "zh": "小丑鱼",
+      "desc": "与海葵共生的小丑鱼。",
+      "kw": "海葵鱼 / 尼莫鱼 / 鱼类 / 海洋生物 / クマノミ",
+      "count": 1398,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "cockatiel",
+      "zh": "鸡尾鹦鹉",
+      "desc": "有橙色脸颊斑的宠物鹦鹉鸡尾鹦鹉",
+      "kw": "玄凤鹦鹉 / 玄凤 / 澳洲鸡尾鹦鹉 / 卡美鹦鹉 / 鹦鹉 / 鸟类 / 阿亀鹦哥 / オカメインコ",
+      "count": 312,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "crocodile",
+      "zh": "鳄鱼",
+      "desc": "长吻强颚、生活在河川的鳄鱼",
+      "kw": "鳄 / 真鳄 / 长吻鳄 / 动物 / 爬行动物 / クロコダイル",
+      "count": 774,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "tiger cub",
+      "zh": "小老虎",
+      "desc": "老虎的幼崽",
+      "kw": "虎崽 / 幼虎 / 老虎幼崽 / 虎宝宝 / 老虎 / 动物",
+      "count": 660,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "dachshund",
+      "zh": "腊肠犬",
+      "desc": "腿短身长的腊肠犬",
+      "kw": "腊肠狗 / 达克斯猎犬 / 香肠狗 / 短腿腊肠犬 / 犬类 / 动物",
+      "count": 170,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "dalmatian",
+      "zh": "大麦町犬",
+      "desc": "白底黑斑的斑点狗",
+      "kw": "斑点狗 / 达尔马提亚犬 / 斑点犬 / 大麦町 / 花斑狗 / 白底黑斑狗 / 斑点白狗 / 狗",
+      "count": 175,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "dobermann",
+      "zh": "杜宾犬",
+      "desc": "德国产的黑褐色大型护卫犬",
+      "kw": "杜宾 / 多伯曼犬 / 杜伯曼犬 / 笃宾犬 / 多伯曼 / 杜宾狗 / 动物 / doberman / ドーベルマン / ドーベルマン・ピンシャー / ドーベルマン・ピンシェル",
+      "count": 532,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "dragonfly",
+      "zh": "蜻蜓",
+      "desc": "有大复眼与两对透明翅的蜻蜓",
+      "kw": "蜻蛉 / 蜻蜓目 / 昆虫 / 动物 / トンボ",
+      "count": 1510,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "akita inu",
+      "zh": "秋田犬",
+      "desc": "日本大型犬，常见于忠犬八公等形象",
+      "kw": "秋田 / 日本秋田犬 / 秋田狗 / 犬 / 日本犬",
+      "count": 114,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "shiba inu",
+      "zh": "柴犬",
+      "desc": "日本原产的纯种柴犬",
+      "kw": "日本柴犬 / 豆柴犬 / 柴犬犬 / 日本犬（柴犬） / 犬 / 日本犬",
+      "count": 2837,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "jellyfish",
+      "zh": "水母",
+      "desc": "带伞状体和触手的水母",
+      "kw": "海蜇 / 海洋生物 / 动物 / 海月 / くらげ / クラゲ",
+      "count": 6456,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "manta ray",
+      "zh": "蝠鲼",
+      "desc": "体型巨大的滤食性海洋鳐鱼，翼状胸鳍发达",
+      "kw": "魔鬼鱼 / 毯子鱼 / 蝠鲼鱼 / 大蝠鲼 / 海蝠鲼 / 海洋生物 / 鱼类 / マンタ",
+      "count": 1126,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "anglerfish",
+      "zh": "鮟鱇鱼",
+      "desc": "头顶有诱饵的鮟鱇鱼",
+      "kw": "鮟鱇 / 鱼类 / 深海鱼 / アンコウ / アンコウ目",
+      "count": 1237,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "tit (bird)",
+      "zh": "山雀（鸟）",
+      "desc": "山雀科的小型鸟类。",
+      "kw": "山雀 / 山雀科鸟类 / 山雀类小鸟 / 小鸟山雀 / 山雀属 / 鸟类 / 动物",
+      "count": 1284,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "long-tailed tit",
+      "zh": "长尾山雀",
+      "desc": "尾部较长的长尾山雀",
+      "kw": "银喉长尾山雀 / 长尾雀 / 山雀 / 雪之妖精 / 鸟类 / エナガ / シマエナガ",
+      "count": 868,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "sea urchin",
+      "zh": "海胆",
+      "desc": "全身带刺的球形棘皮动物，可食用",
+      "kw": "海栗 / 海刺猬 / 海胆类 / 刺海胆 / 海胆球 / 海胆仔 / 海胆纲 / 动物",
+      "count": 509,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "st. bernard",
+      "zh": "圣伯纳犬",
+      "desc": "源自阿尔卑斯山的大型救援犬圣伯纳犬",
+      "kw": "圣伯纳 / 圣伯纳德犬 / 圣伯纳狗 / 圣伯纳犬种 / 狗 / 大型犬 / st bernard",
+      "count": 162,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "caterpillar",
+      "zh": "毛毛虫",
+      "desc": "蝴蝶或蛾的毛毛虫幼虫",
+      "kw": "毛虫 / 刺毛虫 / 幼虫 / 芋虫 / 毛虫幼虫 / 昆虫",
+      "count": 783,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "welsh corgi",
+      "zh": "威尔士柯基犬",
+      "desc": "源自威尔士的柯基犬，分卡迪根与彭布罗克两种",
+      "kw": "威尔士柯基 / 柯基 / 柯基犬 / 彭布罗克柯基 / 卡迪根柯基 / 犬类 / 宠物 / corgi / ウェルシュコーギー / ウェルシュ・コーギー / コーギー",
+      "count": 883,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "crocodilian",
+      "zh": "鳄鱼",
+      "desc": "鳄目动物统称，包括鳄鱼和短吻鳄等。",
+      "kw": "鳄类 / 鳄目动物 / 鳄鱼类 / 动物 / 爬行动物 / ワニ / 鰐",
+      "count": 1850,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "dodo (bird)",
+      "zh": "渡渡鸟",
+      "desc": "原产于毛里求斯的已灭绝渡渡鸟",
+      "kw": "渡渡鸟（鸟） / 嘟嘟鸟 / 毛里求斯渡渡鸟 / 愚鸠 / 孤鸽 / 渡渡鸟科 / 渡渡鸟鸟类 / 鸟类",
+      "count": 123,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "grasshopper",
+      "zh": "蚱蜢",
+      "desc": "直翅目蚱蜢/蚂蚱",
+      "kw": "蚂蚱 / 蝗虫 / 草蜢 / 跳蝗 / 昆虫 / grasshoppers / バッタ / キリギリス",
+      "count": 525,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "hummingbird",
+      "zh": "蜂鸟",
+      "desc": "能悬停和倒飞、以花蜜为食的小型鸟类",
+      "kw": "蜂鸟科 / 蜂鸟类 / 鸟类 / 动物",
+      "count": 190,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "kiwi (bird)",
+      "zh": "几维鸟",
+      "desc": "新西兰不会飞的小鸟",
+      "kw": "奇异鸟 / 鹬鸵 / 奇威鸟 / 新西兰鹬鸵 / 鸟类 / 动物",
+      "count": 212,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "bat (animal)",
+      "zh": "蝙蝠",
+      "desc": "唯一能真正飞行的哺乳动物蝙蝠",
+      "kw": "蝙蝠动物 / 翼手目 / 蝙蝠兽 / 蝙蝠生物 / 夜蝙蝠 / 动物 / 哺乳动物 / bat / bats / コウモリ / こうもり",
+      "count": 18782,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "buri hamachi",
+      "zh": "鰤鱼",
+      "desc": "鰤鱼与𫚕鱼的日语称法，亦指相关视频",
+      "kw": "𫚕鱼 / 黄尾鰤 / 鰤 / 𫚕 / 青甘鱼 / 油甘鱼 / 鱼类 / 海鲜",
+      "count": 116,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "afghan hound",
+      "zh": "阿富汗猎犬",
+      "desc": "毛发长而飘逸的阿富汗猎犬。",
+      "kw": "阿富汗犬 / 阿富汉猎犬 / 阿富汗猎狗 / 猎犬 / 犬类",
+      "count": 125,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "butterflyfish",
+      "zh": "蝴蝶鱼",
+      "desc": "蝴蝶鱼科的礁区小型鱼类",
+      "kw": "蝴蝶鱼科 / 蝶鱼 / 热带蝴蝶鱼 / 鱼类 / 海洋生物 / カスミチョウチョウウオ",
+      "count": 642,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "border collie",
+      "zh": "边境牧羊犬",
+      "desc": "源自苏格兰的牧羊犬品种",
+      "kw": "边牧 / 边境柯利犬 / 柯利牧羊犬 / 博德牧羊犬 / 狗 / 动物 / 牧羊犬",
+      "count": 224,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "scottish fold",
+      "zh": "苏格兰折耳猫",
+      "desc": "耳朵向前折叠的苏格兰猫品种",
+      "kw": "苏格兰折耳 / 折耳猫 / 折耳苏格兰猫 / 折耳猫咪 / 苏格兰折耳品种 / 猫 / 苏格兰猫",
+      "count": 114,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "black panther",
+      "zh": "黑豹",
+      "desc": "毛色全黑的美洲豹或豹",
+      "kw": "黑色豹 / 黑美洲豹 / 黑豹子 / 墨豹 / 猫科动物 / 黑色豹子",
+      "count": 401,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "pony (animal)",
+      "zh": "小马（动物）",
+      "desc": "体型比马小、四肢较粗壮的马科动物",
+      "kw": "小马 / 矮马 / 小型马 / 迷你马 / 小马驹 / 小马 (动物) / 马匹 / 动物 / pony",
+      "count": 941,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "sacabambaspis",
+      "zh": "萨卡班甲鱼",
+      "desc": "已灭绝的史前无颌鱼类，因博物馆复原模型走红",
+      "kw": "萨卡班鱼 / 萨卡班古鱼 / 萨卡班无颌鱼 / 萨卡班甲鱼化石 / 萨卡班鱼复原模型 / 萨卡班史前鱼 / 鱼类 / 古生物 / サカバンバスピス",
+      "count": 733,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "seal (animal)",
+      "zh": "海豹",
+      "desc": "海豹，海洋哺乳动物，无外耳廓",
+      "kw": "斑海豹 / 港海豹 / 灰海豹 / 海豹宝宝 / 海豹科 / 动物 / 海兽 / seal / アザラシ",
+      "count": 2017,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "crane (animal)",
+      "zh": "鹤",
+      "desc": "长腿长颈的鸟类鹤",
+      "kw": "仙鹤 / 白鹤 / 丹顶鹤 / 鹤类 / 鹤鸟 / 鸟类 / 动物 / crane (bird) / 鶴",
+      "count": 1485,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "red-crowned crane",
+      "zh": "丹顶鹤",
+      "desc": "头顶有红色裸皮斑块的东亚珍稀鹤类",
+      "kw": "仙鹤 / 日本鹤 / 满洲鹤 / 红冠鹤 / 鸟类 / 动物 / japanese crane / manchurian crane / 丹頂鶴 / タンチョウヅル",
+      "count": 285,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "praying mantis",
+      "zh": "螳螂",
+      "desc": "前肢如合掌祈祷的螳螂",
+      "kw": "刀螂 / 螳螂虫 / 祈祷螳螂 / 螳螂目 / 草螳螂 / 昆虫 / 动物 / カマキリ",
+      "count": 662,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "mouse (animal)",
+      "zh": "老鼠",
+      "desc": "小型啮齿类动物老鼠",
+      "kw": "耗子 / 小鼠 / 家鼠 / 啮齿动物小鼠 / 动物 / mice / rat / mouse / ラッテ",
+      "count": 10828,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "papillon (dog)",
+      "zh": "蝴蝶犬",
+      "desc": "原产法国的蝴蝶犬犬种。",
+      "kw": "蝶耳犬 / 巴比伦犬 / 法国蝴蝶犬 / 玩赏犬蝴蝶犬 / 玩具犬 / 宠物狗",
+      "count": 158,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "swallow (bird)",
+      "zh": "燕子",
+      "desc": "尾羽深叉的燕科鸟类",
+      "kw": "家燕 / 小燕子 / 燕鸟 / 燕子鸟 / 燕科 / 鸟类 / 动物 / ツバメ",
+      "count": 669,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "boston terrier",
+      "zh": "波士顿梗",
+      "desc": "美国玩赏犬种波士顿梗",
+      "kw": "波士顿梗犬 / 波士顿㹴 / 波士顿犬 / 波士顿梗犬种 / 美国波士顿梗 / 狗 / 宠物",
+      "count": 179,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "german shepherd",
+      "zh": "德国牧羊犬",
+      "desc": "耳朵直立的中大型工作犬。",
+      "kw": "德牧 / 德国黑背 / 黑背 / 德国狼犬 / 德国狼狗 / 德牧犬 / 牧羊犬 / 犬类",
+      "count": 320,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "pomeranian (dog)",
+      "zh": "博美犬",
+      "desc": "起源于波美拉尼亚地区的小型玩赏犬",
+      "kw": "博美 / 博美狗 / 波美拉尼亚犬 / 松鼠犬 / 犬类 / 宠物狗 / pomeranian / ポメラニアン",
+      "count": 490,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "golden retriever",
+      "zh": "金毛寻回犬",
+      "desc": "毛色金黄、性情温和的金毛寻回犬",
+      "kw": "金毛 / 金毛犬 / 黄金猎犬 / 金毛寻回猎犬 / 金毛巡回犬 / 金色寻回犬 / 狗 / 宠物",
+      "count": 426,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "digimon (creature)",
+      "zh": "数码兽",
+      "desc": "指《数码宝贝》系列中的生物数码兽",
+      "kw": "数码宝贝 / 数码怪兽 / 数码精灵 / 数码生物 / 数码兽类 / 数码宝贝 (生物) / 宠物 / 日本动画 / digimon",
+      "count": 18617,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "japanese white-eye",
+      "zh": "暗绿绣眼鸟",
+      "desc": "眼周有白色眼圈的小鸟",
+      "kw": "绣眼鸟 / 绣眼 / 日本绣眼鸟 / 目白 / 白眼圈 / 鸟类 / 动物 / メジロ",
+      "count": 213,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "chinchilla (animal)",
+      "zh": "龙猫（动物）",
+      "desc": "南美洲安第斯山产的啮齿类宠物",
+      "kw": "毛丝鼠 / 绒鼠 / 栗鼠 / 南美毛丝鼠 / 动物 / 啮齿类",
+      "count": 789,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "dragon bean (arknights)",
+      "zh": "龙泡泡",
+      "desc": "明日方舟角色的豆形Q版龙形象，俗称龙泡泡",
+      "kw": "龙豆 / 龙泡泡(明日方舟) / Q版龙 / 豆豆龙 / 龙泡泡玩偶 / 龙泡泡形象 / 明日方舟龙泡泡 / 龙泡泡Q版 / dragon bubble (arknights)",
+      "count": 1869,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "dragon bubble (arknights)",
+      "zh": "龙之泡（明日方舟）",
+      "desc": "明日方舟角色的Q版动物化形象，身体呈椭圆形，腿短小。",
+      "kw": "龙之泡 (明日方舟) / 游戏技能",
+      "count": 889,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "chimera (honkai: star rail)",
+      "zh": "奇美拉（崩坏：星穹铁道）",
+      "desc": "《崩坏：星穹铁道》翁法罗斯的四足小兽奇美拉。",
+      "kw": "翁法罗斯奇美拉 / 星穹铁道奇美拉 / 崩坏星穹铁道奇美拉 / 奇美拉小兽 / 四足小兽奇美拉 / 星铁生物 / 小型四足动物 / 幻兽",
+      "count": 1093,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "cake cat (honkai: star rail)",
+      "zh": "蛋糕猫（崩坏：星穹铁道）",
+      "desc": "《崩坏：星穹铁道》阮·梅创造的糕饼状生物",
+      "kw": "猫猫糕 / 猫糕 / 蛋糕猫 / 阮·梅造物 / 星穹铁道蛋糕猫 / 糕点生物 / 星铁生物",
+      "count": 952,
+      "rating": "g",
+      "nsfw": false,
+      "isPhrase": true
+    }
+  ]
+}

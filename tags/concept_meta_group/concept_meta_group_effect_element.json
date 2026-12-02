@@ -1,0 +1,829 @@
+{
+  "id": "effect_element",
+  "name": "元素与特效",
+  "icon": "✨",
+  "parentId": "concept_meta_group",
+  "level": 2,
+  "order": 3,
+  "file": "concept_meta_group/concept_meta_group_effect_element.json",
+  "updatedAt": "2026-12-02T06:01:47.914Z",
+  "children": [],
+  "tags": [
+    {
+      "en": "aura",
+      "zh": "气场",
+      "desc": "角色体内能量外溢形成的气场光环",
+      "kw": "灵气 / 斗气 / 气息 / 能量场 / 光环 / 气势 / 霸气 / 灵压 / ki / 波动 / 霊気 / 気",
+      "count": 19383,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "happy aura",
+      "zh": "喜悦气场",
+      "desc": "用弧线或花朵表现喜悦的气场",
+      "kw": "开心气场 / 快乐气场 / 幸福气场 / 喜悦光环 / 快乐氛围 / 开心氛围 / 氛围 / 快乐",
+      "count": 1763,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "loving aura",
+      "zh": "爱意气场",
+      "desc": "角色头部周围环绕漂浮爱心的氛围",
+      "kw": "爱心气场 / 爱心氛围 / 恋爱气场 / 爱心环绕 / 爱心飘飘 / 爱意氛围 / 爱心环 / 爱心光环",
+      "count": 3151,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "sparkling aura",
+      "zh": "闪光气场",
+      "desc": "角色或物体周围环绕多个闪光点",
+      "kw": "闪光光环 / 闪闪发光 / 闪耀气场 / 星光点点 / 闪光点 / 光点环绕 / 闪烁光环 / 闪光氛围",
+      "count": 3340,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "dark aura",
+      "zh": "暗色气场",
+      "desc": "以暗色调表现愤怒或杀意的气场",
+      "kw": "黑暗气场 / 黑色气场 / 黑气 / 暗黑气场 / 邪气 / 煞气 / 暗色气息 / 负能量气场",
+      "count": 3547,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "beam",
+      "zh": "光束",
+      "desc": "模糊标签，建议使用更具体的描述性标签",
+      "kw": "梁 / 光线 / 效果",
+      "count": 551,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "energy beam",
+      "zh": "能量光束",
+      "desc": "以光束形式射出的能量",
+      "kw": "能量射线 / 能量束 / 光束炮 / 能量炮 / 光束 / 科幻 / 能量",
+      "count": 2307,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "dust",
+      "zh": "尘埃",
+      "desc": "落在地面或空气中的灰尘",
+      "kw": "尘土 / 扬尘 / 浮尘 / 灰土 / 粉尘 / 粒子 / 环境 / 砂尘",
+      "count": 4242,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "fire",
+      "zh": "火焰",
+      "desc": "燃烧产生的火焰和光热",
+      "kw": "火 / 焰 / 火苗 / 火光 / 烈焰 / 燃烧火焰 / 火炎 / 特效 / flames / flame / 炎",
+      "count": 111547,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "blue fire",
+      "zh": "蓝色火焰",
+      "desc": "蓝色的火焰，常见于超自然或魔法场景",
+      "kw": "蓝焰 / 蓝火 / 苍焰 / 青色火焰 / 苍火 / 特效 / 火焰 / blue flame / 青い炎",
+      "count": 13645,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "pink fire",
+      "zh": "粉红色的火",
+      "desc": "以粉色为主的火焰。",
+      "kw": "粉色火焰 / 粉焰 / 粉红色火焰 / 桃色火焰 / 粉火 / 粉红色的火焰 / 粉色火 / 火焰 / pink flame",
+      "count": 1100,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "black fire",
+      "zh": "黑火",
+      "desc": "颜色为黑色的火焰。",
+      "kw": "黑色火焰 / 黑炎 / 暗黑火焰 / 黑焰 / 火焰 / 特效 / black flame",
+      "count": 421,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "green fire",
+      "zh": "绿火",
+      "desc": "以绿色为主的火焰",
+      "kw": "绿色火焰 / 绿色火 / 翠绿火焰 / 青火 / 火焰 / 绿色",
+      "count": 1509,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "white fire",
+      "zh": "白火",
+      "desc": "以白色为主的火焰",
+      "kw": "白色火焰 / 白色火 / 苍白火焰 / 白焰 / 火焰 / 效果",
+      "count": 170,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "purple fire",
+      "zh": "紫色的火",
+      "desc": "以紫色为主的火焰。",
+      "kw": "紫火 / 紫色火焰 / 紫焰 / 火焰 / 魔法 / purple flame",
+      "count": 4102,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "fume",
+      "zh": "冒烟",
+      "desc": "已弃用标签，请使用其他替代标签。",
+      "kw": "愤怒 / 表情",
+      "count": 614,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "gold",
+      "zh": "金色",
+      "desc": "黄金的颜色或材质",
+      "kw": "黄金色 / 金黄色 / 黄金 / 金 / 颜色 / ゴールド / 금 / 黄金化",
+      "count": 17415,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "burnt",
+      "zh": "烧焦",
+      "desc": "表面被火烧焦、焦黑。",
+      "kw": "烧毁 / 烤焦 / 烧黑 / 焚毁 / 焦黑 / 损坏 / burned",
+      "count": 948,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "laser",
+      "zh": "激光",
+      "desc": "用于切割或瞄准的高能光束",
+      "kw": "激光束 / 雷射 / 镭射 / 激光光束 / 雷射光 / 激光射线 / 特效 / 科幻 / laser beam / lasers / レーザー / レーザービーム",
+      "count": 3102,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "magic",
+      "zh": "魔法",
+      "desc": "角色正在使用魔法或画面出现魔法能量。",
+      "kw": "法术 / 魔导 / 咒文 / 魔术 / 魔力 / 魔法能量 / 施法 / 使用魔法 / まほう / 魔導 / 呪文 / マジック",
+      "count": 24009,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "smoke",
+      "zh": "烟",
+      "desc": "燃烧或化学反应产生的悬浮颗粒与气体",
+      "kw": "烟气 / 烟幕 / 白烟 / 黑烟 / 灰烟 / 硝烟 / 特效 / 煙",
+      "count": 60355,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "volumetric smoke",
+      "zh": "体积烟雾",
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "colored smoke",
+      "zh": "彩色烟雾",
+      "desc": "非白灰黑色的有色烟雾。",
+      "kw": "有色烟 / 彩色烟 / 蓝烟 / 绿烟 / 粉烟 / 红烟 / 彩色烟气 / 烟雾 / blue smoke / green smoke / pink smoke / red smoke",
+      "count": 912,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "steam",
+      "zh": "蒸汽",
+      "desc": "热水蒸气遇冷凝结成的可见白汽",
+      "kw": "水蒸气 / 水汽 / 热气 / 白气 / 雾气 / 蒸气 / 蒸汽雾 / 水 / 水蒸気 / 汤気 / 蒸気 / 湯気",
+      "count": 77171,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "bubble",
+      "zh": "泡泡",
+      "desc": "肥皂泡或水中的气泡",
+      "kw": "肥皂泡 / 泡沫 / 水泡 / 效果 / bubbles / 気泡 / 泡 / シャボン玉",
+      "count": 47482,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "bubbles",
+      "zh": "气泡",
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "air bubble",
+      "zh": "气泡",
+      "desc": "水中或固体中包裹空气的气泡。",
+      "kw": "水泡 / 气泡效果 / 水中气泡 / 泡沫 / 空气泡 / 泡泡 / 效果 / 気泡 / 泡",
+      "count": 20485,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "soap bubbles",
+      "zh": "肥皂泡",
+      "desc": "肥皂或洗涤剂产生的泡泡",
+      "kw": "肥皂泡沫 / 泡泡 / 泡沫 / 沐浴泡 / 香皂泡 / 洗涤剂泡 / 特效 / suds / 泡 / シャボン玉",
+      "count": 8872,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "embers",
+      "zh": "余烬",
+      "desc": "从火中飘起的炽热余烬",
+      "kw": "火烬 / 火星 / 炭火 / 燃屑 / 火苗 / 余火 / 火花 / 火效 / ember / cinders",
+      "count": 6862,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "energy",
+      "zh": "能量",
+      "desc": "画面中的能量效果",
+      "kw": "能量效果 / 气 / 法力 / 能量球 / 能量波 / 能量释放 / 能量爆发 / 能量特效",
+      "count": 9842,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "fading",
+      "zh": "消散",
+      "desc": "角色身体逐渐变透明直至消失",
+      "kw": "淡出 / 消逝 / 消失中 / 身体透明化 / 逐渐透明 / 渐渐消失 / 化为虚无",
+      "count": 1123,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "frozen",
+      "zh": "冰冻",
+      "desc": "被冰封冻住的状态。",
+      "kw": "冻结 / 被冰封 / 冰封 / 冻住 / 结冰 / 被冻住 / 状态",
+      "count": 1444,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "plasma",
+      "zh": "等离子体",
+      "desc": "通常指科幻能量等离子体或发光效果。",
+      "kw": "等离子态 / 电浆 / 等离子体效果 / 等离子光效 / plasma / 科幻 / 能量",
+      "count": 177,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "sparks",
+      "zh": "火花",
+      "desc": "敲击或燃烧时迸出的小火花。",
+      "kw": "火星 / 火星子 / 小火花 / 飞溅火花 / 火花四溅 / 特效 / 效果 / spark",
+      "count": 4132,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "master spark",
+      "zh": "极限火花",
+      "desc": "东方Project中雾雨魔理沙的强力符卡攻击",
+      "kw": "魔炮 / 恋符极限火花 / 大师火花 / Master Spark / 极限火花 (Master Spark) / 技能 / 东方 / マスタースパーク / 恋符「マスタースパーク」 / マスパ",
+      "count": 531,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "burning",
+      "zh": "燃烧",
+      "desc": "物体正在被火焰燃烧。",
+      "kw": "着火 / 起火 / 焚烧 / 烧起来 / 在燃烧 / 燃着 / 火焰 / on fire",
+      "count": 5287,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "cumdrip",
+      "zh": "精液滴落",
+      "desc": "阴茎拔出后精液从穴口滴落",
+      "kw": "精液外流 / 溢精 / 滴精 / 事后精液流出 / 精液滴下 / 精液溢出 / 精液 / 液体 / cum drip / 精液溢出（事后） / 溢れ精液",
+      "count": 44768,
+      "rating": "q",
+      "nsfw": true
+    },
+    {
+      "en": "glitter",
+      "zh": "闪粉",
+      "desc": "装饰用的细小反光颗粒，制造闪烁效果",
+      "kw": "亮粉 / 闪光粉 / 金粉 / 银粉 / 闪片 / 亮片 / 反光粉 / 珠光粉",
+      "count": 1653,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "melting",
+      "zh": "融化",
+      "desc": "物体或角色正在融化滴落的状态",
+      "kw": "熔化 / 化掉 / 化开 / 融化滴落 / 溶解 / 融化效果 / 特殊效果 / 冰解 / 溶融 / 解冻 / 氷解",
+      "count": 4656,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "rotting",
+      "zh": "腐烂",
+      "desc": "生物或有机物正在腐烂分解的状态。",
+      "kw": "腐败 / 腐坏 / 溃烂 / 朽烂 / 变质 / 烂掉 / 动词 / 动名词 / rot / rotten",
+      "count": 220,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "sparkle",
+      "zh": "闪光",
+      "desc": "短促闪烁的星形反光点",
+      "kw": "闪光点 / 星星闪光 / 亮晶晶 / 闪闪发光 / 闪亮 / 星光 / 光点 / sparkles / sparkling / キラキラ",
+      "count": 238480,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "bishie sparkle",
+      "zh": "美型闪光",
+      "desc": "美型角色周围闪耀的光点特效",
+      "kw": "美型角色闪光 / 美少年闪光 / 少女漫闪光 / 闪亮光点 / 星光特效 / 美男闪光 / 效果 / 美型 / shoujo bubble",
+      "count": 832,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "darkness",
+      "zh": "黑暗",
+      "desc": "魔法产生的黑暗，常呈翻涌的黑色触须",
+      "kw": "暗影 / 黑色能量 / 暗黑 / 暗属性 / 黑暗魔法 / 光照 / 阴影 / 暗色调",
+      "count": 4620,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "dripping",
+      "zh": "滴落",
+      "desc": "含义模糊的液体滴落标签，更具体时请使用流汗、流血等。",
+      "kw": "滴液 / 液体滴落 / 滴下 / 滴水 / 滴流 / 滴淌 / 垂滴 / 流淌",
+      "count": 13112,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "fireball",
+      "zh": "火球",
+      "desc": "由火焰构成的球体，常见于技能特效",
+      "kw": "火焰球 / 火焰弹 / 火球术 / 火炎弹 / 火弹 / 鬼火 / 火焰团 / 赤炎弹 / fire ball / fireball (fire) / fireballs / 火炎弾",
+      "count": 1166,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "hologram",
+      "zh": "全息影像",
+      "desc": "悬浮空中的立体影像。",
+      "kw": "全息投影 / 全息图 / 立体影像 / 虚拟立体影像 / 科幻 / 特效 / 立体映像 / ホログラム",
+      "count": 2145,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "ropiness",
+      "zh": "粘性的丝",
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "spilling",
+      "zh": "溢出",
+      "desc": "液体从容器中洒出的动作",
+      "kw": "倒出 / 洒出 / 泼洒 / 弄洒 / 液体洒落 / 倾倒液体 / 液体 / こぼす",
+      "count": 4347,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "spraying",
+      "zh": "喷射",
+      "desc": "用喷罐或水管喷洒液体；也指武器快速射击",
+      "kw": "喷涂 / 喷溅 / 喷水 / 喷洒液体 / 喷淋 / 扫射 / 动作",
+      "count": 806,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "wet spot",
+      "zh": "湿痕",
+      "desc": "家具或物品上被汗液、爱液、精液等弄湿的痕迹",
+      "kw": "湿渍 / 水渍 / 体液痕迹 / 爱液痕迹 / 精液痕迹 / 汗渍 / 湿斑 / 湿迹",
+      "count": 847,
+      "rating": "q",
+      "nsfw": true
+    },
+    {
+      "en": "explosion",
+      "zh": "爆炸",
+      "desc": "由炸药或化学反应引起的巨大火球与碎片",
+      "kw": "爆破 / 炸裂 / 爆炸场面 / 爆炸效果 / 特效 / 战斗场景 / 爆発 / ばくはつ",
+      "count": 16069,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "eye trail",
+      "zh": "眼神光痕",
+      "desc": "从眼睛延伸出的发光光轨，常表现愤怒或决心。",
+      "kw": "眼睛拖尾 / 眼尾光轨 / 眼部光轨 / 眼神光轨 / 眼光线 / 眼发光拖尾 / 眼瞳拖尾 / 眼光",
+      "count": 4530,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "fireflies",
+      "zh": "萤火虫",
+      "desc": "用大量光点或光迹表现萤火虫的效果。",
+      "kw": "萤火 / 流萤 / 萤光 / 萤火虫光点 / 萤火虫光斑 / 萤光点点 / 萤火虫效果 / 萤火虫群 / 蛍火",
+      "count": 2834,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "splashing",
+      "zh": "水花",
+      "desc": "液体（多指水）被溅起的动态场景",
+      "kw": "水花飞溅 / 溅起 / 泼洒 / 溅水 / 水花四溅 / 液体飞溅 / 效果 / splash / しぶき / 水しぶき",
+      "count": 13399,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "dust cloud",
+      "zh": "烟尘",
+      "desc": "移动时扬起的尘土",
+      "kw": "尘土 / 灰尘 / 尘雾 / 扬尘 / 灰尘云 / 尘土飞扬 / 尘烟 / 飞尘 / 土埃 / 土烟 / 土煙",
+      "count": 3222,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "dissolving",
+      "zh": "溶解",
+      "desc": "角色或物体溶入液体或化为烟雾",
+      "kw": "液化 / 溶解中 / 化为液体 / 融入液体 / 融化效果",
+      "count": 1514,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "water drop",
+      "zh": "水滴",
+      "desc": "靠表面张力聚成的水滴，多呈球形或泪滴形。",
+      "kw": "水珠 / 露珠 / 雨滴 / 小水滴 / 水滴状 / 水珠滴 / 滴落水珠 / 液体 / rain drop / raindrops / rain drops / raindrop",
+      "count": 35263,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "head steam",
+      "zh": "头上冒蒸汽",
+      "desc": "因情绪激动头上冒出蒸汽",
+      "kw": "头冒蒸汽 / 头顶蒸汽 / 头上冒热气 / 脑袋冒蒸汽 / 头顶冒热气 / 效果",
+      "count": 1655,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "pee puddle",
+      "zh": "尿液水洼",
+      "desc": "由尿液积成的水洼",
+      "kw": "尿坑 / 尿池 / 尿水洼 / 小便水洼 / 尿渍 / 尿液 / 水洼 / 污渍",
+      "count": 713,
+      "rating": "q",
+      "nsfw": true
+    },
+    {
+      "en": "puff of air",
+      "zh": "喷出的一团气",
+      "desc": "卡通中从头部冒出的气团，表示愤怒、烦恼或叹息",
+      "kw": "喷气 / 呼气 / 气团 / 冒气 / 叹气气团 / 怒气气团 / 白气 / 哈气 / =3 / 气息 / 气流 / フンス",
+      "count": 21270,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "energy ball",
+      "zh": "能量球",
+      "desc": "由能量凝聚成的球体",
+      "kw": "光球 / 能量弹 / 气功球 / 魔法球 / 能量光球 / 球形能量 / 力场球 / 魔法 / エネルギー弾",
+      "count": 3989,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "ice crystal",
+      "zh": "冰晶",
+      "desc": "水凝结成的晶体状冰，多呈棱角或霜花状",
+      "kw": "冰晶体 / 冰结晶体 / 冰晶石 / 冰花 / 霜花晶体 / 晶体 / 冰元素",
+      "count": 712,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "electricity",
+      "zh": "电流",
+      "desc": "由角色或武器放出的电流",
+      "kw": "电击 / 电光 / 雷电 / 电火花 / 电气 / 电流效果 / 电力 / 特效 / 电撃 / 电気 / 電気 / 電撃",
+      "count": 28082,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "face filter",
+      "zh": "面部滤镜",
+      "desc": "仿自拍滤镜画在脸上的胡须、耳朵等",
+      "kw": "脸部滤镜 / 面部特效 / 脸贴纸 / 脸滤镜 / 面部贴纸 / 滤镜 / 特效",
+      "count": 532,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "pyrokinesis",
+      "zh": "火焰操控",
+      "desc": "以超能力生成或操控火焰",
+      "kw": "控火 / 火焰控制 / 操纵火焰 / 火能力 / 火系能力 / 火焰魔法 / 火魔法 / 炎属性 / fire magic / fire manipulation / pyromancy / fire bending",
+      "count": 5207,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "smoke trail",
+      "zh": "烟雾轨迹",
+      "desc": "画面中可见的烟雾轨迹",
+      "kw": "烟迹 / 烟雾痕迹 / 烟痕 / 烟雾拖尾 / 烟雾 / 特效 / 烟雾",
+      "count": 4232,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "projectile trail",
+      "zh": "弹道轨迹",
+      "desc": "显示弹丸飞行路径的可见轨迹。",
+      "kw": "弹道 / 弹丸轨迹 / 子弹轨迹 / 飞行轨迹 / 弹丸拖尾 / 炮弹轨迹 / 曳光弹道 / 弹道尾迹 / bullet trail / tracer fire",
+      "count": 514,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "magic circle",
+      "zh": "魔法阵",
+      "desc": "绘有文字、符号或几何图形的魔法阵，常用于施法",
+      "kw": "魔法阵图 / 魔法圆阵 / 法阵 / 咒术阵 / 魔法圈 / 魔法円 / 魔法 / magical circle / magical circles / magic circles / mahoujin",
+      "count": 13338,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "condensation",
+      "zh": "凝结水珠",
+      "desc": "冷物体表面凝结的小水珠",
+      "kw": "结露 / 水珠 / 冷凝水珠 / 水汽凝结 / 冷表面水珠 / 凝结水滴 / 冷凝 / 效果 / 凝缩",
+      "count": 2242,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "muzzle flash",
+      "zh": "枪口焰",
+      "desc": "开枪时枪口可见的火光。",
+      "kw": "枪口火光 / 枪口闪光 / 枪焰 / 枪火 / 枪口喷焰 / 枪口火花 / 枪械 / 特效 / マズルフラッシュ",
+      "count": 1629,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "newtype flash",
+      "zh": "新人类闪光",
+      "desc": "高达系列中新人类感知他人时头部出现的闪光或电流特效。",
+      "kw": "NT闪光 / 灵光一闪 / 灵感闪光 / 意识闪光 / 精神感应闪光 / 新人类特效 / 踩电门 / Newtype闪光 / realization flash",
+      "count": 694,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "hydrokinesis",
+      "zh": "水流操控",
+      "desc": "用魔法或超能力操控水。",
+      "kw": "控水 / 操控水 / 水魔法 / 水属性 / 水能力 / 御水 / 水之操纵 / 控水能力 / water magic / water manipulation / water bending / 泡属性",
+      "count": 2909,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "flying button",
+      "zh": "崩飞的纽扣",
+      "desc": "衣服纽扣被崩飞，常带速度线",
+      "kw": "扣子崩飞 / 纽扣崩飞 / 纽扣飞溅 / 扣子飞脱 / 衣服纽扣崩开 / 纽扣弹飞 / 纽扣飞出 / 飞出的纽扣",
+      "count": 1001,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "fire on chest",
+      "zh": "胸口火焰",
+      "desc": "角色胸口上燃着的火焰",
+      "kw": "胸前火焰 / 胸口着火 / 胸膛火焰 / 胸口燃焰 / 胸部火焰 / 胸前有火 / 火焰效果 / 特效",
+      "count": 1592,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "petrification",
+      "zh": "石化",
+      "desc": "身体变成石头或金属，也指把人变成雕像的性癖",
+      "kw": "岩化 / 石化症 / 变成石头 / 石化性癖 / 石像化 / 雕像化 / 石化表现 / 魔法效果 / 固め / チョコ化 / 黄金化",
+      "count": 814,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "energy barrier",
+      "zh": "能源屏障",
+      "desc": "由能量形成的透明屏障",
+      "kw": "能量屏障 / 力场 / 能量护盾 / 能量壁 / 防护罩 / 能量力场 / 科幻 / 防护 / force field",
+      "count": 883,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "disintegration",
+      "zh": "解体",
+      "desc": "角色或物体碎成碎片消散",
+      "kw": "崩解 / 瓦解 / 碎散 / 消散 / 分解 / 崩坏 / 破坏 / 特效",
+      "count": 674,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "light in heart",
+      "zh": "心口发光",
+      "desc": "胸口或心脏部位出现发光的光点或光芒",
+      "kw": "心中之光 / 胸口发光 / 心发光 / 心口光 / 胸中光 / 心中的光 / 效果 / 光芒 / 心の光",
+      "count": 518,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "paint splatter",
+      "zh": "颜料飞溅",
+      "desc": "彩色颜料飞溅形成的背景或图案",
+      "kw": "油漆飞溅 / 涂料飞溅 / 颜料泼溅 / 彩漆飞溅 / 飞溅的颜料 / 溅漆 / 油漆渍 / 喷溅颜料",
+      "count": 7526,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "transformation",
+      "zh": "变形",
+      "desc": "角色身体发生实际变化的过程图",
+      "kw": "变身 / 形态变化 / 转化 / 变异 / 身体变化 / 变身过程 / 形态转换 / 特效 / transforming / 变化 / 状態変化 / 狀態變化",
+      "count": 8265,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "splashing water",
+      "zh": "水花飞溅",
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "heaven condition",
+      "zh": "天堂状态",
+      "desc": "彩虹闪耀背景表示极度幸福",
+      "kw": "天堂状况 / 升天状态 / 极乐状态 / 彩虹闪耀背景 / 天堂背景",
+      "count": 96,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "falling feathers",
+      "zh": "飘落的羽毛",
+      "desc": "空中飘落的羽毛",
+      "kw": "羽毛飘落 / 落羽 / 羽毛散落 / 飘羽 / 羽毛飘下 / 羽毛纷飞 / 羽毛 / 动态效果",
+      "count": 6886,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "aerial fireworks",
+      "zh": "空中烟花",
+      "desc": "夜空中绽放的烟花。",
+      "kw": "高空烟花 / 礼花 / 花火 / 烟火 / 绽放的烟花 / 烟花大会 / 焰火 / 烟花 / 花火大会 / 打ち上げ花火",
+      "count": 13112,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "suggestive fluid",
+      "zh": "可疑液体",
+      "desc": "看似精液但暧昧不明的白色液体",
+      "kw": "暗示性白浊液 / 谜之白液 / 不明白色液体 / 性暗示液体 / 白浊液（暗示） / 不明液体 / 暗示性液体 / 体液 / ambiguous white liquid / 可疑的白色液体 / 謎の白い液体 / 白くべたつくなにか",
+      "count": 9406,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "reflective liquid",
+      "zh": "反光液面",
+      "desc": "能映出倒影的水面或其他液面",
+      "kw": "反射水面 / 镜面液面 / 倒影水面 / 水镜 / 反光水面 / 液面倒影 / 反光液体 / 液体 / reflective water / 反射（水面） / 水面",
+      "count": 8282,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "devil fruit power",
+      "zh": "恶魔果实能力",
+      "desc": "展示或发动恶魔果实能力的场面。",
+      "kw": "果实能力 / 恶魔果实力量 / 恶魔之力 / 恶魔果实技能 / 能力发动 / 海贼王 / 超能力",
+      "count": 2172,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "slime (substance)",
+      "zh": "粘液（物质）",
+      "desc": "人体以外分泌的黏稠滑腻液体",
+      "kw": "粘液 / 黏液 / 粘稠液体 / 滑腻液体 / 史莱姆粘液 / 粘液物质 / 粘稠物 / 史莱姆 / goo / slime / 史莱姆 / スライム",
+      "count": 10504,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "gate of babylon (fate)",
+      "zh": "王之财宝",
+      "desc": "《Fate》中吉尔伽美什射出宝具的宝库",
+      "kw": "巴比伦之门 / 王之宝库 / 王财 / 吉尔伽美什的宝库 / 王之财宝 (Fate) / 宝具 / 技能 / gates of babylon / gate of babylon / 王の財宝",
+      "count": 640,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "kamehameha (dragon ball)",
+      "zh": "龟派气功（龙珠）",
+      "desc": "《龙珠》中龟仙流的绝招气功波",
+      "kw": "龟派气功 / 龟波气功 / 龟派气功波 / 龟波功 / 龟元气功 / 龙珠 / 技能 / 气功 / kamehameha / かめはめ波",
+      "count": 711,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "originium arts (arknights)",
+      "zh": "源石技艺",
+      "desc": "《明日方舟》中相当于魔法的源石技艺。",
+      "kw": "源石技艺（明日方舟） / 源石法术 / 源石魔法 / 源石技能 / 源石术式 / 源石能力 / 源石技艺(明日方舟) / 源石技艺 (明日方舟)",
+      "count": 921,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "will-o'-the-wisp (mythology)",
+      "zh": "鬼火",
+      "desc": "夜间沼泽附近出现的无源蓝绿色鬼火",
+      "kw": "磷火 / 狐火 / 怪火 / 鬼火神话 / 鬼火传说 / 幽灵火 / 神秘 / 传说",
+      "count": 694,
+      "rating": "g",
+      "nsfw": false
+    }
+  ]
+}

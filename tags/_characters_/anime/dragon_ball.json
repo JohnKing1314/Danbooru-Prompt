@@ -2,7 +2,7 @@
   "id": "dragon_ball",
   "name": "龙珠",
   "parentId": "anime",
-  "order": 11,
+  "order": 12,
   "file": "anime/dragon_ball.json",
   "characters": [
     {
@@ -11,8 +11,8 @@
       "name": "孙悟空",
       "tag": "son goku",
       "charZh": "孙悟空（龙珠）",
-      "auto": "black hair|黑发;spiked hair|刺猬头;martial arts|武术",
-      "subName": ""
+      "isNew": false,
+      "auto": "black hair|黑发;spiked hair|刺猬头;martial arts|武术"
     },
     {
       "game": "龙珠",
@@ -20,8 +20,8 @@
       "name": "贝吉塔",
       "tag": "vegeta",
       "charZh": "贝吉塔（龙珠）",
-      "auto": "black hair|黑发;spiked hair|刺猬头",
-      "subName": ""
+      "isNew": false,
+      "auto": "black hair|黑发;spiked hair|刺猬头"
     },
     {
       "game": "龙珠",
@@ -29,8 +29,8 @@
       "name": "布尔玛",
       "tag": "bulma",
       "charZh": "布尔玛（龙珠）",
-      "auto": "blue hair|蓝发;short hair|短发;blue eyes|蓝瞳",
-      "subName": ""
+      "isNew": false,
+      "auto": "blue hair|蓝发;short hair|短发;blue eyes|蓝瞳"
     },
     {
       "game": "龙珠",
@@ -38,8 +38,8 @@
       "name": "孙悟饭",
       "tag": "son gohan",
       "charZh": "孙悟饭（龙珠）",
-      "auto": "black hair|黑发;spiked hair|刺猬头",
-      "subName": ""
+      "isNew": false,
+      "auto": "black hair|黑发;spiked hair|刺猬头"
     },
     {
       "game": "龙珠",
@@ -47,8 +47,8 @@
       "name": "比克",
       "tag": "piccolo",
       "charZh": "比克（龙珠）",
-      "auto": "green skin|绿皮肤;antennae|触角",
-      "subName": ""
+      "isNew": false,
+      "auto": "green skin|绿皮肤;antennae|触角"
     },
     {
       "game": "龙珠",
@@ -56,8 +56,8 @@
       "name": "人造人18号",
       "tag": "android 18",
       "charZh": "人造人18号（龙珠）",
-      "auto": "blonde hair|金发;short hair|短发;blue eyes|蓝瞳",
-      "subName": ""
+      "isNew": false,
+      "auto": "blonde hair|金发;short hair|短发;blue eyes|蓝瞳"
     },
     {
       "game": "龙珠",
@@ -65,8 +65,8 @@
       "name": "琪琪",
       "tag": "chi-chi (dragon ball)",
       "charZh": "琪琪（龙珠）",
-      "auto": "black hair|黑发;long hair|长发",
-      "subName": ""
+      "isNew": false,
+      "auto": "black hair|黑发;long hair|长发"
     },
     {
       "game": "龙珠",
@@ -74,9 +74,8 @@
       "name": "特兰克斯",
       "tag": "trunks (dragon ball)",
       "charZh": "特兰克斯（龙珠）",
-      "auto": "purple hair|紫发;short hair|短发",
-      "subName": ""
+      "isNew": false,
+      "auto": "purple hair|紫发;short hair|短发"
     }
-  ],
-  "count": 8
+  ]
 }

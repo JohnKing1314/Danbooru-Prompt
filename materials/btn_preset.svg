@@ -1,17 +1,32 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
   <defs>
-    <linearGradient id="g_btn_preset" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#14b8a6"/>
-      <stop offset="100%" stop-color="#0d9488"/>
+    <linearGradient id="bg_btn_preset" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#112e34" stop-opacity="0.92"/>
+      <stop offset="100%" stop-color="#0d1a24" stop-opacity="0.96"/>
     </linearGradient>
-    <filter id="s_btn_preset" x="-10%" y="-10%" width="120%" height="120%">
-      <feDropShadow dx="0" dy="2" stdDeviation="2" flood-color="#000" flood-opacity="0.28"/>
-    </filter>
+    <radialGradient id="glow_btn_preset" cx="24%" cy="18%" r="72%">
+      <stop offset="0%" stop-color="#2dd4bf" stop-opacity="0.46"/>
+      <stop offset="55%" stop-color="#2dd4bf" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#0d1a24" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="sheen_btn_preset" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.42"/>
+      <stop offset="48%" stop-color="#ffffff" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="stroke_btn_preset" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.58"/>
+      <stop offset="50%" stop-color="#2dd4bf" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0.16"/>
+    </linearGradient>
   </defs>
-  <rect x="3" y="3" width="58" height="58" rx="16" fill="url(#g_btn_preset)" stroke="rgba(255,255,255,0.38)" stroke-width="2"/>
-  <g filter="url(#s_btn_preset)">
-    <path d="M14 20l18-8 18 8-18 8-18-8z" fill="rgba(255,255,255,0.25)" stroke="#fff" stroke-width="3.2" stroke-linejoin="round"/>
-          <path d="M14 32l18 8 18-8" fill="none" stroke="#fff" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
-          <path d="M14 42l18 8 18-8" fill="none" stroke="#fff" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="3" y="3" width="58" height="58" rx="16" fill="url(#bg_btn_preset)"/>
+  <rect x="3" y="3" width="58" height="58" rx="16" fill="url(#glow_btn_preset)"/>
+  <path d="M19 4h26c8.2 0 15 6.8 15 15v5c-10 4.5-21 6.5-28 6.5S14 28.5 4 24v-5C4 10.8 10.8 4 19 4z" fill="url(#sheen_btn_preset)"/>
+  <rect x="3.75" y="3.75" width="56.5" height="56.5" rx="15.25" fill="none" stroke="url(#stroke_btn_preset)" stroke-width="1.6"/>
+  <g stroke-linecap="round" stroke-linejoin="round">
+    <path d="M16 23.5L32 16l16 7.5L32 31 16 23.5z" fill="#2dd4bf" fill-opacity="0.32" stroke="#f8fafc" stroke-width="2.5"/>
+    <path d="M16 33l16 7.5L48 33" fill="none" stroke="#99f6e4" stroke-width="2.6"/>
+    <path d="M16 42l16 7.5L48 42" fill="none" stroke="#f8fafc" stroke-width="2.6"/>
   </g>
 </svg>

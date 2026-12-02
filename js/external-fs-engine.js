@@ -1,9 +1,53 @@
-
 /* ===== js/external-fs-engine.js · 纯子文件夹检测与用户操作文件 (user-data.json) 持久化引擎 ===== */
 (function () {
   'use strict';
 
+  const IS_FILE_EPHEMERAL = (typeof location !== 'undefined' && location.protocol === 'file:');
+  const HISTORY_LS_KEY = 'pg_history_v120';
+  if (IS_FILE_EPHEMERAL) {
+    try {
+      // 首次切换为纯 HTML 无状态模式时，先将旧存储中的历史记录迁移至独立 key，再清理除历史记录与存档外的所有本地残留
+      if (localStorage.getItem(HISTORY_LS_KEY) === null) {
+        let migratedHist = null;
+        try {
+          const rawF = localStorage.getItem('pg_forge_v120');
+          if (rawF) {
+            const pf = JSON.parse(rawF);
+            if (pf && pf.settings && Array.isArray(pf.settings.history) && pf.settings.history.length) {
+              migratedHist = pf.settings.history.slice(0, 40);
+            }
+          }
+        } catch (e) {}
+        if (!migratedHist) {
+          try {
+            const rawU = localStorage.getItem('dp_user_data_v120');
+            if (rawU) {
+              const pu = JSON.parse(rawU);
+              if (pu && Array.isArray(pu.history) && pu.history.length) {
+                migratedHist = pu.history.slice(0, 40);
+              }
+            }
+          } catch (e) {}
+        }
+        if (migratedHist) {
+          localStorage.setItem(HISTORY_LS_KEY, JSON.stringify(migratedHist));
+        }
+      }
+      [
+        'pg_forge_v120', 'dp_user_data_v120', 'dp_user_data_v121', 'dp_tag_tree_mirror_v120', 'dp_tag_tree_mirror_v121',
+        'dp_char_tree_mirror_v120', 'dp_char_tree_mirror_v121', 'dp_layout_order_v120', 'dp_layout_order_v121',
+        'pg_custom_v1', 'pg_imp_stage_v25', 'pg_imp_stage_v23', 'pg_theme', 'pg_logo_style',
+        'pg_glass_pack', 'pg_glass_strength',
+        'pg_tr_mem_v1', 'pg_ai_cfg_v2', 'pg_ai_cfg_v1', 'pg_token_usage_v1'
+      ].forEach(k => { try { localStorage.removeItem(k); } catch (e) {} });
+    } catch (e) {}
+  }
+
   function resolveSavedLogoStyle() {
+    if (IS_FILE_EPHEMERAL) {
+      const extS = window.__EXT_USER_DATA__ && window.__EXT_USER_DATA__.settings && window.__EXT_USER_DATA__.settings.logoStyle;
+      return extS === 'dp' ? 'dp' : 'chibi';
+    }
     try {
       const ls = localStorage.getItem('pg_logo_style');
       if (ls === 'dp' || ls === 'chibi') return ls;
@@ -24,7 +68,7 @@
 
   function applyLogoIconStyle(styleKey) {
     const mode = (styleKey === 'dp') ? 'dp' : 'chibi';
-    try { localStorage.setItem('pg_logo_style', mode); } catch (e) {}
+    if (!IS_FILE_EPHEMERAL) { try { localStorage.setItem('pg_logo_style', mode); } catch (e) {} }
     const icoFile = (mode === 'dp') ? 'logo_dp.ico' : 'logo_chibi.ico';
     const fallbackUri = (mode === 'dp')
       ? (window.__DEFAULT_ICO_DATA_URI__ || '')
@@ -52,7 +96,7 @@
   const TAG_TREE_LS_KEY = 'dp_tag_tree_mirror_v121';
   const CHAR_TREE_LS_KEY = 'dp_char_tree_mirror_v121';
   try {
-    if (localStorage.getItem('dp_v121_clean_init') !== '1') {
+    if (!IS_FILE_EPHEMERAL && localStorage.getItem('dp_v121_clean_init') !== '1') {
       ['pg_forge_v1', 'pg_forge_v115', 'pg_forge_v116', 'pg_saves_v1', 'pg_saves_v116', 'dp_user_data_v114', 'dp_user_data_v115', 'dp_user_data_v116', 'dp_tag_tree_mirror_v114', 'dp_tag_tree_mirror_v115', 'dp_tag_tree_mirror_v116', 'dp_tag_tree_mirror_v120', 'pg_op_log_v1'].forEach(k => localStorage.removeItem(k));
       localStorage.setItem('dp_v121_clean_init', '1');
     }
@@ -114,10 +158,12 @@
         const subId = (sub && sub.id) || '';
         const subName = (sub && sub.name) || '';
         (sub.characters || []).forEach(c => {
-          if (c && c.tag) {
+          if (c && (c.tag || c.name || c.charZh)) {
             if (!c.game && subName) c.game = subName;
             flat.push({
               ...c,
+              key: c.key || '',
+              desc: c.desc || '',
               majorId: c.majorId || mid,
               subId: c.subId || subId,
               subName: c.subName || subName
@@ -127,6 +173,30 @@
       });
     });
     return flat;
+  }
+
+  function normTombstoneMap(raw) {
+    const out = {};
+    if (Array.isArray(raw)) {
+      raw.forEach(k => { if (k) out[String(k)] = out[String(k)] || 1; });
+    } else if (raw && typeof raw === 'object') {
+      Object.keys(raw).forEach(k => {
+        const v = Number(raw[k] || 0);
+        if (k && v > 0) out[k] = v;
+      });
+    }
+    return out;
+  }
+
+  function mergeTombstoneMaps(a, b, limit) {
+    const ma = normTombstoneMap(a);
+    const mb = normTombstoneMap(b);
+    const merged = { ...ma };
+    Object.keys(mb).forEach(k => {
+      if (!merged[k] || mb[k] > merged[k]) merged[k] = mb[k];
+    });
+    const entries = Object.entries(merged).sort((x, y) => y[1] - x[1]);
+    return Object.fromEntries(entries.slice(0, limit || 300));
   }
 
   const engine = {
@@ -152,8 +222,8 @@
       if (window.__ACTIVE_SERVER_BASE__) {
         add(window.__ACTIVE_SERVER_BASE__);
       }
-      add('http://127.0.0.1:8177');
       add('http://127.0.0.1:18177');
+      add('http://127.0.0.1:8177');
       return bases;
     },
 
@@ -280,28 +350,30 @@
         optLoad('libraries/libraries-loader.js', '__EXT_LIBRARIES_LOADED__'),
         optLoad('js/user-data-loader.js', '__EXT_USER_DATA__')
       ]);
-      if (!Array.isArray(window.__EXT_TAG_TREE__)) {
-        const staticTags = await this.fetchStaticTagTree();
-        if (Array.isArray(staticTags)) window.__EXT_TAG_TREE__ = staticTags;
-      }
-      if (!Array.isArray(window.__EXT_CHAR_TREE__)) {
-        const staticChars = await this.fetchStaticCharTree();
-        if (Array.isArray(staticChars)) window.__EXT_CHAR_TREE__ = staticChars;
-      }
-      try {
-        const ru = await fetch('user-data.json', { cache: 'no-store' });
-        if (ru.ok) {
-          const uo = await ru.json();
-          if (uo && typeof uo === 'object') window.__EXT_USER_DATA__ = uo;
+      if (!IS_FILE_EPHEMERAL) {
+        if (!Array.isArray(window.__EXT_TAG_TREE__)) {
+          const staticTags = await this.fetchStaticTagTree();
+          if (Array.isArray(staticTags)) window.__EXT_TAG_TREE__ = staticTags;
         }
-      } catch (e) {}
-      try {
-        const rl = await fetch('layout-order.json', { cache: 'no-store' });
-        if (rl.ok) {
-          const lo = await rl.json();
-          if (lo && Array.isArray(lo.majorOrder)) this.saveLayoutLocalMirror(lo);
+        if (!Array.isArray(window.__EXT_CHAR_TREE__)) {
+          const staticChars = await this.fetchStaticCharTree();
+          if (Array.isArray(staticChars)) window.__EXT_CHAR_TREE__ = staticChars;
         }
-      } catch (e) {}
+        try {
+          const ru = await fetch('user-data.json', { cache: 'no-store' });
+          if (ru.ok) {
+            const uo = await ru.json();
+            if (uo && typeof uo === 'object') window.__EXT_USER_DATA__ = uo;
+          }
+        } catch (e) {}
+        try {
+          const rl = await fetch('layout-order.json', { cache: 'no-store' });
+          if (rl.ok) {
+            const lo = await rl.json();
+            if (lo && Array.isArray(lo.majorOrder)) this.saveLayoutLocalMirror(lo);
+          }
+        } catch (e) {}
+      }
       this.initSync();
     },
 
@@ -310,12 +382,17 @@
       const out = cloneObj(Array.isArray(baseMajors) ? baseMajors : []);
       const majorMap = new Map();
       const globalTagKeys = new Set();
+      const normMergeKey = (raw, subId) => {
+        const s = String(raw || '').trim().toLowerCase().replace(/_/g, ' ').replace(/\s+/g, ' ');
+        if (!s) return '';
+        if (subId === 'artist') return '@' + s.replace(/^@+/, '');
+        return s;
+      };
       out.forEach(m => {
         if (m && m.id) majorMap.set(m.id, m);
         (m && m.children || []).forEach(s => {
           (s && s.tags || []).forEach(t => {
-            const rawK = String((t && t.en) || '').trim().toLowerCase().replace(/_/g, ' ').replace(/\s+/g, ' ');
-            const k = (s && s.id === 'artist') ? ('@' + rawK.replace(/^@+/, '')) : rawK;
+            const k = normMergeKey(t && t.en, s && s.id);
             if (k) globalTagKeys.add(k);
           });
         });
@@ -328,6 +405,12 @@
           tm = cloneObj(em);
           out.push(tm);
           majorMap.set(tm.id, tm);
+          (tm.children || []).forEach(s => {
+            (s && s.tags || []).forEach(t => {
+              const k = normMergeKey(t && t.en, s && s.id);
+              if (k) globalTagKeys.add(k);
+            });
+          });
           return;
         }
         if (em.name && tm.name === tm.id) tm.name = em.name;
@@ -342,20 +425,22 @@
             ts = cloneObj(es);
             tm.children.push(ts);
             subMap.set(ts.id, ts);
+            (ts.tags || []).forEach(t => {
+              const k = normMergeKey(t && t.en, ts.id);
+              if (k) globalTagKeys.add(k);
+            });
             return;
           }
           ts.tags = Array.isArray(ts.tags) ? ts.tags : [];
           const tagKeyMap = new Map();
           ts.tags.forEach((t, idx) => {
-            const k = String((t && t.en) || '').trim().toLowerCase().replace(/_/g, ' ').replace(/\s+/g, ' ');
+            const k = normMergeKey(t && t.en, ts.id);
             if (k) tagKeyMap.set(k, idx);
           });
           (es.tags || []).forEach(et => {
             if (!et || !et.en) return;
-            const rawEt = String(et.en).trim().toLowerCase().replace(/_/g, ' ').replace(/\s+/g, ' ');
-            const k = (es && es.id === 'artist') ? ('@' + rawEt.replace(/^@+/, '')) : rawEt;
+            const k = normMergeKey(et.en, es.id);
             if (!k) return;
-            const cleanK = k.replace(/^@+/, '');
             if (tagKeyMap.has(k)) {
               const exObj = ts.tags[tagKeyMap.get(k)];
               if (et.zh && !exObj.zh) exObj.zh = et.zh;
@@ -366,8 +451,8 @@
               if (!exObj.rating && et.rating) exObj.rating = et.rating;
               if (typeof exObj.nsfw !== 'boolean' && typeof et.nsfw === 'boolean') exObj.nsfw = et.nsfw;
               if (et.isNew) exObj.isNew = true;
-            } else if (!globalTagKeys.has(cleanK)) {
-              globalTagKeys.add(cleanK);
+            } else if (!globalTagKeys.has(k)) {
+              globalTagKeys.add(k);
               tagKeyMap.set(k, ts.tags.length);
               ts.tags.push(cloneObj(et));
             }
@@ -379,7 +464,7 @@
 
     initSync() {
       try {
-        if (localStorage.getItem('pg_v133_migrated') !== '1') {
+        if (!IS_FILE_EPHEMERAL && localStorage.getItem('pg_v134_taxonomy_migrated') !== '1') {
           localStorage.removeItem(LAYOUT_LS_KEY);
           localStorage.removeItem(TAG_TREE_LS_KEY);
           localStorage.removeItem(CHAR_TREE_LS_KEY);
@@ -393,6 +478,8 @@
               delete parsedApp.ratingOverrides;
               delete parsedApp.nsfwCustomOn;
               delete parsedApp.nsfwCustomOff;
+              delete parsedApp.randCfg;
+              delete parsedApp.tagSortMode;
               parsedApp.recentTags = [];
               parsedApp.history = [];
               parsedApp.recentChars = [];
@@ -402,13 +489,29 @@
             }
           }
           localStorage.setItem('pg_v133_migrated', '1');
+          localStorage.setItem('pg_v134_taxonomy_migrated', '1');
+        }
+        if (!IS_FILE_EPHEMERAL && localStorage.getItem('pg_v135_rand_calibrated') !== '1') {
+          localStorage.removeItem(USER_DATA_LS_KEY);
+          const rawAppLs2 = localStorage.getItem('pg_forge_v120');
+          if (rawAppLs2) {
+            const parsedApp2 = JSON.parse(rawAppLs2);
+            if (parsedApp2 && typeof parsedApp2 === 'object') {
+              delete parsedApp2.randCfg;
+              if (parsedApp2.settings && typeof parsedApp2.settings === 'object') {
+                delete parsedApp2.settings.randCfg;
+              }
+              localStorage.setItem('pg_forge_v120', JSON.stringify(parsedApp2));
+            }
+          }
+          localStorage.setItem('pg_v135_rand_calibrated', '1');
         }
       } catch (e) {}
       const extTree = Array.isArray(window.__EXT_TAG_TREE__) ? cloneObj(window.__EXT_TAG_TREE__) : [];
       const extTs = String(window.__EXT_TAG_TREE_TS__ || '');
       let baseTree = extTree;
 
-      if (extTree.length > 0) {
+      if (!IS_FILE_EPHEMERAL && extTree.length > 0) {
         try {
           const rawMirror = localStorage.getItem(TAG_TREE_LS_KEY);
           if (rawMirror) {
@@ -452,7 +555,7 @@
       window.PG_TAGS = flattenTreeToPgTags(this.majors);
 
       let baseCharTree = Array.isArray(window.__EXT_CHAR_TREE__) ? cloneObj(window.__EXT_CHAR_TREE__) : [];
-      if (baseCharTree.length > 0) {
+      if (!IS_FILE_EPHEMERAL && baseCharTree.length > 0) {
         try {
           const rawCM = localStorage.getItem(CHAR_TREE_LS_KEY);
           if (rawCM) {
@@ -470,32 +573,83 @@
       this.changelogMd = window.__DEFAULT_CHANGELOG_MD__ || '';
 
       let extUser = (window.__EXT_USER_DATA__ && typeof window.__EXT_USER_DATA__ === 'object') ? window.__EXT_USER_DATA__ : null;
-      try {
+      if (!IS_FILE_EPHEMERAL) try {
         const lsUser = localStorage.getItem(USER_DATA_LS_KEY);
         if (lsUser) {
           const parsedU = JSON.parse(lsUser);
           if (parsedU && typeof parsedU === 'object') {
             if (!extUser) {
               extUser = parsedU;
-            } else if (parsedU.updatedAt && (!extUser.updatedAt || parsedU.updatedAt > extUser.updatedAt)) {
-              // 合并外部文件与本地缓存中的自定义分类与暂存库，确保跨电脑打包与本机均不丢数据
-              extUser = {
-                ...extUser,
-                ...parsedU,
-                customTagCats: (Array.isArray(extUser.customTagCats) && extUser.customTagCats.some(c => c.tags && c.tags.length))
-                  ? extUser.customTagCats
-                  : (parsedU.customTagCats || extUser.customTagCats || []),
-                custom: (Array.isArray(extUser.custom) && extUser.custom.length)
-                  ? extUser.custom
-                  : (parsedU.custom || [])
+            } else {
+              const delSaves = mergeTombstoneMaps(extUser.deletedSaveIds, parsedU.deletedSaveIds, 300);
+              const delHist = mergeTombstoneMaps(extUser.deletedHistorySigs, parsedU.deletedHistorySigs, 300);
+              const clearedAt = Math.max(Number(extUser.historyClearedAt || 0), Number(parsedU.historyClearedAt || 0));
+              const mergeSaves = (a, b) => {
+                const map = new Map();
+                const pushS = s => {
+                  if (!s || !s.id) return;
+                  const sTs = Number(s.updatedAtMs || 0);
+                  const dTs = Number(delSaves[s.id] || 0);
+                  if (dTs && (!sTs || dTs >= sTs)) return;
+                  const prev = map.get(s.id);
+                  const pTs = prev ? Number(prev.updatedAtMs || 0) : 0;
+                  if (!prev || sTs > pTs || (!sTs && !pTs && String(s.at || '') > String(prev.at || ''))) {
+                    map.set(s.id, s);
+                  }
+                };
+                (Array.isArray(a) ? a : []).forEach(pushS);
+                (Array.isArray(b) ? b : []).forEach(pushS);
+                return Array.from(map.values());
               };
+              const mergeHist = (a, b) => {
+                const map = new Map();
+                const pushH = h => {
+                  if (!h || !h.t || !Array.isArray(h.pos)) return;
+                  const sig = h.pos.join('|') + '#' + (Array.isArray(h.neg) ? h.neg.join('|') : '');
+                  const ht = Number(h.t || 0);
+                  if (clearedAt && ht <= clearedAt) return;
+                  const dt = Number(delHist[sig] || 0);
+                  if (dt && ht <= dt) return;
+                  const prev = map.get(sig);
+                  if (!prev || ht > Number(prev.t)) map.set(sig, h);
+                };
+                (Array.isArray(a) ? a : []).forEach(pushH);
+                (Array.isArray(b) ? b : []).forEach(pushH);
+                return Array.from(map.values()).sort((x, y) => Number(y.t || 0) - Number(x.t || 0)).slice(0, 40);
+              };
+              if (parsedU.updatedAt && (!extUser.updatedAt || parsedU.updatedAt > extUser.updatedAt)) {
+                extUser = {
+                  ...extUser,
+                  ...parsedU,
+                  deletedSaveIds: delSaves,
+                  deletedHistorySigs: delHist,
+                  historyClearedAt: clearedAt,
+                  saves: mergeSaves(extUser.saves, parsedU.saves),
+                  history: mergeHist(extUser.history, parsedU.history),
+                  customTagCats: (Array.isArray(extUser.customTagCats) && extUser.customTagCats.some(c => c.tags && c.tags.length))
+                    ? extUser.customTagCats
+                    : (parsedU.customTagCats || extUser.customTagCats || []),
+                  custom: (Array.isArray(extUser.custom) && extUser.custom.length)
+                    ? extUser.custom
+                    : (parsedU.custom || [])
+                };
+              } else {
+                extUser = {
+                  ...extUser,
+                  deletedSaveIds: delSaves,
+                  deletedHistorySigs: delHist,
+                  historyClearedAt: clearedAt,
+                  saves: mergeSaves(parsedU.saves, extUser.saves),
+                  history: mergeHist(parsedU.history, extUser.history)
+                };
+              }
             }
           }
         }
       } catch (e) {}
       this.userData = extUser;
 
-      try {
+      if (!IS_FILE_EPHEMERAL) try {
         const savedLayout = localStorage.getItem(LAYOUT_LS_KEY);
         if (savedLayout) {
           const parsedL = JSON.parse(savedLayout);
@@ -520,6 +674,7 @@
     saveLocalMirror(markUnsynced) {
       this.cleanupRedundantInTree();
       window.PG_TAGS = flattenTreeToPgTags(this.majors);
+      if (IS_FILE_EPHEMERAL) return;
       // 重要：当尚未载入完整外部词库（仅含保底 negative 1 个分类）时，绝不覆盖 localStorage 镜像！
       if (this.majors.length <= 1 && (!this.majors[0] || this.majors[0].id === 'negative') && (!this.majors[0].children || !this.majors[0].children.length)) {
         return;
@@ -546,6 +701,7 @@
 
     saveCharLocalMirror(markUnsynced) {
       window.PG_CHARACTERS = flattenCharTreeToPgCharacters(this.charMajors);
+      if (IS_FILE_EPHEMERAL) return;
       if (!this.charMajors || !this.charMajors.length) return;
       try {
         localStorage.setItem(CHAR_TREE_LS_KEY, JSON.stringify({
@@ -558,6 +714,7 @@
 
     saveLayoutLocalMirror(layoutObj) {
       if (layoutObj) this.layoutOrder = layoutObj;
+      if (IS_FILE_EPHEMERAL) return;
       try {
         localStorage.setItem(LAYOUT_LS_KEY, JSON.stringify(this.layoutOrder));
       } catch (e) {}
@@ -592,7 +749,7 @@
           '/* External Tag Library Loader (auto-synced with tags/<major>/<major>_<sub>.json) */\nwindow.__EXT_TAG_TREE_TS__ = ' + JSON.stringify(ts) + ';\nwindow.__EXT_TAG_TREE__ = ' + JSON.stringify(this.majors) + ';\n'
         );
         const manifest = {
-          version: 2.9,
+          version: '1.1',
           type: 'tag_tree_manifest',
           updatedAt: ts,
           majors: this.majors.map((m, idx) => ({
@@ -652,9 +809,73 @@
       }
     },
 
+    async syncCharTreeToBrowserDirHandle() {
+      if (!this.dirHandle) return false;
+      try {
+        const ts = new Date().toISOString();
+        const manifestMajors = [];
+        const manifestV2Majors = [];
+        for (let idx = 0; idx < (this.charMajors || []).length; idx++) {
+          const m = this.charMajors[idx];
+          if (!m || !m.id) continue;
+          const mid = safeId(m.id);
+          const childrenMeta = [];
+          for (let sIdx = 0; sIdx < (m.children || []).length; sIdx++) {
+            const s = m.children[sIdx];
+            if (!s || !s.id) continue;
+            const sid = safeId(s.id);
+            const chars = Array.isArray(s.characters) ? s.characters : [];
+            const sObj = {
+              id: sid,
+              name: s.name || sid,
+              parentId: mid,
+              order: sIdx + 1,
+              file: `${mid}/${sid}.json`,
+              characters: chars
+            };
+            await this.writeTextViaDirHandle(`tags/_characters_/${mid}/${sid}.json`, JSON.stringify(sObj, null, 2) + '\n');
+            childrenMeta.push({ id: sid, name: sObj.name, order: sIdx + 1, count: chars.length, file: sObj.file });
+          }
+          const totalCount = childrenMeta.reduce((acc, c) => acc + c.count, 0);
+          const mObj = {
+            id: mid,
+            name: m.name || mid,
+            icon: m.icon || '🎮',
+            order: idx + 1,
+            file: `${mid}.json`,
+            subDir: mid,
+            children: childrenMeta,
+            count: totalCount
+          };
+          await this.writeTextViaDirHandle(`tags/_characters_/${mid}.json`, JSON.stringify(mObj, null, 2) + '\n');
+          manifestMajors.push({ id: mid, name: mObj.name, icon: mObj.icon, order: idx + 1, file: mObj.file });
+          manifestV2Majors.push({ id: mid, name: mObj.name, icon: mObj.icon, order: idx + 1, file: mObj.file, subCount: childrenMeta.length, count: totalCount });
+        }
+        await this.writeTextViaDirHandle('tags/_characters_/index.json', JSON.stringify({
+          app: 'Danbooru Prompt',
+          version: '1.1',
+          type: 'character_tree_manifest',
+          majors: manifestMajors
+        }, null, 2) + '\n');
+        await this.writeTextViaDirHandle('tags/_characters_/manifest.json', JSON.stringify({
+          schema: 'danbooru-prompt-external-characters-v2',
+          version: '1.1',
+          updatedAt: ts,
+          majors: manifestV2Majors
+        }, null, 2) + '\n');
+        await this.writeTextViaDirHandle(
+          'tags/_characters_/chars-loader.js',
+          '/* Danbooru Prompt V1.1 · 外部角色文件夹 (tags/_characters_/) 同步加载器 */\nwindow.__EXT_CHAR_TREE__ = ' + JSON.stringify(this.charMajors || []) + ';\n'
+        );
+        return true;
+      } catch (e) {
+        return false;
+      }
+    },
+
     async mountBrowserDirectory() {
       if (typeof window.showDirectoryPicker !== 'function') {
-        return { ok: false, error: '当前浏览器不支持目录直写，请运行「启动标签库服务.bat」' };
+        return { ok: false, error: '当前浏览器不支持目录直写，请运行「启动.bat」' };
       }
       try {
         const handle = await window.showDirectoryPicker({ mode: 'readwrite' });
@@ -662,6 +883,7 @@
         this.dirHandle = handle;
         this.mode = 'browser-fs';
         await this.syncTreeToBrowserDirHandle();
+        await this.syncCharTreeToBrowserDirHandle();
         if (this.userData) {
           await this.writeTextViaDirHandle('user-data.json', JSON.stringify(this.userData, null, 2) + '\n');
           await this.writeTextViaDirHandle('js/user-data-loader.js', '/* Danbooru Prompt · 用户操作数据外置加载器 */\nwindow.__EXT_USER_DATA__ = ' + JSON.stringify(this.userData) + ';\n');
@@ -675,6 +897,7 @@
 
     async persistUserData(uData) {
       if (!uData || typeof uData !== 'object') return;
+      if (IS_FILE_EPHEMERAL && !this.dirHandle) return { ok: false, mode: 'ephemeral' };
       const payload = {
         ...uData,
         layoutOrder: this.layoutOrder,
@@ -684,33 +907,38 @@
       delete payload.redoStack;
       delete payload.tagTreeBackup;
       this.userData = payload;
-      try {
-        localStorage.setItem(USER_DATA_LS_KEY, JSON.stringify(payload));
-      } catch (e) {}
+      if (!IS_FILE_EPHEMERAL) {
+        try {
+          localStorage.setItem(USER_DATA_LS_KEY, JSON.stringify(payload));
+        } catch (e) {}
+      }
       if (this.dirHandle) {
         await this.writeTextViaDirHandle('user-data.json', JSON.stringify(payload, null, 2) + '\n');
         await this.writeTextViaDirHandle('js/user-data-loader.js', '/* Danbooru Prompt · 用户操作数据外置加载器 */\nwindow.__EXT_USER_DATA__ = ' + JSON.stringify(payload) + ';\n');
       }
-      const bases = this.getServerBases();
-      for (const base of bases) {
-        try {
-          const r = await fetch(base + '/api/userdata', {
-            method: 'POST',
-            headers: { 'Content-Type': 'application/json' },
-            body: JSON.stringify(payload)
-          });
-          if (r.ok) {
-            this.mode = 'server-fs';
-            this.serverBase = base;
-            return { ok: true, mode: 'server-fs' };
-          }
-        } catch (e) {}
+      if (!IS_FILE_EPHEMERAL) {
+        const bases = this.getServerBases();
+        for (const base of bases) {
+          try {
+            const r = await fetch(base + '/api/userdata', {
+              method: 'POST',
+              headers: { 'Content-Type': 'application/json' },
+              body: JSON.stringify(payload)
+            });
+            if (r.ok) {
+              this.mode = 'server-fs';
+              this.serverBase = base;
+              return { ok: true, mode: 'server-fs' };
+            }
+          } catch (e) {}
+        }
       }
       return { ok: true, mode: this.dirHandle ? 'browser-fs' : 'local-mirror' };
     },
 
     async persistLayoutFile(layoutObj) {
       this.saveLayoutLocalMirror(layoutObj);
+      if (IS_FILE_EPHEMERAL && !this.dirHandle) return { ok: false, mode: 'ephemeral' };
       if (this.dirHandle) {
         await this.writeTextViaDirHandle('layout-order.json', JSON.stringify(this.layoutOrder, null, 2) + '\n');
       }
@@ -733,8 +961,19 @@
     },
 
     async syncCharsFromFlatList(flatChars) {
-      const gameIps = new Set(['明日方舟','原神','崩坏：星穹铁道','鸣潮','蔚蓝档案','王者荣耀','BanG Dream!','Love Live!','偶像大师','东方Project','Fate','碧蓝航线','赛马娘','崩坏3','妮姬','绝区零','少女前线','VOCALOID','Girls Band Cry','公主连结','战双帕弥什','其他游戏']);
+      const gameIps = new Set(['明日方舟','原神','崩坏：星穹铁道','鸣潮','蔚蓝档案','王者荣耀','东方Project','崩坏3','碧蓝航线','妮姬','火焰纹章','绝区零','少女前线','公主连结','战双帕弥什','舰队Collection','其他游戏']);
       const vtuberIps = new Set(['hololive']);
+      const stableSubSlug = (raw, fallbackName) => {
+        const cleaned = String(raw || '').trim().toLowerCase().replace(/[^a-z0-9_-]+/g, '_').replace(/^_+|_+$/g, '');
+        if (cleaned) return cleaned;
+        const src = String(fallbackName || raw || 'custom');
+        let h = 2166136261;
+        for (let i = 0; i < src.length; i++) {
+          h ^= src.charCodeAt(i);
+          h = Math.imul(h, 16777619);
+        }
+        return 'sub_' + (h >>> 0).toString(36);
+      };
       const groups = [
         { id: 'games', name: '🎮 游戏', icon: '🎮', map: new Map() },
         { id: 'anime', name: '📺 番剧', icon: '📺', map: new Map() },
@@ -742,11 +981,27 @@
         { id: 'custom', name: '⭐ 自定义角色', icon: '⭐', map: new Map() }
       ];
       const gById = Object.fromEntries(groups.map(g => [g.id, g]));
+      (Array.isArray(this.charMajors) ? this.charMajors : []).forEach(em => {
+        const grp = em && gById[em.id];
+        if (!grp) return;
+        (Array.isArray(em.children) ? em.children : []).forEach(es => {
+          if (!es || !es.id) return;
+          if (!es.characters || es.characters.length === 0) {
+            grp.map.set(es.id, {
+              id: es.id,
+              name: es.name || es.id,
+              parentId: grp.id,
+              file: es.file || (grp.id + '/' + es.id + '.json'),
+              characters: []
+            });
+          }
+        });
+      });
       (flatChars || []).forEach(c => {
         const gm = c.game || '自定义';
         let mid = c.majorId || 'custom';
         let subName = gm;
-        let subId = safeId(c.subId || c.gameTag || gm);
+        let subId = stableSubSlug(c.subId || c.gameTag, gm);
         if (!c.majorId) {
           if (vtuberIps.has(gm)) { mid = 'vtuber'; }
           else if (gameIps.has(gm)) { mid = 'games'; }
@@ -762,15 +1017,18 @@
             characters: []
           });
         }
-        grp.map.get(subId).characters.push({
+        const chPayload = {
           game: gm,
           gameTag: c.gameTag || subId,
           name: c.name,
-          tag: c.tag,
+          tag: c.tag || '',
           charZh: c.charZh || c.name,
-            isNew: !!c.isNew,
+          isNew: !!c.isNew,
           auto: Array.isArray(c.auto) ? c.auto.map(a => (a.zh ? a.en + '|' + a.zh : a.en)).join(';') : String(c.auto || '')
-        });
+        };
+        if (c.key) chPayload.key = c.key;
+        if (c.desc) chPayload.desc = String(c.desc).trim();
+        grp.map.get(subId).characters.push(chPayload);
       });
       this.charMajors = groups.map((g, idx) => ({
         id: g.id,
@@ -782,6 +1040,7 @@
         children: Array.from(g.map.values())
       }));
       this.saveCharLocalMirror(true);
+      if (IS_FILE_EPHEMERAL && !this.dirHandle) return { ok: false, mode: 'ephemeral' };
       const bases = this.getServerBases();
       for (const base of bases) {
         try {
@@ -794,10 +1053,20 @@
             this.mode = 'server-fs';
             this.serverBase = base;
             this.saveCharLocalMirror(false);
-            break;
+            return { ok: true, mode: 'server-fs' };
           }
         } catch (e) {}
       }
+      if (this.dirHandle) {
+        try {
+          const okChar = await this.syncCharTreeToBrowserDirHandle();
+          if (okChar) {
+            this.saveCharLocalMirror(false);
+            return { ok: true, mode: 'browser-fs' };
+          }
+        } catch (e) {}
+      }
+      return { ok: true, mode: 'local-mirror' };
     },
 
     async fetchHelpMd() {
@@ -864,7 +1133,83 @@
       return this.changelogMd || window.__DEFAULT_CHANGELOG_MD__ || '# 更新日志\n请确保项目目录下存在 `update.md` 文件。';
     },
 
+    async fetchLiveUserData() {
+      const candidates = this.getServerBases();
+      for (const base of candidates) {
+        try {
+          const ctl = new AbortController();
+          const timer = setTimeout(() => ctl.abort(), 1400);
+          const r = await fetch(base + '/api/userdata', { signal: ctl.signal, cache: 'no-store' });
+          clearTimeout(timer);
+          if (r.ok) {
+            const d = await r.json();
+            const uData = (d && d.data && typeof d.data === 'object') ? d.data : {};
+            this.serverBase = base;
+            this.userData = uData;
+            window.__EXT_USER_DATA__ = uData;
+            return { ok: true, base, data: uData };
+          }
+        } catch (e) {}
+      }
+      return { ok: false, base: this.serverBase || '', data: this.userData || window.__EXT_USER_DATA__ || null };
+    },
+
+    async syncUserDataPatch(patchBuilder) {
+      const live = await this.fetchLiveUserData();
+      const baseData = (live && live.data && typeof live.data === 'object')
+        ? cloneObj(live.data)
+        : cloneObj(this.userData || window.__EXT_USER_DATA__ || {});
+      const merged = (typeof patchBuilder === 'function')
+        ? patchBuilder(baseData)
+        : { ...baseData, ...(patchBuilder || {}) };
+      if (!merged || typeof merged !== 'object') return { ok: false };
+      merged.updatedAt = new Date().toISOString();
+      delete merged.undoStack;
+      delete merged.redoStack;
+      delete merged.tagTreeBackup;
+      this.userData = merged;
+      window.__EXT_USER_DATA__ = merged;
+      if (!IS_FILE_EPHEMERAL) {
+        try { localStorage.setItem(USER_DATA_LS_KEY, JSON.stringify(merged)); } catch (e) {}
+      }
+      if (this.dirHandle) {
+        try {
+          await this.writeTextViaDirHandle('user-data.json', JSON.stringify(merged, null, 2) + '\n');
+          await this.writeTextViaDirHandle('js/user-data-loader.js', '/* Danbooru Prompt V1.1 · 用户操作数据外置加载器 */\nwindow.__EXT_USER_DATA__ = ' + JSON.stringify(merged) + ';\n');
+        } catch (e) {}
+      }
+      const candidates = this.getServerBases();
+      for (const base of candidates) {
+        try {
+          const r = await fetch(base + '/api/userdata', {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify(merged)
+          });
+          if (r.ok) {
+            const j = await r.json().catch(() => null);
+            const saved = (j && j.data && typeof j.data === 'object') ? j.data : merged;
+            this.serverBase = base;
+            if (IS_FILE_EPHEMERAL) this.mode = 'server-sync';
+            this.userData = saved;
+            window.__EXT_USER_DATA__ = saved;
+            return { ok: true, mode: 'server-fs', base, data: saved };
+          }
+        } catch (e) {}
+      }
+      return { ok: !!this.dirHandle, mode: this.dirHandle ? 'browser-fs' : 'offline', data: merged };
+    },
+
     async connectExternalFiles() {
+      if (IS_FILE_EPHEMERAL) {
+        const live = await this.fetchLiveUserData();
+        if (live && live.ok) {
+          this.mode = 'server-sync';
+          this.serverBase = live.base;
+          return { ok: true, mode: 'ephemeral-server', base: live.base, userData: live.data };
+        }
+        return { ok: false, mode: 'ephemeral' };
+      }
       const candidates = this.getServerBases();
 
       let unsyncedMirror = null;
@@ -957,6 +1302,7 @@
 
     async persistOp(payload) {
       this.saveLocalMirror(true);
+      if (IS_FILE_EPHEMERAL && !this.dirHandle) return { ok: false, mode: 'ephemeral' };
       const bases = this.getServerBases();
 
       for (const base of bases) {

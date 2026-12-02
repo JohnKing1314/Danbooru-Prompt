@@ -1,40 +1,29 @@
 {
   "id": "scheme_1_mwird3iy",
-  "name": "方案1 (防撕裂黄金版)",
+  "name": "方案1",
+  "updatedAt": "2026-11-27T15:51:35.276Z",
   "data": {
     "_v122RuleEngine": true,
     "_v123MajorSubEngine": true,
+    "_v124EngineFixed": true,
     "fixedTags": "masterpiece, best quality, score_7, safe, 1girl, solo",
     "randWeight": false,
     "nsfwMinCount": 2,
-    "activeRuleScope": "default",
+    "nsfwMaxCount": 5,
+    "activeRuleScope": "sw_nsfw",
     "charRule": {
-      "enabled": false,
+      "enabled": true,
       "prob": 100,
       "count": 1,
-      "withAuto": true
+      "withAuto": true,
+      "stripOutfitOnNsfw": true
     },
     "switches": [
       {
         "id": "sw_quality",
-        "name": "含质量词",
+        "name": "含固定词",
         "enabled": true,
         "tagType": "sfw",
-        "rules": [
-          {
-            "id": "sr_qual_style",
-            "attr": "add",
-            "targetId": "style",
-            "isMajorGroup": false,
-            "expanded": false,
-            "mode": "fixed",
-            "level": "sfw",
-            "count": 1,
-            "minCount": 1,
-            "maxCount": 1,
-            "prob": 100
-          }
-        ],
         "intervals": [
           {
             "id": "style",
@@ -51,28 +40,14 @@
         "fixedTags": "",
         "prefixAt": false,
         "builtin": true,
-        "desc": "在默认抽取基础上，固定添加「质量与风格」1 个蓝黄（普通）标签，并自动带出官方质量前缀。"
+        "rules": [],
+        "desc": "在每次随机抽取时，固定带出右侧配置的常驻固定提示词（如官方质量词、安全标记、人数等）。"
       },
       {
         "id": "sw_artist",
         "name": "含画师",
         "enabled": false,
         "tagType": "sfw",
-        "rules": [
-          {
-            "id": "sr_art_artist",
-            "attr": "add",
-            "targetId": "artist",
-            "isMajorGroup": false,
-            "expanded": false,
-            "mode": "fixed",
-            "level": "sfw",
-            "count": 1,
-            "minCount": 1,
-            "maxCount": 1,
-            "prob": 100
-          }
-        ],
         "intervals": [
           {
             "id": "artist",
@@ -89,13 +64,45 @@
         "fixedTags": "",
         "prefixAt": true,
         "builtin": true,
-        "desc": "在默认抽取基础上，固定添加「画师风格」1 个蓝黄（普通）画师标签（词库内画师均自带 @ 前缀）。"
+        "rules": [
+          {
+            "id": "sr_art_artist",
+            "attr": "add",
+            "targetId": "artist",
+            "isMajorGroup": false,
+            "expanded": false,
+            "mode": "fixed",
+            "level": "sfw",
+            "count": 1,
+            "minCount": 1,
+            "maxCount": 1,
+            "prob": 100
+          }
+        ],
+        "desc": "在默认抽取基础上，固定添加「画师风格」1 个画师标签（词库内画师均自带 @ 前缀）。"
       },
       {
         "id": "sw_char",
         "name": "含角色",
-        "enabled": false,
+        "enabled": true,
         "tagType": "char",
+        "intervals": [
+          {
+            "id": "char:library",
+            "count": 1
+          }
+        ],
+        "activeIntervalIdx": 0,
+        "catIds": [
+          "char:library"
+        ],
+        "catId": "char:library",
+        "count": 1,
+        "prob": 100,
+        "fixedTags": "",
+        "prefixAt": false,
+        "builtin": true,
+        "isCharSwitch": true,
         "rules": [
           {
             "id": "sr_char_lib",
@@ -124,9 +131,9 @@
             "prob": 75
           },
           {
-            "id": "sr_char_camera",
+            "id": "sr_char_composition",
             "attr": "add",
-            "targetId": "camera",
+            "targetId": "composition",
             "isMajorGroup": false,
             "expanded": false,
             "mode": "prob",
@@ -163,9 +170,9 @@
             "prob": 100
           },
           {
-            "id": "sr_char_forbid_occupation",
+            "id": "sr_char_forbid_occupation_uniform",
             "attr": "forbid",
-            "targetId": "occupation",
+            "targetId": "occupation_uniform",
             "isMajorGroup": false,
             "expanded": false,
             "mode": "fixed",
@@ -462,9 +469,22 @@
             "prob": 100
           },
           {
-            "id": "sr_char_forbid_upper_body",
+            "id": "sr_char_forbid_tops_outerwear",
             "attr": "forbid",
-            "targetId": "upper_body",
+            "targetId": "tops_outerwear",
+            "isMajorGroup": false,
+            "expanded": false,
+            "mode": "fixed",
+            "level": "sfw",
+            "count": 1,
+            "minCount": 1,
+            "maxCount": 1,
+            "prob": 100
+          },
+          {
+            "id": "sr_char_forbid_dresses_fullbody",
+            "attr": "forbid",
+            "targetId": "dresses_fullbody",
             "isMajorGroup": false,
             "expanded": false,
             "mode": "fixed",
@@ -564,32 +584,59 @@
             "minCount": 1,
             "maxCount": 1,
             "prob": 100
-          }
-        ],
-        "intervals": [
+          },
           {
-            "id": "char:library",
-            "count": 1
+            "id": "sr_char_forbid_body_markings",
+            "attr": "forbid",
+            "targetId": "body_markings",
+            "isMajorGroup": false,
+            "expanded": false,
+            "mode": "fixed",
+            "level": "sfw",
+            "count": 1,
+            "minCount": 1,
+            "maxCount": 1,
+            "prob": 100
+          },
+          {
+            "id": "sr_char_forbid_outfit_state",
+            "attr": "forbid",
+            "targetId": "outfit_state",
+            "isMajorGroup": false,
+            "expanded": false,
+            "mode": "fixed",
+            "level": "sfw",
+            "count": 1,
+            "minCount": 1,
+            "maxCount": 1,
+            "prob": 100
           }
         ],
-        "activeIntervalIdx": 0,
-        "catIds": [
-          "char:library"
-        ],
-        "catId": "char:library",
-        "count": 1,
-        "prob": 100,
-        "fixedTags": "",
-        "prefixAt": false,
-        "builtin": true,
-        "isCharSwitch": true,
-        "desc": "固定抽取「角色库」1 个角色（含角色外观），概率抽取「表情 (75%)」、「机位景别 (70%)」与「体型 (25%)」，并严禁其余 30 个人物基础与服饰小分类（防角色穿模）。"
+        "desc": "抽取「角色库」角色及外观特征，抽取表情(75%)、构图(70%)、体型(25%)，并严禁 35 个人物基础与服饰分类（同开含nsfw时自动脱除角色常规外装防穿模）。"
       },
       {
         "id": "sw_nsfw",
         "name": "含nsfw",
-        "enabled": false,
+        "enabled": true,
         "tagType": "nsfw",
+        "intervals": [
+          {
+            "id": "nsfw_mapped:all",
+            "count": 2
+          }
+        ],
+        "activeIntervalIdx": 0,
+        "catIds": [
+          "nsfw_mapped:all"
+        ],
+        "catId": "nsfw_mapped:all",
+        "count": 2,
+        "minNsfwCount": 2,
+        "maxNsfwCount": 5,
+        "prob": 100,
+        "fixedTags": "",
+        "prefixAt": false,
+        "builtin": true,
         "rules": [
           {
             "id": "sr_nsfw_char_major",
@@ -606,19 +653,15 @@
             "subWeights": [
               {
                 "subId": "breasts",
-                "weight": 0.4
+                "weight": 0.42
               },
               {
                 "subId": "pussy",
-                "weight": 0.35
+                "weight": 0.4
               },
               {
                 "subId": "ass",
-                "weight": 0.25
-              },
-              {
-                "subId": "expression",
-                "weight": 0
+                "weight": 0.18
               },
               {
                 "subId": "penis",
@@ -626,6 +669,70 @@
               },
               {
                 "subId": "base",
+                "weight": 0
+              },
+              {
+                "subId": "species",
+                "weight": 0
+              },
+              {
+                "subId": "body",
+                "weight": 0
+              },
+              {
+                "subId": "skin",
+                "weight": 0
+              },
+              {
+                "subId": "hair_color",
+                "weight": 0
+              },
+              {
+                "subId": "hair_style",
+                "weight": 0
+              },
+              {
+                "subId": "head",
+                "weight": 0
+              },
+              {
+                "subId": "ears",
+                "weight": 0
+              },
+              {
+                "subId": "eyes",
+                "weight": 0
+              },
+              {
+                "subId": "nose",
+                "weight": 0
+              },
+              {
+                "subId": "mouth",
+                "weight": 0
+              },
+              {
+                "subId": "expression",
+                "weight": 0
+              },
+              {
+                "subId": "legs",
+                "weight": 0
+              },
+              {
+                "subId": "feet",
+                "weight": 0
+              },
+              {
+                "subId": "wings",
+                "weight": 0
+              },
+              {
+                "subId": "tail",
+                "weight": 0
+              },
+              {
+                "subId": "body_parts",
                 "weight": 0
               }
             ]
@@ -645,38 +752,38 @@
             "subWeights": [
               {
                 "subId": "underwear",
-                "weight": 0.45
+                "weight": 0.36
+              },
+              {
+                "subId": "outfit_state",
+                "weight": 0.24
               },
               {
                 "subId": "chestwear",
-                "weight": 0.3
+                "weight": 0.2
               },
               {
                 "subId": "legwear",
-                "weight": 0.25
+                "weight": 0.1
               },
               {
-                "subId": "upper_body",
+                "subId": "body_markings",
+                "weight": 0.1
+              },
+              {
+                "subId": "occupation_uniform",
+                "weight": 0
+              },
+              {
+                "subId": "tops_outerwear",
+                "weight": 0
+              },
+              {
+                "subId": "dresses_fullbody",
                 "weight": 0
               },
               {
                 "subId": "lower_body",
-                "weight": 0
-              },
-              {
-                "subId": "hipwear",
-                "weight": 0
-              },
-              {
-                "subId": "neckwear",
-                "weight": 0
-              },
-              {
-                "subId": "accessory",
-                "weight": 0
-              },
-              {
-                "subId": "handwear",
                 "weight": 0
               },
               {
@@ -685,6 +792,34 @@
               },
               {
                 "subId": "eyewear",
+                "weight": 0
+              },
+              {
+                "subId": "neckwear",
+                "weight": 0
+              },
+              {
+                "subId": "shoulderwear",
+                "weight": 0
+              },
+              {
+                "subId": "handwear",
+                "weight": 0
+              },
+              {
+                "subId": "hipwear",
+                "weight": 0
+              },
+              {
+                "subId": "footwear",
+                "weight": 0
+              },
+              {
+                "subId": "accessory",
+                "weight": 0
+              },
+              {
+                "subId": "pattern",
                 "weight": 0
               }
             ]
@@ -697,33 +832,68 @@
             "expanded": false,
             "mode": "prob",
             "level": "nsfw",
-            "prob": 50,
+            "prob": 70,
             "count": 1,
             "minCount": 1,
             "maxCount": 1,
             "subWeights": [
               {
-                "subId": "hand_action",
-                "weight": 0.35
+                "subId": "sexual_action",
+                "weight": 0.34
+              },
+              {
+                "subId": "pose",
+                "weight": 0.24
+              },
+              {
+                "subId": "hand_gesture",
+                "weight": 0.16
               },
               {
                 "subId": "mouth_action",
-                "weight": 0.3
-              },
-              {
-                "subId": "interaction",
-                "weight": 0.25
+                "weight": 0.14
               },
               {
                 "subId": "foot_action",
-                "weight": 0.1
+                "weight": 0.12
               },
               {
                 "subId": "head_action",
                 "weight": 0
               },
               {
-                "subId": "pose",
+                "subId": "holding_action",
+                "weight": 0
+              },
+              {
+                "subId": "social_interaction",
+                "weight": 0
+              }
+            ]
+          },
+          {
+            "id": "sr_nsfw_body_state_major",
+            "attr": "add",
+            "targetId": "major:body_state_group",
+            "isMajorGroup": true,
+            "expanded": false,
+            "mode": "prob",
+            "level": "nsfw",
+            "prob": 35,
+            "count": 1,
+            "minCount": 1,
+            "maxCount": 1,
+            "subWeights": [
+              {
+                "subId": "bodily_fluids",
+                "weight": 0.8
+              },
+              {
+                "subId": "sweat_tears_saliva",
+                "weight": 0.2
+              },
+              {
+                "subId": "injury_blood",
                 "weight": 0
               }
             ]
@@ -736,18 +906,18 @@
             "expanded": false,
             "mode": "prob",
             "level": "nsfw",
-            "prob": 20,
-            "count": 1,
+            "prob": 70,
+            "count": 2,
             "minCount": 1,
-            "maxCount": 1,
+            "maxCount": 2,
             "subWeights": [
               {
                 "subId": "sex_toys",
-                "weight": 0.6
+                "weight": 0.5
               },
               {
                 "subId": "restraints",
-                "weight": 0.4
+                "weight": 0.5
               },
               {
                 "subId": "food",
@@ -759,6 +929,18 @@
               },
               {
                 "subId": "tools",
+                "weight": 0
+              },
+              {
+                "subId": "weapons",
+                "weight": 0
+              },
+              {
+                "subId": "vehicles",
+                "weight": 0
+              },
+              {
+                "subId": "animals_creatures",
                 "weight": 0
               }
             ]
@@ -777,24 +959,7 @@
             "prob": 100
           }
         ],
-        "intervals": [
-          {
-            "id": "nsfw_mapped:all",
-            "count": 2
-          }
-        ],
-        "activeIntervalIdx": 0,
-        "catIds": [
-          "nsfw_mapped:all"
-        ],
-        "catId": "nsfw_mapped:all",
-        "count": 2,
-        "minNsfwCount": 2,
-        "prob": 100,
-        "fixedTags": "",
-        "prefixAt": false,
-        "builtin": true,
-        "desc": "按大分类权重规则抽取橙红（限制）标签（胸部/私密/情趣内衣/微露），自动屏蔽下装长裤，并保底抽出 2 个敏感标签。"
+        "desc": "按大分类权重分层抽取橙红（限制）标签，自动屏蔽常规下装，限制级数量控制在 2 ~ 5 个。"
       }
     ],
     "drawRules": [
@@ -864,9 +1029,22 @@
         "prob": 75
       },
       {
+        "id": "dr_dresses_fullbody",
+        "attr": "add",
+        "targetId": "dresses_fullbody",
+        "isMajorGroup": false,
+        "expanded": false,
+        "mode": "prob",
+        "level": "sfw",
+        "count": 1,
+        "minCount": 1,
+        "maxCount": 1,
+        "prob": 25
+      },
+      {
         "id": "dr_upper_body",
         "attr": "add",
-        "targetId": "upper_body",
+        "targetId": "tops_outerwear",
         "isMajorGroup": false,
         "expanded": false,
         "mode": "fixed",
@@ -887,7 +1065,7 @@
         "count": 1,
         "minCount": 1,
         "maxCount": 1,
-        "prob": 45
+        "prob": 75
       },
       {
         "id": "dr_major_outfit_acc",
@@ -897,49 +1075,45 @@
         "expanded": false,
         "mode": "prob",
         "level": "sfw",
-        "prob": 45,
         "count": 1,
         "minCount": 1,
         "maxCount": 1,
+        "prob": 45,
         "subWeights": [
           {
             "subId": "legwear",
-            "weight": 0.5
+            "weight": 0.32
           },
           {
             "subId": "footwear",
-            "weight": 0.3
-          },
-          {
-            "subId": "accessory",
-            "weight": 0.2
+            "weight": 0.26
           },
           {
             "subId": "headwear",
-            "weight": 0
+            "weight": 0.16
           },
           {
-            "subId": "eyewear",
-            "weight": 0
+            "subId": "accessory",
+            "weight": 0.14
           },
           {
             "subId": "neckwear",
-            "weight": 0
+            "weight": 0.06
           },
           {
             "subId": "handwear",
+            "weight": 0.06
+          },
+          {
+            "subId": "occupation_uniform",
             "weight": 0
           },
           {
-            "subId": "shoulderwear",
+            "subId": "tops_outerwear",
             "weight": 0
           },
           {
-            "subId": "chestwear",
-            "weight": 0
-          },
-          {
-            "subId": "upper_body",
+            "subId": "dresses_fullbody",
             "weight": 0
           },
           {
@@ -947,7 +1121,19 @@
             "weight": 0
           },
           {
+            "subId": "chestwear",
+            "weight": 0
+          },
+          {
             "subId": "underwear",
+            "weight": 0
+          },
+          {
+            "subId": "eyewear",
+            "weight": 0
+          },
+          {
+            "subId": "shoulderwear",
             "weight": 0
           },
           {
@@ -956,6 +1142,14 @@
           },
           {
             "subId": "pattern",
+            "weight": 0
+          },
+          {
+            "subId": "body_markings",
+            "weight": 0
+          },
+          {
+            "subId": "outfit_state",
             "weight": 0
           }
         ]
@@ -974,19 +1168,6 @@
         "prob": 100
       },
       {
-        "id": "dr_camera",
-        "attr": "add",
-        "targetId": "camera",
-        "isMajorGroup": false,
-        "expanded": false,
-        "mode": "prob",
-        "level": "sfw",
-        "count": 1,
-        "minCount": 1,
-        "maxCount": 1,
-        "prob": 70
-      },
-      {
         "id": "dr_major_action",
         "attr": "add",
         "targetId": "major:action_group",
@@ -994,33 +1175,88 @@
         "expanded": false,
         "mode": "prob",
         "level": "sfw",
-        "prob": 35,
         "count": 1,
         "minCount": 1,
         "maxCount": 1,
+        "prob": 45,
         "subWeights": [
           {
-            "subId": "hand_action",
-            "weight": 0.7
+            "subId": "hand_gesture",
+            "weight": 0.42
           },
           {
             "subId": "head_action",
-            "weight": 0.2
+            "weight": 0.26
+          },
+          {
+            "subId": "holding_action",
+            "weight": 0.16
           },
           {
             "subId": "mouth_action",
-            "weight": 0.1
+            "weight": 0.12
+          },
+          {
+            "subId": "foot_action",
+            "weight": 0.04
           },
           {
             "subId": "pose",
             "weight": 0
           },
           {
-            "subId": "foot_action",
+            "subId": "social_interaction",
             "weight": 0
           },
           {
-            "subId": "interaction",
+            "subId": "sexual_action",
+            "weight": 0
+          }
+        ]
+      },
+      {
+        "id": "dr_major_props",
+        "attr": "add",
+        "targetId": "major:props_group",
+        "isMajorGroup": true,
+        "expanded": false,
+        "mode": "prob",
+        "level": "sfw",
+        "count": 1,
+        "minCount": 1,
+        "maxCount": 1,
+        "prob": 22,
+        "subWeights": [
+          {
+            "subId": "items",
+            "weight": 0.45
+          },
+          {
+            "subId": "food",
+            "weight": 0.2
+          },
+          {
+            "subId": "tools",
+            "weight": 0.18
+          },
+          {
+            "subId": "weapons",
+            "weight": 0.12
+          },
+          {
+            "subId": "vehicles",
+            "weight": 0.05
+          },
+          {
+            "subId": "restraints",
+            "weight": 0
+          },
+          {
+            "subId": "sex_toys",
+            "weight": 0
+          },
+          {
+            "subId": "animals_creatures",
             "weight": 0
           }
         ]
@@ -1033,32 +1269,45 @@
         "expanded": false,
         "mode": "prob",
         "level": "sfw",
-        "prob": 70,
         "count": 1,
         "minCount": 1,
         "maxCount": 1,
+        "prob": 50,
         "subWeights": [
           {
             "subId": "nature",
-            "weight": 0.4
-          },
-          {
-            "subId": "indoor",
             "weight": 0.35
           },
           {
-            "subId": "weather_time",
-            "weight": 0.15
+            "subId": "urban",
+            "weight": 0.3
           },
           {
-            "subId": "urban",
-            "weight": 0.05
+            "subId": "indoor",
+            "weight": 0.2
+          },
+          {
+            "subId": "weather_time",
+            "weight": 0.1
           },
           {
             "subId": "fantasy_scifi",
             "weight": 0.05
           }
         ]
+      },
+      {
+        "id": "dr_composition",
+        "attr": "add",
+        "targetId": "composition",
+        "isMajorGroup": false,
+        "expanded": false,
+        "mode": "prob",
+        "level": "sfw",
+        "count": 1,
+        "minCount": 1,
+        "maxCount": 1,
+        "prob": 70
       },
       {
         "id": "dr_lighting",
@@ -1072,7 +1321,34 @@
         "minCount": 1,
         "maxCount": 1,
         "prob": 50
+      },
+      {
+        "id": "dr_camera",
+        "attr": "add",
+        "targetId": "camera",
+        "isMajorGroup": false,
+        "expanded": false,
+        "mode": "prob",
+        "level": "sfw",
+        "count": 1,
+        "minCount": 1,
+        "maxCount": 1,
+        "prob": 30
+      },
+      {
+        "id": "dr_background",
+        "attr": "add",
+        "targetId": "background",
+        "isMajorGroup": false,
+        "expanded": false,
+        "mode": "prob",
+        "level": "sfw",
+        "count": 1,
+        "minCount": 1,
+        "maxCount": 1,
+        "prob": 20
       }
-    ]
+    ],
+    "_v135TaxonomyCalibrated": true
   }
 }

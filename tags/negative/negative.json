@@ -3,10 +3,10 @@
   "name": "负面提示词",
   "icon": "⛔",
   "level": 1,
-  "order": 8,
+  "order": 9,
   "file": "negative/negative.json",
   "subDir": "negative",
-  "updatedAt": "2026-11-18T05:36:30.216Z",
+  "updatedAt": "2026-12-02T06:01:47.923Z",
   "children": [
     {
       "id": "negative",

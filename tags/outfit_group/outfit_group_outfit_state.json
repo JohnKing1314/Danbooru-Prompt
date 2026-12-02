@@ -1,0 +1,1104 @@
+{
+  "id": "outfit_state",
+  "name": "穿搭与裸露状态",
+  "icon": "🧷",
+  "parentId": "outfit_group",
+  "level": 2,
+  "order": 18,
+  "file": "outfit_group/outfit_group_outfit_state.json",
+  "updatedAt": "2026-12-02T06:01:47.860Z",
+  "children": [],
+  "tags": [
+    {
+      "en": "nude",
+      "zh": "裸露",
+      "desc": "胸部和裆部无衣物",
+      "kw": "全裸 / 一丝不挂 / 光着身体 / 裸身 / 无衣 / naked / 裸 / ヌード / 裸ニーソ",
+      "count": 713220,
+      "rating": "q",
+      "nsfw": true
+    },
+    {
+      "en": "partially nude",
+      "zh": "半裸",
+      "rating": "q",
+      "nsfw": true
+    },
+    {
+      "en": "completely nude",
+      "zh": "全裸",
+      "desc": "颈部以下完全不穿衣物，小饰品不算。",
+      "kw": "一丝不挂 / 全裸体 / 赤身裸体 / 光着身子 / 裸体 / 无衣 / completely naked / 生まれたままの姿(産まれたままの姿)全裸(ヌード) / すっぽんぽん / 裸帽子",
+      "count": 303797,
+      "rating": "q",
+      "nsfw": true
+    },
+    {
+      "en": "naked",
+      "zh": "裸体",
+      "rating": "q",
+      "nsfw": true
+    },
+    {
+      "en": "topless",
+      "zh": "上半身赤裸",
+      "rating": "q",
+      "nsfw": true
+    },
+    {
+      "en": "undressed",
+      "zh": "已脱衣",
+      "rating": "q",
+      "nsfw": true
+    },
+    {
+      "en": "partially undressed",
+      "zh": "衣衫不整",
+      "desc": "衣物脱下了一部分、露出内里的状态",
+      "kw": "半脱 / 半裸 / 衣冠不整 / 脱了一半 / 半脱衣服 / 部分裸露 / 部分脱掉",
+      "count": 9941,
+      "rating": "q",
+      "nsfw": true
+    },
+    {
+      "en": "bottomless",
+      "zh": "下半身赤裸",
+      "desc": "上半身着装而下半身裸露。",
+      "kw": "下半身裸露 / 下体裸露 / 下身真空 / 没穿裤子 / 光下半身 / 下空状态 / 无下装 / 没穿下装 / bottom less / 穿いてない / ボトムレス / 下脱ぎ",
+      "count": 125370,
+      "rating": "q",
+      "nsfw": true
+    },
+    {
+      "en": "half-dressed",
+      "zh": "半穿状态",
+      "rating": "q",
+      "nsfw": true
+    },
+    {
+      "en": "topless male",
+      "zh": "男性裸上身",
+      "desc": "男性上半身赤裸、下身穿着的状态",
+      "kw": "男半裸 / 男性赤膊 / 光膀子 / 男性光上身 / 上半身赤裸男性 / 赤裸上身的男性 / 男性上空 / shirtless / 上半身裸",
+      "count": 59736,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "topless female",
+      "zh": "女性裸上身",
+      "desc": "女性上半身赤裸、下身穿着的状态",
+      "kw": "女性露胸 / 上半身赤裸 / 无上装女性 / 女性光膀子 / 女性袒胸 / 女性露奶 / 裸上身",
+      "count": 90293,
+      "rating": "q",
+      "nsfw": true
+    },
+    {
+      "en": "clothes removed",
+      "zh": "衣物褪去",
+      "rating": "q",
+      "nsfw": true
+    },
+    {
+      "en": "no bra",
+      "zh": "未戴胸罩",
+      "desc": "穿着上衣或裙子但里面没穿胸罩。",
+      "kw": "没穿胸罩 / 无胸罩 / 不戴胸罩 / 没戴胸罩 / 真空上阵 / 无罩 / 无内衣 / 真空 / ノーブラ / つけてない",
+      "count": 126526,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "no cape",
+      "zh": "无斗篷",
+      "desc": "角色通常穿斗篷但图中未穿",
+      "kw": "没有斗篷 / 不穿斗篷 / 脱掉斗篷 / 未穿斗篷 / 无披风 / 没披风 / 负面 / 无 / no cloak / no capelet",
+      "count": 683,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "no mask",
+      "zh": "未戴面具",
+      "desc": "通常戴口罩或面具的角色没有戴",
+      "kw": "没戴面具 / 摘下面具 / 无面具 / 不戴口罩 / 未戴口罩 / 没戴口罩",
+      "count": 2673,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "no pants",
+      "zh": "未穿下装",
+      "desc": "上身穿衣并穿内裤但不穿外裤",
+      "kw": "没穿裤子 / 不穿外裤 / 只穿上衣和内裤 / 不穿下装 / 无下装 / 下体只穿内裤 / 无裤 / 下体裸 / pantsless / no skirt / skirtless / pantless",
+      "count": 77739,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "no scarf",
+      "zh": "未戴围巾",
+      "desc": "常戴围巾的角色未佩戴围巾",
+      "kw": "没有围巾 / 没围巾 / 无围巾 / 不围围巾 / 无颈饰",
+      "count": 258,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "no shirt",
+      "zh": "未穿上衣",
+      "desc": "穿着内衣或泳装下装但不穿外衣/衬衫。",
+      "kw": "没穿上衣 / 无上衣 / 只穿内衣没穿外衣 / 只穿胸罩 / 没穿衬衫 / 只穿内衣下装 / 不穿外衣 / no blouse",
+      "count": 15044,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "no shoes",
+      "zh": "未穿鞋",
+      "desc": "没穿鞋，但穿着袜子、丝袜等。",
+      "kw": "没穿鞋 / 只穿袜子 / 穿袜不穿鞋 / 只穿袜不穿鞋 / 没穿鞋子 / 无鞋 / 没穿鞋只穿袜 / 脱鞋 / 生靴下 / ソックス足裏",
+      "count": 128856,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "no socks",
+      "zh": "没穿袜子",
+      "desc": "穿鞋但不穿袜子",
+      "kw": "不穿袜子 / 无袜 / 光脚穿鞋 / 裸足穿鞋 / 未穿袜子 / 没袜子 / 光脚 / 赤足穿鞋 / 素足履き / 素足に上履き",
+      "count": 9001,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "no choker",
+      "zh": "无项圈",
+      "desc": "常戴项圈的角色脖子上没有项圈。",
+      "kw": "没带项圈 / 不戴项圈 / 项圈缺失 / 没有项圈 / 未戴项圈 / 脖子没有项圈 / 无饰品",
+      "count": 296,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "no gloves",
+      "zh": "未戴手套",
+      "desc": "通常戴手套的角色没有戴手套",
+      "kw": "没戴手套 / 摘下手套 / 脱下手套 / 无手套",
+      "count": 2468,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "no eyewear",
+      "zh": "无眼镜",
+      "desc": "通常戴眼镜的角色没有戴眼镜",
+      "kw": "没戴眼镜 / 未戴眼镜 / 摘下眼镜 / 不戴眼镜 / 摘了眼镜 / 眼镜摘掉 / 裸眼 / no glasses / 眼鏡なし",
+      "count": 4988,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "no legwear",
+      "zh": "未穿袜/光腿",
+      "desc": "角色通常穿着裤袜或大腿袜时却露出光腿",
+      "kw": "没穿腿部服饰",
+      "count": 5377,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "no necktie",
+      "zh": "未系领带",
+      "desc": "官方造型本来系领带的角色没有系",
+      "kw": "没有系领带 / 没带领带 / 无领带",
+      "count": 72,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "no panties",
+      "zh": "未穿内裤",
+      "desc": "穿着其他衣物但下半身未穿内裤",
+      "kw": "没穿内裤 / 无内裤 / 真空 / 下空 / 不穿底裤 / 不穿小裤裤 / 暴露 / nopan / はいてない / ノーパン",
+      "count": 118455,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "no eyepatch",
+      "zh": "不戴眼罩",
+      "desc": "通常戴眼罩的角色未佩戴眼罩",
+      "kw": "没戴眼罩 / 去掉眼罩 / 无眼罩 / 未戴眼罩 / 没有眼罩 / 无眼部遮挡",
+      "count": 1813,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "no hairband",
+      "zh": "没戴发箍",
+      "desc": "常戴发箍的角色头上没有发箍",
+      "kw": "未戴发箍 / 无发箍 / 缺少发箍 / 没戴发卡 / 没戴头箍 / 没有发带 / 没有头饰 / 没带发带",
+      "count": 503,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "no headwear",
+      "zh": "无头饰",
+      "desc": "通常戴头饰的人没有佩戴任何头饰",
+      "kw": "裸头",
+      "count": 44206,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "no necklace",
+      "zh": "无项链",
+      "count": 29,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "no neckwear",
+      "zh": "无颈饰",
+      "desc": "常戴领带/领结等领饰的角色没有佩戴时使用",
+      "kw": "没有领饰 / 没带领饰 / 未佩戴领饰 / 不带领带 / 没带领结 / 缺少领饰 / 没戴颈饰",
+      "count": 211,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "no blindfold",
+      "zh": "没戴蒙眼布",
+      "desc": "通常蒙眼的角色没有戴蒙眼布。",
+      "kw": "不戴眼罩 / 无蒙眼 / 没蒙眼 / 摘掉蒙眼布 / 没有蒙眼 / 未蒙眼 / 无眼罩",
+      "count": 2372,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "no hair ornament",
+      "zh": "没有发饰",
+      "desc": "通常戴发饰的角色未戴发饰",
+      "kw": "无发饰 / 未戴发饰 / 缺发饰 / 无头发装饰 / 无头饰",
+      "count": 1120,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "no male underwear",
+      "zh": "男性未穿内裤",
+      "desc": "男性角色下装内未穿内裤",
+      "kw": "男生没穿内裤 / 男角色没穿内裤 / 男性真空 / 男生真空 / 男角色真空 / 未穿内裤（男） / 不穿内裤（男） / 无内裤（男） / no briefs / no underwear / no underwear (male)",
+      "count": 716,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "no detached sleeves",
+      "zh": "无袖套",
+      "desc": "通常穿分离袖套的角色没穿",
+      "kw": "没穿分离袖套 / 没有分离袖套 / 无分离袖套 / 不戴分离袖套 / 缺少分离袖套 / 没戴分离袖套 / 无分体袖 / 服装",
+      "count": 507,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "bra off",
+      "zh": "脱掉胸罩",
+      "rating": "q",
+      "nsfw": true
+    },
+    {
+      "en": "panties off",
+      "zh": "脱掉内裤",
+      "rating": "q",
+      "nsfw": true
+    },
+    {
+      "en": "missing legwear",
+      "zh": "未穿腿部衣物",
+      "desc": "角色平时穿腿部衣物（如丝袜、过膝袜）但图中未穿。",
+      "kw": "没穿袜子 / 光腿 / 裸腿 / 不穿袜 / 未穿丝袜 / 缺袜 / 没有裤袜 / 不穿过膝袜 / no legwear",
+      "count": 5755,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "panties removed",
+      "zh": "脱下内裤",
+      "rating": "q",
+      "nsfw": true
+    },
+    {
+      "en": "untied",
+      "zh": "解开带子",
+      "desc": "模糊标签，建议使用更具体的标签如解开比基尼或解开鞋带。",
+      "kw": "状态",
+      "count": 2169,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "open bra",
+      "zh": "敞开的胸罩",
+      "desc": "从前面或后面解开的胸罩",
+      "kw": "胸罩解开 / 内衣解开 / 扣子解开的胸罩 / 胸罩松开 / 前面解开的胸罩 / 后面解开的胸罩 / 开口胸罩 / unhooked bra / unfastened bra / untied bra / undone bra",
+      "count": 3885,
+      "rating": "q",
+      "nsfw": true
+    },
+    {
+      "en": "open fly",
+      "zh": "拉链敞开",
+      "desc": "裤子裆部拉链或扣子未系上",
+      "kw": "敞开裤裆 / 裤链未拉 / 拉链没拉 / 裤门襟打开 / 裤扣没系 / 解开链扣 / 拉链未拉 / unbuttoned pants / unbuttoned shorts / 裤链解开 / 解开裤链",
+      "count": 28226,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "open coat",
+      "zh": "敞开的外套",
+      "desc": "未扣合而露出内里的大衣",
+      "kw": "敞开外套 / 大衣敞开 / 外套敞开 / 开襟大衣 / 未扣大衣 / 敞着大衣 / 敞开风衣",
+      "count": 82804,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "open robe",
+      "zh": "敞开的长袍",
+      "desc": "未系合、露出身体的长袍，可能搭配裸体袍。",
+      "kw": "敞开袍子 / 开襟长袍 / 未系长袍 / 披着长袍 / 长袍敞开 / 未系带长袍 / 长袍 / 袍子",
+      "count": 5317,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "open vest",
+      "zh": "开襟背心",
+      "desc": "扣子或带子未系、露出内里的马甲",
+      "kw": "开襟马甲 / 马甲敞开 / 背心敞开 / 开扣马甲 / 未扣马甲 / 露出内里的马甲 / 服装",
+      "count": 15573,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "open dress",
+      "zh": "敞开的连衣裙",
+      "desc": "未扣或未拉链而敞开的连衣裙。",
+      "kw": "开襟连衣裙 / 未扣连衣裙 / 未拉链连衣裙 / 敞胸连衣裙 / 开背连衣裙 / 连衣裙 / 服装 / 礼服",
+      "count": 5746,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "open pants",
+      "zh": "敞开前裆裤",
+      "desc": "裤子的门襟拉链敞开。",
+      "kw": "裤链拉开 / 裤子拉链敞开 / 裆部敞开 / 裤门襟敞开 / 裤子前裆拉开 / 裤链未拉上 / 敞开的裤子 / 裸露",
+      "count": 3665,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "open shirt",
+      "zh": "敞开的衬衫",
+      "desc": "衬衫全部或部分解开扣子，敞开垂下。",
+      "kw": "衬衫敞开 / 开襟衬衫 / 开着衬衫 / 解开的衬衫 / 衬衫不扣 / 敞怀衬衫 / 开胸衬衫 / 衬衫开怀 / open blouse / openshirt / shirt open",
+      "count": 153515,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "open skirt",
+      "zh": "敞开的裙子",
+      "desc": "侧面扣子或拉链解开的裙子，常在下脱中。",
+      "kw": "裙子敞开 / 解开裙子 / 裙子拉开 / 开裙 / 拉链拉开裙 / 扣子解开裙 / 敞裙 / 裙子拉链拉开",
+      "count": 3395,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "open towel",
+      "zh": "掀浴巾",
+      "desc": "围在身上的毛巾被掀开露出身体。",
+      "kw": "掀开毛巾 / 毛巾展开 / 毛巾敞露身体 / 打开毛巾 / 毛巾张开 / 掀开的浴巾 / 敞开的浴巾 / 浴巾",
+      "count": 362,
+      "rating": "q",
+      "nsfw": true
+    },
+    {
+      "en": "open hoodie",
+      "zh": "未拉上的连帽衫",
+      "desc": "未拉拉链或未扣合的连帽衫",
+      "kw": "敞开的卫衣 / 开着的连帽衫 / 未拉拉链的连帽衫 / 未扣好的连帽衫 / 敞开穿连帽衫 / 拉链拉开的连帽衫 / 敞开帽衫 / 卫衣",
+      "count": 10693,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "open jacket",
+      "zh": "敞开的夹克",
+      "desc": "夹克未扣/未拉拉链，呈敞开状态",
+      "kw": "敞开外套 / 开衫夹克 / 未扣夹克 / 不拉拉链夹克 / 敞开的外套 / 外套 / 上衣 / open blazer / open track jacket",
+      "count": 392350,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "open shorts",
+      "zh": "敞开的短裤",
+      "desc": "裆部拉链敞开的短裤。",
+      "kw": "拉链敞开的短裤 / 门襟敞开的短裤 / 拉链打开的短裤 / 短裤拉链未拉 / 短裤门襟敞开 / 裸露",
+      "count": 5597,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "open panties",
+      "zh": "敞开内裤",
+      "rating": "q",
+      "nsfw": true
+    },
+    {
+      "en": "open cardigan",
+      "zh": "敞开开衫",
+      "desc": "未扣上、敞开穿着的开衫。",
+      "kw": "敞开的开衫 / 未扣开衫 / 开襟开衫 / 敞开穿的开衫 / 开襟衫 / 服装 / 毛衣 / open sweater",
+      "count": 29995,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "unzipped",
+      "zh": "拉链打开",
+      "desc": "拉链完全拉开、衣物敞开的状态",
+      "kw": "拉链拉开 / 解开的拉链 / 拉链未拉 / 未拉拉链 / 拉链全开 / 拉链敞开 / 拉链已开 / 拉链解开 / 下ろしチャック",
+      "count": 19572,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "disheveled",
+      "zh": "凌乱",
+      "desc": "衣服或头发凌乱不整",
+      "kw": "衣衫凌乱 / 衣冠不整 / 头发凌乱 / 蓬乱 / 散乱 / 不修边幅 / 邋遢 / 凌乱的",
+      "count": 375,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "strap slip",
+      "zh": "肩带滑落",
+      "desc": "上衣一侧或两侧肩带从肩膀滑落。",
+      "kw": "肩带下滑 / 吊带滑落 / 肩带脱落 / 滑肩带 / 衣带滑下 / 肩带滑下肩膀 / 露肩带 / 衣服失调",
+      "count": 53452,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "areola slip",
+      "zh": "露乳晕",
+      "desc": "乳晕从衣物边缘滑露，乳头未露出",
+      "kw": "乳晕走光 / 乳晕滑出 / 乳晕外露 / 乳晕微露 / areolae slip / 輪チラ",
+      "count": 78234,
+      "rating": "q",
+      "nsfw": true
+    },
+    {
+      "en": "unbuttoned",
+      "zh": "解开纽扣",
+      "desc": "衣物纽扣被解开、呈敞开状态",
+      "kw": "解开扣子 / 没系扣子 / 纽扣解开 / 开襟 / 敞怀 / 解扣 / 敞开 / 服装",
+      "count": 21744,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "breast slip",
+      "zh": "乳房走光",
+      "desc": "乳房无意间从衣物中滑出",
+      "kw": "乳房滑出 / 露点 / 走光 / 露奶 / 乳房滑露 / 露胸 / 胸部露出 / 乳房 / boob slip / 胸部滑露 / ポロリ / 極上のポロリ",
+      "count": 3936,
+      "rating": "q",
+      "nsfw": true
+    },
+    {
+      "en": "nipple slip",
+      "zh": "乳头走光",
+      "desc": "因衣服宽松或姿势意外露出乳头，不同于透视或湿身",
+      "kw": "乳头滑出 / 露乳头 / 奶头走光 / 乳首走光 / 走光露乳头 / 意外露点 / 乳头意外露出 / nipslip / nippleslip / nip slip / 胸チラ",
+      "count": 22767,
+      "rating": "q",
+      "nsfw": true
+    },
+    {
+      "en": "panties aside",
+      "zh": "内裤拨开",
+      "desc": "把内裤拨到一旁露出下体。",
+      "kw": "内裤侧拉 / 内裤侧拨 / 内裤拉开 / 内裤拨到一旁 / 内裤拨到一边 / 内裤让位 / 内裤 / panty aside / 股布ずらし / ずらし挿入",
+      "count": 34128,
+      "rating": "q",
+      "nsfw": true
+    },
+    {
+      "en": "swimsuit aside",
+      "zh": "拨开泳衣",
+      "desc": "把泳衣裆部拨到一旁露出私处",
+      "kw": "泳衣侧拉 / 泳装裆部拨开 / 把泳衣拨到一边 / 泳衣裆部侧拉 / 泳装股布拉开 / 泳衣拉到一旁 / 泳装 / 股布ずらし",
+      "count": 7473,
+      "rating": "q",
+      "nsfw": true
+    },
+    {
+      "en": "undone bikini",
+      "zh": "解开的比基尼",
+      "desc": "系带被解开的比基尼仍穿在身上",
+      "kw": "解开的泳衣 / 散开的比基尼 / 松开的比基尼 / 比基尼 / 泳装",
+      "count": 646,
+      "rating": "q",
+      "nsfw": true
+    },
+    {
+      "en": "untied panties",
+      "zh": "解开系带的内裤",
+      "desc": "一侧或两侧系带被解开的内裤",
+      "kw": "系带解开的内裤 / 内裤系带解开 / 松开系带内裤 / 解开侧带内裤 / 系带松脱的内裤 / 解开的内裤 / 内裤 / 内衣",
+      "count": 3568,
+      "rating": "q",
+      "nsfw": true
+    },
+    {
+      "en": "undone sarashi",
+      "zh": "解开的裹胸",
+      "desc": "缠胸布或绑带被解开松脱",
+      "kw": "松开的缠胸布 / 散开的裹胸布 / 裹胸布松脱 / 白布条解开 / 解开的裹胸布 / 松脱的裹胸布 / 裹胸 / 日本风",
+      "count": 603,
+      "rating": "q",
+      "nsfw": true
+    },
+    {
+      "en": "slipping clothes",
+      "zh": "滑落的衣物",
+      "rating": "q",
+      "nsfw": true
+    },
+    {
+      "en": "untied bikini top",
+      "zh": "解开的比基尼上衣",
+      "desc": "系带被解开的比基尼上装。",
+      "kw": "比基尼上衣解开 / 系带解开的比基尼 / 解开比基尼 / 比基尼系带松开 / 泳装 / 比基尼",
+      "count": 9260,
+      "rating": "q",
+      "nsfw": true
+    },
+    {
+      "en": "undone neckerchief",
+      "zh": "解开的领巾",
+      "desc": "领巾解开后仍挂在脖子上",
+      "kw": "松开的领巾 / 散开的领巾 / 未系好的领巾 / 服装 / 领结",
+      "count": 860,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "skirt around waist",
+      "zh": "裙子堆在腰间",
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "clothes around waist",
+      "zh": "衣服系在腰间",
+      "desc": "长袖衣物系在腰间的穿法。",
+      "kw": "腰间系衣 / 衣物系腰 / 腰上系衣服 / 衣服围腰 / 腰间绑衣服 / 外套系腰 / 衬衫系腰 / 系腰衣物 / 系在腰上的衣服 / 衣服系在腰上 / 腰結び",
+      "count": 24124,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "skirt around ankles",
+      "zh": "裙子滑至脚踝",
+      "desc": "裙子被拉下到脚踝处或堆在脚边。",
+      "kw": "裙子堆在脚边 / 裙子滑到脚踝 / 裙子落在脚踝 / 裙子脱至脚踝 / 裙子堆在脚踝处 / 裙子掉到脚踝 / 裙子 / 下着脱落",
+      "count": 294,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "panties around ankle",
+      "zh": "内裤挂在脚踝",
+      "rating": "q",
+      "nsfw": true
+    },
+    {
+      "en": "panties around ankles",
+      "zh": "内裤挂在脚踝",
+      "desc": "内裤被褪下挂在脚踝处",
+      "kw": "内裤褪到脚踝 / 内裤在脚踝 / 内裤滑至脚踝 / 内裤半脱到脚踝 / 脚踝处内裤 / 内裤挂脚踝 / 内裤脱到脚踝 / 内裤",
+      "count": 705,
+      "rating": "q",
+      "nsfw": true
+    },
+    {
+      "en": "panties around one ankle",
+      "zh": "内裤褪到单侧脚踝",
+      "desc": "内裤只挂在单侧脚踝",
+      "kw": "内裤挂在一只脚踝 / 单脚踝挂内裤 / 内裤脱到脚踝 / 内裤挂脚踝 / 内裤挂在一侧脚踝 / 内裤 / 姿势",
+      "count": 1012,
+      "rating": "q",
+      "nsfw": true
+    },
+    {
+      "en": "untied bikini bottom",
+      "zh": "未系带比基尼下装",
+      "desc": "比基尼下装系带解开，泳裤松脱",
+      "kw": "解开的比基尼泳裤 / 比基尼下装解开 / 比基尼泳裤解开 / 比基尼泳裤松脱 / 比基尼下装松脱 / 比基尼下装带子松开 / 泳装 / 比基尼",
+      "count": 5956,
+      "rating": "q",
+      "nsfw": true
+    },
+    {
+      "en": "pants around one leg",
+      "zh": "裤子缠在一条腿上",
+      "desc": "裤子褪下只缠在一条腿上。",
+      "kw": "裤子褪到一条腿 / 一条腿穿裤子 / 裤子挂在一条腿上 / 单腿裤子 / 裤子只穿一条腿 / 一条腿的裤子 / 裤子挂在单腿上 / 姿势",
+      "count": 919,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "skirt around one leg",
+      "zh": "裙缠单腿",
+      "desc": "裙子被褪下后缠在一条腿上",
+      "kw": "裙子缠在一条腿上 / 短裙绕在单腿 / 裙子挂在一腿 / 单腿挂着短裙 / 单腿围裙 / 围裙 / 服装",
+      "count": 3321,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "bikini around one leg",
+      "zh": "比基尼挂在一条腿上",
+      "desc": "比基尼挂在一条腿上的状态",
+      "kw": "比基尼脱至单腿 / 比基尼挂单腿 / 比基尼卡在一条腿上 / 单腿挂着比基尼 / 比基尼半脱单腿 / 挂在单腿上的比基尼 / 泳装 / 比基尼 / 片足ビキニ",
+      "count": 781,
+      "rating": "q",
+      "nsfw": true
+    },
+    {
+      "en": "panties around one leg",
+      "zh": "内裤挂在单腿",
+      "desc": "内裤脱下后只挂在一条腿上的状态。",
+      "kw": "内裤挂在一条腿上 / 单腿挂内裤 / 内裤挂单腿 / 内裤脱至单腿 / 内裤挂在腿上 / 内裤脱一半挂腿 / 单腿挂着内裤 / 内裤 / panties around leg / 片足パンツ",
+      "count": 27822,
+      "rating": "q",
+      "nsfw": true
+    },
+    {
+      "en": "panties around thighs",
+      "zh": "内裤挂在腿上",
+      "desc": "内裤褪下挂在大腿处",
+      "kw": "内裤褪到大腿 / 内裤挂在大腿 / 内裤脱到腿上 / 内裤卡在大腿 / 内裤滑到腿上 / 内裤在大腿上 / 内裤 / 脱衣",
+      "count": 797,
+      "rating": "q",
+      "nsfw": true
+    },
+    {
+      "en": "torn cape",
+      "zh": "撕裂的斗篷",
+      "desc": "有破洞或边缘撕裂的斗篷/披风",
+      "kw": "破斗篷 / 破烂斗篷 / 破损斗篷 / 残破披风 / 烂披风 / 撕破的披风 / 披风 / 外套 / tattered cape",
+      "count": 6178,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "torn dress",
+      "zh": "破损连衣裙",
+      "desc": "明显被撕破的连衣裙",
+      "kw": "撕裂的连衣裙 / 破烂连衣裙 / 撕破的裙子 / 扯坏的连衣裙 / 破裙子 / 撕破的连衣裙 / 连衣裙 / ripped dress",
+      "count": 10847,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "torn jeans",
+      "zh": "破损牛仔裤",
+      "desc": "被撕破的牛仔裤，包括做旧设计",
+      "kw": "破洞牛仔裤 / 撕裂牛仔裤 / 烂牛仔裤 / 牛仔裤 / 破损衣物 / ripped jeans",
+      "count": 4061,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "torn pants",
+      "zh": "破裤子",
+      "desc": "明显被撕破的裤子，含做旧设计",
+      "kw": "破洞裤 / 撕裂裤 / 破损裤子 / 撕破裤子 / 烂裤子 / 破旧裤子 / 做旧破裤子 / 裤子撕裂 / ripped pants",
+      "count": 15820,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "torn scarf",
+      "zh": "破损围巾",
+      "desc": "末端明显破损撕裂的围巾。",
+      "kw": "撕裂围巾 / 破围巾 / 烂围巾 / 破洞围巾 / 围巾 / 颈饰 / ripped scarf",
+      "count": 2772,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "torn shirt",
+      "zh": "破洞衬衫",
+      "desc": "布料被撕破的衬衫。",
+      "kw": "撕破衬衫 / 破衬衫 / 烂衬衫 / 破损衬衫 / 撕烂的衬衫 / 破衣 / 破损的衬衫 / 衬衫 / torn blouse / ripped shirt",
+      "count": 17907,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "torn skirt",
+      "zh": "撕裂的裙子",
+      "desc": "明显被撕破的裙子",
+      "kw": "破裙子 / 撕破的裙子 / 破烂裙 / 裂裙 / 裙子 / 破损衣物 / ripped skirt",
+      "count": 8361,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "torn socks",
+      "zh": "破损袜",
+      "desc": "被撕破的袜子或及膝袜",
+      "kw": "破袜子 / 撕裂的袜子 / 破洞丝袜 / 破损袜子 / 烂袜子 / 撕破的袜子 / 袜子 / 破损服装",
+      "count": 1242,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "torn bikini",
+      "zh": "撕裂比基尼",
+      "desc": "被撕破的比基尼",
+      "kw": "破比基尼 / 破损比基尼 / 撕破的比基尼 / 比基尼撕裂 / 破损的比基尼 / 撕破泳装 / 泳装 / 损坏服装 / ripped bikini",
+      "count": 826,
+      "rating": "q",
+      "nsfw": true
+    },
+    {
+      "en": "torn gloves",
+      "zh": "破损手套",
+      "desc": "被撕开或出现破口的手套。",
+      "kw": "破手套 / 撕裂手套 / 烂手套 / 有破洞的手套 / 手套破损 / 划破的手套 / 手套 / 配饰 / ripped gloves",
+      "count": 2676,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "torn jacket",
+      "zh": "撕裂夹克",
+      "desc": "被撕裂的夹克",
+      "kw": "破夹克 / 撕破的夹克 / 破损夹克 / 撕裂外套 / 破旧夹克 / 裂口夹克 / 破损的夹克 / 服装 / ripped jacket",
+      "count": 2637,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "torn shorts",
+      "zh": "破损短裤",
+      "desc": "明显被撕破或做旧的短裤",
+      "kw": "撕破的短裤 / 破洞短裤 / 撕裂短裤 / 烂短裤 / 做旧短裤 / 短裤 / 破损 / ripped shorts",
+      "count": 6222,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "torn clothes",
+      "zh": "撕裂衣物",
+      "desc": "处于破损撕裂状态的衣服",
+      "kw": "破衣 / 衣服破损 / 衣物破损 / 撕裂的衣服 / 破衣服 / 衣衫褴褛 / 破烂衣服 / 破碎衣物 / ripped clothes / torn clothing / ripped clothing / tornclothes",
+      "count": 218221,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "torn leotard",
+      "zh": "破损的连体衣",
+      "desc": "被撕破到几乎无法穿着的紧身连衣裤",
+      "kw": "破损紧身衣 / 撕裂紧身衣 / 撕破体操服 / 破损连体衣 / 连体衣 / 服装 / ripped leotard",
+      "count": 3736,
+      "rating": "q",
+      "nsfw": true
+    },
+    {
+      "en": "torn panties",
+      "zh": "破损的内裤",
+      "desc": "明显被撕破的内裤，可穿着或已脱下",
+      "kw": "撕破的内裤 / 破内裤 / 撕裂内裤 / 被撕烂的内裤 / 撕烂的内裤 / 内裤 / 破损 / 服装 / ripped panties",
+      "count": 2282,
+      "rating": "q",
+      "nsfw": true
+    },
+    {
+      "en": "torn sleeves",
+      "zh": "撕裂的袖子",
+      "desc": "两只袖子都被撕破。",
+      "kw": "撕破的袖子 / 破袖子 / 破烂袖子 / 袖子破损 / 破损 / 服装 / ripped sleeves",
+      "count": 6588,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "torn bodysuit",
+      "zh": "破损的紧身衣",
+      "desc": "被撕开露出皮肤的连体紧身衣",
+      "kw": "撕裂的连体紧身衣 / 破紧身衣 / 撕破的紧身连体衣 / 服装 / 破损 / ripped bodysuit",
+      "count": 6420,
+      "rating": "q",
+      "nsfw": true
+    },
+    {
+      "en": "torn swimsuit",
+      "zh": "破损泳衣",
+      "desc": "被撕破但仍穿在身上的泳衣",
+      "kw": "破泳衣 / 撕裂泳衣 / 泳衣破损 / 破洞泳衣 / 泳衣撕裂 / 破损的泳衣 / 泳装 / 撕裂 / ripped swimsuit",
+      "count": 1511,
+      "rating": "q",
+      "nsfw": true
+    },
+    {
+      "en": "torn pantyhose",
+      "zh": "破损连裤袜",
+      "desc": "被撕破的连裤袜",
+      "kw": "撕破的连裤袜 / 破洞丝袜 / 破丝袜 / 烂丝袜 / 抽丝裤袜 / 腿部穿戴 / 破损 / 撕裂",
+      "count": 46443,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "torn thighhighs",
+      "zh": "破损过膝袜",
+      "desc": "被撕破的过膝袜",
+      "kw": "撕破过膝袜 / 破洞过膝袜 / 破过膝袜 / 烂过膝袜 / 撕裂过膝袜 / 腿部穿戴 / 破洞丝袜 / 撕裂长袜 / 破洞丝袜",
+      "count": 26195,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "torn leg warmers",
+      "zh": "破损针织袜",
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "torn bodystocking",
+      "zh": "撕裂的连体袜",
+      "desc": "被撕破或撕裂的连体丝袜。",
+      "kw": "撕破的连体袜 / 破洞连体袜 / 破裂连体袜 / 撕裂连体衣 / 破损连体袜 / 撕烂的连体袜 / 破损的连体袜 / 连体袜",
+      "count": 1977,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "wet dress",
+      "zh": "湿连衣裙",
+      "desc": "被水浸湿、可能透光的连衣裙",
+      "kw": "湿裙子 / 湿了的连衣裙 / 湿透的连衣裙 / 湿衣 / 湿透的裙子 / 湿衣服 / 服装 / 濡れたドレス",
+      "count": 1898,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "wet shirt",
+      "zh": "湿衬衫",
+      "desc": "被水浸透、常变透明的白衬衫等浅色上衣",
+      "kw": "湿T恤 / 湿上衣 / 湿透的衬衫 / 湿衬衣 / 湿衣衫 / 湿衣服 / 衬衫 / wet t-shirt / wet blouse / wetshirt / 透けブラ",
+      "count": 21846,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "wet skirt",
+      "zh": "湿裙子",
+      "desc": "被水浸湿、可能透光的裙子。",
+      "kw": "湿透的裙子 / 裙子湿了 / 浸湿裙子 / 湿裙 / 裙子湿透 / 湿衣服 / 裙装",
+      "count": 1081,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "wet clothes",
+      "zh": "湿衣服",
+      "desc": "被水浸透、贴身且可能透光的衣服",
+      "kw": "湿身 / 浸湿衣物 / 湿透的衣服 / 湿衬衫 / 湿身诱惑 / 湿透衣物 / 被水浸湿的衣服 / wet clothing / wetclothes / 湿身（着衣） / 濡れ透け",
+      "count": 62827,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "wet panties",
+      "zh": "湿内裤",
+      "desc": "带有湿痕的内裤，多因失禁或性兴奋分泌物",
+      "kw": "湿透的内裤 / 尿湿内裤 / 湿裤衩 / 湿胖次 / 湿内内 / 湿痕内裤 / 内裤 / 内衣 / drenched panties",
+      "count": 8094,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "wet swimsuit",
+      "zh": "湿泳装",
+      "desc": "被水浸湿的泳装，常出现水珠或透光",
+      "kw": "湿泳衣 / 湿掉的泳衣 / 湿透的泳装 / 被水浸湿的泳衣 / 湿身泳衣 / 湿水泳装 / 打湿的泳装 / 浸湿泳装",
+      "count": 5502,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "see-through",
+      "zh": "透视",
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "see-through dress",
+      "zh": "透明连衣裙",
+      "desc": "透明或半透明的连衣裙，可透出身体",
+      "kw": "透视连衣裙 / 透明裙子 / 透视裙 / 透明洋装 / 透视装 / 服装 / transparent dress",
+      "count": 9860,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "see-through shawl",
+      "zh": "透明披肩",
+      "desc": "使用透明材质的披肩",
+      "kw": "透视披肩 / 半透明披肩 / 薄纱披肩 / 透光披肩 / 披肩 / 透视装 / transparent shawl",
+      "count": 1160,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "see-through shirt",
+      "zh": "透视衬衫",
+      "desc": "透明或半透明的衬衫",
+      "kw": "透明衬衫 / 半透明衬衫 / 透视上衣 / 透视装衬衫 / 薄纱衬衫 / 衬衫 / 透视衣 / transparent shirt",
+      "count": 21638,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "see-through skirt",
+      "zh": "透视裙",
+      "desc": "透明或半透明的裙子",
+      "kw": "半透明裙 / 透纱裙 / 薄纱裙 / 透明纱裙 / 透明裙 / 服装 / 裙装 / transparent skirt / 透视裙子",
+      "count": 6350,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "see-through bikini",
+      "zh": "透视比基尼",
+      "desc": "使用透明或半透明布料的比基尼",
+      "kw": "透明比基尼 / 半透明比基尼 / 薄透比基尼 / 透视比基尼泳衣 / 泳装 / 比基尼 / transparent bikini",
+      "count": 1155,
+      "rating": "q",
+      "nsfw": true
+    },
+    {
+      "en": "see-through gloves",
+      "zh": "透视手套",
+      "desc": "透明或薄纱材质的手套",
+      "kw": "薄纱手套 / 透明薄纱手套 / 蝉翼手套 / 纱质手套 / 手套 / 服装 / sheer gloves / transparent gloves",
+      "count": 1036,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "see-through legwear",
+      "zh": "透视腿部装束",
+      "desc": "非常透明、几乎不带自身颜色的腿部衣袜",
+      "kw": "透明腿部衣袜 / 透视腿袜 / 透明腿袜 / 透视腿部穿着 / 透明丝袜 / 透肉腿袜 / 透明袜子 / 透肉连裤袜 / sheer legwear / transparent legwear",
+      "count": 3731,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "see-through leotard",
+      "zh": "透视连体衣",
+      "desc": "透明到可见穿者皮肤的紧身连体衣。",
+      "kw": "透明紧身衣 / 透明连体衣 / 透肉紧身衣 / 薄透紧身衣 / 连体衣 / 透视服装 / 紧身衣 / sheer leotard / transparent leotard",
+      "count": 5283,
+      "rating": "q",
+      "nsfw": true
+    },
+    {
+      "en": "see-through panties",
+      "zh": "透视内裤",
+      "desc": "透明或半透明的内裤",
+      "kw": "透明内裤 / 半透明内裤 / 薄纱内裤 / 透内裤 / 透光内裤 / 可见内裤 / 隐约内裤 / 内衣 / sheer panties / transparent panties",
+      "count": 1599,
+      "rating": "q",
+      "nsfw": true
+    },
+    {
+      "en": "see-through babydoll",
+      "zh": "透明娃娃睡裙",
+      "desc": "透明或半透明的娃娃睡裙。",
+      "kw": "透视娃娃裙 / 透明娃娃裙 / 透明娃娃装 / 透视娃娃装 / 透明睡衣 / 透视睡衣 / 薄纱娃娃裙 / 透明内衣 / transparent babydoll",
+      "count": 902,
+      "rating": "q",
+      "nsfw": true
+    },
+    {
+      "en": "see-through bodysuit",
+      "zh": "透明连体衣",
+      "desc": "透明或半透明的紧身连体衣",
+      "kw": "透视连体衣 / 透明紧身衣 / 薄透连体衣 / 透明连体紧身衣 / 透视紧身衣 / 透明紧身连体衣 / 服装 / 透视装 / sheer bodysuit / transparent bodysuit",
+      "count": 972,
+      "rating": "q",
+      "nsfw": true
+    },
+    {
+      "en": "see-through one-piece swimsuit",
+      "zh": "透视连体泳衣",
+      "desc": "因透明或湿透而透光的连体泳衣",
+      "kw": "透明连体泳衣 / 半透明连体泳衣 / 透光连体泳衣 / 透视连体泳装 / 透明连体泳装 / 泳装 / 连体泳衣 / transparent one-piece swimsuit / 透け水着",
+      "count": 1165,
+      "rating": "q",
+      "nsfw": true
+    },
+    {
+      "en": "transparent clothing",
+      "zh": "透明衣物",
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "wardrobe malfunction",
+      "zh": "走光",
+      "desc": "衣物意外失效如内衣滑落或布料破裂导致走光",
+      "kw": "衣服意外 / 服装事故 / 衣衫不整 / 衣物滑落 / 衣服崩开 / 内衣露出 / 衣服破损走光 / 意外裸露 / ハプニング",
+      "count": 11752,
+      "rating": "q",
+      "nsfw": true
+    },
+    {
+      "en": "translucent bunnysuit",
+      "zh": "半透明兔女郎装",
+      "desc": "带透明开孔的黑色塑料兔女郎装网络梗",
+      "kw": "透明兔女郎 / 半透明兔女郎 / 透明兔女郎装 / 半透明兔女郎服 / 透明塑料兔女郎 / 黑色透明兔女郎 / 透视兔女郎装 / 透明开孔兔女郎 / 半透明バニー / 透明バニー",
+      "count": 1175,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "wet clothes clinging to the body",
+      "zh": "湿透的衣服贴在身上",
+      "rating": "s",
+      "nsfw": false,
+      "isPhrase": true
+    }
+  ]
+}

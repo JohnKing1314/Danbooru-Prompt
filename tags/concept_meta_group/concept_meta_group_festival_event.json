@@ -1,0 +1,650 @@
+{
+  "id": "festival_event",
+  "name": "节日与活动",
+  "icon": "🎊",
+  "parentId": "concept_meta_group",
+  "level": 2,
+  "order": 1,
+  "file": "concept_meta_group/concept_meta_group_festival_event.json",
+  "updatedAt": "2026-12-02T06:01:47.912Z",
+  "children": [],
+  "tags": [
+    {
+      "en": "obon",
+      "zh": "盂兰盆节",
+      "desc": "日本祭祀祖先的节日。",
+      "kw": "盂兰盆会 / 盆节 / 日本盂兰盆节 / 御盆节 / 日本节日 / 传统",
+      "count": 130,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "easter",
+      "zh": "复活节",
+      "desc": "纪念耶稣复活的基督教节日，常出现兔子、彩蛋等元素。",
+      "kw": "复活祭 / 复活节日 / 复活节庆 / 复活节庆典 / 复活节期 / 复活节假期 / 节日 / イースター / イースターバニー / イースター・バニー / 復活祭",
+      "count": 1694,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "hanami",
+      "zh": "花见",
+      "desc": "春季在樱花树下赏花的活动",
+      "kw": "赏樱 / 赏花 / 樱花观赏 / 花見 / 梅见 / 花见活动 / 日本风 / 活动 / ohanami / cherry blossom viewing / flower viewing / お花見",
+      "count": 1169,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "tsukimi",
+      "zh": "赏月",
+      "desc": "农历八月十五赏月的日本习俗",
+      "kw": "月见 / 十五夜 / 中秋赏月 / 中秋明月 / 日本风格 / 节日 / お月見 / 月見 / 中秋の名月",
+      "count": 457,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "setsubun",
+      "zh": "节分",
+      "desc": "日本立春前一天的节分，有撒豆驱鬼习俗。",
+      "kw": "节分日 / 节分祭 / 节分习俗 / 撒豆节 / 立春前一日 / 节分驱鬼 / 节分撒豆 / 日本节日 / 節分 / せつぶん",
+      "count": 2997,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "tanabata",
+      "zh": "七夕",
+      "desc": "日本七夕节，7月7日挂短册许愿",
+      "kw": "七夕节 / 乞巧节 / 七夕祭 / 星祭 / 日本七夕 / 日本节日 / 和风",
+      "count": 2932,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "new year",
+      "zh": "新年",
+      "desc": "公历新年，常见和服、贺年卡等元素",
+      "kw": "元旦 / 正月 / 贺正 / 新年贺图 / 年贺 / 恭贺新禧 / 节日 / newyear / new years / happynewyear / 大晦日",
+      "count": 31391,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "chinese new year",
+      "zh": "春节",
+      "desc": "按农历庆祝的春节，多在1月21日至2月20日之间",
+      "kw": "农历新年 / 中国新年 / 过年 / 新春 / 岁首 / 年节 / 新年 / 中国风 / lunar new year / 新年快乐 / 旧正月 / 春節",
+      "count": 2420,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "christmas",
+      "zh": "圣诞节",
+      "desc": "12月25日庆祝的圣诞节",
+      "kw": "圣诞 / 耶诞节 / 耶诞 / 圣诞日 / 圣诞节庆 / 圣诞佳节 / 圣诞夜 / 节日 / xmas / crhistmas / merrychristmas / クリスマス",
+      "count": 58370,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "merry christmas",
+      "zh": "圣诞快乐",
+      "desc": "画面中有圣诞快乐祝福语或圣诞氛围",
+      "kw": "圣诞节快乐 / 圣诞祝福 / 圣诞快乐祝福 / 圣诞祝福语 / 圣诞节 / 节日 / 西方节日 / merry xmas / メリークリスマス / メリクリ",
+      "count": 12462,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "white day",
+      "zh": "白色情人节",
+      "desc": "3月14日，收到情人节礼物的人回礼的节日。",
+      "kw": "白情 / 回礼情人节 / 3月14日情人节 / 白色情人節 / 白色情人节回礼 / 节日 / ホワイトデー",
+      "count": 1600,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "halloween",
+      "zh": "万圣节",
+      "desc": "万圣节主题的图像，常含南瓜、鬼怪元素",
+      "kw": "万圣夜 / 万圣节前夜 / 万圣节主题 / 万圣节派对 / 万圣节装扮 / 南瓜节 / 节日 / 西方节日 / ハロウィン / ハロウィーン / 할로윈",
+      "count": 47889,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "valentine",
+      "zh": "情人节",
+      "desc": "与情人节相关，常涉及赠送巧克力、约会等。",
+      "kw": "圣瓦伦丁节 / 瓦伦丁节 / 情人节主题 / 情人节活动 / 节日 / 浪漫 / valentines / valentine's day / valentines day / valentien",
+      "count": 29495,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "april fools",
+      "zh": "愚人节",
+      "desc": "愚人节相关投稿，多为整活或恶搞内容",
+      "kw": "四月愚人节 / 愚人节笑话 / 愚人节恶搞 / 四月一日 / 节日 / 活动 / エイプリルフール",
+      "count": 2486,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "hinamatsuri",
+      "zh": "女儿节",
+      "desc": "3月3日摆放雏人偶的女儿节",
+      "kw": "雏祭 / 雏人偶节 / 桃花节 / 日本女儿节 / 日本节日 / 传统节日 / 雛祭 / 雛祭り / ひな祭り / ひなまつり",
+      "count": 881,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "thanksgiving",
+      "zh": "感恩节",
+      "desc": "美加庆祝的节日，常见火鸡大餐",
+      "kw": "火鸡节 / 感恩日 / 感谢节 / 节日 / 西洋节 / thanksgivingday",
+      "count": 126,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "qixi festival",
+      "zh": "七夕节",
+      "desc": "农历七月初七的中国七夕节",
+      "kw": "七夕 / 中国七夕 / 乞巧节 / 七巧节 / 七夕情人节 / 牛郎织女节 / 女儿节 / 节日",
+      "count": 101,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "lantern festival",
+      "zh": "元宵节",
+      "desc": "农历正月十五、春节庆祝尾声的灯节",
+      "kw": "灯节 / 上元节 / 正月十五 / 元宵 / 节日 / 中国风 / 元宵節",
+      "count": 563,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "mid-autumn festival",
+      "zh": "中秋节",
+      "desc": "中国及东亚、东南亚地区庆祝的中秋节",
+      "kw": "中秋 / 八月节 / 中秋節 / 八月節 / 月圆节 / 月饼节 / 节日 / 中国风 / zhongqiu jie",
+      "count": 390,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "dragon boat festival",
+      "zh": "端午节",
+      "desc": "农历五月初五的端午节",
+      "kw": "端阳节 / 龙舟节 / 五月节 / 粽子节 / 端午 / 端午佳节 / 重午节 / 天中节",
+      "count": 140,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "cat day",
+      "zh": "猫之日",
+      "desc": "2月22日的猫之日",
+      "kw": "猫日 / 猫咪日 / 猫的节日 / 2月22日猫之日 / 猫节 / 节日 / 猫 / 2月22日 / にゃんにゃんにゃんの日 / 猫の日 / ネコの日",
+      "count": 3088,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "nue day",
+      "zh": "鵺日",
+      "desc": "为东方角色封兽鵺设立的6月24日纪念日",
+      "kw": "封兽鵺日 / 封兽鵺纪念日 / 鵺纪念日 / 6月24日鵺日 / 东方封兽鵺日 / 封兽鵺之日 / 节日 / 庆典",
+      "count": 136,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "kiss day",
+      "zh": "亲吻日",
+      "desc": "5月23日的日本亲吻纪念日",
+      "kw": "接吻日 / 亲吻纪念日 / 亲亲日 / 亲吻节 / 亲嘴日 / 5月23日亲吻日 / 接吻之日 / 节日 / キスの日 / ちゅーの日",
+      "count": 502,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "maid day",
+      "zh": "女仆日",
+      "desc": "5月10日的女仆纪念日。",
+      "kw": "女仆节 / 女仆纪念日 / 女仆之日 / 女仆主题 / 活动日 / maidday / メイドの日",
+      "count": 2143,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "meat day",
+      "zh": "肉之日",
+      "desc": "日语中「肉」的谐音纪念日，每月29日或2月9日。",
+      "kw": "肉日 / 29肉之日 / 2月9日肉之日 / 节日 / 肉食日 / 肉の日",
+      "count": 185,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "miku day",
+      "zh": "初音未来日",
+      "desc": "为3月9日初音未来日创作的贺图",
+      "kw": "初音日 / 3月9日 / 39日 / 初音未来纪念日 / 初音感谢日 / Vocaloid / 节日 / mikupa / ミクの日 / ミクの日2023 / ミークの日",
+      "count": 2726,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "bunny day",
+      "zh": "兔子日",
+      "desc": "8月2日或21日的兔子谐音纪念日。",
+      "kw": "兔日 / 兔子节 / 兔兔日 / 兔子谐音日 / 节日 / 兔子 / バニーの日",
+      "count": 3187,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "cirno day",
+      "zh": "琪露诺日",
+      "desc": "9月9日庆祝琪露诺的节日，因⑨关联。",
+      "kw": "⑨之日 / 9月9日 / 琪露诺之日 / 琪露诺的⑨日 / 笨蛋日 / 9月9日琪露诺日 / 东方 / 节日 / 2009年9月9日 / 9月9日はチルノの日",
+      "count": 843,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "pocky day",
+      "zh": "百奇日",
+      "desc": "11月11日的百奇日。",
+      "kw": "百奇节 / 百奇纪念日 / 双十一百奇日 / 百力滋日 / Pocky日 / 日本节日 / 零食 / pepero day / pockyday / ポッキーの日 / ポッキー&プリッツの日",
+      "count": 3591,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "bikini day",
+      "zh": "比基尼日",
+      "desc": "纪念比基尼诞生的七月五日比基尼日",
+      "kw": "比基尼纪念日 / 比基尼诞生日 / 比基尼节 / 比基尼 / 泳装 / ビキニの日",
+      "count": 718,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "koishi day",
+      "zh": "古明地恋日",
+      "desc": "5月14日的古明地恋纪念日。",
+      "kw": "恋恋日 / 古明地恋纪念日 / 5月14日古明地恋日 / 恋之日 / 事件 / 活动 / 5月14日はこいしの日 / 6月14日は無意識の日 / こいしの日 / 5月14日はこいしちゃんの日",
+      "count": 1839,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "marine day",
+      "zh": "海之日",
+      "desc": "日本七月第三个星期一的海洋日公假",
+      "kw": "海洋日 / 日本海洋日 / 海之日公假 / 海洋节 / 节日 / 日本风格 / 海の日",
+      "count": 414,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "tights day",
+      "zh": "连裤袜日",
+      "desc": "每年11月2日庆祝连裤袜/紧身袜的纪念日",
+      "kw": "裤袜日 / 紧身袜日 / 丝袜日 / 裤袜纪念日 / 连裤袜纪念日 / 丝袜之日 / 节日 / 丝袜 / タイツの日",
+      "count": 210,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "glasses day",
+      "zh": "眼镜日",
+      "desc": "10月1日的眼镜纪念日",
+      "kw": "眼镜节 / 眼镜纪念日 / 10月1日眼镜日 / 世界眼镜日 / 眼镜之日 / 眼镜 / 活动 / メガネの日 / 眼鏡の日",
+      "count": 295,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "panties day",
+      "zh": "内裤日",
+      "desc": "8月2日的内裤纪念日。",
+      "kw": "内裤节 / 胖次日 / 内内日 / 裤裤日 / 小裤裤日 / 内裤纪念日 / 8月2日内裤日 / 裤裤纪念日 / pantsu no hi / ぱんつの日 / パンツの日 / 8月2日はパンツの日",
+      "count": 332,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "pokemon day",
+      "zh": "宝可梦日",
+      "desc": "2月27日，纪念宝可梦红绿发售",
+      "kw": "宝可梦纪念日 / 宝可梦生日 / 口袋妖怪日 / 精灵宝可梦日 / 宝可梦红绿发售纪念日 / 宝可梦周年日 / 宝可梦 / 活动 / pokemon20 / pokemon25 / pokemon30 / pokemonday",
+      "count": 700,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "stomach day",
+      "zh": "好胃日",
+      "desc": "11月7日谐音“好胃”的纪念日，常与腹部/肚脐相关图片。",
+      "kw": "好胃之日 / 胃之日 / 肚子日 / 肚皮日 / 腹部日 / 胃日 / 肚肚日 / 露腹之日 / いいおなかの日",
+      "count": 314,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "father's day",
+      "zh": "父亲节",
+      "desc": "庆祝父亲与父职的节日",
+      "kw": "爸爸节 / 父亲节日 / 节日 / 父の日 / ちちの日",
+      "count": 226,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "mother's day",
+      "zh": "母亲节",
+      "desc": "在五月第二个周日感谢母亲的节日",
+      "kw": "母亲节日 / 妈妈节 / 节日 / 庆典 / 母の日",
+      "count": 717,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "good meat day",
+      "zh": "好肉之日",
+      "desc": "11月29日谐音肉之日",
+      "kw": "好肉日 / 肉之日 / 好肉节 / 肉肉日 / 好肉纪念日 / 事件 / いい肉の日",
+      "count": 491,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "twintails day",
+      "zh": "双马尾日",
+      "desc": "2月2日庆祝双马尾的纪念日",
+      "kw": "双马尾纪念日 / 双马尾之日 / 双马尾节 / 双马尾 / 发型 / 活动 / ツインテールの日 / ツインテの日",
+      "count": 974,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "children's day",
+      "zh": "儿童节",
+      "desc": "庆祝儿童的节日，多国为6月1日，日本为5月5日",
+      "kw": "六一儿童节 / 国际儿童节 / 六一国际儿童节 / 小孩节 / 儿童节日 / 儿童之日 / 儿童节（6月1日） / 日本儿童节（5月5日）",
+      "count": 694,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "good couple day",
+      "zh": "好夫妇日",
+      "desc": "11月22日，日本的好夫妇/好夫妻纪念日",
+      "kw": "好夫妻日 / 恩爱夫妻日 / 好夫妻节 / 好夫妇节 / 好夫妇之日 / 11月22日",
+      "count": 143,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "good thighhighs day",
+      "zh": "过膝袜日",
+      "desc": "庆祝过膝袜的纪念日标签",
+      "kw": "大腿袜日 / 长筒袜日 / 美腿袜日 / 过膝长袜日 / 好过膝袜日 / 11月28日",
+      "count": 140,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "breasts day",
+      "zh": "胸部日",
+      "desc": "以谐音定的胸部纪念日",
+      "kw": "乳房日 / 欧派日 / 奶子日 / 欧派之日 / 胸部纪念日 / 咪咪日 / 奶子纪念日 / 胸日 / oppai day / 乳の日 / おっぱいの日 / いいおっぱいの日",
+      "count": 694,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "concert",
+      "zh": "音乐会",
+      "desc": "在观众面前进行的现场音乐演出。",
+      "kw": "演唱会 / 演奏会 / 现场演出 / 音乐现场 / 场景 / 活动 / musical performance / コンサート / ライブ",
+      "count": 3617,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "wedding",
+      "zh": "婚礼",
+      "desc": "婚礼仪式场景或正在结婚的角色",
+      "kw": "结婚 / 结婚仪式 / 婚礼仪式 / 婚宴 / 结婚典礼 / 结婚式 / 婚纱 / 仪式 / marriage / 婚姻 / 結婚 / 結婚式",
+      "count": 5380,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "birthday",
+      "zh": "生日",
+      "desc": "庆祝某人生日的场合。",
+      "kw": "生贺 / 诞生之日 / 庆生 / 寿辰 / 生日庆祝 / 节日 / 庆典 / 主题 / 誕生日",
+      "count": 17977,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "festival",
+      "zh": "祭典",
+      "desc": "以特定主题举办的社区节庆或祭典活动。",
+      "kw": "节庆 / 庆典 / 祭日 / 庙会 / 嘉年华 / 文化节 / 日本风 / 祭り / お祭り",
+      "count": 3665,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "sports festival",
+      "zh": "体育祭",
+      "desc": "学校举办的运动竞技活动",
+      "kw": "运动会 / 体育节 / 运动大会 / 学校运动会 / 学园运动会 / 体育大会 / 活动 / 学校活动 / 運動会",
+      "count": 764,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "summer festival",
+      "zh": "夏日祭",
+      "desc": "日本夏季举办的各类祭典，常出现浴衣和烟花",
+      "kw": "夏祭 / 夏季祭典 / 夏日祭典 / 夏季庙会 / 日式夏祭 / 日本夏季祭典 / 日本风格 / 节日 / 夏祭り",
+      "count": 2765,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "convention",
+      "zh": "漫展",
+      "desc": "动漫展等同好集会活动。",
+      "kw": "同人展 / 动漫展 / 动漫展会 / 同人志即卖会 / 即卖会 / ACG展会 / 活动 / 即売会",
+      "count": 456,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "anniversary",
+      "zh": "周年纪念",
+      "desc": "纪念作品或事件周年的贺图。",
+      "kw": "周年庆 / 纪念日 / 周年贺图 / 周年纪念日 / 周年庆典 / 周年庆祝 / 庆祝 / 记念日 / 記念日 / 周年",
+      "count": 20636,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "celebration",
+      "zh": "庆典",
+      "desc": "庆祝场合或庆祝的举动",
+      "kw": "庆祝 / 庆祝活动 / 庆贺 / 祝贺 / 庆典活动 / 欢庆 / 节庆 / 庆功",
+      "count": 643,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "release celebration",
+      "zh": "发售庆祝",
+      "desc": "庆祝动画、游戏或专辑等作品发售的插画",
+      "kw": "发售纪念 / 发布庆祝 / 上市纪念 / 发售贺图 / 作品发售纪念 / 发行庆祝 / 发售纪念图 / 发行庆典",
+      "count": 559,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "milestone celebration",
+      "zh": "里程碑贺图",
+      "desc": "画师为粉丝数或点击量达成而画的纪念图。",
+      "kw": "里程碑庆祝 / 粉丝数贺图 / 关注数贺图 / 达成纪念图 / 点击贺图 / 粉丝庆祝图 / 里程碑纪念 / 庆祝里程碑 / hit / kiriban / followers / hits",
+      "count": 7229,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "announcement celebration",
+      "zh": "公布贺图",
+      "desc": "庆祝动画化或新作公布等消息的贺图",
+      "kw": "贺图 / 动画化贺图 / 新作贺图 / 公布庆祝图 / 官宣贺图 / 发表贺图 / 公布纪念 / 庆祝",
+      "count": 1112,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "24-hour relay",
+      "zh": "24小时接力绘画",
+      "desc": "每小时由一名画师投稿的24小时接力绘画活动",
+      "kw": "24小时接力 / 二十四小时接力 / 24小时绘画接力 / 24小时作画接力 / 每小时一张画接力 / 24小时接力企划",
+      "count": 1129,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "birthday party",
+      "zh": "生日派对",
+      "desc": "为庆祝生日举办的聚会",
+      "kw": "生日会 / 庆生会 / 生日宴会 / 生日庆典 / 生日晚会 / 庆生派对 / 场景",
+      "count": 496,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "virtual graduation commemoration",
+      "zh": "虚拟主播毕业纪念",
+      "desc": "纪念虚拟主播停止活动的投稿",
+      "kw": "VTuber毕业纪念 / Vtuber毕业 / 虚拟主播毕业 / V毕业纪念 / 虚拟毕业纪念 / 毕业纪念",
+      "count": 2674,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "zenra",
+      "zh": "全裸日常",
+      "desc": "把公开裸体或性行为当作日常正常活动的题材",
+      "kw": "全裸生活 / 全裸主义 / 日常全裸 / 全裸癖 / 公开裸体日常 / 裸体日常 / 全裸题材 / 全裸（常识改变） / ぜんら",
+      "count": 1132,
+      "rating": "q",
+      "nsfw": true
+    },
+    {
+      "en": "nissan",
+      "zh": "日产",
+      "desc": "日本汽车公司日产",
+      "kw": "尼桑 / 日产汽车 / 日产自动车 / 日产车 / 日产牌 / 汽车 / 品牌 / 日産 / 日産自動車",
+      "count": 1456,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "date pun",
+      "zh": "日期双关语",
+      "desc": "利用日期数字发音或谐音的梗",
+      "kw": "日期谐音 / 日期梗 / 日期双关 / 日期文字游戏 / 约会谐音梗 / 梗 / 文字游戏",
+      "count": 408,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "daily life",
+      "zh": "日常",
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "oktoberfest",
+      "zh": "慕尼黑啤酒节",
+      "desc": "德国慕尼黑每年秋季举办的啤酒节",
+      "kw": "十月节 / 啤酒节 / 慕尼黑十月节 / 德国啤酒节 / 德国风格 / オクトーバーフェスト",
+      "count": 382,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "kodomo no hi",
+      "zh": "日本儿童节",
+      "desc": "5月5日日本儿童节，常挂鲤鱼旗",
+      "kw": "儿童节（日本） / 男孩节 / 鲤鱼旗节 / 端午（日本） / 5月5日儿童节 / 儿童节 / 节日 / 日本节日 / こどもの日 / 子供の日",
+      "count": 548,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "fourth of july",
+      "zh": "美国独立日",
+      "desc": "美国独立纪念日，7月4日",
+      "kw": "七月四日 / 独立日 / 美国国庆 / 7月4日 / 美国独立纪念日 / 独立纪念日 / 节日 / 美国风 / independence day (usa)",
+      "count": 249,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "dia de muertos",
+      "zh": "亡灵节",
+      "desc": "墨西哥传统节日，纪念逝者，常见骷髅与万寿菊装饰。",
+      "kw": "墨西哥亡灵节 / 亡者之日 / 灵节 / 亡者节 / 死亡节 / 墨西哥节日 / 文化 / dia de los muertos / day of the dead (holiday) / diadelosmuertos / diademuertos",
+      "count": 194,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "nanakusa-no-sekku",
+      "zh": "人日节",
+      "desc": "正月七日吃七草粥的日本传统节日",
+      "kw": "七草粥节 / 七草日",
+      "count": 52,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "imperial japanese navy",
+      "zh": "大日本帝国海军",
+      "desc": "大日本帝国时期的海军",
+      "kw": "日本帝国海军 / 旧日本海军 / 帝国海军 / 旧日本帝国海军 / 日本海军 / 军服 / 历史 / 日本军 / 日本海军 / 日本海軍 / 日本軍",
+      "count": 749,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "2011 tohoku earthquake and tsunami",
+      "zh": "2011东日本大地震",
+      "desc": "2011年3月11日日本东北近海地震与海啸。",
+      "kw": "东日本大地震 / 3·11大地震 / 东日本大震灾 / 2011年日本东北大地震 / 2011年东日本大地震和海啸 / 东北地方太平洋近海地震 / 2011日本海啸 / 3.11地震 / 2011 sendai earthquake and tsunami / 東北地方太平洋沖地震 / 東日本大震災",
+      "count": 296,
+      "rating": "g",
+      "nsfw": false,
+      "isPhrase": true
+    }
+  ]
+}

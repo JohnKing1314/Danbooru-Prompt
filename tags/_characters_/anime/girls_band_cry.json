@@ -11,8 +11,8 @@
       "name": "井芹仁菜",
       "tag": "iseri nina (girls band cry)",
       "charZh": "井芹仁菜（Girls Band Cry）",
-      "auto": "short hair|短发;black hair|黑发;blue eyes|蓝瞳",
-      "subName": ""
+      "isNew": false,
+      "auto": "short hair|短发;black hair|黑发;blue eyes|蓝瞳"
     },
     {
       "game": "Girls Band Cry",
@@ -20,8 +20,8 @@
       "name": "河原木桃香",
       "tag": "kawaragi momoka (girls band cry)",
       "charZh": "河原木桃香（Girls Band Cry）",
-      "auto": "blonde hair|金发;short hair|短发;blue eyes|蓝瞳",
-      "subName": ""
+      "isNew": false,
+      "auto": "blonde hair|金发;short hair|短发;blue eyes|蓝瞳"
     },
     {
       "game": "Girls Band Cry",
@@ -29,8 +29,8 @@
       "name": "海老冢智",
       "tag": "ebizuka tomo (girls band cry)",
       "charZh": "海老冢智（Girls Band Cry）",
-      "auto": "black hair|黑发;short hair|短发;brown eyes|棕瞳",
-      "subName": ""
+      "isNew": false,
+      "auto": "black hair|黑发;short hair|短发;brown eyes|棕瞳"
     },
     {
       "game": "Girls Band Cry",
@@ -38,8 +38,8 @@
       "name": "安和昴",
       "tag": "anwa subaru (girls band cry)",
       "charZh": "安和昴（Girls Band Cry）",
-      "auto": "brown hair|棕发;short hair|短发;brown eyes|棕瞳",
-      "subName": ""
+      "isNew": false,
+      "auto": "brown hair|棕发;short hair|短发;brown eyes|棕瞳"
     },
     {
       "game": "Girls Band Cry",
@@ -47,8 +47,8 @@
       "name": "露帕",
       "tag": "rupa (girls band cry)",
       "charZh": "露帕（Girls Band Cry）",
-      "auto": "brown hair|棕发;long hair|长发;brown eyes|棕瞳",
-      "subName": ""
+      "isNew": false,
+      "auto": "brown hair|棕发;long hair|长发;brown eyes|棕瞳"
     }
   ]
 }

@@ -1,0 +1,2241 @@
+{
+  "id": "social_interaction",
+  "name": "日常双人互动",
+  "icon": "🤝",
+  "parentId": "action_group",
+  "level": 2,
+  "order": 7,
+  "file": "action_group/action_group_social_interaction.json",
+  "updatedAt": "2026-12-02T06:01:47.874Z",
+  "children": [],
+  "tags": [
+    {
+      "en": "hug",
+      "zh": "拥抱",
+      "desc": "用双臂环抱对方身体的亲昵动作",
+      "kw": "抱 / 搂抱 / 相拥 / 搂住 / 环抱 / 怀抱 / 抱抱 / 互动 / hugging / embrace / 抱拥 / ハグ",
+      "count": 179688,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "wing hug",
+      "zh": "羽翼拥抱",
+      "desc": "用翅膀拥抱他人或被翅膀抱住。",
+      "kw": "翼拥抱 / 翅膀环抱 / 用翅膀抱住 / 被翅膀拥抱 / 翅膀搂抱 / 羽翼环抱 / 拥抱姿势 / 翼の抱擁",
+      "count": 289,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "group hug",
+      "zh": "多人拥抱",
+      "desc": "三人以上的集体拥抱",
+      "kw": "团团抱 / 大家抱在一起 / 群体拥抱 / 抱成一团 / 群抱 / 拥抱 / 团体互动",
+      "count": 1802,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "waist hug",
+      "zh": "搂腰",
+      "desc": "搂在对方腰部位置的拥抱",
+      "kw": "抱腰 / 环抱腰部 / 腰部环抱 / 搂抱腰部 / 腰抱 / 抱在腰间 / 姿势",
+      "count": 734,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "animal hug",
+      "zh": "拥抱动物",
+      "desc": "拥抱动物的动作。",
+      "kw": "抱动物 / 抱紧动物 / 搂着动物 / 抱宠物 / 互动 / 动物 / hugging animal",
+      "count": 3487,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "imminent hug",
+      "zh": "即将拥抱",
+      "desc": "两名角色即将拥抱。",
+      "kw": "快要拥抱 / 预备拥抱 / 正欲拥抱 / 马上拥抱 / 拥抱前夕 / 就要抱抱 / 即将相拥 / 拥抱 / incipient hug",
+      "count": 1061,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "incoming hug",
+      "zh": "迎面拥抱",
+      "desc": "观看者即将被拥抱的场景。",
+      "kw": "拥抱 / 动作",
+      "count": 1622,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "golf",
+      "zh": "高尔夫球运动",
+      "desc": "在室外球场上用球杆把球打进各洞的运动。",
+      "kw": "高尔夫 / 高尔夫球 / 打高尔夫 / 高尔夫运动 / 高球 / 高尔夫球赛 / 运动 / 体育 / 高尔夫球（运动） / 高尔夫（运动） / ゴルフ / 골프",
+      "count": 361,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "hula",
+      "zh": "草裙舞",
+      "desc": "夏威夷传统草裙舞。",
+      "kw": "夏威夷草裙舞 / 呼啦舞 / 夏威夷呼啦舞 / 夏威夷舞蹈 / 夏威夷舞 / 民族舞蹈 / 花环装饰",
+      "count": 114,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "judo",
+      "zh": "柔道",
+      "desc": "起源于日本的格斗运动柔道。",
+      "kw": "日本柔道 / 柔道运动 / 讲道馆柔道 / 武术 / 格斗 / 运动",
+      "count": 208,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "sumo",
+      "zh": "相扑",
+      "desc": "在日本相扑台上将对手推出或扳倒的竞技",
+      "kw": "日本相扑 / 相扑运动 / 大相扑 / 职业相扑 / 相扑选手 / 力士 / 运动 / 日本风格 / 日本相扑协会 / 相撲",
+      "count": 507,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "arson",
+      "zh": "纵火",
+      "desc": "故意纵火焚烧建筑、车辆等",
+      "kw": "放火 / 故意纵火 / 纵火行为 / 放火罪 / 放火焚烧",
+      "count": 98,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "cling",
+      "zh": "紧贴/依偎",
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "tango",
+      "zh": "探戈",
+      "desc": "起源于阿根廷的拉丁美洲双人舞蹈",
+      "kw": "探戈舞 / 阿根廷探戈 / 探戈舞蹈 / 探戈舞曲 / 舞蹈 / 拉丁舞 / 舞姿",
+      "count": 154,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "theft",
+      "zh": "偷窃",
+      "desc": "偷窃或拿走他人物品的行为",
+      "kw": "偷盗 / 行窃 / 窃取 / 偷东西 / 盗窃行为 / 偷盗行为 / 偷窃行为 / stealing / 小偷 / 泥棒 / どろぼー",
+      "count": 1835,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "food theft",
+      "zh": "偷食物",
+      "desc": "偷取或抢夺他人食物的行为",
+      "kw": "偷吃 / 偷窃食物 / 食物盗窃 / 抢夺食物 / 盗食 / 偷拿食物 / 窃食 / 抢食 / stealing food",
+      "count": 706,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "ballet",
+      "zh": "芭蕾舞",
+      "desc": "以优雅动作为特征的舞蹈。",
+      "kw": "芭蕾 / 芭蕾舞剧 / 芭蕾舞者 / 芭蕾舞姿 / 舞蹈 / バレエ",
+      "count": 2678,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "battle",
+      "zh": "战斗",
+      "desc": "多方势力之间的大规模或严肃冲突",
+      "kw": "战争 / 战役 / 交战 / 打斗 / 激战 / 厮杀 / 争斗 / 大战场面 / 一打多 / 戦争 / 戦闘 / 戦う",
+      "count": 20701,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "aerial battle",
+      "zh": "空战",
+      "desc": "在高空进行的战斗，可含飞行者或战机",
+      "kw": "空中战 / 航空战 / 空中战斗 / 空对空战斗 / 空中对决 / 飞行战斗 / 空中作战 / 战斗 / 空中戦 / 航空戦",
+      "count": 503,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "boxing",
+      "zh": "拳击",
+      "desc": "戴拳套互相出拳的西方拳击运动",
+      "kw": "拳击运动 / 西洋拳 / 拳赛 / 拳击比赛 / 拳斗 / 拳击竞技 / 运动 / 格斗 / 拳击（运动） / ボクシング",
+      "count": 1189,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "dating",
+      "zh": "约会",
+      "desc": "角色正在约会中。",
+      "kw": "谈恋爱 / 拍拖 / 交往 / 约会中 / 恋人约会 / 男女约会 / 约会场景 / 场景 / going on date / デート",
+      "count": 1411,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "drying",
+      "zh": "晾干中",
+      "desc": "用毛巾等把水分擦干",
+      "kw": "抹干 / 弄干 / 擦身 / 用毛巾擦干 / 正在晾干 / 动作 / toweling off",
+      "count": 3793,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "on lap",
+      "zh": "在腿上",
+      "desc": "动物或角色待在某人膝盖上。",
+      "kw": "坐在腿上 / 膝上 / 膝盖上 / 坐在大腿上 / 依偎在腿上 / 姿势 / 亲密",
+      "count": 5773,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "picnic",
+      "zh": "野餐",
+      "desc": "在户外风景中用餐的野餐活动",
+      "kw": "郊游野餐 / 户外野餐 / 野炊 / 野餐活动 / 户外 / 活动 / ピクニック",
+      "count": 2416,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "racing",
+      "zh": "竞速",
+      "desc": "角色比拼速度的竞赛，包括跑步、赛车等。",
+      "kw": "竞速比赛 / 赛车 / 赛车比赛 / 赛跑 / 竞跑 / 速度竞赛 / 比拼速度 / 运动 / race / 竞泳 / 竞走 / 競走",
+      "count": 1022,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "soccer",
+      "zh": "足球运动",
+      "desc": "两队各11人用脚踢球射门得分的运动。",
+      "kw": "英式足球 / 蹴球 / 足球比赛 / 足球（运动） / 运动 / 人物 / 球类 / football / サッカー",
+      "count": 1903,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "tennis",
+      "zh": "网球",
+      "desc": "两人或两对各持球拍隔网对打的球类运动",
+      "kw": "网球运动 / 打网球 / 网球比赛 / 运动 / 体育 / 网球（运动） / テニス",
+      "count": 941,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "table tennis",
+      "zh": "乒乓球",
+      "desc": "两人或四人在桌上用球拍对打小球的运动",
+      "kw": "乒乓球运动 / 乒乓 / 桌球 / 乒乓球比赛 / 桌球运动 / 运动 / 球类 / ping pong / ping-pong / 乒乓球（运动） / 卓球",
+      "count": 662,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "archery",
+      "zh": "射箭",
+      "desc": "用弓射箭，可为战斗或竞技。",
+      "kw": "弓道 / 弓术 / 射术 / 射艺 / 箭术 / 用弓 / 射弓 / 射箭运动 / 射法",
+      "count": 1989,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "begging",
+      "zh": "乞求",
+      "desc": "角色向他人恳求或求饶的动作。",
+      "kw": "哀求 / 央求 / 求饶 / 恳请 / 请求 / 表情 / 姿势 / 恳愿 / 祈求",
+      "count": 840,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "bowling",
+      "zh": "保龄球",
+      "desc": "在球道上滚球击倒球瓶的运动。",
+      "kw": "保龄球运动 / 打保龄 / 滚球 / 保龄球比赛 / 运动 / 球类 / 体育 / 保龄球（运动） / ボウリング",
+      "count": 238,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "bumping",
+      "zh": "碰撞",
+      "desc": "角色间意外相撞，非车辆碰撞。",
+      "kw": "无意撞到 / 误撞 / 撞到人 / 不小心撞到 / 撞个满怀 / 动作",
+      "count": 318,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "camping",
+      "zh": "露营",
+      "desc": "在户外搭帐篷露营的活动",
+      "kw": "野营 / 帐篷露营 / 户外露营 / 露营活动 / 户外活动 / 休闲 / キャンプ",
+      "count": 917,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "chasing",
+      "zh": "追逐",
+      "desc": "一人追赶另一人，常因愤怒",
+      "kw": "追赶 / 追 / 追跑 / 追人 / 追逐打闹 / 追着跑 / 动作 / 动态 / chase / 追迹 / 追う / 追いかける",
+      "count": 3525,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "feeding",
+      "zh": "喂食",
+      "desc": "把食物给动物或他人",
+      "kw": "喂饭 / 喂东西吃 / 喂食他人 / 喂动物 / 递食 / 喂食动作 / 投喂 / 喂养 / あーん / 餌付け",
+      "count": 12845,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "fencing",
+      "zh": "击剑",
+      "desc": "两人用花剑、重剑或佩剑对战的运动。",
+      "kw": "西洋剑 / 剑术运动 / 花剑重剑佩剑 / 击剑运动 / 剑击 / 运动 / 剑术",
+      "count": 117,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "healing",
+      "zh": "治疗魔法",
+      "desc": "角色使用治愈/回复魔法治疗伤口。",
+      "kw": "治愈 / 回复 / 回复魔法 / 治愈术 / 回血 / 加血 / 治疗术",
+      "count": 417,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "impaled",
+      "zh": "贯穿",
+      "desc": "被剑、长枪等细长物刺穿身体。",
+      "kw": "穿刺 / 串刺 / 被贯穿 / 捅穿 / 受伤 / 刺杀 / 串刺し",
+      "count": 3658,
+      "rating": "g",
+      "nsfw": false,
+      "gore": true
+    },
+    {
+      "en": "in food",
+      "zh": "在食物中",
+      "desc": "角色置身于食物之中",
+      "kw": "食物中 / 泡在食物里 / 躺在食物里 / 食物里的角色 / 被食物包围 / 食物 / 场景 / girl in food",
+      "count": 2924,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "in the face",
+      "zh": "打在脸上",
+      "desc": "被派、拳头或巴掌等命中脸部",
+      "kw": "击中面部 / 糊脸 / 颜面直击 / 脸部中招 / 迎面击中 / 命中脸部 / 砸在脸上 / 在脸上 / ジャイアンパンチ",
+      "count": 2640,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "kabedon",
+      "zh": "壁咚",
+      "desc": "把手撑在墙上把对方困住的壁咚",
+      "kw": "墙咚 / 壁咚动作 / 拍墙 / 墙壁咚 / 姿势 / 互动 / 浪漫 / wall slam / 壁ドン",
+      "count": 5399,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "kyuudou",
+      "zh": "弓道",
+      "desc": "日本传统的射箭术",
+      "kw": "日式弓道 / 日本弓道 / 弓术 / 日本传统射箭 / 运动 / 日本风格 / kyuudo / 弓道着",
+      "count": 954,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "mahjong",
+      "zh": "麻将",
+      "desc": "起源于中国的四人麻将牌游戏，东亚十分流行",
+      "kw": "麻雀 / 麻将牌 / 游戏 / 中国风 / mahjongg / 마작",
+      "count": 2515,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "playing",
+      "zh": "玩耍中",
+      "desc": "出于娱乐而非实用目的进行的玩耍行为",
+      "kw": "在玩耍 / 嬉戏 / 游戏 / 游玩 / 玩乐 / 戏耍 / 玩闹",
+      "count": 1643,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "sharing",
+      "zh": "共享",
+      "desc": "两个角色共同使用同一件物品。",
+      "kw": "分享 / 共同使用 / 合用 / 一起用 / 共用物品 / 多人",
+      "count": 296,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "tantrum",
+      "zh": "发脾气",
+      "desc": "因愤怒或受挫而哭闹、尖叫、打滚的情绪爆发。",
+      "kw": "闹脾气 / 耍脾气 / 撒泼 / 哭闹 / 大吵大闹 / 情绪爆发 / 发飙 / 发火 / 地団太 / 地団駄 / 痫癪",
+      "count": 913,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "warming",
+      "zh": "取暖",
+      "desc": "因寒冷而采取升温保暖的举动。",
+      "kw": "暖身 / 暖和身体 / 暖暖身子 / 捂暖 / 烤火",
+      "count": 81,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "working",
+      "zh": "工作中",
+      "desc": "角色正在努力工作或加班。",
+      "kw": "工作 / 干活 / 加班 / 上班 / 劳作 / 辛勤工作 / 努力工作 / 状态 / 仕事 / 労动",
+      "count": 426,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "wotagei",
+      "zh": "御宅艺",
+      "desc": "日本偶像演唱会粉丝同步喊口号、挥荧光棒的应援舞蹈。",
+      "kw": "御宅族应援艺 / 宅艺 / 应援舞 / 荧光棒应援舞 / 偶像应援动作 / 日式应援 / 打call / 舞蹈",
+      "count": 149,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "baseball",
+      "zh": "棒球",
+      "desc": "一种由两队各9人进行的击球和跑垒运动。目标是通过击打投手投出的棒球并触摸位于90英尺菱形四个角上的四个垒包来得分。击球方轮流击球，防守方投手试图通过多种方式使击球手出局以阻止得分。击球方可以停留在任何垒上，然后通过队友的击球或其他方式推进。每当防守方记录三个出局时，双方交换攻守。",
+      "kw": "棒球(运动) / 运动 / 人物 / 棒球运动 / 棒球比赛",
+      "count": 3675,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "baseball (sport)",
+      "zh": "棒球（运动）",
+      "desc": "两队各九人、以击球跑垒得分的运动。",
+      "kw": "棒球运动 / 野球 / 棒球 / 球类运动 / baseball / 棒球",
+      "count": 3810,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "bullying",
+      "zh": "欺凌",
+      "desc": "以暴力或言语欺压他人的行为",
+      "kw": "欺负 / 校园霸凌 / 凌辱 / 欺压 / 恃强凌弱 / 霸凌行为 / 威吓 / 虐め / いじめっ子 / 天龍いじめ / いじめ",
+      "count": 1474,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "carrying",
+      "zh": "搬运",
+      "desc": "用手臂托抱人或物。",
+      "kw": "抱 / 托着 / 扛着 / 背着 / 拎着 / 手提 / 携带 / carry",
+      "count": 67266,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "carrying baby",
+      "zh": "抱着婴儿",
+      "desc": "抱着婴儿，可为横抱或背抱。",
+      "kw": "抱婴儿 / 抱小孩 / 怀抱婴儿 / 抱宝宝 / 抱着宝宝 / 怀抱宝宝 / 婴儿 / 抱着 / holding baby",
+      "count": 1714,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "carrying person",
+      "zh": "抱着人",
+      "desc": "用双臂托抱他人的动作",
+      "kw": "抱人 / 托抱 / 怀抱 / 抱起 / 托举着人 / 携带人 / 姿势 / 搬运 / person carrying / 携带人",
+      "count": 17719,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "carrying over shoulder",
+      "zh": "肩扛",
+      "desc": "将人或物扛在一侧肩膀上。",
+      "kw": "扛东西 / 肩扛物体 / 驮在肩上 / 扛着 / 姿势",
+      "count": 4522,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "cheering",
+      "zh": "应援",
+      "desc": "大声为他人加油打气",
+      "kw": "加油 / 声援 / 打气 / 喝彩 / 呐喊助威 / 欢呼鼓劲 / 欢呼 / cheer / cheered / 応援 / 鼓劲",
+      "count": 3534,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "cuddling",
+      "zh": "事后拥抱",
+      "desc": "为取暖或表达亲密而长时间依偎相拥",
+      "kw": "搂抱 / 相拥 / 拥抱 / 偎依 / 亲昵依偎 / 依偎取暖 / 互相依偎 / 亲密搂抱 / cuddle / snuggle / 相互爱抚 / 相互愛撫",
+      "count": 6083,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "exercise",
+      "zh": "做运动",
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "fighting",
+      "zh": "打架",
+      "desc": "日常生活中的小冲突或打闹，非严肃战斗",
+      "kw": "斗殴 / 肢体冲突 / 小规模冲突 / 日常打斗 / 战斗 / 动作 / fight / 喧哗",
+      "count": 8770,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "hatching",
+      "zh": "破壳",
+      "desc": "幼崽破壳而出的过程",
+      "kw": "出壳 / 孵蛋 / 幼崽破壳 / 阴影技法 / 艺术",
+      "count": 518,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "head hug",
+      "zh": "抱住他人头",
+      "desc": "抱住他人头部的动作",
+      "kw": "抱住他人的头 / 抱住头部 / 搂住头 / 抱头 / 捧头 / 拥抱 / 亲密 / hugging another's head",
+      "count": 850,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "cat on head",
+      "zh": "头上趴着猫",
+      "desc": "猫趴在角色头顶上的画面",
+      "kw": "头顶猫 / 猫趴头顶 / 头上有猫 / 猫顶头上 / 猫在头上 / 猫 / 动物姿势",
+      "count": 3116,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "dog on head",
+      "zh": "狗在头上",
+      "desc": "狗趴在头顶上的构图",
+      "kw": "头顶狗 / 头上趴着狗 / 狗趴在头上 / 头上顶狗 / 头顶的狗 / 狗顶在头上 / 头顶小狗 / 动物",
+      "count": 224,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "bird on head",
+      "zh": "头上的鸟",
+      "desc": "鸟停在人的头顶或帽子上",
+      "kw": "头上顶鸟 / 鸟停在头上 / 头顶有鸟 / 鸟站在头上 / 鸟停在头顶 / 头顶小鸟 / 小鸟 / 动物",
+      "count": 6321,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "chibi on head",
+      "zh": "头顶的Q版角色",
+      "desc": "头顶上有一个Q版角色",
+      "kw": "头顶小Q版 / 头上有Q版 / Q版小人顶在头上 / 头顶二头身角色 / 头上的 Q 版角色 / ちび装饰 / 卡通头饰",
+      "count": 928,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "head on chest",
+      "zh": "头枕胸口",
+      "desc": "头靠在他人胸口",
+      "kw": "头靠在胸口 / 头伏胸口 / 头贴胸口 / 靠在胸前 / 头枕在胸口 / 拥抱姿势 / 亲密 / head on another's chest",
+      "count": 2211,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "animal on head",
+      "zh": "动物在头上",
+      "desc": "动物位于角色头上",
+      "kw": "头上顶动物 / 头顶动物 / 动物趴头上 / 头上动物 / 头上有动物 / 头顶小动物 / 头上的动物 / 动物头饰",
+      "count": 18724,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "rabbit on head",
+      "zh": "头顶上的兔子",
+      "desc": "停在人头顶上的兔子",
+      "kw": "头上兔子 / 兔子趴在头顶 / 头顶兔 / 兔子在头上 / 头顶上的小兔 / 头顶兔子 / 兔子 / 动物 / bunny on head",
+      "count": 1020,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "pokemon on head",
+      "zh": "头上的宝可梦",
+      "desc": "待在角色头上的宝可梦",
+      "kw": "头上的口袋妖怪 / 头顶宝可梦 / 宝可梦在头上 / 精灵在头上 / 头顶精灵 / 宝可梦 / 宠物",
+      "count": 3568,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "creature on head",
+      "zh": "头顶上的生物",
+      "desc": "生物趴在角色头顶",
+      "kw": "头顶生物 / 头上生物 / 头顶小动物 / 生物趴在头顶 / 头顶动物 / 头上有生物 / 生物 / 宠物",
+      "count": 1592,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "butterfly on head",
+      "zh": "蝴蝶在头上",
+      "desc": "蝴蝶停在头顶或帽子上",
+      "kw": "头上有蝴蝶 / 蝴蝶停在头顶 / 蝴蝶停在头上 / 蝴蝶落在头上 / 头顶蝴蝶 / 头上的蝴蝶 / 头饰 / 昆虫",
+      "count": 615,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "headlock",
+      "zh": "头锁",
+      "desc": "用手臂夹住对方头部的摔跤锁技",
+      "kw": "锁头 / 夹头 / 头部锁技 / 头部固定 / 锁喉 / 格斗 / 擒拿 / 锁喉",
+      "count": 549,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "headshot",
+      "zh": "爆头",
+      "desc": "头部被子弹或投射物击中。",
+      "kw": "头部中弹 / 爆脑 / 打爆头 / 爆头击杀 / 爆头一击 / 打头 / 头像 / 特写 / ヘッドショット / ヘッド・ショット",
+      "count": 622,
+      "rating": "g",
+      "nsfw": false,
+      "gore": true
+    },
+    {
+      "en": "ishidaki",
+      "zh": "石抱",
+      "desc": "日本古代让犯人跪在棱石上并压重石的刑罚。",
+      "kw": "石抱刑 / 跪石压石 / 石抱酷刑 / 石抱拷问",
+      "count": 69,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "lacrosse",
+      "zh": "长曲棍球",
+      "desc": "使用带网长杆的团队球类运动",
+      "kw": "袋棍球 / 棍网球 / 长柄曲棍球 / 网棒球 / 曲棍网兜球 / 运动 / 球类",
+      "count": 118,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "mamemaki",
+      "zh": "撒豆",
+      "desc": "节分时撒豆驱鬼的日本传统仪式",
+      "kw": "撒豆子 / 节分撒豆 / 豆撒 / 驱鬼撒豆 / 撒豆驱邪 / 豆撒き / 日本风 / 节句 / 豆撒き",
+      "count": 820,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "scolding",
+      "zh": "责骂",
+      "desc": "一个角色愤怒地训斥另一个角色或观看者",
+      "kw": "训斥 / 斥责 / 说教 / 教训 / 怒斥 / 表情 / 互动 / 少女说教中 / 少女説教中",
+      "count": 885,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "shopping",
+      "zh": "购物",
+      "desc": "到商店挑选购买商品。",
+      "kw": "买东西 / 逛街 / 采购 / 血拼 / 选购 / 食品标签 / 动词动名词 / ショッピング / 買い物 / お買い物",
+      "count": 2129,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "spooning",
+      "zh": "勺式拥抱",
+      "desc": "两人同向侧卧、一人贴另一人后背的姿势",
+      "kw": "勺子式 / 侧卧相拥 / 背面侧位 / 汤匙式侧卧 / 汤勺式抱睡 / 侧抱 / 汤勺姿势 / 性姿势 / 侧位 / 侧躺体位 / 側位 / 松葉崩し",
+      "count": 3820,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "stalking",
+      "zh": "跟踪",
+      "desc": "未经同意尾随跟踪他人",
+      "kw": "尾随 / 盯梢 / 跟踪狂行为 / 跟迹 / 行为 / 动作 / ストーキング",
+      "count": 558,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "studying",
+      "zh": "学习",
+      "desc": "为增长知识而查阅资料或做功课",
+      "kw": "读书 / 念书 / 用功 / 写作业 / 做功课 / 自习 / 温习 / 复习 / 勉强 / 勉強 / 学習 / 學習",
+      "count": 983,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "swaddled",
+      "zh": "襁褓包裹",
+      "desc": "用毯子或布把婴儿紧紧裹住",
+      "kw": "襁褓 / 包襁褓 / 裹襁褓 / 裹婴儿布 / 包婴儿 / 婴儿包裹 / 婴儿",
+      "count": 562,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "taunting",
+      "zh": "嘲讽",
+      "desc": "用言语或动作挑衅、嘲讽以激怒对方。",
+      "kw": "挑衅 / 讥讽 / 嘲笑 / 挑逗 / 激怒 / 揶揄 / 奚落 / 挑発",
+      "count": 411,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "teaching",
+      "zh": "教学",
+      "desc": "向他人讲解示范以传授知识或技能的行为",
+      "kw": "授课 / 讲课 / 教课 / 教导 / 教学指导 / 传授 / 教育 / 课堂",
+      "count": 559,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "teamwork",
+      "zh": "团队合作",
+      "desc": "为完成事情而相互配合协作",
+      "kw": "合作 / 协作 / 团队协作 / 配合 / 共同协作 / 多人 / 互动",
+      "count": 713,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "training",
+      "zh": "训练",
+      "desc": "角色为提升体能或技能而练习的场景",
+      "kw": "练习 / 锻炼 / 特训 / 培训 / 体能训练 / 活动 / 运动",
+      "count": 892,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "trolling",
+      "zh": "钓鱼/恶搞",
+      "desc": "以言语等方式故意激怒他人的行为",
+      "kw": "钓鱼 / 引战 / 挑衅 / 恶搞 / 带节奏 / 找茬 / 活动 / 娱乐",
+      "count": 768,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "badminton",
+      "zh": "羽毛球运动",
+      "desc": "隔网用球拍来回击打羽毛球的一项运动",
+      "kw": "羽毛球 / 打羽毛球 / 羽毛球赛 / 运动器材 / 体育 / 球类 / 羽毛球（运动）",
+      "count": 170,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "billiards",
+      "zh": "台球",
+      "desc": "在球桌上用球杆击球入袋的台球运动",
+      "kw": "桌球 / 撞球 / 弹子球 / 斯诺克 / 花式台球 / 普尔 / 撞球运动 / 运动 / snooker / pool (sport) / 台球（运动项目） / スヌーカー",
+      "count": 554,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "koi dance",
+      "zh": "恋舞",
+      "desc": "日剧《逃避虽可耻但有用》片尾的恋舞",
+      "kw": "恋爱舞 / 逃避可耻但有用舞蹈 / 躲避虽可耻但有用舞 / 恋之舞 / 舞蹈 / 恋ダンス",
+      "count": 479,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "lion dance",
+      "zh": "舞狮",
+      "desc": "舞狮者模仿狮子动作的传统舞蹈",
+      "kw": "舞狮子 / 狮子舞 / 醒狮 / 舞狮表演 / 跳狮子 / 南狮 / 北狮 / 节日 / 舞獅",
+      "count": 536,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "kitsune dance",
+      "zh": "狐狸舞",
+      "desc": "日本火腿斗士队啦啦队表演的狐狸舞",
+      "kw": "狐狸舞蹈 / 狐舞 / 狐狸跳 / 北海道狐狸舞 / 狐之歌舞 / 日本啦啦队舞 / ENP舞",
+      "count": 110,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "zui zui dance",
+      "zh": "瑞瑞舞",
+      "desc": "《舰队Collection》瑞鹤与瑞凤的招牌舞蹈迷因",
+      "kw": "瑞瑞舞蹈 / 瑞鹤瑞凤舞 / 双瑞舞 / 舰C瑞瑞舞 / 舞蹈 / 姿势 / ズイ(((ง ̆ω ̆)ว))ズイ",
+      "count": 214,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "mochi mochi dance",
+      "zh": "糯糯舞（宝可梦）",
+      "desc": "《宝可梦 朱/紫》中被桃歹郎操控时跳的滑稽舞蹈",
+      "kw": "桃歹郎舞 / 宝可梦糯糯舞 / 桃歹郎的舞 / 软糯舞 / 糯米团子舞 / 舞蹈 / 日式舞蹈",
+      "count": 139,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "hoshino ruby dance",
+      "zh": "星野露比舞",
+      "desc": "《我推的孩子》二期片头中星野露比的循环舞蹈",
+      "kw": "露比舞 / 我推的孩子露比舞 / 星野露比舞蹈 / 星野露比之舞 / 角色 / 舞蹈 / doodle dance",
+      "count": 183,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "sad cat dance (meme)",
+      "zh": "悲伤猫舞（模因）",
+      "desc": "源自电锯人场景的猫舞梗",
+      "kw": "伤心猫舞 / 难过猫舞 / 悲伤猫跳舞 (迷因) / 迷因 / 表情 / sadcatdance",
+      "count": 138,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "shikairo days dance (meme)",
+      "zh": "鹿色Days舞蹈（梗）",
+      "desc": "配合《鹿色Days》循环动画的舞蹈梗",
+      "kw": "鹿乃子舞蹈 / 鹿色Days舞蹈梗 / 鹿乃子乃子虎视眈眈舞蹈 / 鹿色舞 / 鹿色时日舞 (模因) / 模因 / 舞蹈",
+      "count": 186,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "exploring",
+      "zh": "探索",
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "handshake",
+      "zh": "握手",
+      "desc": "两人见面或告别时的握手动作",
+      "kw": "握手礼 / 相互握手 / 握手掌 / 动作 / 互动 / shaking hands",
+      "count": 1349,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "hanetsuki",
+      "zh": "板羽球",
+      "desc": "日本新年玩的板羽球游戏",
+      "kw": "羽子板游戏 / 日式板羽球 / 羽毛毽子 / 羽根突 / 板羽球游戏 / 拍羽球 / 羽子板 / 日本传统 / 羽子突 / 羽突き / 羽根付き / 羽根突き",
+      "count": 1583,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "wing hold",
+      "zh": "翼状抱持",
+      "count": 44,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "submission hold",
+      "zh": "降服技",
+      "desc": "职业摔角中迫使对手认输的降服技",
+      "kw": "锁技 / 关节技 / 锁固技 / 屈服技 / 格斗锁技 / 降伏技 / 摔跤 / 格斗技 / 寝技",
+      "count": 645,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "imitating",
+      "zh": "模仿",
+      "desc": "模仿其他角色的言行举止或装扮",
+      "kw": "模仿动作 / 模仿他人 / 学样 / 仿效 / 有样学样 / 动词 / 动名词 / 效仿 / mimicry",
+      "count": 891,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "interview",
+      "zh": "面试",
+      "desc": "面试或采访中的对谈场景",
+      "kw": "采访 / 访谈 / 面谈 / 面试场景 / 采访场景 / 场景",
+      "count": 888,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "lecturing",
+      "zh": "说教",
+      "desc": "向他人讲解或说教；愤怒斥责另有标签",
+      "kw": "讲课 / 授课 / 讲授 / 教学 / 讲学",
+      "count": 81,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "para para",
+      "zh": "Para Para舞",
+      "desc": "配合欧陆舞曲、以手部动作为主的日本舞蹈。",
+      "kw": "啪啦啪啦舞 / 帕拉帕拉舞 / Para Para / 日本舞蹈 / 舞步 / parapara / パラパラ",
+      "count": 133,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "piggyback",
+      "zh": "背人",
+      "desc": "一人伏在另一人背上被背着的姿势。",
+      "kw": "驮着 / 背背 / 背在背上 / 负在背上 / 背驮 / 人背人 / 肩背 / 背负 / carrying on back / 背负 / おんぶ",
+      "count": 7242,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "searching",
+      "zh": "寻找",
+      "desc": "四处寻找某人或某物的动作",
+      "kw": "搜索 / 查找 / 四处寻找 / 找东西 / 寻物 / 动作",
+      "count": 486,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "summoning",
+      "zh": "召唤",
+      "desc": "借魔法从虚空中唤出生物或物品的行为。",
+      "kw": "召唤术 / 召唤魔法 / 召唤仪式 / 魔法 / 技能",
+      "count": 667,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "wrestling",
+      "zh": "摔跤",
+      "desc": "包括职业摔角等各种摔跤运动",
+      "kw": "摔角 / 摔角运动 / 职业摔角 / 职业摔跤 / 格斗摔跤 / 扭打摔跤 / 摔跤运动 / 摔跤(运动) / 摔跤（运动） / プロレス / 女子プロレス",
+      "count": 3471,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "arm pillow",
+      "zh": "手臂枕头",
+      "desc": "把手臂当枕头趴睡",
+      "kw": "胳膊枕头 / 手枕 / 手臂当枕头 / 胳膊当枕头 / 枕着手臂 / 枕头 / 休息姿势",
+      "count": 848,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "bird on arm",
+      "zh": "鸟在手臂上",
+      "desc": "鸟停在人的手臂上",
+      "kw": "手臂上的鸟 / 鸟停手臂 / 鸟落在手上 / 停在手臂上的鸟 / 鸟类 / 动物",
+      "count": 1258,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "arm around waist",
+      "zh": "单手搂腰",
+      "desc": "一个角色的手臂环绕另一个角色的腰部。",
+      "kw": "姿势 / 亲密",
+      "count": 7031,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "arm around shoulder",
+      "zh": "手臂搂肩",
+      "desc": "单臂搂住他人肩膀",
+      "kw": "搂肩膀 / 搂着肩 / 搭肩 / 手臂搭肩 / 手搭在肩上 / 搂住肩膀 / 手搂肩 / 胳膊搂肩",
+      "count": 10774,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "arm around another's back",
+      "zh": "手臂环抱他人背部",
+      "desc": "手臂环抱到他人背后",
+      "kw": "搂背 / 环抱背部 / 手臂绕到对方背后 / 搂住背 / 手搭在对方背上 / 从背后搂住 / 搭背 / 手臂环绕他人后背 / arm around back / arm behind another's back",
+      "count": 2464,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "arm around another's waist",
+      "zh": "手臂环抱他人腰",
+      "desc": "手臂环抱到他人的腰上。",
+      "kw": "搂腰 / 环抱腰部 / 揽腰 / 搂着腰 / 搂住腰 / 抱腰 / 环住他人腰 / 手搂腰",
+      "count": 7938,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "shared bed",
+      "zh": "同床",
+      "desc": "两个以上角色睡在同一张床上",
+      "kw": "同床共枕 / 共用一张床 / 同睡一张床 / 同床而眠 / 睡在一起 / 共享一张床 / 床 / 亲密",
+      "count": 746,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "breakdance",
+      "zh": "霹雳舞",
+      "desc": "1970年代兴起的霹雳舞/地板舞",
+      "kw": "地板舞 / 街头霹雳舞 / 技巧舞 / 霹雳舞蹈 / 街舞 / ブレイクダンス",
+      "count": 413,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "baby carry",
+      "zh": "怀抱婴儿",
+      "desc": "让婴儿仰躺在双臂中的抱法。",
+      "kw": "抱婴儿 / 婴儿抱法 / 仰抱婴儿 / 婴儿仰躺抱 / 婴儿横抱 / 背小孩 / 婴儿携带",
+      "count": 837,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "child carry",
+      "zh": "抱小孩",
+      "desc": "让孩子坐姿抱在怀里的抱法",
+      "kw": "抱娃 / 怀抱孩子 / 儿童抱 / 怀抱幼儿 / 抱婴儿 / 抱着宝宝 / 儿童怀抱",
+      "count": 2598,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "armpit carry",
+      "zh": "腋下夹持",
+      "desc": "双手从腋下把人或动物提起",
+      "kw": "腋下抱 / 腋下举起 / 腋下托举 / 抱腋下 / 从腋下抱起 / 腋下夹起 / 腋下夹着 / 姿势",
+      "count": 753,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "princess carry",
+      "zh": "公主抱",
+      "desc": "一手托背一手托腿的公主抱",
+      "kw": "公主式抱 / 新娘抱 / 横抱 / 公主式横抱 / 抱公主 / 公主抱式 / 浪漫横抱 / 公主抱姿 / bridal carry / お姫様だっこ / お姫様抱っこ / 姫抱っこ",
+      "count": 20111,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "shoulder carry",
+      "zh": "骑脖子",
+      "desc": "把另一人扛在肩上，被扛者两腿分跨两肩。",
+      "kw": "肩扛 / 肩车 / 骑肩 / 坐肩 / 跨肩 / 骑在肩上 / 肩扛式 / 肩膀上扛人 / shoulder ride / sitting on shoulders / 肩車",
+      "count": 4481,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "fireman's carry",
+      "zh": "消防员抱",
+      "desc": "把人横扛在双肩上的搬运或格斗姿势。",
+      "kw": "消防员扛法 / 消防员式肩扛 / 肩扛式搬运 / 肩扛式抱法 / 横扛在肩 / 消防员搬运 / 扛人 / 姿势 / person over both shoulders / fireman carry / firemans carry",
+      "count": 176,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "reverse princess carry",
+      "zh": "反向公主抱",
+      "desc": "女方抱起男方的公主抱。",
+      "kw": "逆公主抱 / 女抱男公主抱 / 姿势 / 抱姿",
+      "count": 670,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "comforting",
+      "zh": "温馨",
+      "desc": "安慰正在哭泣或痛苦的他人",
+      "kw": "安抚 / 宽慰 / 慰藉 / 安慰他人 / 安抚对方 / 动词 / 动名词 / consoling / 慰める",
+      "count": 2465,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "boss fight",
+      "zh": "BOSS战",
+      "desc": "电子游戏中的首领战",
+      "kw": "首领战 / 头目战 / BOSS战斗 / 关底战 / 电子游戏 / 战斗 / ボス戦",
+      "count": 489,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "food fight",
+      "zh": "食物大战",
+      "desc": "互相投掷食物打闹。",
+      "kw": "扔食物 / 食物混战 / 食物打斗 / 食物互扔 / 丢食物",
+      "count": 58,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "snowball fight",
+      "zh": "打雪仗",
+      "desc": "用雪球互相投掷的嬉戏打闹",
+      "kw": "雪球大战 / 雪仗 / 雪合战 / 掷雪球 / 丢雪球 / 打雪球 / 雪战 / 互扔雪球 / 雪合戦",
+      "count": 672,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "gymnastics",
+      "zh": "体操",
+      "desc": "需要平衡、力量与柔韧的体操运动。",
+      "kw": "体操运动 / 竞技体操 / 徒手体操 / 器械体操 / 体操动作 / 运动 / 体育 / gymnast / 体育 / たいそう / たいいく",
+      "count": 1349,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "rhythmic gymnastics",
+      "zh": "艺术体操",
+      "desc": "使用绳圈球棒等器械的艺术体操",
+      "kw": "韵律体操 / 新体操 / 韵律操 / 体操 / 运动",
+      "count": 735,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "kidnapping",
+      "zh": "绑架",
+      "desc": "违背他人意愿将其掳走的绑架行为",
+      "kw": "诱拐 / 劫持 / 掳走 / 绑票 / 场景 / 犯罪 / 拉致 / 誘拐 / お持ち帰り",
+      "count": 903,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "cat on lap",
+      "zh": "猫在腿上",
+      "desc": "猫趴在人的腿上",
+      "kw": "腿上猫 / 猫坐腿上 / 猫趴在腿上 / 膝上猫 / 猫咪坐腿 / 腿上的猫 / 猫 / 宠物猫",
+      "count": 1231,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "animal on lap",
+      "zh": "腿上有动物",
+      "desc": "动物坐在角色膝盖上",
+      "kw": "膝盖上有动物 / 动物坐在腿上 / 宠物在膝上 / 膝上动物 / 腿上动物 / 宠物在腿上 / 动物依偎",
+      "count": 2727,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "livestream",
+      "zh": "直播",
+      "desc": "实时向观众直播视频的行为",
+      "kw": "生放送 / 实况直播 / 网络直播 / 线上直播 / 视频直播 / 实时直播 / 直播中 / 开播 / twitch stream / streaming / ライブチャット / ライブ配信",
+      "count": 4007,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "mochitsuki",
+      "zh": "捣年糕",
+      "desc": "日本传统用杵臼捣制年糕的活动",
+      "kw": "打年糕 / 舂年糕 / 捣麻糬 / 打麻糬 / 年糕捣制 / 年糕制作 / 日本风 / 节日活动 / mochi pounding / 餅つき",
+      "count": 828,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "mutual hug",
+      "zh": "相互拥抱",
+      "desc": "两人互相环抱对方的拥抱",
+      "kw": "互相拥抱 / 互相抱 / 相拥 / 彼此拥抱 / 拥抱在一起 / 拥抱 / 互动 / 抱き合う",
+      "count": 2093,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "piledriver",
+      "zh": "倒立体位",
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "lap pillow",
+      "zh": "膝枕",
+      "desc": "头枕在他人大腿上的姿势。",
+      "kw": "大腿枕 / 枕膝 / 躺大腿 / 膝上枕 / 姿势 / 亲密 / head in lap / head on lap / hizamakura / lappillow",
+      "count": 12231,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "pipelining",
+      "zh": "流水线",
+      "count": 42,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "protecting",
+      "zh": "保护",
+      "desc": "角色用身体保护他人或物体",
+      "kw": "守护 / 掩护 / 护住 / 庇护 / 保护动作 / 动作 / protect",
+      "count": 1535,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "surrounded",
+      "zh": "包围",
+      "desc": "角色被三个或更多人或物围住",
+      "kw": "被包围 / 围住 / 围困 / 团团围住 / 包抄 / 场景 / 包囲 / チンコ包囲網",
+      "count": 1790,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "apologizing",
+      "zh": "道歉",
+      "desc": "角色道歉或赔罪，有时伴随土下座。",
+      "kw": "赔罪 / 谢罪 / 致歉 / 赔礼 / 认错 / 道歉中 / 土下座道歉 / 道歉场景 / apology",
+      "count": 932,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "cannibalism",
+      "zh": "食人",
+      "desc": "同类相食或人形被当作食物处理",
+      "kw": "吃人 / 同类相食 / 食人癖 / 人吃人 / 吞噬同类 / 食人行为 / 恐怖 / 行为 / 人肉食 / 共食い / 共喰い / カニバリズム",
+      "count": 799,
+      "rating": "g",
+      "nsfw": false,
+      "gore": true
+    },
+    {
+      "en": "crucifixion",
+      "zh": "钉十字架刑",
+      "desc": "把人绑或钉在十字架或柱子上处死的刑罚",
+      "kw": "十字架刑 / 磔刑 / 被钉十字架 / 钉在十字架上 / 十字架处死 / 姿势 / 刑罚 / crucified / nailed to a cross / 磔",
+      "count": 1014,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "hitchhiking",
+      "zh": "搭便车",
+      "desc": "在路边伸手搭顺风车",
+      "kw": "搭顺风车 / 拦车 / 求搭车 / 顺风车 / 搭车 / 路边拦车 / 拇指搭车 / 姿势 / ヒッチハイク / ビッチハイク",
+      "count": 206,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "shoplifting",
+      "zh": "商店行窃",
+      "count": 17,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "magic trick",
+      "zh": "魔术戏法",
+      "desc": "魔术师表演的戏法。",
+      "kw": "戏法 / 魔术表演 / 变戏法 / 奇术 / 变魔术 / 魔术 / 表演 / 幻术 / 手品 / 魔术 / 魔术把戏 / 奇術",
+      "count": 552,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "pet walking",
+      "zh": "遛宠物",
+      "desc": "牵着狗或其他动物外出散步",
+      "kw": "遛狗 / 散步宠物 / 带宠物散步 / 牵宠物散步 / 宠物散步 / 宠物 / 活动 / walking the dog / dog walking / walking pet",
+      "count": 589,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "martial arts",
+      "zh": "武术",
+      "desc": "各种格斗武术的笼统标签，未指明具体流派",
+      "kw": "格斗术 / 武艺 / 功夫 / 格斗技 / 武打 / 搏击 / 格斗 / 武芸 / 武道 / 武術",
+      "count": 1220,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "mixed martial arts",
+      "zh": "综合格斗",
+      "desc": "融合打击、摔跤与地面技的全接触格斗运动",
+      "kw": "混合武术 / 综合格斗术 / 混合格斗 / 综合搏击 / 全接触格斗 / 武术 / 格斗 / mma",
+      "count": 181,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "back-to-back",
+      "zh": "背靠背",
+      "desc": "两人背对着彼此站立。",
+      "kw": "背对背 / 背靠背站立 / 背对背站立 / 姿势 / 双人姿势 / back to back / 背中合わせ",
+      "count": 23313,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "bullfighting",
+      "zh": "斗牛",
+      "count": 30,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "tea ceremony",
+      "zh": "茶道",
+      "desc": "东亚传统的沏茶奉茶礼仪，步骤程式化。",
+      "kw": "茶会 / 茶事 / 敬茶礼仪 / 奉茶仪式 / 茶礼 / 泡茶礼仪 / 茶道仪式",
+      "count": 92,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "mind control",
+      "zh": "精神控制",
+      "desc": "通过洗脑、催眠等手段操控他人思想与行为",
+      "kw": "洗脑 / 精神操控 / 心灵控制 / 思想控制 / 催眠控制 / 精神支配 / 心智控制 / 操纵心智 / brainwashing / 洗脳 / 洗脳装置 / マインドコントロール",
+      "count": 15538,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "sharing food",
+      "zh": "共享食物",
+      "desc": "描绘分享食物、常表亲昵的场景",
+      "kw": "分享食物 / 分食 / 共同进食 / 一起吃东西 / 分吃 / 同吃一份食物 / 共尝美食 / 互动",
+      "count": 971,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "bird on hand",
+      "zh": "手上的鸟",
+      "desc": "鸟停在人的手上",
+      "kw": "手中鸟 / 鸟儿停在手上 / 手上停鸟 / 手托小鸟 / 鸟在手上 / 鸟类 / 手持动物 / bird in hand / bird on finger",
+      "count": 4909,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "butterfly on hand",
+      "zh": "蝴蝶停在手上",
+      "desc": "蝴蝶停在角色的手上或手指上",
+      "kw": "蝴蝶在手上 / 蝴蝶停在手指上 / 手上蝴蝶 / 蝴蝶落手上 / 蝴蝶栖息手上 / 手上的蝴蝶 / 蝴蝶 / 昆虫 / butterfly on finger",
+      "count": 4303,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "jiao bei jiu",
+      "zh": "交杯酒",
+      "count": 22,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "lying on lap",
+      "zh": "躺在腿上",
+      "desc": "躺在他人腿上，仅头部则用膝枕。",
+      "kw": "躺大腿 / 卧在腿上 / 横卧大腿 / 仰卧腿上 / 躺在膝上 / 卧膝 / 枕大腿 / 大腿枕",
+      "count": 1985,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "lying on person",
+      "zh": "躺在人身上",
+      "desc": "躺在另一个角色身上休息",
+      "kw": "躺在别人身上 / 靠在人身上 / 枕在他人身上 / 躺在他人身上 / 躺在角色身上 / 躺在对方身上 / 姿势 / 身体接触 / 躺着别人身上",
+      "count": 8277,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "lying on another",
+      "zh": "躺在另一角色身上",
+      "desc": "躺在另一个角色身上",
+      "kw": "躺在别人身上 / 压在另一人身上 / 趴在另一人身上 / 躺在他人身上 / 靠躺在别人身上 / 姿势",
+      "count": 621,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "mind reading",
+      "zh": "读心术",
+      "desc": "读取他人想法的能力",
+      "kw": "读心 / 心灵读取 / 思维读取 / 读心能力 / 超能力 / 魔法",
+      "count": 611,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "side-by-side",
+      "zh": "侧抱位",
+      "desc": "两个以上角色紧挨着并排站在一起。",
+      "kw": "肩并肩 / 并排站 / 并排排列 / 并排站立 / 排排站 / 并排坐 / 相邻 / 并肩 / side by side / 横に並んで",
+      "count": 16846,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "riding animal",
+      "zh": "骑动物",
+      "desc": "骑在除马以外的动物背上",
+      "kw": "骑乘动物 / 骑兽 / 骑坐骑 / 骑在动物背上 / 骑动物出行 / 骑非马动物 / 动物骑乘 / 骑行",
+      "count": 1336,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "marching band",
+      "zh": "行进乐队",
+      "desc": "边走边演奏的管乐队，多穿军装式制服",
+      "kw": "军乐队 / 仪乐队 / 仪仗乐队 / 行进管乐队 / 鼓号队 / 游行乐队 / 仪仗队 / 表演 / マーチングバンド",
+      "count": 540,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "confrontation",
+      "zh": "对峙",
+      "desc": "敌对双方对峙，常持武器或相互对视。",
+      "kw": "对峙局面 / 剑拔弩张 / 针锋相对 / 对立 / 对持 / 相互对峙 / 敌对对峙 / 姿势 / 対峙",
+      "count": 833,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "riding dragon",
+      "zh": "骑龙",
+      "desc": "骑在龙背上飞行，奇幻题材常见",
+      "kw": "骑乘龙 / 龙骑士 / 骑龙飞行 / 乘龙 / 驾驭龙 / 骑在龙背上 / 幻想 / 骑乘 / dragon rider / dragon riding",
+      "count": 546,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "electrocution",
+      "zh": "触电",
+      "desc": "角色身体被电流通过，可能为意外或折磨。",
+      "kw": "感电 / 电刑 / 电折磨 / 电击责 / 电流刺激 / 电击play / 效果 / 電気責め",
+      "count": 911,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "front-to-back",
+      "zh": "前后相贴",
+      "desc": "两人一前一后、前胸贴后背的姿态",
+      "kw": "前后贴 / 前胸贴后背 / 背后相贴 / 一前一后 / 前后贴贴 / 从前到后 / 排列 / 视角 / 前から後ろへ",
+      "count": 1937,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "playing games",
+      "zh": "玩游戏",
+      "desc": "玩电子游戏、桌游、卡牌等各类游戏",
+      "kw": "游戏 / 打电动 / 玩电子游戏 / 玩游戏机 / 玩桌游 / 进行游戏 / 娱乐 / gaming / playing game / playing video games / girls playing games",
+      "count": 11442,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "playing card game",
+      "zh": "打牌",
+      "desc": "玩扑克、UNO或集换式卡牌等卡牌游戏",
+      "kw": "玩牌 / 打扑克 / 玩卡牌游戏 / 打纸牌 / 玩UNO / 玩集换式卡牌 / 卡牌对战 / 牌局 / card game / playing with cards",
+      "count": 511,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "playing video games",
+      "zh": "玩电子游戏",
+      "desc": "角色正在玩电子游戏",
+      "kw": "打游戏 / 玩游戏 / 打电动 / 玩电动 / 玩游戏机 / 打电玩 / 电子游戏 / 娱乐",
+      "count": 9064,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "rejected kiss",
+      "zh": "被拒绝的吻",
+      "desc": "一方想要亲吻却被对方拒绝或躲开。",
+      "kw": "索吻被拒 / 求吻遭拒 / 拒绝接吻 / 躲吻 / 被拒吻 / 接吻被拒绝 / 互动 / 表情 / kiss attempt / blocking kiss / blocked kiss",
+      "count": 460,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "cat on person",
+      "zh": "猫在人身上",
+      "desc": "猫趴在人的身上",
+      "kw": "猫趴在身上 / 猫在角色身上 / 猫在自己身上 / 猫 / 动物",
+      "count": 219,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "sleeping on person",
+      "zh": "睡在他人身上",
+      "desc": "靠着或倚在他人身体上睡觉。",
+      "kw": "睡在别人身上 / 睡在某人身上 / 靠在他人身上睡觉 / 趴在人身上睡 / 靠人身上睡觉 / 睡在人身上 / 睡姿 / 互动 / sleeping on another",
+      "count": 4783,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "over shoulder",
+      "zh": "扛在肩上",
+      "desc": "把物体扛在一侧肩上的动作",
+      "kw": "扛着 / 肩上扛 / 搭在肩上 / 肩扛 / 扛起 / 肩膀 / 扛物 / 肩上",
+      "count": 17458,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "cat on shoulder",
+      "zh": "肩上的猫",
+      "desc": "猫趴在人的肩上。",
+      "kw": "猫咪趴肩 / 猫上肩 / 猫搭肩 / 猫趴在肩上 / 猫蹲肩 / 肩膀上的猫 / 猫",
+      "count": 1783,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "dog on shoulder",
+      "zh": "肩上的狗",
+      "count": 47,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "bird on shoulder",
+      "zh": "肩上的鸟",
+      "desc": "鸟停在人的肩膀上",
+      "kw": "鸟停在肩膀上 / 肩头鸟 / 肩膀上的鸟 / 肩上小鸟 / 肩上停鸟 / 肩扛小鸟 / 鸟类 / 肩部动物",
+      "count": 3733,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "animal on shoulder",
+      "zh": "肩上动物",
+      "desc": "动物栖息或站在人物肩膀上。",
+      "kw": "肩膀上动物 / 动物在肩上 / 肩上趴动物 / 肩上停动物 / 肩上小动物 / 肩头动物 / 肩上的动物 / 动物",
+      "count": 11912,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "rabbit on shoulder",
+      "zh": "肩上的兔子",
+      "desc": "兔子栖息在人的肩膀上",
+      "kw": "兔子趴在肩上 / 肩上兔子 / 肩扛兔子 / 兔子在肩膀上 / 动物 / 宠物 / bunny on shoulder",
+      "count": 191,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "pokemon on shoulder",
+      "zh": "肩上的宝可梦",
+      "desc": "宝可梦待在角色肩上",
+      "kw": "肩膀上的宝可梦 / 宝可梦在肩上 / 肩上宝可梦 / 肩头宝可梦 / 肩上口袋妖怪 / 肩上神奇宝贝 / 肩上宠物小精灵 / 宝可梦趴在肩上",
+      "count": 2869,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "creature on shoulder",
+      "zh": "肩上生物",
+      "desc": "生物停在角色肩上",
+      "kw": "生物趴在肩上 / 停在肩上的生物 / 肩头生物 / 肩上小动物 / 肩上的生物 / 肩头宠物 / 小动物",
+      "count": 1382,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "hug from side",
+      "zh": "侧面拥抱",
+      "desc": "从旁边抱住对方",
+      "kw": "侧抱 / 从侧边拥抱 / 侧身拥抱 / 侧面抱 / 拥抱 / 动作",
+      "count": 874,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "water torture",
+      "zh": "水刑",
+      "count": 18,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "waltz (dance)",
+      "zh": "华尔兹舞",
+      "desc": "三拍节奏、双人旋转的交际舞",
+      "kw": "华尔兹 / 圆舞 / 慢三步 / 华尔兹舞蹈 / 快三步 / 舞蹈 / 舞步 / ワルツ",
+      "count": 361,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "weightlifting",
+      "zh": "举重",
+      "desc": "在健身房用哑铃杠铃进行的举重锻炼。",
+      "kw": "举重运动 / 杠铃训练 / 力量训练 / 举铁 / 撸铁 / 哑铃训练 / 杠铃举重 / 负重训练 / lifting weights / 重量挙げ",
+      "count": 1998,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "animal on back",
+      "zh": "背部动物",
+      "desc": "动物趴在角色背上",
+      "kw": "动物趴在背上 / 背上有动物 / 背负动物 / 动物在背后 / 背驮动物 / 动物",
+      "count": 511,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "riding bicycle",
+      "zh": "骑自行车",
+      "desc": "骑着自行车行进",
+      "kw": "骑单车 / 骑脚踏车 / 骑乘自行车 / 踩自行车 / 骑自行车行进 / 骑行自行车 / 骑行 / 自行车运动",
+      "count": 625,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "shared blanket",
+      "zh": "共享毯子",
+      "desc": "与他人共用一条毯子",
+      "kw": "共用毯子 / 合盖毯子 / 同盖一条毯 / 共用毛毯 / 共享毛毯 / 一起盖毯 / 同裹毯子 / 毯子",
+      "count": 1135,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "family bonding",
+      "zh": "家庭互动",
+      "desc": "家庭成员共度时光，表现亲情",
+      "kw": "家庭相处 / 亲子时光 / 家人共处 / 家庭温馨 / 阖家欢乐 / 家庭团聚 / 亲子互动 / 天伦之乐 / 一家団栾",
+      "count": 2946,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "caramelldansen",
+      "zh": "扭腰摇摆舞(Caramelldansen)",
+      "desc": "瑞典组合Caramell的舞曲/电子歌曲，因加速版配《Popotan》角色舞蹈视频而流行。",
+      "kw": "舞蹈 / 网络迷因",
+      "count": 700,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "pizza delivery",
+      "zh": "披萨外送",
+      "desc": "把披萨送到顾客家中的场景。",
+      "kw": "披萨递送 / 披萨外卖 / 送披萨 / 披萨配送 / 披萨送货 / 外卖披萨 / 披萨外送员 / 外卖 / 宅配ピザ",
+      "count": 219,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding person",
+      "zh": "抱人（泛指）",
+      "desc": "指抱着另一个人的动作。",
+      "kw": "抱着人 / 拥抱 / 抱持 / 肢体接触",
+      "count": 1848,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding with tail",
+      "zh": "用尾巴握住",
+      "desc": "用尾巴卷住或握住物品。",
+      "kw": "用尾巴拿 / 尾巴卷住 / 尾巴抓取 / 用尾巴夹住 / 尾巴缠住物品 / 用尾巴拿着 / 尾巴 / 动作 / tail hold",
+      "count": 1720,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "lifting person",
+      "zh": "将人抱起",
+      "desc": "把人物整个人举离地面",
+      "kw": "抱起别人 / 举起别人 / 抬人 / 把人抱起 / 抱人 / 举人 / 托起别人 / 抬起别人 / lifting another / 被抬起的人",
+      "count": 10785,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "through medium",
+      "zh": "穿出媒介",
+      "desc": "角色穿过或钻出所在媒介（如书页、屏幕）",
+      "kw": "穿透媒介 / 从媒介中钻出 / 穿出画面 / 从屏幕钻出 / 从书页出来 / 隔着媒介 / 透过 / 效果",
+      "count": 2528,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "riding pokemon",
+      "zh": "骑宝可梦",
+      "desc": "骑在宝可梦身上",
+      "kw": "骑乘宝可梦 / 骑着宝可梦 / 骑在宝可梦身上 / 宝可梦骑乘 / 骑乘口袋妖怪 / 宝可梦 / 骑乘",
+      "count": 2558,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "through portal",
+      "zh": "穿过传送门",
+      "desc": "角色或物体一部分在传送门内、一部分在外",
+      "kw": "穿越传送门 / 通过传送门 / 半身入传送门 / 传送门穿越 / 跨过传送门 / 进入传送门 / 传送",
+      "count": 387,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "through screen",
+      "zh": "穿出屏幕",
+      "desc": "从电视或电脑屏幕中钻出，如贞子",
+      "kw": "从屏幕钻出 / 破屏而出 / 屏幕穿越 / 爬出电视 / 钻出屏幕 / 跳出屏幕 / 穿过屏幕 / 特效 / coming out of screen / through computer / through television",
+      "count": 1643,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "taking shelter",
+      "zh": "避雨",
+      "desc": "在屋檐、桥下或树下躲避风雨等恶劣天气",
+      "kw": "躲雨 / 避风雨 / 躲避风雨 / 躲雨处 / 檐下避雨 / 树下避雨 / 避雨处 / 躲雨亭 / 雨宿り",
+      "count": 669,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "playing sports",
+      "zh": "进行体育运动",
+      "desc": "正在进行某项体育运动的场景",
+      "kw": "做运动 / 运动 / 体育活动 / 运动赛 / 运动竞技 / 参加运动 / 运动中 / sports / sport",
+      "count": 4666,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "standing carry",
+      "zh": "站立抱起",
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "standing on shoulder",
+      "zh": "肩上站立",
+      "desc": "站在他人肩膀上的姿势",
+      "kw": "踩在肩膀上 / 立于肩膀 / 站肩 / 站在肩上 / 踩肩 / 立于肩膀之上 / 姿势 / 互动",
+      "count": 128,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "hugging viewer",
+      "zh": "拥抱观者",
+      "desc": "面向观者准备给予拥抱",
+      "kw": "拥抱观看者 / 面向观者拥抱 / 扑向观者 / 求抱抱 / 第一人称拥抱 / 第一人称即将拥抱 / 拥抱视角 / 即将被拥抱 / incoming hug / 第一人称即将拥抱",
+      "count": 1807,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "attacking viewer",
+      "zh": "攻击观看者",
+      "desc": "角色作势要向画面外的观看者攻击。",
+      "kw": "攻击观众 / 袭击观众 / 向观看者攻击 / 迎面攻击 / 攻击画面外 / 攻击视角 / 准备攻击观看者 / incoming attack",
+      "count": 5902,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "through window",
+      "zh": "穿过窗户",
+      "desc": "角色穿过窗框或半身探出窗外",
+      "kw": "从窗户穿过 / 探出窗外 / 钻窗户 / 穿窗 / 通过窗户 / 跨越窗户 / 透过窗户 / 视角",
+      "count": 559,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "hug from behind",
+      "zh": "背后拥抱",
+      "desc": "从背后抱住对方；区别于从背后抓握。",
+      "kw": "背后抱 / 后抱 / 从后面抱 / 背部拥抱 / 身后抱 / 背后环抱 / 从背后抱住 / 环抱腰 / back hug",
+      "count": 40013,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "element bending",
+      "zh": "御元素术",
+      "desc": "操控水、火、土、气等元素的能力",
+      "kw": "元素操控 / 御术 / 元素御术 / 操控元素 / 元素控制 / 运元素术 / 四大元素操控 / 魔法",
+      "count": 509,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "forced dressing",
+      "zh": "强制换装",
+      "desc": "强迫他人穿上指定服装。",
+      "kw": "强迫变装 / 强制穿衣 / 强迫更衣 / 被迫穿衣服 / 强行换装 / forced cosplay",
+      "count": 63,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "track and field",
+      "zh": "田径",
+      "desc": "包含跑跳投等项目的田径运动",
+      "kw": "田径运动 / 田径比赛 / 田径项目 / 陆上竞技 / 陆上运动 / 田径队 / 田径赛 / 体育 / 陆上 / 陆上部 / 陸上 / 陸上部",
+      "count": 1458,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "multiple riders",
+      "zh": "多人骑乘",
+      "desc": "多人骑乘同一物体或动物",
+      "kw": "两人共乘 / 多人共乘 / 双人骑乘 / 多人同骑 / 骑乘多人 / 两人乘 / 骑乘 / 同时骑乘 / riding double / 二人乗り",
+      "count": 2058,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "sitting on head",
+      "zh": "坐在头上",
+      "desc": "坐在他人头顶或头上",
+      "kw": "坐头 / 坐在头顶 / 骑在头上 / 坐在人头上 / 坐头上 / 姿势 / 互动 / head sitting",
+      "count": 626,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "sitting on shoulder",
+      "zh": "坐在肩膀上",
+      "desc": "坐在他人单侧肩膀上，非双肩背。",
+      "kw": "坐在肩头 / 骑在肩膀上 / 坐一侧肩上 / 肩坐 / 姿势",
+      "count": 1398,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "shared umbrella",
+      "zh": "共用雨伞",
+      "desc": "两人以上共撑一把伞。",
+      "kw": "共撑一把伞 / 同撑一把伞 / 同伞共撑 / 合撑一把伞 / 共享雨伞 / 同伞 / 共伞 / 共享伞 / sharing umbrella / 相合傘",
+      "count": 3159,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "dressing another",
+      "zh": "帮他人穿衣",
+      "desc": "帮他人穿衣或整理衣物",
+      "kw": "给别人穿衣 / 替别人穿衣服 / 帮人穿衣服 / 为他人穿衣 / 替人更衣 / 帮人整理衣物 / 为他人着装 / 着装",
+      "count": 1429,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "dip (dance move)",
+      "zh": "下腰（舞步）",
+      "desc": "双人舞中一方后仰下腰的动作",
+      "kw": "下腰舞步 / 后仰下腰 / 双人舞下腰 / 舞蹈下腰 / 浸身舞步 / 舞蹈 / 姿势",
+      "count": 273,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "shared earphones",
+      "zh": "共享耳机",
+      "desc": "两人各戴一只耳机共用一副耳机。",
+      "kw": "共用耳机 / 同听耳机 / 耳机分享 / 一人一只耳机 / 共戴耳机 / 分戴耳机 / 耳机 / 配饰 / イヤホン半分こ",
+      "count": 1425,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "circle formation",
+      "zh": "圆形阵型",
+      "desc": "三人以上头朝中心呈圆形排列",
+      "kw": "圆形构图 / 环状排列 / 围成一圈 / 首尾相接圆阵 / 圆心构图 / 百合曼荼罗 / 阵型 / circular formation / radial layout",
+      "count": 1383,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "misunderstanding",
+      "zh": "误会",
+      "desc": "角色错误解读他人的话语或行为，常用于喜剧",
+      "kw": "误解 / 错解 / 会错意 / 曲解 / 领会错误 / 情节 / 场景 / 誤解 / 勘違い",
+      "count": 1817,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "talking on phone",
+      "zh": "打电话",
+      "desc": "通过电话与他人通话。",
+      "kw": "通电话 / 讲电话 / 接电话 / 电话通话 / 煲电话粥 / 在通话 / on phone / 电话中 / 通话 / 通话中",
+      "count": 4501,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "arms around waist",
+      "zh": "双臂搂腰",
+      "desc": "一个角色用双臂环抱另一个角色的腰部",
+      "kw": "搂腰 / 拥抱 / 姿势",
+      "count": 2816,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "arms around another's back",
+      "zh": "双臂环抱他人背部",
+      "desc": "双臂环抱到他人背后",
+      "kw": "双臂环抱背 / 背后环抱 / 从背后抱住 / 环抱他人背部 / 双臂环绕他人腰背 / 双手环绕他人后背 / 双臂拥抱 / 亲密姿势 / arms around back / arms behind another's back",
+      "count": 1230,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "arms around another's waist",
+      "zh": "环抱他人腰部",
+      "desc": "一人双臂环抱另一人的腰部。",
+      "kw": "搂腰 / 抱腰 / 双手环抱腰 / 环抱腰 / 双臂环腰 / 环住他人的腰 / 双臂搂腰 / 双手揽腰 / arms around waist",
+      "count": 3336,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "dodgeball (sport)",
+      "zh": "躲避球",
+      "desc": "两队互相投球攻击对手的运动。",
+      "kw": "闪避球 / 躲避球运动 / 丢球游戏 / 球类运动",
+      "count": 130,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "leaning on person",
+      "zh": "靠在人身上",
+      "desc": "身体靠在另一个人身上，表现出亲昵或依靠。",
+      "kw": "倚靠别人 / 靠在他人身上 / 依偎在人身上 / 靠着人 / 倚在人身上 / 姿势 / leaning on another / 倚靠在别人身上",
+      "count": 11328,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "bread eating race",
+      "zh": "叼面包竞走",
+      "desc": "用嘴叼住悬挂的面包再跑的赛跑游戏。",
+      "kw": "吃面包比赛 / 叼面包赛跑 / 咬面包赛跑 / 吃面包竞赛 / 面包赛跑 / 叼面包比赛 / 比赛 / bread eating contest / パン食い競争 / パン食い競走",
+      "count": 218,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "motteke! serafuku",
+      "zh": "拿去吧！水手服",
+      "desc": "《幸运星》片头曲《拿去吧！水手服》的舞蹈场景",
+      "kw": "拿去吧水手服 / 拿去吧！水兵服 / 幸运星片头曲拿去吧水手服 / 幸运星OP拿去吧水手服 / 水手服 / 制服 / 校服 / motekke! serafuku / もってけ!セーラーふく",
+      "count": 266,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "intertwined tails",
+      "zh": "尾巴缠绕",
+      "desc": "两人的尾巴相互缠绕",
+      "kw": "交织在一起的尾巴 / 尾巴相互缠绕 / 缠绕的尾巴 / 尾巴纠缠 / 双尾交缠 / 尾巴 / 动物特征 / 絡みつく尻尾 / 尾巴缠绕在一起",
+      "count": 987,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "hugging another's tail",
+      "zh": "拥抱他人的尾巴",
+      "desc": "抱住别人的尾巴",
+      "kw": "抱别人的尾巴 / 抱住他人尾巴 / 搂住别人的尾巴 / 抱尾巴 / 抱着别人的尾巴 / 拥抱 / 尾巴互动",
+      "count": 591,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "sleeping together",
+      "zh": "同睡",
+      "desc": "多人一起睡在床上或别处",
+      "kw": "一起睡 / 一起睡觉 / 同床共眠 / 共眠 / 同眠 / 同床 / 姿势 / 亲密 / couple lying together",
+      "count": 797,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "basketball (sport)",
+      "zh": "篮球运动",
+      "desc": "两队各五人、把球投入篮筐得分的运动。",
+      "kw": "篮球 / 打篮球 / 篮球比赛 / 篮球赛 / 篮球(运动) / 体育运动 / 球类运动 / 笼球 / 篭球",
+      "count": 3589,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "playing instrument",
+      "zh": "演奏乐器",
+      "desc": "角色正在演奏某种乐器",
+      "kw": "弹奏乐器 / 演奏 / 弹乐器 / 吹奏乐器 / 拉乐器 / 玩乐器 / 奏乐 / 乐器演奏 / playing musical instrument",
+      "count": 21483,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "the monkey (dance)",
+      "zh": "猴子舞",
+      "desc": "1963年随两首R&B歌曲流行起来的新奇舞蹈。",
+      "kw": "猴舞 / 猴子之舞 / 猴子舞蹈 / 舞蹈 / 动作",
+      "count": 180,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "animal around neck",
+      "zh": "挂在颈部的动物",
+      "desc": "像皮草围脖一样围在脖子上的动物。",
+      "kw": "动物围脖 / 围在脖子上的动物 / 颈上动物 / 动物披肩 / 动物围巾 / 脖子上挂动物 / 动物环绕颈部 / 动物围颈",
+      "count": 1057,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "volleyball (sport)",
+      "zh": "排球",
+      "desc": "排球运动。",
+      "kw": "排球运动 / 排球赛 / 打排球 / 排球比赛 / 排球（运动） / 运动 / 人物 / 沙滩排球 / volleyball",
+      "count": 4481,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "assisted stretching",
+      "zh": "辅助拉伸",
+      "desc": "一人帮助另一人做拉伸",
+      "kw": "协助拉伸 / 帮助拉伸 / 被动拉伸 / 双人拉伸 / 辅助拉筋 / 瑜伽 / 运动",
+      "count": 503,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "tied up (nonsexual)",
+      "zh": "捆绑（非性）",
+      "desc": "非色情语境下的身体拘束，常用于搞笑或剧情",
+      "kw": "非性捆绑 / 被绑（非色情） / 一般捆绑 / 喜剧捆绑 / 非色情拘束 / 被捆住 / 绑住 / 捆绑 (非色情) / tied / tied up / 被绑（非性关系） / 緊縛",
+      "count": 4945,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "shoulder-to-shoulder",
+      "zh": "肩并肩",
+      "desc": "角色肩膀直接贴在一起的并排姿势",
+      "kw": "肩靠肩 / 肩膀贴肩膀 / 并肩 / 肩并着肩 / 姿势 / 并排 / 靠肩",
+      "count": 506,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "drying another's hair",
+      "zh": "帮他人擦干头发",
+      "desc": "帮别人把湿头发弄干",
+      "kw": "帮别人擦干头发 / 替他人弄干头发 / 为他人擦干头发 / 帮他人吹干头发 / 擦干对方头发 / 擦干他人头发 / 护理 / 吹干头发",
+      "count": 842,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "lap pillow invitation",
+      "zh": "膝枕邀请",
+      "desc": "角色邀请他人把头枕在自己膝上。",
+      "kw": "邀请膝枕 / 请人躺膝 / 邀请躺大腿 / 请求膝枕 / 让人膝枕 / 亲密动作 / 日式姿势",
+      "count": 1414,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "hugging another's leg",
+      "zh": "抱住别人的腿",
+      "desc": "抱住或缠住别人的腿",
+      "kw": "抱别人大腿 / 抱着别人的腿 / 抱住他人的腿 / 缠住别人的腿 / 抱着另一个的腿 / 抱他人腿 / 抱腿 / 腿部拥抱 / hugging another's legs / leg cling",
+      "count": 1142,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "american football (sport)",
+      "zh": "美式橄榄球（运动）",
+      "desc": "主要在北美进行的美式橄榄球运动",
+      "kw": "美式足球 / 橄榄球 / 美式橄榄球运动 / 美式橄榄球比赛 / 美式足球运动 / 美式橄榄球 / 橄榄球运动",
+      "count": 271,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "sharing an umbrella in the rain",
+      "zh": "在雨里共撑一把伞",
+      "rating": "g",
+      "nsfw": false,
+      "isPhrase": true
+    },
+    {
+      "en": "sitting back to back on the floor",
+      "zh": "背靠背坐在地上",
+      "rating": "g",
+      "nsfw": false,
+      "isPhrase": true
+    },
+    {
+      "en": "dancing together with hands linked",
+      "zh": "牵着手一起跳舞",
+      "rating": "g",
+      "nsfw": false,
+      "isPhrase": true
+    },
+    {
+      "en": "facing each other at a short distance",
+      "zh": "面对面站得很近",
+      "rating": "g",
+      "nsfw": false,
+      "isPhrase": true
+    },
+    {
+      "en": "holding hands while walking side by side",
+      "zh": "并肩走着牵着手",
+      "rating": "g",
+      "nsfw": false,
+      "isPhrase": true
+    },
+    {
+      "en": "one person carrying another on their back",
+      "zh": "一个人背着另一个人",
+      "rating": "g",
+      "nsfw": false,
+      "isPhrase": true
+    },
+    {
+      "en": "embracing tightly with faces close together",
+      "zh": "紧紧相拥脸贴得很近",
+      "rating": "g",
+      "nsfw": false,
+      "isPhrase": true
+    }
+  ]
+}

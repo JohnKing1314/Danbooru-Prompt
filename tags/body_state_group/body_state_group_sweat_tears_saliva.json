@@ -1,0 +1,327 @@
+{
+  "id": "sweat_tears_saliva",
+  "name": "汗泪唾液与呼吸",
+  "icon": "💦",
+  "parentId": "body_state_group",
+  "level": 2,
+  "order": 1,
+  "file": "body_state_group/body_state_group_sweat_tears_saliva.json",
+  "updatedAt": "2026-12-02T06:01:47.877Z",
+  "children": [],
+  "tags": [
+    {
+      "en": "wet",
+      "zh": "湿",
+      "desc": "被水或液体浸湿的状态。",
+      "kw": "湿身 / 湿透 / 湿漉漉 / 湿淋淋 / 淋湿 / 沾湿 / 湿润 / 湿衣服 / soaked / wet body / wet skin / 濡れ",
+      "count": 199425,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "wet face",
+      "zh": "湿脸",
+      "desc": "脸部明显被水打湿。",
+      "kw": "脸部湿了 / 满脸是水 / 脸上有水 / 湿润的脸 / 脸被弄湿 / 被水打湿的脸 / 湿透的脸",
+      "count": 1084,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "wet skin",
+      "zh": "湿身",
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "drool",
+      "zh": "流口水",
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "sweat",
+      "zh": "流汗",
+      "desc": "身体上的汗珠",
+      "kw": "汗 / 汗珠 / 大汗淋漓 / 汗液 / 身体液体 / sweating / 汗液 / 汗だく",
+      "count": 795081,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "nervous sweat",
+      "zh": "冷汗",
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "tears",
+      "zh": "眼泪",
+      "desc": "眼睛分泌的泪水，通常在哭或笑时流出。",
+      "kw": "泪水 / 泪 / 泪珠 / 哭泣眼泪 / 泪滴 / 哭泣 / 表情 / tear / 涙",
+      "count": 300458,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "happy tears",
+      "zh": "喜极而泣",
+      "desc": "因喜悦而非悲伤流下的眼泪",
+      "kw": "开心的眼泪 / 喜悦的泪水 / 高兴泪 / 感动泪 / 幸福泪 / 喜泪 / 表情 / 泪水 / 嬉し涙",
+      "count": 4377,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "streaming tears",
+      "zh": "泪流不止",
+      "desc": "眼泪呈两道柱状流下或向两侧喷出的表现",
+      "kw": "泪流满面 / 泪流成行 / 泪流成柱 / 眼泪直流 / 流眼泪 / 眼泪汪汪 / 泪如泉涌 / 泪水直流",
+      "count": 13757,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "breath",
+      "zh": "白气",
+      "desc": "冷天呼出的白色哈气。",
+      "kw": "哈气 / 吐息 / 呼气 / 白色哈气 / 哈出的白气 / 冷气 / 呼吸白雾 / 呼吸",
+      "count": 65998,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "white breath",
+      "zh": "白气",
+      "desc": "F&C于2004年发售的视觉小说，角色设计为桥本タカシ",
+      "count": 70,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "saliva",
+      "zh": "唾液",
+      "desc": "口中分泌液体，流出时用流口水。",
+      "kw": "口水 / 涎水 / 涎 / 流口水 / 哈喇子 / 吐沫 / 唾沫 / 口涎 / drool / spit",
+      "count": 155916,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "sweaty",
+      "zh": "出汗",
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "very sweaty",
+      "zh": "大汗淋漓",
+      "desc": "大量出汗、汗珠四溅的状态",
+      "kw": "大量出汗 / 汗流浃背 / 汗水淋漓 / 狂出汗 / 汗如雨下 / 全身是汗 / 出汗很多 / 汗珠四溅",
+      "count": 14611,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "drooling",
+      "zh": "流口水",
+      "desc": "唾液从嘴角流出",
+      "kw": "流涎 / 流唾沫 / 嘴角流口水 / 滴口水 / 淌口水 / 流哈喇子 / 垂涎 / 表情 / saliva drip / よだれ",
+      "count": 82767,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "sweating",
+      "zh": "流汗",
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "nervous sweating",
+      "zh": "紧张出汗",
+      "desc": "因极度紧张、羞耻或恐惧而大量出汗",
+      "kw": "冷汗 / 焦虑出汗 / 紧张冒汗 / 冷汗直流 / 冒冷汗 / 表情 / 汗水 / 紧张 / sweating profusely / cold sweat / 冷や汗",
+      "count": 26703,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "ear blush",
+      "zh": "耳朵红晕",
+      "desc": "耳朵泛红，表示极度害羞。",
+      "kw": "耳朵泛红 / 耳朵红 / 耳红 / 双耳泛红 / 耳尖红 / 耳朵发红 / 脸红 / 害羞",
+      "count": 20592,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "body blush",
+      "zh": "身体泛红",
+      "desc": "脸部以外身体部位的红晕",
+      "kw": "身体红晕 / 身体潮红 / 身体发红 / 身上红晕 / 身体红潮 / 红晕 / 身体",
+      "count": 8153,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "knee blush",
+      "zh": "膝盖红晕",
+      "desc": "膝盖部位泛起如脸红的红晕。",
+      "kw": "膝盖泛红 / 膝盖发红 / 膝盖腮红 / 膝盖脸红 / 膝部红晕 / 膝红 / 膝盖潮红 / 膝盖粉红",
+      "count": 1327,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "nose blush",
+      "zh": "鼻尖泛红",
+      "desc": "脸红蔓延到鼻梁处。",
+      "kw": "鼻梁红晕 / 鼻子红晕 / 鼻头红晕 / 鼻子发红 / 脸红到鼻子 / 鼻梁泛红 / 鼻红 / 赤面",
+      "count": 152965,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "shoulder blush",
+      "zh": "肩部红晕",
+      "desc": "角色肩膀部位泛红，类似脸红的表现。",
+      "kw": "肩膀红晕 / 肩红 / 肩部泛红 / 红晕 / 肩部 / 害羞",
+      "count": 3194,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "sweatdrop",
+      "zh": "汗滴",
+      "desc": "漫画中表示紧张或尴尬的一大滴汗。",
+      "kw": "大汗滴 / 冒汗 / 冷汗 / 尴尬汗 / 表情符号 / 害羞 / sweat drop / sweatdrops / sweat drops / 汗マーク",
+      "count": 337788,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "small sweatdrop",
+      "zh": "小汗滴",
+      "desc": "角色脸上表示无奈或惊讶的小汗滴",
+      "kw": "小汗珠 / 汗滴 / 一滴汗 / 冷汗 / 小冷汗 / 表情",
+      "count": 15529,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "comedic sweatdrop",
+      "zh": "夸张汗滴",
+      "desc": "夸张的大汗滴，用于表现尴尬或紧张",
+      "kw": "搞笑汗滴 / 大汗珠 / 漫画汗滴 / 巨大汗滴 / 汗滴标记 / 尴尬汗滴 / 冷汗 / 汗滴 / 汗マーク",
+      "count": 1617,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "flying sweatdrops",
+      "zh": "飞舞汗滴",
+      "desc": "汗滴从身体飞溅，表示紧张或无语。",
+      "kw": "飞汗 / 汗滴飞溅 / 飞溅的汗珠 / 汗珠飞起 / 汗滴飘飞 / 汗水飞溅 / 飞溅汗滴 / 飞溅的汗滴 / flying sweatdrop / 汗マーク / ぼのぼの汗",
+      "count": 131452,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "hand blush",
+      "zh": "手部泛红",
+      "desc": "手上表现出的脸红泛红效果。",
+      "kw": "手发红 / 手部红晕 / 手红 / 手背泛红 / 手心泛红 / 手上红晕 / 表情 / 害羞",
+      "count": 1174,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "runny nose",
+      "zh": "流鼻涕",
+      "desc": "感冒或哭泣时鼻子流出鼻涕。",
+      "kw": "鼻涕 / 鼻水 / 流鼻水 / 清鼻涕 / 流清涕 / 挂鼻涕 / 鼻水滴落 / 淌鼻涕 / nosedrip / nose drip",
+      "count": 1282,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "nose bubble",
+      "zh": "鼻涕泡",
+      "desc": "睡着或困倦时鼻子冒出的鼻涕泡",
+      "kw": "鼻泡 / 鼻涕泡泡 / 鼻提灯 / 鼻灯泡 / 鼻水泡 / 睡泡 / 鼻涕 / 表情 / snot bubble / 鼻ちょうちん",
+      "count": 4565,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "sweaty feet",
+      "zh": "汗湿的脚",
+      "desc": "出汗而潮湿的脚",
+      "kw": "汗脚 / 出汗的脚 / 湿脚 / 汗淋淋的脚 / 脚汗 / 恋足 / 湿润脚部 / sweaty foot",
+      "count": 641,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "mouth drool",
+      "zh": "口水痕",
+      "desc": "用嘴部轮廓凹陷表现流涎的画法，而非实际唾液。",
+      "kw": "嘴角流口水 / 口角流涎 / 嘴部凹痕流涎 / 口腔流涎 / 流口水（嘴部轮廓） / 垂涎 / 流口水 / 口水 / 唾液凹痕",
+      "count": 15365,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "sweat stain",
+      "zh": "汗渍",
+      "desc": "汗水渗入物体留下的深色痕迹",
+      "kw": "汗迹 / 汗印 / 汗斑 / 汗水痕迹 / 身体液体",
+      "count": 533,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "saliva trail",
+      "zh": "唾液拉丝",
+      "desc": "两点间悬空的唾液丝，接吻后常见",
+      "kw": "口水拉丝 / 唾液丝 / 口水丝 / 唾液线 / 口水线 / 牵丝 / 拉丝 / 银丝 / saliva string / spit trail / 唾液ブリッジ / 糸引き",
+      "count": 29001,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "steaming body",
+      "zh": "身体冒热气",
+      "desc": "角色身体上冒出蒸汽或热气",
+      "kw": "身体冒蒸汽 / 蒸汽身体 / 热气蒸腾 / 汗气蒸腾 / 身体冒烟 / 身体散发蒸汽 / 冒热气的身体 / 热气效果 / 発情 / 蒸れ",
+      "count": 44605,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "sweat on body",
+      "zh": "身体出汗",
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "sweaty armpits",
+      "zh": "腋下出汗",
+      "desc": "因炎热、运动或紧张而汗湿的腋下。",
+      "kw": "腋汗 / 腋下流汗 / 汗湿腋下 / 腋窝出汗 / 腋下汗湿 / 腋下湿透 / 汗水 / 身体状态 / 脇汗",
+      "count": 5191,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "tears from one eye",
+      "zh": "单眼流泪",
+      "desc": "只有一只眼睛流泪，常用于表现隐忍的悲伤",
+      "kw": "单眼哭泣 / 一只眼流泪 / 只淌一只眼 / 单眼落泪 / 一眼流泪 / 独眼流泪 / 泪眼 / 表情 / crying with one eye",
+      "count": 514,
+      "rating": "g",
+      "nsfw": false
+    }
+  ]
+}

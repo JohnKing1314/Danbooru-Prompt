@@ -3,10 +3,10 @@
   "name": "动作",
   "icon": "🏃",
   "level": 1,
-  "order": 3,
+  "order": 4,
   "file": "action_group/action_group.json",
   "subDir": "action_group",
-  "updatedAt": "2026-11-18T05:36:30.171Z",
+  "updatedAt": "2026-12-02T06:01:47.861Z",
   "children": [
     {
       "id": "pose",
@@ -17,38 +17,52 @@
     },
     {
       "id": "head_action",
-      "name": "头部动作",
+      "name": "头部",
       "icon": "🗣️",
       "order": 2,
       "file": "action_group/action_group_head_action.json"
     },
     {
       "id": "mouth_action",
-      "name": "嘴部动作",
+      "name": "嘴部",
       "icon": "👄",
       "order": 3,
       "file": "action_group/action_group_mouth_action.json"
     },
     {
-      "id": "hand_action",
-      "name": "手部动作",
+      "id": "hand_gesture",
+      "name": "手势",
       "icon": "✋",
       "order": 4,
-      "file": "action_group/action_group_hand_action.json"
+      "file": "action_group/action_group_hand_gesture.json"
+    },
+    {
+      "id": "holding_action",
+      "name": "持物与操作",
+      "icon": "🤲",
+      "order": 5,
+      "file": "action_group/action_group_holding_action.json"
     },
     {
       "id": "foot_action",
-      "name": "脚部动作",
+      "name": "腿脚",
       "icon": "🦶",
-      "order": 5,
+      "order": 6,
       "file": "action_group/action_group_foot_action.json"
     },
     {
-      "id": "interaction",
-      "name": "互动与行为",
+      "id": "social_interaction",
+      "name": "日常双人互动",
+      "icon": "🤝",
+      "order": 7,
+      "file": "action_group/action_group_social_interaction.json"
+    },
+    {
+      "id": "sexual_action",
+      "name": "亲密与性行为",
       "icon": "💞",
-      "order": 6,
-      "file": "action_group/action_group_interaction.json"
+      "order": 8,
+      "file": "action_group/action_group_sexual_action.json"
     }
   ]
 }

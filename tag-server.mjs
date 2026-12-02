@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 /**
- * Danbooru Prompt V1.0 · 标签库、角色库、角色图片(img/)、排序布局与帮助文档本地同步服务 (零依赖 Node.js 标准库实现)
+ * Danbooru Prompt V1.1 · 标签库、角色库、角色图片(img/)、排序布局与帮助文档本地同步服务 (零依赖 Node.js 标准库实现)
  * 作用：
  * 1. 托管 danbooru_prompt.html、logo.ico、help.md、update.md、layout-order.json、tags/、characters/ 与 img/ 外部目录
  * 2. 提供 REST API 扫描与实时更新 tags/<major>/<major>.json 及 tags/<major>/<major>_<sub>.json 二级标签库、
@@ -16,7 +16,7 @@ import { execFile } from 'node:child_process';
 import { buildAppEntryHtml } from './js/app-shell.mjs';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
-const PORT = Number(process.env.PORT || 8177);
+const PORT = Number(process.env.PORT || 18177);
 const TAGS_DIR = path.join(__dirname, 'tags');
 const CHARS_DIR = path.join(__dirname, 'tags', '_characters_');
 const IMG_DIR = path.join(__dirname, 'img');
@@ -36,6 +36,11 @@ ensureDir(IMG_DIR);
 
 function safeId(id) {
   return String(id || '').trim().replace(/[^a-zA-Z0-9_-]/g, '_');
+}
+
+function isReservedTagDir(id) {
+  const s = safeId(id);
+  return !s || s === '_characters_' || s === 'characters' || s.startsWith('_');
 }
 
 function cleanSubShortId(mid, sid) {
@@ -72,6 +77,11 @@ function safeImgBaseName(name) {
     .trim();
 }
 
+function isInsideDir(baseDir, targetPath) {
+  const rel = path.relative(path.resolve(baseDir), path.resolve(targetPath));
+  return !!rel && !rel.startsWith('..') && !path.isAbsolute(rel);
+}
+
 function readJsonSafe(filePath) {
   try {
     if (!fs.existsSync(filePath)) return null;
@@ -91,12 +101,12 @@ function writeJsonPretty(filePath, data) {
  */
 
 
-// ===== V1.0 统一库目录管理 (libraries/random_schemes, libraries/templates, libraries/presets) =====
+// ===== V1.1 统一库目录管理 (libraries/random_schemes, libraries/templates, libraries/presets) =====
 const LIBRARIES_DIR = path.join(__dirname, 'libraries');
 const VALID_LIB_KINDS = new Set(['random_schemes', 'templates', 'presets']);
 
 function safeLibFileId(rawId) {
-  return String(rawId || '').replace(/[^a-zA-Z0-9_-]+/g, '_').replace(/^_+|_+$/g, '') || ('item_' + Date.now().toString(36));
+  return String(rawId || '').replace(/[^a-zA-Z0-9_-]+/g, '_').replace(/^_+|_+$/g, '');
 }
 
 function syncLibrariesLoader() {
@@ -123,15 +133,15 @@ function syncLibrariesLoader() {
       });
     }
     fs.writeFileSync(path.join(dir, 'index.json'), JSON.stringify({
-      version: '1.0',
+      version: '1.1',
       kind,
       count: items.length,
-      items: items.map(x => ({ id: x.id || x.key, name: x.name || '', file: safeLibFileId(x.id || x.key) + '.json' }))
+      items: items.map(x => ({ id: x.id || x.key, name: x.name || '', file: (safeLibFileId(x.id || x.key) || 'item') + '.json' }))
     }, null, 2), 'utf-8');
     results[kind] = items;
   }
   const loaderText = [
-    '/* Danbooru Prompt V1.0 · Unified Libraries Loader (libraries/{random_schemes,templates,presets}) */',
+    '/* Danbooru Prompt V1.1 · Unified Libraries Loader (libraries/{random_schemes,templates,presets}) */',
     'window.__EXT_LIBRARIES_LOADED__ = true;',
     'window.__EXT_RANDOM_SCHEMES__ = ' + JSON.stringify(results.random_schemes) + ';',
     'window.__EXT_TEMPLATES__ = ' + JSON.stringify(results.templates) + ';',
@@ -145,8 +155,8 @@ function saveLibraryItem(kind, item) {
   if (!VALID_LIB_KINDS.has(kind)) throw new Error('Invalid library kind: ' + kind);
   if (!item || typeof item !== 'object') throw new Error('Invalid item payload');
   const rawId = item.id || item.key;
-  if (!rawId) throw new Error('Missing item id/key');
   const fid = safeLibFileId(rawId);
+  if (!fid) throw new Error('Missing item id/key');
   const dir = path.join(LIBRARIES_DIR, kind);
   fs.mkdirSync(dir, { recursive: true });
   fs.writeFileSync(path.join(dir, fid + '.json'), JSON.stringify(item, null, 2), 'utf-8');
@@ -156,12 +166,13 @@ function saveLibraryItem(kind, item) {
 function deleteLibraryItem(kind, rawId) {
   if (!VALID_LIB_KINDS.has(kind)) throw new Error('Invalid library kind: ' + kind);
   const fid = safeLibFileId(rawId);
+  if (!fid) throw new Error('Missing item id/key');
   const fp = path.join(LIBRARIES_DIR, kind, fid + '.json');
   if (fs.existsSync(fp)) fs.unlinkSync(fp);
   return syncLibrariesLoader();
 }
 
-// ===== V1.0 离线数据库缓存与 ComfyUI 联动接口 (/api/offline/*) =====
+// ===== V1.1 离线数据库缓存与 ComfyUI 联动接口 (/api/offline/*) =====
 let _offlineCache = { alias: null, cooc: null, artist: null, meta: null };
 let _offlineMtime = { alias: 0, cooc: 0, artist: 0, meta: 0 };
 
@@ -201,14 +212,14 @@ function getOfflineCoocMap() {
   return loadJsGlobalJson('tags/_offline_db_/cooc-loader.js', 'cooc') || {};
 }
 function getOfflineArtistDb() {
-  return loadJsGlobalJson('tags/_offline_db_/artist-loader.js', 'artist') || { artists: {}, tagToArtists: {} };
+  return loadJsGlobalJson('tags/_offline_db_/artist-loader.js', 'artist') || { profiles: {}, artists: {}, tagToArtists: {} };
 }
 
 function getImgSubDirRel(baseName) {
   const parts = String(baseName || '').toLowerCase().split('_');
   if (parts.length >= 2 && ['game', 'anime', 'vtuber', 'custom'].includes(parts[0])) {
-    const l1 = parts[0].replace(/[\\/:*?"<>|]+/g, ' ').trim();
-    const l2 = parts[1].replace(/[\\/:*?"<>|]+/g, ' ').trim() || 'other';
+    const l1 = parts[0].replace(/\.\.+/g, '_').replace(/[\\/:*?"<>|\x00-\x1f]+/g, ' ').trim();
+    const l2 = parts[1].replace(/\.\.+/g, '_').replace(/[\\/:*?"<>|\x00-\x1f]+/g, ' ').trim() || 'other';
     return path.join(l1, l2);
   }
   return 'other';
@@ -248,9 +259,25 @@ function scanCharImages() {
   return map;
 }
 
+function syncUserDataLoaderFromDisk() {
+  const udata = readJsonSafe(USER_DATA_FILE);
+  if (!udata || typeof udata !== 'object') return;
+  try {
+    fs.mkdirSync(path.dirname(USER_DATA_LOADER_FILE), { recursive: true });
+    const nextContent = '/* Danbooru Prompt · 用户操作数据外置加载器 */\nwindow.__EXT_USER_DATA__ = ' + JSON.stringify(udata) + ';\n';
+    const curContent = fs.existsSync(USER_DATA_LOADER_FILE) ? fs.readFileSync(USER_DATA_LOADER_FILE, 'utf-8') : '';
+    if (curContent !== nextContent) {
+      fs.writeFileSync(USER_DATA_LOADER_FILE, nextContent, 'utf-8');
+    }
+  } catch (e) {}
+}
+
+let _cachedTagCount = 0;
+
 scanCharImages();
 cleanupRedundantTagFolders();
 syncManifest(scanTagTree());
+syncUserDataLoaderFromDisk();
 
 /**
  * 扫描 tags/ 文件夹，读取各主分类文件夹 tags/<mid>/<mid>.json 与 tags/<mid>/<mid>_<sid>.json，返回完整二级树
@@ -260,53 +287,21 @@ syncManifest(scanTagTree());
  */
 function cleanupRedundantTagFolders(validMajorIdsOpt = null) {
   ensureDir(TAGS_DIR);
-  const indexFile = path.join(TAGS_DIR, 'index.json');
-  const manifest = readJsonSafe(indexFile);
-  let validMajorIds = null;
-  if (Array.isArray(validMajorIdsOpt) && validMajorIdsOpt.length > 0) {
-    validMajorIds = new Set(validMajorIdsOpt.map(id => safeId(id)));
-  } else if (manifest && Array.isArray(manifest.majors) && manifest.majors.length > 0) {
-    validMajorIds = new Set(manifest.majors.map(m => safeId(m.id)));
-  }
-
   const removedDirs = [];
   const removedFiles = [];
+  const legacyManifest = path.join(TAGS_DIR, 'manifest.json');
+  if (fs.existsSync(legacyManifest)) {
+    try {
+      fs.unlinkSync(legacyManifest);
+      removedFiles.push('manifest.json');
+    } catch (err) {}
+  }
   const entries = fs.readdirSync(TAGS_DIR, { withFileTypes: true });
-
   for (const e of entries) {
-    if (e.isDirectory()) {
-      const mid = e.name;
-      if (mid === '_characters_' || mid === 'characters' || mid.startsWith('_')) continue;
-      const mJsonPath = path.join(TAGS_DIR, mid, `${mid}.json`);
-      const isRedundant = (validMajorIds && !validMajorIds.has(mid)) || !fs.existsSync(mJsonPath);
-      if (isRedundant) {
-        try {
-          fs.rmSync(path.join(TAGS_DIR, mid), { recursive: true, force: true });
-          removedDirs.push(mid);
-        } catch (err) {}
-      } else {
-        // 检查该大分类文件夹内是否有不在 children 列表中的冗余小分类文件
-        const mData = readJsonSafe(mJsonPath);
-        if (mData && Array.isArray(mData.children)) {
-          const validSubFiles = new Set([
-            `${mid}.json`,
-            ...mData.children.map(c => getSubFileName(mid, c.id))
-          ]);
-          const subEntries = fs.readdirSync(path.join(TAGS_DIR, mid), { withFileTypes: true });
-          for (const se of subEntries) {
-            if (se.isFile() && se.name.endsWith('.json') && !validSubFiles.has(se.name)) {
-              try {
-                fs.unlinkSync(path.join(TAGS_DIR, mid, se.name));
-                removedFiles.push(`${mid}/${se.name}`);
-              } catch (err) {}
-            }
-          }
-        }
-      }
-    } else if (e.isFile() && e.name.endsWith('.json') && e.name !== 'index.json') {
+    if (e.isDirectory() && !isReservedTagDir(e.name) && e.name.includes('__backup_')) {
       try {
-        fs.unlinkSync(path.join(TAGS_DIR, e.name));
-        removedFiles.push(e.name);
+        fs.rmSync(path.join(TAGS_DIR, e.name), { recursive: true, force: true });
+        removedDirs.push(e.name);
       } catch (err) {}
     }
   }
@@ -316,7 +311,7 @@ function cleanupRedundantTagFolders(validMajorIdsOpt = null) {
 function scanTagTree() {
   ensureDir(TAGS_DIR);
   const indexFile = path.join(TAGS_DIR, 'index.json');
-  const manifest = readJsonSafe(indexFile) || { version: '1.0', majors: [] };
+  const manifest = readJsonSafe(indexFile) || { version: '1.1', majors: [] };
   const majorOrderMap = new Map();
   (manifest.majors || []).forEach((m, idx) => majorOrderMap.set(m.id, m.order || idx + 1));
 
@@ -389,10 +384,11 @@ function syncTagLoaderJs(majors) {
 }
 
 function syncManifest(majors) {
+  _cachedTagCount = (majors || []).reduce((acc, m) => acc + (m.children || []).reduce((s, c) => s + ((c.tags && c.tags.length) || 0), 0), 0);
   syncTagLoaderJs(majors);
   const indexFile = path.join(TAGS_DIR, 'index.json');
   const manifest = {
-    version: '1.0',
+    version: '1.1',
     type: 'tag_tree_manifest',
     updatedAt: new Date().toISOString(),
     majors: majors.map((m, idx) => ({
@@ -409,7 +405,8 @@ function syncManifest(majors) {
 
 function writeSubFile(majorId, sub) {
   const mid = safeId(majorId);
-  const sid = safeId(sub.id);
+  const sid = safeId(sub && sub.id);
+  if (isReservedTagDir(mid) || !sid) throw new Error('Invalid majorId or sub.id');
   const subDir = path.join(TAGS_DIR, mid);
   ensureDir(subDir);
   const relFile = getSubRelFile(mid, sid);
@@ -430,6 +427,8 @@ function writeSubFile(majorId, sub) {
         const rating = ['g', 's', 'q', 'e'].includes(t.rating) ? t.rating : ((t.nsfw === true || (isNsfwMajor && t.nsfw !== false)) ? 'e' : 'g');
         item.rating = rating;
         item.nsfw = (rating === 'q' || rating === 'e');
+        if (t.gore) item.gore = true;
+        if (t.isPhrase) item.isPhrase = true;
         if (t.isNew) item.isNew = true;
         return item;
       }).filter(Boolean)
@@ -456,12 +455,14 @@ function writeSubFile(majorId, sub) {
 }
 
 function writeMajorFile(major, includeChildrenFiles = false) {
-  const mid = safeId(major.id);
+  const mid = safeId(major && major.id);
+  if (isReservedTagDir(mid)) throw new Error('Invalid or reserved major.id');
   const subDir = path.join(TAGS_DIR, mid);
   ensureDir(subDir);
   const now = new Date().toISOString();
   const childrenMeta = (major.children || []).map((c, idx) => {
-    const sid = safeId(c.id);
+    const sid = safeId(c && c.id);
+    if (!sid) return null;
     return {
       id: sid,
       name: c.name || sid,
@@ -469,7 +470,7 @@ function writeMajorFile(major, includeChildrenFiles = false) {
       order: c.order || idx + 1,
       file: getSubRelFile(mid, sid)
     };
-  });
+  }).filter(Boolean);
   const majorObj = {
     id: mid,
     name: major.name || mid,
@@ -490,7 +491,8 @@ function writeMajorFile(major, includeChildrenFiles = false) {
   if (Array.isArray(major.children)) {
     const validFiles = new Set([`${mid}.json`]);
     major.children.forEach((sub, idx) => {
-      const sid = safeId(sub.id);
+      const sid = safeId(sub && sub.id);
+      if (!sid) return;
       validFiles.add(getSubFileName(mid, sid));
       if (includeChildrenFiles || Array.isArray(sub.tags)) {
         writeSubFile(mid, { ...sub, order: sub.order || idx + 1 });
@@ -508,16 +510,17 @@ function writeMajorFile(major, includeChildrenFiles = false) {
 
 function reconcileAllTagFiles(majors) {
   ensureDir(TAGS_DIR);
-  const activeMajorIds = new Set((majors || []).map(m => safeId(m.id)));
+  const validMajors = (majors || []).filter(m => m && !isReservedTagDir(m.id));
+  const activeMajorIds = new Set(validMajors.map(m => safeId(m.id)));
   const entries = fs.readdirSync(TAGS_DIR, { withFileTypes: true });
   for (const e of entries) {
-    if (e.isDirectory() && e.name !== '_characters_' && e.name !== 'characters' && !e.name.startsWith('_') && !activeMajorIds.has(e.name)) {
+    if (e.isDirectory() && !isReservedTagDir(e.name) && !activeMajorIds.has(e.name)) {
       try { fs.rmSync(path.join(TAGS_DIR, e.name), { recursive: true, force: true }); } catch (err) {}
     } else if (e.isFile() && e.name.endsWith('.json') && e.name !== 'index.json') {
       try { fs.unlinkSync(path.join(TAGS_DIR, e.name)); } catch (err) {}
     }
   }
-  (majors || []).forEach((m, idx) => {
+  validMajors.forEach((m, idx) => {
     writeMajorFile({ ...m, order: m.order || idx + 1 }, true);
   });
   const scanned = scanTagTree();
@@ -531,39 +534,46 @@ function reconcileAllTagFiles(majors) {
 function scanCharTree() {
   ensureDir(CHARS_DIR);
   const entries = fs.readdirSync(CHARS_DIR, { withFileTypes: true });
-  const majorFiles = entries.filter(e => e.isFile() && e.name.endsWith('.json') && e.name !== 'index.json');
+  const majorFiles = entries.filter(e => e.isFile() && e.name.endsWith('.json') && e.name !== 'index.json' && e.name !== 'manifest.json');
   const majors = [];
   for (const mf of majorFiles) {
     const mData = readJsonSafe(path.join(CHARS_DIR, mf.name));
     if (!mData || !mData.id) continue;
     const mid = mData.id;
-    const subDir = path.join(CHARS_DIR, mData.subDir || mid);
+    const subRel = mData.subDir || mid;
+    const subDir = path.join(CHARS_DIR, subRel);
     const children = [];
     if (fs.existsSync(subDir) && fs.statSync(subDir).isDirectory()) {
       const subFiles = fs.readdirSync(subDir, { withFileTypes: true }).filter(e => e.isFile() && e.name.endsWith('.json'));
       for (const sf of subFiles) {
         const sData = readJsonSafe(path.join(subDir, sf.name));
-        if (sData && sData.id) children.push(sData);
+        if (sData && sData.id) {
+          sData._diskFile = `${subRel}/${sf.name}`;
+          children.push(sData);
+        }
       }
     }
     children.sort((a, b) => (a.order || 999) - (b.order || 999) || String(a.id || '').localeCompare(String(b.id || '')));
-    const subRel = mData.subDir || mid;
-    const childrenMeta = children.map((s, sIdx) => ({
-      id: s.id,
-      name: s.name || s.id,
-      order: sIdx + 1,
-      count: Array.isArray(s.characters) ? s.characters.length : 0,
-      file: `${subRel}/${s.id}.json`
-    }));
+    const childrenMeta = children.map((s, sIdx) => {
+      const diskFile = s._diskFile || `${subRel}/${s.id}.json`;
+      delete s._diskFile;
+      return {
+        id: s.id,
+        name: s.name || s.id,
+        order: sIdx + 1,
+        count: Array.isArray(s.characters) ? s.characters.length : 0,
+        file: diskFile
+      };
+    });
     const totalCount = childrenMeta.reduce((acc, c) => acc + c.count, 0);
     if (JSON.stringify(mData.children || []) !== JSON.stringify(childrenMeta) || mData.count !== totalCount) {
       try {
-        writeJsonPretty(path.join(CHARS_DIR, ent.name), {
+        writeJsonPretty(path.join(CHARS_DIR, mf.name), {
           id: mid,
           name: mData.name || mid,
           icon: mData.icon || '🎮',
           order: mData.order || 99,
-          file: ent.name,
+          file: mf.name,
           subDir: subRel,
           children: childrenMeta,
           count: totalCount
@@ -578,31 +588,41 @@ function scanCharTree() {
 
 function writeCharTreeAll(majors) {
   ensureDir(CHARS_DIR);
+  const nowIso = new Date().toISOString();
   const manifestMajors = [];
+  const manifestV2Majors = [];
+  const activeMids = new Set();
   (majors || []).forEach((m, idx) => {
+    if (!m || typeof m !== 'object') return;
     const mid = safeId(m.id);
+    if (!mid || mid.startsWith('_') || mid === 'index' || mid === 'manifest') return;
+    activeMids.add(mid);
     const subDir = path.join(CHARS_DIR, mid);
     ensureDir(subDir);
     const childrenMeta = [];
     (m.children || []).forEach((s, sIdx) => {
+      if (!s || typeof s !== 'object') return;
       const sid = safeId(s.id);
+      if (!sid) return;
+      const chars = Array.isArray(s.characters) ? s.characters : [];
       const sObj = {
         id: sid,
         name: s.name || sid,
         parentId: mid,
         order: sIdx + 1,
         file: `${mid}/${sid}.json`,
-        characters: Array.isArray(s.characters) ? s.characters : []
+        characters: chars
       };
       writeJsonPretty(path.join(subDir, `${sid}.json`), sObj);
-      childrenMeta.push({ id: sid, name: sObj.name, order: sIdx + 1, count: sObj.characters.length, file: sObj.file });
+      childrenMeta.push({ id: sid, name: sObj.name, order: sIdx + 1, count: chars.length, file: sObj.file });
     });
     const validCharSubFiles = new Set(childrenMeta.map(c => `${c.id}.json`));
     for (const se of fs.readdirSync(subDir, { withFileTypes: true })) {
-      if (se.isFile() && se.name.endsWith(".json") && !validCharSubFiles.has(se.name)) {
+      if (se.isFile() && se.name.endsWith('.json') && !validCharSubFiles.has(se.name)) {
         try { fs.unlinkSync(path.join(subDir, se.name)); } catch (e) {}
       }
     }
+    const totalCount = childrenMeta.reduce((acc, c) => acc + c.count, 0);
     const mObj = {
       id: mid,
       name: m.name || mid,
@@ -610,17 +630,42 @@ function writeCharTreeAll(majors) {
       order: idx + 1,
       file: `${mid}.json`,
       subDir: mid,
-      children: childrenMeta
+      children: childrenMeta,
+      count: totalCount
     };
     writeJsonPretty(path.join(CHARS_DIR, `${mid}.json`), mObj);
     manifestMajors.push({ id: mid, name: mObj.name, icon: mObj.icon, order: idx + 1, file: mObj.file });
+    manifestV2Majors.push({ id: mid, name: mObj.name, icon: mObj.icon, order: idx + 1, file: mObj.file, subCount: childrenMeta.length, count: totalCount });
   });
-  try { fs.writeFileSync(path.join(CHARS_DIR, 'chars-loader.js'), 'window.__EXT_CHAR_TREE__ = ' + JSON.stringify(scanCharTree()) + ';\n', 'utf-8'); } catch (e) {}
+  for (const ent of fs.readdirSync(CHARS_DIR, { withFileTypes: true })) {
+    const full = path.join(CHARS_DIR, ent.name);
+    if (ent.isDirectory() && !ent.name.startsWith('_') && !activeMids.has(ent.name)) {
+      try { fs.rmSync(full, { recursive: true, force: true }); } catch (e) {}
+    } else if (ent.isFile() && ent.name.endsWith('.json') && ent.name !== 'index.json' && ent.name !== 'manifest.json') {
+      const mKey = ent.name.slice(0, -5);
+      if (!activeMids.has(mKey)) {
+        try { fs.unlinkSync(full); } catch (e) {}
+      }
+    }
+  }
+  try {
+    fs.writeFileSync(
+      path.join(CHARS_DIR, 'chars-loader.js'),
+      '/* Danbooru Prompt V1.1 · 外部角色文件夹 (tags/_characters_/) 同步加载器 */\nwindow.__EXT_CHAR_TREE__ = ' + JSON.stringify(scanCharTree()) + ';\n',
+      'utf-8'
+    );
+  } catch (e) {}
   writeJsonPretty(path.join(CHARS_DIR, 'index.json'), {
     app: 'Danbooru Prompt',
-    version: '1.0',
+    version: '1.1',
     type: 'character_tree_manifest',
     majors: manifestMajors
+  });
+  writeJsonPretty(path.join(CHARS_DIR, 'manifest.json'), {
+    schema: 'danbooru-prompt-external-characters-v2',
+    version: '1.1',
+    updatedAt: nowIso,
+    majors: manifestV2Majors
   });
 }
 
@@ -699,11 +744,17 @@ const server = http.createServer(async (req, res) => {
     return res.end();
   }
 
-  const url = new URL(req.url, `http://${req.headers.host || '127.0.0.1'}`);
-  const pathname = decodeURIComponent(url.pathname);
-
   try {
-    // 1. 获取整棵外部文件标签树（每次打开时自动检查并清理 tags/ 内冗余分类文件夹 - 2.9 Req 3）
+    let url;
+    let pathname;
+    try {
+      url = new URL(req.url, `http://${req.headers.host || '127.0.0.1'}`);
+      pathname = decodeURIComponent(url.pathname);
+    } catch (urlErr) {
+      return sendJson(res, 400, { ok: false, error: 'Invalid URL' }, req);
+    }
+
+    // 1. 获取整棵外部文件标签树
     if (pathname === '/api/translate' && req.method === 'POST') {
       const body = await readBody(req);
       const q = String(body.q || '').trim();
@@ -798,7 +849,7 @@ const server = http.createServer(async (req, res) => {
 
       if (action === 'save_major') {
         const { major, includeChildren } = body;
-        if (!major || !major.id) return sendJson(res, 400, { ok: false, error: '缺少 major.id' });
+        if (!major || isReservedTagDir(major.id)) return sendJson(res, 400, { ok: false, error: '缺少或非法的 major.id' });
         writeMajorFile(major, !!includeChildren);
         const majors = scanTagTree();
         syncManifest(majors);
@@ -809,6 +860,9 @@ const server = http.createServer(async (req, res) => {
         const { oldId, newId, name, icon, major } = body;
         const oId = safeId(oldId);
         const nId = safeId(newId || oldId);
+        if (isReservedTagDir(oId) || isReservedTagDir(nId) || !major || typeof major !== 'object') {
+          return sendJson(res, 400, { ok: false, error: '缺少或非法的 oldId、newId 或 major' });
+        }
         const oldDir = path.join(TAGS_DIR, oId);
         let tempBackup = null;
         if (oId !== nId && fs.existsSync(oldDir)) {
@@ -816,9 +870,7 @@ const server = http.createServer(async (req, res) => {
           fs.renameSync(oldDir, tempBackup);
         }
         try {
-          if (major) {
-            writeMajorFile({ ...major, id: nId, name: name || major.name, icon: icon || major.icon }, true);
-          }
+          writeMajorFile({ ...major, id: nId, name: name || major.name, icon: icon || major.icon }, true);
           // 写入成功，删除备份
           if (tempBackup && fs.existsSync(tempBackup)) {
             fs.rmSync(tempBackup, { recursive: true, force: true });
@@ -837,6 +889,9 @@ const server = http.createServer(async (req, res) => {
 
       if (action === 'delete_major') {
         const mid = safeId(body.majorId);
+        if (isReservedTagDir(mid)) {
+          return sendJson(res, 400, { ok: false, error: '非法或受保护的 majorId' });
+        }
         const mDir = path.join(TAGS_DIR, mid);
         const legacyFile = path.join(TAGS_DIR, `${mid}.json`);
         if (fs.existsSync(legacyFile)) fs.unlinkSync(legacyFile);
@@ -848,9 +903,11 @@ const server = http.createServer(async (req, res) => {
 
       if (action === 'save_sub') {
         const { majorId, sub, major } = body;
-        if (!majorId || !sub || !sub.id) return sendJson(res, 400, { ok: false, error: '缺少 majorId 或 sub.id' });
+        if (isReservedTagDir(majorId) || !sub || !safeId(sub.id)) {
+          return sendJson(res, 400, { ok: false, error: '缺少或非法的 majorId 或 sub.id' });
+        }
         writeSubFile(majorId, sub);
-        if (major) writeMajorFile(major, false);
+        if (major && !isReservedTagDir(major.id)) writeMajorFile(major, false);
         const majors = scanTagTree();
         syncManifest(majors);
         return sendJson(res, 200, { ok: true, majors });
@@ -860,13 +917,16 @@ const server = http.createServer(async (req, res) => {
         const { majorId, oldSubId, sub, major } = body;
         const mid = safeId(majorId);
         const oSid = safeId(oldSubId);
-        const nSid = safeId(sub.id);
-        if (oSid !== nSid) {
+        const nSid = safeId(sub && sub.id);
+        if (isReservedTagDir(mid) || !sub || !nSid) {
+          return sendJson(res, 400, { ok: false, error: '缺少或非法的 majorId 或 sub.id' });
+        }
+        if (oSid && oSid !== nSid) {
           const oldPath = path.join(TAGS_DIR, mid, getSubFileName(mid, oSid));
           if (fs.existsSync(oldPath)) fs.unlinkSync(oldPath);
         }
         writeSubFile(mid, sub);
-        if (major) writeMajorFile(major, false);
+        if (major && !isReservedTagDir(major.id)) writeMajorFile(major, false);
         const majors = scanTagTree();
         syncManifest(majors);
         return sendJson(res, 200, { ok: true, majors });
@@ -876,9 +936,12 @@ const server = http.createServer(async (req, res) => {
         const { majorId, subId, major } = body;
         const mid = safeId(majorId);
         const sid = safeId(subId);
+        if (isReservedTagDir(mid) || !sid) {
+          return sendJson(res, 400, { ok: false, error: '缺少或非法的 majorId 或 subId' });
+        }
         const sPath = path.join(TAGS_DIR, mid, getSubFileName(mid, sid));
         if (fs.existsSync(sPath)) fs.unlinkSync(sPath);
-        if (major) writeMajorFile(major, false);
+        if (major && !isReservedTagDir(major.id)) writeMajorFile(major, false);
         const majors = scanTagTree();
         syncManifest(majors);
         return sendJson(res, 200, { ok: true, majors });
@@ -886,14 +949,17 @@ const server = http.createServer(async (req, res) => {
 
       if (action === 'move_sub') {
         const { fromMajorId, toMajorId, subId, fromMajor, toMajor, sub } = body;
-        if (fromMajorId && subId) {
-          const fMid = safeId(fromMajorId);
-          const oldSubPath = path.join(TAGS_DIR, fMid, getSubFileName(fMid, subId));
-          if (fs.existsSync(oldSubPath)) fs.unlinkSync(oldSubPath);
+        const fMid = safeId(fromMajorId);
+        const tMid = safeId(toMajorId);
+        const sid = safeId(subId);
+        if (isReservedTagDir(fMid) || isReservedTagDir(tMid) || !sid) {
+          return sendJson(res, 400, { ok: false, error: '缺少或非法的 move_sub 参数' });
         }
-        if (fromMajor) writeMajorFile(fromMajor, false);
-        if (toMajorId && sub) writeSubFile(toMajorId, sub);
-        if (toMajor) writeMajorFile(toMajor, false);
+        const oldSubPath = path.join(TAGS_DIR, fMid, getSubFileName(fMid, sid));
+        if (fs.existsSync(oldSubPath)) fs.unlinkSync(oldSubPath);
+        if (fromMajor && !isReservedTagDir(fromMajor.id)) writeMajorFile(fromMajor, false);
+        if (sub) writeSubFile(tMid, sub);
+        if (toMajor && !isReservedTagDir(toMajor.id)) writeMajorFile(toMajor, false);
         const majors = scanTagTree();
         syncManifest(majors);
         return sendJson(res, 200, { ok: true, majors });
@@ -901,13 +967,17 @@ const server = http.createServer(async (req, res) => {
 
       if (action === 'promote_sub_to_major') {
         const { oldMajorId, subId, updatedOldMajor, newMajor } = body;
-        if (oldMajorId && subId) {
-          const oMid = safeId(oldMajorId);
-          const oldSubPath = path.join(TAGS_DIR, oMid, getSubFileName(oMid, subId));
+        const oMid = safeId(oldMajorId);
+        const sid = safeId(subId);
+        if (!isReservedTagDir(oMid) && sid) {
+          const oldSubPath = path.join(TAGS_DIR, oMid, getSubFileName(oMid, sid));
           if (fs.existsSync(oldSubPath)) fs.unlinkSync(oldSubPath);
         }
-        if (updatedOldMajor) writeMajorFile(updatedOldMajor, false);
-        if (newMajor) writeMajorFile(newMajor, true);
+        if (updatedOldMajor && !isReservedTagDir(updatedOldMajor.id)) writeMajorFile(updatedOldMajor, false);
+        if (newMajor) {
+          if (isReservedTagDir(newMajor.id)) return sendJson(res, 400, { ok: false, error: '非法的 newMajor.id' });
+          writeMajorFile(newMajor, true);
+        }
         const majors = scanTagTree();
         syncManifest(majors);
         return sendJson(res, 200, { ok: true, majors });
@@ -915,12 +985,13 @@ const server = http.createServer(async (req, res) => {
 
       if (action === 'demote_major_to_sub') {
         const { oldMajorId, targetMajor } = body;
-        if (oldMajorId) {
-          const oMid = safeId(oldMajorId);
-          const oldDir = path.join(TAGS_DIR, oMid);
-          if (fs.existsSync(oldDir)) fs.rmSync(oldDir, { recursive: true, force: true });
+        const oMid = safeId(oldMajorId);
+        if (isReservedTagDir(oMid)) {
+          return sendJson(res, 400, { ok: false, error: '非法或受保护的 oldMajorId' });
         }
-        if (targetMajor) writeMajorFile(targetMajor, true);
+        const oldDir = path.join(TAGS_DIR, oMid);
+        if (fs.existsSync(oldDir)) fs.rmSync(oldDir, { recursive: true, force: true });
+        if (targetMajor && !isReservedTagDir(targetMajor.id)) writeMajorFile(targetMajor, true);
         const majors = scanTagTree();
         syncManifest(majors);
         return sendJson(res, 200, { ok: true, majors });
@@ -928,8 +999,8 @@ const server = http.createServer(async (req, res) => {
 
       if (action === 'move_tag') {
         const { fromMajorId, fromSub, toMajorId, toSub } = body;
-        if (fromMajorId && fromSub) writeSubFile(fromMajorId, fromSub);
-        if (toMajorId && toSub) writeSubFile(toMajorId, toSub);
+        if (fromMajorId && !isReservedTagDir(fromMajorId) && fromSub) writeSubFile(fromMajorId, fromSub);
+        if (toMajorId && !isReservedTagDir(toMajorId) && toSub) writeSubFile(toMajorId, toSub);
         const majors = scanTagTree();
         syncManifest(majors);
         return sendJson(res, 200, { ok: true, majors });
@@ -967,21 +1038,81 @@ const server = http.createServer(async (req, res) => {
 
     if (pathname === '/api/char-img' && req.method === 'POST') {
       const body = await readBody(req);
-      const baseName = safeImgBaseName(body.baseName);
-      if (!baseName) return sendJson(res, 400, { ok: false, error: '缺少有效的图片命名 baseName' });
       ensureDir(IMG_DIR);
-      const subDirRel = getImgSubDirRel(baseName);
-      const targetDir = path.join(IMG_DIR, subDirRel);
-      ensureDir(targetDir);
       const exts = ['.png', '.jpg', '.jpeg', '.webp', '.gif'];
-      for (const dirToClean of [IMG_DIR, targetDir]) {
-        for (const ext of exts) {
-          const oldPath = path.join(dirToClean, baseName + ext);
-          if (fs.existsSync(oldPath)) {
-            try { fs.unlinkSync(oldPath); } catch (e) {}
+      const walkRemoveByBase = (dir, targetLower, skipPath = '') => {
+        if (!fs.existsSync(dir)) return;
+        const skipReal = skipPath ? path.resolve(skipPath) : '';
+        for (const ent of fs.readdirSync(dir, { withFileTypes: true })) {
+          const full = path.join(dir, ent.name);
+          if (ent.isDirectory()) {
+            walkRemoveByBase(full, targetLower, skipPath);
+          } else if (ent.isFile()) {
+            const ext = path.extname(ent.name).toLowerCase();
+            const base = ent.name.slice(0, ent.name.length - ext.length).toLowerCase();
+            if (exts.includes(ext) && base === targetLower && (!skipReal || path.resolve(full) !== skipReal)) {
+              try { fs.unlinkSync(full); } catch (e) {}
+            }
           }
         }
+      };
+
+      if (body.action === 'rename') {
+        const oldBase = safeImgBaseName(body.oldBaseName);
+        const newBase = safeImgBaseName(body.newBaseName);
+        if (!oldBase || !newBase) {
+          return sendJson(res, 400, { ok: false, error: '缺少有效的 oldBaseName 或 newBaseName' });
+        }
+        if (oldBase.toLowerCase() === newBase.toLowerCase()) {
+          return sendJson(res, 200, { ok: true, renamed: false, map: scanCharImages() });
+        }
+        let srcPath = '';
+        let srcExt = '.png';
+        const findByBase = (dir) => {
+          if (srcPath || !fs.existsSync(dir)) return;
+          for (const ent of fs.readdirSync(dir, { withFileTypes: true })) {
+            const full = path.join(dir, ent.name);
+            if (ent.isDirectory()) {
+              findByBase(full);
+            } else if (ent.isFile()) {
+              const ext = path.extname(ent.name).toLowerCase();
+              const base = ent.name.slice(0, ent.name.length - ext.length).toLowerCase();
+              if (exts.includes(ext) && base === oldBase.toLowerCase()) {
+                srcPath = full;
+                srcExt = ext;
+                return;
+              }
+            }
+          }
+        };
+        findByBase(IMG_DIR);
+        if (!srcPath || !isInsideDir(IMG_DIR, srcPath)) {
+          return sendJson(res, 200, { ok: true, renamed: false, map: scanCharImages() });
+        }
+        const subDirRel = getImgSubDirRel(newBase);
+        const targetDir = path.join(IMG_DIR, subDirRel);
+        const dstPath = path.join(targetDir, newBase + srcExt);
+        if (!isInsideDir(IMG_DIR, dstPath)) {
+          return sendJson(res, 400, { ok: false, error: '目标图片路径越界' });
+        }
+        ensureDir(targetDir);
+        walkRemoveByBase(IMG_DIR, newBase.toLowerCase(), srcPath);
+        try {
+          fs.renameSync(srcPath, dstPath);
+        } catch (moveErr) {
+          fs.copyFileSync(srcPath, dstPath);
+          try { fs.unlinkSync(srcPath); } catch (e) {}
+        }
+        const relPosix = subDirRel.split(path.sep).join('/') + '/' + newBase + srcExt;
+        const map = scanCharImages();
+        return sendJson(res, 200, { ok: true, renamed: true, path: 'img/' + relPosix, baseName: newBase, map });
       }
+
+      const baseName = safeImgBaseName(body.baseName);
+      if (!baseName) return sendJson(res, 400, { ok: false, error: '缺少有效的图片命名 baseName' });
+      const subDirRel = getImgSubDirRel(baseName);
+      const targetDir = path.join(IMG_DIR, subDirRel);
+      walkRemoveByBase(IMG_DIR, baseName.toLowerCase());
       if (body.action === 'delete') {
         const map = scanCharImages();
         return sendJson(res, 200, { ok: true, deleted: true, map });
@@ -995,10 +1126,15 @@ const server = http.createServer(async (req, res) => {
       else if (subtype === 'webp') ext = '.webp';
       else if (subtype === 'gif') ext = '.gif';
       if (body.preferPng) ext = '.png';
+      const outPath = path.join(targetDir, baseName + ext);
+      if (!isInsideDir(IMG_DIR, outPath)) {
+        return sendJson(res, 400, { ok: false, error: '目标图片路径越界' });
+      }
+      ensureDir(targetDir);
       const buf = Buffer.from(m[2], 'base64');
       const relPosix = subDirRel.split(path.sep).join('/') + '/' + baseName + ext;
       const relPath = 'img/' + relPosix;
-      fs.writeFileSync(path.join(targetDir, baseName + ext), buf);
+      fs.writeFileSync(outPath, buf);
       const map = scanCharImages();
       return sendJson(res, 200, { ok: true, path: relPath, baseName, map });
     }
@@ -1013,7 +1149,7 @@ const server = http.createServer(async (req, res) => {
       const body = await readBody(req);
       const layoutObj = {
         app: 'Danbooru Prompt',
-        version: '1.0',
+        version: '1.1',
         type: 'layout_order',
         note: '仅影响页面大分类与小分类展示排序，不修改标签库数据文件',
         updatedAt: new Date().toISOString(),
@@ -1048,17 +1184,23 @@ const server = http.createServer(async (req, res) => {
       return sendJson(res, 200, { ok: true, md });
     }
 
-    // 5.5 用户操作数据文件 user-data.json 读取与写入接口
-    if (pathname === '/api/userdata' && req.method === 'GET') {
-      const udata = readJsonSafe(USER_DATA_FILE);
-      return sendJson(res, 200, { ok: !!udata, data: udata });
+    if (pathname === '/api/health' && req.method === 'GET') {
+      const hasKey = !!(process.env.DEEPSEEK_API_KEY || process.env.OPENAI_API_KEY || process.env.LLM_API_KEY);
+      const model = process.env.LLM_MODEL || 'deepseek-chat';
+      return sendJson(res, 200, { ok: true, version: '1.1', port: activeBoundPort, tags: _cachedTagCount, model, hasKey }, req);
     }
 
-    if (pathname === '/api/userdata' && req.method === 'POST') {
+    // 5.5 用户操作数据文件 user-data.json 读取与写入接口
+    if ((pathname === '/api/userdata' || pathname === '/api/user-data') && req.method === 'GET') {
+      const udata = readJsonSafe(USER_DATA_FILE);
+      return sendJson(res, 200, { ok: !!udata, data: udata }, req);
+    }
+
+    if ((pathname === '/api/userdata' || pathname === '/api/user-data') && req.method === 'POST') {
       const body = await readBody(req);
       const uObj = {
         app: 'Danbooru Prompt',
-        version: '1.0',
+        version: '1.1',
         type: 'user_operation_data',
         note: '保存用户的收藏、最近使用、提示词历史、存档、自定义词条、NSFW红底标记、随机组合规则与排序布局',
         updatedAt: new Date().toISOString(),
@@ -1072,22 +1214,24 @@ const server = http.createServer(async (req, res) => {
         fs.mkdirSync(path.dirname(USER_DATA_LOADER_FILE), { recursive: true });
         fs.writeFileSync(USER_DATA_LOADER_FILE, '/* Danbooru Prompt · 用户操作数据外置加载器 */\nwindow.__EXT_USER_DATA__ = ' + JSON.stringify(uObj) + ';\n', 'utf-8');
       } catch (e) {}
-      return sendJson(res, 200, { ok: true, data: uObj });
+      return sendJson(res, 200, { ok: true, data: uObj }, req);
     }
 
-    // 5.8 V1.0 离线智能引擎与 ComfyUI 联动接口 (/api/offline/*)
+    // 5.8 V1.1 离线智能引擎与 ComfyUI 联动接口 (/api/offline/*)
     if (pathname === '/api/offline/meta' && req.method === 'GET') {
       const meta = readJsonSafe(path.join(TAGS_DIR, '_offline_db_', 'offline-meta.json')) || {};
-      return sendJson(res, 200, { ok: true, version: '1.3.0', meta });
+      return sendJson(res, 200, { ok: true, version: '1.1', meta });
     }
     if (pathname === '/api/offline/resolve-alias' && req.method === 'POST') {
       const body = await readBody(req);
       const amap = getOfflineAliasMap();
       const list = Array.isArray(body.tags) ? body.tags : (body.tag ? [body.tag] : []);
       const results = list.map(raw => {
-        const k = String(raw || '').trim().toLowerCase().replace(/\s+/g, '_');
-        const target = amap[k] || amap[k.replace(/_/g, ' ')] || k;
-        return { input: raw, canonical: target.replace(/_/g, ' '), aliased: target !== k };
+        const kSp = String(raw || '').trim().toLowerCase().replace(/_/g, ' ').replace(/\s+/g, ' ').trim();
+        const kUs = kSp.replace(/\s+/g, '_');
+        const target = amap[kSp] || amap[kUs] || kSp;
+        const canon = String(target).replace(/_/g, ' ');
+        return { input: raw, canonical: canon, aliased: canon !== kSp };
       });
       return sendJson(res, 200, { ok: true, results });
     }
@@ -1096,17 +1240,23 @@ const server = http.createServer(async (req, res) => {
       const cooc = getOfflineCoocMap();
       const seeds = Array.isArray(body.tags) ? body.tags : [];
       const topK = Math.min(50, Math.max(1, Number(body.topK) || 12));
-      const seedSet = new Set(seeds.map(s => String(s || '').trim().toLowerCase().replace(/\s+/g, '_')));
+      const seedSpaceSet = new Set(
+        seeds.map(s => String(s || '').trim().toLowerCase().replace(/_/g, ' ').replace(/\s+/g, ' ').trim()).filter(Boolean)
+      );
       const scores = new Map();
-      for (const s of seedSet) {
-        const nbs = cooc[s] || [];
-        for (const [nb, npmi] of nbs) {
-          if (seedSet.has(nb)) continue;
-          const prev = scores.get(nb) || { tag: nb.replace(/_/g, ' '), raw: 0, hits: 0, sources: [] };
+      for (const sSp of seedSpaceSet) {
+        const sUs = sSp.replace(/\s+/g, '_');
+        const nbs = cooc[sSp] || cooc[sUs] || [];
+        for (const pair of nbs) {
+          if (!Array.isArray(pair) || pair.length < 2) continue;
+          const [nbRaw, npmi] = pair;
+          const nbSp = String(nbRaw || '').trim().toLowerCase().replace(/_/g, ' ').replace(/\s+/g, ' ').trim();
+          if (!nbSp || seedSpaceSet.has(nbSp)) continue;
+          const prev = scores.get(nbSp) || { tag: nbSp, raw: 0, hits: 0, sources: [] };
           prev.raw += Number(npmi) || 0;
           prev.hits += 1;
-          if (prev.sources.length < 4) prev.sources.push(s.replace(/_/g, ' '));
-          scores.set(nb, prev);
+          if (prev.sources.length < 4 && !prev.sources.includes(sSp)) prev.sources.push(sSp);
+          scores.set(nbSp, prev);
         }
       }
       const recommendations = Array.from(scores.values())
@@ -1120,27 +1270,35 @@ const server = http.createServer(async (req, res) => {
       const adb = getOfflineArtistDb();
       const seeds = Array.isArray(body.tags) ? body.tags : [];
       const topK = Math.min(30, Math.max(1, Number(body.topK) || 12));
+      const t2a = adb.tagToArtists || {};
+      const profiles = adb.profiles || adb.artists || {};
       const artistMap = new Map();
       for (const raw of seeds) {
-        const tk = String(raw || '').trim().toLowerCase().replace(/\s+/g, '_');
-        const cands = (adb.tagToArtists && adb.tagToArtists[tk]) || [];
-        for (const [artName, sc] of cands) {
-          const prev = artistMap.get(artName) || { artist: '@' + artName.replace(/_/g, ' '), raw: 0, hits: 0, matchedTags: [] };
+        const tkSp = String(raw || '').trim().toLowerCase().replace(/_/g, ' ').replace(/\s+/g, ' ').trim();
+        if (!tkSp) continue;
+        const tkUs = tkSp.replace(/\s+/g, '_');
+        const cands = t2a[tkSp] || t2a[tkUs] || [];
+        for (const pair of cands) {
+          if (!Array.isArray(pair) || pair.length < 2) continue;
+          const [artName, sc] = pair;
+          const artSp = String(artName || '').replace(/_/g, ' ').trim();
+          if (!artSp) continue;
+          const prev = artistMap.get(artSp) || { rawKey: String(artName), artist: '@' + artSp, raw: 0, hits: 0, matchedTags: [] };
           prev.raw += Number(sc) || 0;
           prev.hits += 1;
-          prev.matchedTags.push(tk.replace(/_/g, ' '));
-          artistMap.set(artName, prev);
+          if (!prev.matchedTags.includes(tkSp)) prev.matchedTags.push(tkSp);
+          artistMap.set(artSp, prev);
         }
       }
-      const artists = Array.from(artistMap.values())
-        .map(r => {
-          const key = r.artist.slice(1).replace(/\s+/g, '_');
-          const prof = (adb.artists && adb.artists[key]) || {};
+      const artists = Array.from(artistMap.entries())
+        .map(([artSp, r]) => {
+          const keyUs = artSp.replace(/\s+/g, '_');
+          const prof = profiles[r.rawKey] || profiles[artSp] || profiles[keyUs] || {};
           return {
             artist: r.artist,
             zh: prof.zh || '',
-            posts: prof.posts || 0,
-            topTags: prof.top || [],
+            posts: prof.count || prof.posts || 0,
+            topTags: prof.topTags || prof.top || [],
             score: Number((r.raw * (1 + 0.3 * (r.hits - 1))).toFixed(2)),
             hits: r.hits,
             matchedTags: r.matchedTags
@@ -1152,7 +1310,7 @@ const server = http.createServer(async (req, res) => {
     }
 
 
-    // 5.9 V1.0 统一库文件夹读写接口 (/api/libraries/* 及兼容 /api/random-schemes/*)
+    // 5.9 V1.1 统一库文件夹读写接口 (/api/libraries/* 及兼容 /api/random-schemes/*)
     if (pathname === '/api/libraries/list' && req.method === 'GET') {
       const all = syncLibrariesLoader();
       return sendJson(res, 200, { ok: true, libraries: all });
@@ -1226,14 +1384,14 @@ const server = http.createServer(async (req, res) => {
     res.end('Not Found');
   } catch (err) {
     const msg = String(err && err.message || err);
-    const code = /Invalid JSON body|Request body too large/.test(msg) ? 400 : 500;
+    const code = /Invalid JSON body|Request body too large|Invalid library kind|Invalid item|Missing item|Invalid majorId|Invalid or reserved|URI malformed/.test(msg) ? 400 : 500;
     if (!res.headersSent) {
-      sendJson(res, code, { ok: false, error: msg });
+      sendJson(res, code, { ok: false, error: msg }, req);
     }
   }
 });
 
-// (V1.0 Req 6) 端口区间随机抽取与冲突自动避让重抽机制 (默认区间 18100 ~ 18999)
+// (V1.1 Req 6) 端口区间随机抽取与冲突自动避让重抽机制 (默认区间 18100 ~ 18999)
 const PORT_MIN = Number(process.env.PORT_MIN || 18100);
 const PORT_MAX = Number(process.env.PORT_MAX || 18999);
 const triedPorts = new Set();
@@ -1249,7 +1407,7 @@ function pickRandomPortInRange() {
 
 let activeBoundPort = (PORT && PORT >= 1024 && PORT <= 65535 && PORT !== 8177)
   ? PORT
-  : pickRandomPortInRange();
+  : 18177;
 
 function startServerWithRetry(portToTry, attempt = 1) {
   triedPorts.add(portToTry);
@@ -1258,7 +1416,7 @@ function startServerWithRetry(portToTry, attempt = 1) {
     server.removeListener('error', onError);
     if ((err.code === 'EADDRINUSE' || err.code === 'EACCES') && attempt < 50) {
       const nextPort = pickRandomPortInRange();
-      console.log(`[端口 ${portToTry} 已被占用] 正在从区间 ${PORT_MIN}-${PORT_MAX} 重新随机抽取端口: ${nextPort} ...`);
+      console.log(`[首选/当前端口 ${portToTry} 已被占用] 正在从区间 ${PORT_MIN}-${PORT_MAX} 自动分配备用端口: ${nextPort} ...`);
       startServerWithRetry(nextPort, attempt + 1);
     } else {
       console.error('服务启动失败:', err);
@@ -1281,7 +1439,7 @@ function startServerWithRetry(portToTry, attempt = 1) {
       );
     } catch (e) {}
     console.log(`================================================================`);
-    console.log(`[Danbooru Prompt V1.0 本地模块化服务] 已启动: ${url}`);
+    console.log(`[Danbooru Prompt V1.1 本地模块化服务] 已启动: ${url}`);
     console.log(`[随机端口区间]: ${PORT_MIN} - ${PORT_MAX} (当前绑定端口: ${activeBoundPort})`);
     console.log(`[标签库存储目录]: ${TAGS_DIR}`);
     console.log(`================================================================`);

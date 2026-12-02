@@ -1,9 +1,9 @@
 @echo off
 chcp 65001 >nul
-title Danbooru Prompt V1.0 本地标签库同步服务
+title Danbooru Prompt V1.1 本地标签库同步服务
 cd /d "%~dp0"
 echo ================================================================
-echo   [Danbooru Prompt V1.0] 正在启动本地模块化同步服务...
+echo   [Danbooru Prompt V1.1] 正在启动本地模块化同步服务...
 echo   提示：请保持此黑色窗口开启，关闭窗口将停止文件夹实时写入同步。
 echo ================================================================
 set AUTO_OPEN_BROWSER=1

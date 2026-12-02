@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 """
-Danbooru Prompt V1.0 · 本地同步服务 Python 标准库实现 (script/tag_server.py)
+Danbooru Prompt V1.1 · 本地同步服务 Python 标准库实现 (script/tag_server.py)
 零外部依赖，支持：
 1. 动态渲染模块化页面外壳 (通过 script/app_shell.py)
 2. 托管 tags/、tags/_characters_/、img/、js/、materials/、help.md、update.md、layout-order.json、user-data.json
@@ -18,11 +18,17 @@ import re
 import shutil
 import socket
 import sys
+import tempfile
+import threading
+import time
 import urllib.parse
 import urllib.request
 import webbrowser
 from datetime import datetime, timezone
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
+
+WRITE_LOCK = threading.RLock()
+MAX_BODY_BYTES = 35 * 1024 * 1024
 
 SCRIPT_DIR = os.path.dirname(os.path.abspath(__file__))
 ROOT_DIR = os.path.dirname(SCRIPT_DIR)
@@ -81,6 +87,53 @@ def get_major_rel_file(mid):
     m = safe_id(mid)
     return f"{m}/{m}.json"
 
+def safe_img_base_name(name):
+    s = str(name or "").strip()
+    s = re.sub(r"\.\.+", "_", s)
+    s = re.sub(r'[\\/:*?"<>|\x00-\x1f]+', " ", s)
+    s = re.sub(r"\s+", " ", s).strip()
+    return s
+
+def is_inside_dir(base_dir, target_path):
+    try:
+        real_base = os.path.realpath(base_dir)
+        real_target = os.path.realpath(target_path)
+        return os.path.commonpath([real_base, real_target]) == real_base and real_target != real_base
+    except Exception:
+        return False
+
+def atomic_write_text(file_path, text):
+    parent = os.path.dirname(os.path.abspath(file_path))
+    os.makedirs(parent, exist_ok=True)
+    fd, tmp_path = tempfile.mkstemp(prefix=".tmp_", dir=parent)
+    try:
+        with os.fdopen(fd, "w", encoding="utf-8", newline="\n") as f:
+            f.write(text)
+        os.replace(tmp_path, file_path)
+    except Exception:
+        try:
+            if os.path.exists(tmp_path):
+                os.remove(tmp_path)
+        except Exception:
+            pass
+        raise
+
+def atomic_write_bytes(file_path, data):
+    parent = os.path.dirname(os.path.abspath(file_path))
+    os.makedirs(parent, exist_ok=True)
+    fd, tmp_path = tempfile.mkstemp(prefix=".tmp_", dir=parent)
+    try:
+        with os.fdopen(fd, "wb") as f:
+            f.write(data)
+        os.replace(tmp_path, file_path)
+    except Exception:
+        try:
+            if os.path.exists(tmp_path):
+                os.remove(tmp_path)
+        except Exception:
+            pass
+        raise
+
 def read_json_safe(path):
     try:
         if not os.path.exists(path):
@@ -91,16 +144,16 @@ def read_json_safe(path):
         return None
 
 def write_json_pretty(path, data):
-    os.makedirs(os.path.dirname(path), exist_ok=True)
-    with open(path, "w", encoding="utf-8") as f:
-        json.dump(data, f, ensure_ascii=False, indent=2)
-        f.write("\n")
+    with WRITE_LOCK:
+        atomic_write_text(path, json.dumps(data, ensure_ascii=False, indent=2) + "\n")
 
 def get_img_subdir_rel(base_name):
     parts = str(base_name or "").lower().split("_")
     if len(parts) >= 2 and parts[0] in ("game", "anime", "vtuber", "custom"):
-        l1 = re.sub(r'[\\/:*?"<>|]+', " ", parts[0]).strip()
-        l2 = re.sub(r'[\\/:*?"<>|]+', " ", parts[1]).strip() or "other"
+        l1 = re.sub(r"\.\.+", "_", parts[0])
+        l1 = re.sub(r'[\\/:*?"<>|\x00-\x1f]+', " ", l1).strip()
+        l2 = re.sub(r"\.\.+", "_", parts[1])
+        l2 = re.sub(r'[\\/:*?"<>|\x00-\x1f]+', " ", l2).strip() or "other"
         return os.path.join(l1, l2)
     return "other"
 
@@ -120,59 +173,41 @@ def scan_char_images():
             if base not in img_map or ext == ".png":
                 img_map[base] = f"img/{rel}"
     try:
-        with open(os.path.join(IMG_DIR, "img-loader.js"), "w", encoding="utf-8") as f:
-            f.write("/* Character Image Folder Index (auto-synced with img/*) */\nwindow.__EXT_CHAR_IMGS__ = " + json.dumps(img_map, ensure_ascii=False) + ";\n")
+        with WRITE_LOCK:
+            atomic_write_text(
+                os.path.join(IMG_DIR, "img-loader.js"),
+                "/* Character Image Folder Index (auto-synced with img/*) */\nwindow.__EXT_CHAR_IMGS__ = " + json.dumps(img_map, ensure_ascii=False) + ";\n"
+            )
     except Exception:
         pass
     return img_map
 
 def is_reserved_tag_dir(name):
-    return name == "_characters_" or name == "characters" or name.startswith("_")
+    s = safe_id(name)
+    return (not s) or s == "_characters_" or s == "characters" or s.startswith("_")
 
 def cleanup_redundant_tag_folders(valid_major_ids_opt=None):
     os.makedirs(TAGS_DIR, exist_ok=True)
-    index_file = os.path.join(TAGS_DIR, "index.json")
-    manifest = read_json_safe(index_file) or read_json_safe(os.path.join(TAGS_DIR, "manifest.json"))
-    valid_major_ids = None
-    if isinstance(valid_major_ids_opt, list) and valid_major_ids_opt:
-        valid_major_ids = {safe_id(x) for x in valid_major_ids_opt}
-    elif manifest and isinstance(manifest.get("majors"), list) and manifest["majors"]:
-        valid_major_ids = {safe_id(m.get("id")) for m in manifest["majors"]}
-
     removed_dirs = []
     removed_files = []
-    for name in sorted(os.listdir(TAGS_DIR)):
-        if is_reserved_tag_dir(name):
-            continue
-        full = os.path.join(TAGS_DIR, name)
-        if os.path.isdir(full):
-            mid = name
-            m_json = os.path.join(full, f"{mid}.json")
-            is_redundant = (valid_major_ids is not None and mid not in valid_major_ids) or not os.path.exists(m_json)
-            if is_redundant:
-                try:
-                    shutil.rmtree(full, ignore_errors=True)
-                    removed_dirs.append(mid)
-                except Exception:
-                    pass
-            else:
-                m_data = read_json_safe(m_json)
-                if m_data and isinstance(m_data.get("children"), list):
-                    valid_sub_files = {f"{mid}.json"} | {get_sub_file_name(mid, c.get("id")) for c in m_data["children"]}
-                    for sfn in os.listdir(full):
-                        sfull = os.path.join(full, sfn)
-                        if os.path.isfile(sfull) and sfn.endswith(".json") and sfn not in valid_sub_files:
-                            try:
-                                os.remove(sfull)
-                                removed_files.append(f"{mid}/{sfn}")
-                            except Exception:
-                                pass
-        elif os.path.isfile(full) and name.endswith(".json") and name not in ("index.json", "manifest.json"):
+    with WRITE_LOCK:
+        legacy_manifest = os.path.join(TAGS_DIR, "manifest.json")
+        if os.path.isfile(legacy_manifest):
             try:
-                os.remove(full)
-                removed_files.append(name)
+                os.remove(legacy_manifest)
+                removed_files.append("manifest.json")
             except Exception:
                 pass
+        for name in sorted(os.listdir(TAGS_DIR)):
+            if is_reserved_tag_dir(name):
+                continue
+            full = os.path.join(TAGS_DIR, name)
+            if os.path.isdir(full) and "__backup_" in name:
+                try:
+                    shutil.rmtree(full, ignore_errors=True)
+                    removed_dirs.append(name)
+                except Exception:
+                    pass
     return {"removedDirs": removed_dirs, "removedFiles": removed_files}
 
 def scan_tag_tree():
@@ -226,44 +261,66 @@ def scan_tag_tree():
     majors.sort(key=lambda x: (x["order"], x["id"]))
     return majors
 
+CACHED_TAG_COUNT = 0
+
 def sync_manifest(majors):
+    global CACHED_TAG_COUNT
     now_iso = datetime.now(timezone.utc).isoformat()
+    CACHED_TAG_COUNT = sum(len(s.get("tags", [])) for m in (majors or []) for s in m.get("children", []))
+    with WRITE_LOCK:
+        try:
+            js_txt = (
+                "/* External Tag Library Loader (auto-synced with tags/<major>/<major>_<sub>.json) */\n"
+                f"window.__EXT_TAG_TREE_TS__ = {json.dumps(now_iso)};\n"
+                f"window.__EXT_TAG_TREE__ = {json.dumps(majors, ensure_ascii=False)};\n"
+            )
+            atomic_write_text(os.path.join(TAGS_DIR, "tags-loader.js"), js_txt)
+            atomic_write_text(
+                os.path.join(ROOT_DIR, "js", "tag-fs-data.js"),
+                "/* Danbooru Prompt V1.1 · 外部标签树桥接器 */\nwindow.PG_TAG_FS_DATA = { version: 3, updatedAt: window.__EXT_TAG_TREE_TS__, majors: window.__EXT_TAG_TREE__ || [] };\n"
+            )
+        except Exception:
+            pass
+        manifest = {
+            "version": "1.1",
+            "type": "tag_tree_manifest",
+            "updatedAt": now_iso,
+            "majors": [
+                {
+                    "id": m["id"],
+                    "name": m["name"],
+                    "icon": m.get("icon", "📁"),
+                    "order": m.get("order", idx + 1),
+                    "file": get_major_rel_file(m["id"]),
+                    "subDir": m["id"],
+                }
+                for idx, m in enumerate(majors)
+            ],
+        }
+        write_json_pretty(os.path.join(TAGS_DIR, "index.json"), manifest)
+        legacy_manifest = os.path.join(TAGS_DIR, "manifest.json")
+        if os.path.isfile(legacy_manifest):
+            try:
+                os.remove(legacy_manifest)
+            except Exception:
+                pass
+
+def _safe_int(val, default=0):
     try:
-        js_txt = (
-            "/* External Tag Library Loader (auto-synced with tags/<major>/<major>_<sub>.json) */\n"
-            f"window.__EXT_TAG_TREE_TS__ = {json.dumps(now_iso)};\n"
-            f"window.__EXT_TAG_TREE__ = {json.dumps(majors, ensure_ascii=False)};\n"
-        )
-        with open(os.path.join(TAGS_DIR, "tags-loader.js"), "w", encoding="utf-8") as f:
-            f.write(js_txt)
-        with open(os.path.join(ROOT_DIR, "js", "tag-fs-data.js"), "w", encoding="utf-8") as f:
-            f.write("/* Danbooru Prompt V1.0 · 外部标签树桥接器 */\nwindow.PG_TAG_FS_DATA = { version: 3, updatedAt: window.__EXT_TAG_TREE_TS__, majors: window.__EXT_TAG_TREE__ || [] };\n")
+        return int(float(val))
     except Exception:
-        pass
-    manifest = {
-        "version": "1.0",
-        "type": "tag_tree_manifest",
-        "updatedAt": now_iso,
-        "majors": [
-            {
-                "id": m["id"],
-                "name": m["name"],
-                "icon": m.get("icon", "📁"),
-                "order": m.get("order", idx + 1),
-                "file": get_major_rel_file(m["id"]),
-                "subDir": m["id"],
-            }
-            for idx, m in enumerate(majors)
-        ],
-    }
-    write_json_pretty(os.path.join(TAGS_DIR, "index.json"), manifest)
-    write_json_pretty(os.path.join(TAGS_DIR, "manifest.json"), manifest)
+        return default
 
 def write_sub_file(major_id, sub):
     mid = safe_id(major_id)
-    sid = clean_sub_short_id(mid, sub.get("id"))
+    sid = safe_id(sub.get("id"))
+    if is_reserved_tag_dir(mid) or not sid:
+        raise ValueError("Invalid majorId or sub.id")
     sub_dir = os.path.join(TAGS_DIR, mid)
     os.makedirs(sub_dir, exist_ok=True)
+    sub_fn = get_sub_file_name(mid, sid)
+    rel_file = f"{mid}/{sub_fn}"
+    is_nsfw_major = (mid == "nsfw_group")
     tags_out = []
     for t in sub.get("tags", []):
         if isinstance(t, str):
@@ -271,14 +328,14 @@ def write_sub_file(major_id, sub):
             en = format_anima_tag(parts[0])
             zh = parts[1].strip() if len(parts) > 1 else ""
             if en:
-                tags_out.append({"en": en, "zh": zh, "rating": "g", "nsfw": False})
+                tags_out.append({"en": en, "zh": zh, "rating": "e" if is_nsfw_major else "g", "nsfw": is_nsfw_major})
         elif isinstance(t, dict) and t.get("en"):
             en = format_anima_tag(t.get("en"))
             if not en:
                 continue
-            r = t.get("rating", "g")
+            r = t.get("rating", "")
             if r not in ("g", "s", "q", "e"):
-                r = "e" if t.get("nsfw") else "g"
+                r = "e" if (t.get("nsfw") is True or (is_nsfw_major and t.get("nsfw") is not False)) else "g"
             item = {
                 "en": en,
                 "zh": str(t.get("zh") or "").strip(),
@@ -289,10 +346,16 @@ def write_sub_file(major_id, sub):
                 item["desc"] = str(t["desc"]).strip()
             if t.get("kw"):
                 item["kw"] = str(t["kw"]).strip()
-            if t.get("count"):
-                item["count"] = int(t.get("count") or 0)
+            if t.get("count") is not None and t.get("count") != "":
+                cnt_val = _safe_int(t.get("count"), 0)
+                if cnt_val:
+                    item["count"] = cnt_val
             if isinstance(t.get("topTags"), list) and t["topTags"]:
                 item["topTags"] = t["topTags"]
+            if t.get("gore"):
+                item["gore"] = True
+            if t.get("isPhrase"):
+                item["isPhrase"] = True
             if t.get("isNew"):
                 item["isNew"] = True
             tags_out.append(item)
@@ -303,13 +366,24 @@ def write_sub_file(major_id, sub):
         "parentId": mid,
         "level": 2,
         "order": sub.get("order") or 999,
+        "file": rel_file,
         "updatedAt": datetime.now(timezone.utc).isoformat(),
+        "children": sub.get("children") if isinstance(sub.get("children"), list) else [],
         "tags": tags_out,
     }
-    write_json_pretty(os.path.join(sub_dir, get_sub_file_name(mid, sid)), payload)
+    with WRITE_LOCK:
+        write_json_pretty(os.path.join(sub_dir, sub_fn), payload)
+        legacy_path = os.path.join(sub_dir, f"{sid}.json")
+        if sub_fn != f"{sid}.json" and f"{sid}.json" != f"{mid}.json" and os.path.exists(legacy_path):
+            try:
+                os.remove(legacy_path)
+            except Exception:
+                pass
 
 def write_major_file(major, include_children=False):
     mid = safe_id(major.get("id"))
+    if is_reserved_tag_dir(mid):
+        raise ValueError("Invalid or reserved major.id")
     sub_dir = os.path.join(TAGS_DIR, mid)
     os.makedirs(sub_dir, exist_ok=True)
     children_list = major.get("children", [])
@@ -319,47 +393,73 @@ def write_major_file(major, include_children=False):
         "icon": major.get("icon") or "📁",
         "level": 1,
         "order": major.get("order") or 999,
+        "file": get_major_rel_file(mid),
         "subDir": mid,
         "updatedAt": datetime.now(timezone.utc).isoformat(),
         "children": [
             {
-                "id": clean_sub_short_id(mid, c.get("id")),
+                "id": safe_id(c.get("id")),
                 "name": c.get("name") or c.get("id"),
                 "icon": c.get("icon") or "•",
                 "order": c.get("order") or idx + 1,
                 "file": f"{mid}/{get_sub_file_name(mid, c.get('id'))}",
             }
             for idx, c in enumerate(children_list)
+            if isinstance(c, dict) and safe_id(c.get("id"))
         ],
     }
-    write_json_pretty(os.path.join(sub_dir, f"{mid}.json"), payload)
-    if include_children:
-        for idx, sub in enumerate(children_list):
-            s_copy = dict(sub)
-            s_copy["order"] = sub.get("order") or idx + 1
-            write_sub_file(mid, s_copy)
+    with WRITE_LOCK:
+        write_json_pretty(os.path.join(sub_dir, f"{mid}.json"), payload)
+        legacy_top_major = os.path.join(TAGS_DIR, f"{mid}.json")
+        if os.path.exists(legacy_top_major):
+            try:
+                os.remove(legacy_top_major)
+            except Exception:
+                pass
+        if isinstance(children_list, list):
+            valid_files = {f"{mid}.json"}
+            for idx, sub in enumerate(children_list):
+                if not isinstance(sub, dict):
+                    continue
+                sid = safe_id(sub.get("id"))
+                if not sid:
+                    continue
+                valid_files.add(get_sub_file_name(mid, sid))
+                if include_children or isinstance(sub.get("tags"), list):
+                    s_copy = dict(sub)
+                    s_copy["order"] = sub.get("order") or idx + 1
+                    write_sub_file(mid, s_copy)
+            for existing_fn in os.listdir(sub_dir):
+                ep = os.path.join(sub_dir, existing_fn)
+                if os.path.isfile(ep) and existing_fn.endswith(".json") and existing_fn not in valid_files:
+                    try:
+                        os.remove(ep)
+                    except Exception:
+                        pass
 
 def reconcile_all_tag_files(majors):
     os.makedirs(TAGS_DIR, exist_ok=True)
-    active_ids = {safe_id(m.get("id")) for m in (majors or [])}
-    for name in os.listdir(TAGS_DIR):
-        if is_reserved_tag_dir(name):
-            continue
-        full = os.path.join(TAGS_DIR, name)
-        if os.path.isdir(full) and name not in active_ids:
-            shutil.rmtree(full, ignore_errors=True)
-        elif os.path.isfile(full) and name.endswith(".json") and name not in ("index.json", "manifest.json"):
-            try:
-                os.remove(full)
-            except Exception:
-                pass
-    for idx, m in enumerate(majors or []):
-        m_copy = dict(m)
-        m_copy["order"] = m.get("order") or idx + 1
-        write_major_file(m_copy, True)
-    scanned = scan_tag_tree()
-    sync_manifest(scanned)
-    return scanned
+    with WRITE_LOCK:
+        valid_majors = [m for m in (majors or []) if isinstance(m, dict) and not is_reserved_tag_dir(m.get("id"))]
+        active_ids = {safe_id(m.get("id")) for m in valid_majors}
+        for name in os.listdir(TAGS_DIR):
+            if is_reserved_tag_dir(name):
+                continue
+            full = os.path.join(TAGS_DIR, name)
+            if os.path.isdir(full) and name not in active_ids:
+                shutil.rmtree(full, ignore_errors=True)
+            elif os.path.isfile(full) and name.endswith(".json") and name != "index.json":
+                try:
+                    os.remove(full)
+                except Exception:
+                    pass
+        for idx, m in enumerate(valid_majors):
+            m_copy = dict(m)
+            m_copy["order"] = m.get("order") or idx + 1
+            write_major_file(m_copy, True)
+        scanned = scan_tag_tree()
+        sync_manifest(scanned)
+        return scanned
 
 def scan_char_tree():
     os.makedirs(CHARS_DIR, exist_ok=True)
@@ -374,7 +474,8 @@ def scan_char_tree():
         if not m_data or not m_data.get("id"):
             continue
         mid = m_data["id"]
-        sub_dir = os.path.join(CHARS_DIR, m_data.get("subDir") or mid)
+        sub_rel = m_data.get("subDir") or mid
+        sub_dir = os.path.join(CHARS_DIR, sub_rel)
         children = []
         if os.path.isdir(sub_dir):
             for sfn in sorted(os.listdir(sub_dir)):
@@ -382,19 +483,19 @@ def scan_char_tree():
                     continue
                 s_data = read_json_safe(os.path.join(sub_dir, sfn))
                 if s_data and s_data.get("id"):
+                    s_data["_diskFile"] = f"{sub_rel}/{sfn}"
                     children.append(s_data)
         children.sort(key=lambda x: (x.get("order", 999), str(x.get("id", ""))))
-        sub_rel = m_data.get("subDir") or mid
-        children_meta = [
-            {
+        children_meta = []
+        for s_idx, s in enumerate(children):
+            disk_file = s.pop("_diskFile", f"{sub_rel}/{s['id']}.json")
+            children_meta.append({
                 "id": s["id"],
                 "name": s.get("name") or s["id"],
                 "order": s_idx + 1,
                 "count": len(s.get("characters", [])),
-                "file": f"{sub_rel}/{s['id']}.json",
-            }
-            for s_idx, s in enumerate(children)
-        ]
+                "file": disk_file,
+            })
         total_cnt = sum(c["count"] for c in children_meta)
         if m_data.get("children") != children_meta or m_data.get("count") != total_cnt:
             try:
@@ -419,59 +520,110 @@ def scan_char_tree():
 
 def write_char_tree_all(majors):
     os.makedirs(CHARS_DIR, exist_ok=True)
-    manifest_majors = []
-    for idx, m in enumerate(majors or []):
-        mid = safe_id(m.get("id"))
-        sub_dir = os.path.join(CHARS_DIR, mid)
-        os.makedirs(sub_dir, exist_ok=True)
-        children_meta = []
-        for s_idx, s in enumerate(m.get("children", [])):
-            sid = safe_id(s.get("id"))
-            s_obj = {
-                "id": sid,
-                "name": s.get("name") or sid,
-                "parentId": mid,
-                "order": s_idx + 1,
-                "file": f"{mid}/{sid}.json",
-                "characters": s.get("characters", []),
+    now_iso = datetime.now(timezone.utc).isoformat()
+    with WRITE_LOCK:
+        manifest_majors = []
+        manifest_v2_majors = []
+        active_mids = set()
+        for idx, m in enumerate(majors or []):
+            if not isinstance(m, dict):
+                continue
+            mid = safe_id(m.get("id"))
+            if not mid or mid.startswith("_") or mid in ("index", "manifest"):
+                continue
+            active_mids.add(mid)
+            sub_dir = os.path.join(CHARS_DIR, mid)
+            os.makedirs(sub_dir, exist_ok=True)
+            children_meta = []
+            for s_idx, s in enumerate(m.get("children", [])):
+                if not isinstance(s, dict):
+                    continue
+                sid = safe_id(s.get("id"))
+                if not sid:
+                    continue
+                chars = s.get("characters", []) if isinstance(s.get("characters"), list) else []
+                s_obj = {
+                    "id": sid,
+                    "name": s.get("name") or sid,
+                    "parentId": mid,
+                    "order": s_idx + 1,
+                    "file": f"{mid}/{sid}.json",
+                    "characters": chars,
+                }
+                write_json_pretty(os.path.join(sub_dir, f"{sid}.json"), s_obj)
+                children_meta.append({
+                    "id": sid,
+                    "name": s_obj["name"],
+                    "order": s_idx + 1,
+                    "count": len(chars),
+                    "file": s_obj["file"],
+                })
+            valid_sub_files = {f"{c['id']}.json" for c in children_meta}
+            for sfn in os.listdir(sub_dir):
+                if sfn.endswith(".json") and sfn not in valid_sub_files:
+                    try:
+                        os.remove(os.path.join(sub_dir, sfn))
+                    except Exception:
+                        pass
+            total_cnt = sum(c["count"] for c in children_meta)
+            m_obj = {
+                "id": mid,
+                "name": m.get("name") or mid,
+                "icon": m.get("icon") or "🎮",
+                "order": idx + 1,
+                "file": f"{mid}.json",
+                "subDir": mid,
+                "children": children_meta,
+                "count": total_cnt,
             }
-            write_json_pretty(os.path.join(sub_dir, f"{sid}.json"), s_obj)
-            children_meta.append({
-                "id": sid,
-                "name": s_obj["name"],
-                "order": s_idx + 1,
-                "count": len(s_obj["characters"]),
-                "file": s_obj["file"],
-            })
-        valid_sub_files = {f"{c['id']}.json" for c in children_meta}
-        for sfn in os.listdir(sub_dir):
-            if sfn.endswith(".json") and sfn not in valid_sub_files:
-                try:
-                    os.remove(os.path.join(sub_dir, sfn))
-                except Exception:
-                    pass
-        m_obj = {
-            "id": mid,
-            "name": m.get("name") or mid,
-            "icon": m.get("icon") or "🎮",
-            "order": idx + 1,
-            "file": f"{mid}.json",
-            "subDir": mid,
-            "children": children_meta,
-        }
-        write_json_pretty(os.path.join(CHARS_DIR, f"{mid}.json"), m_obj)
-        manifest_majors.append({"id": mid, "name": m_obj["name"], "icon": m_obj["icon"], "order": idx + 1, "file": m_obj["file"]})
+            write_json_pretty(os.path.join(CHARS_DIR, f"{mid}.json"), m_obj)
+            manifest_majors.append({"id": mid, "name": m_obj["name"], "icon": m_obj["icon"], "order": idx + 1, "file": m_obj["file"]})
+            manifest_v2_majors.append({"id": mid, "name": m_obj["name"], "icon": m_obj["icon"], "order": idx + 1, "file": m_obj["file"], "subCount": len(children_meta), "count": total_cnt})
+        for entry in os.listdir(CHARS_DIR):
+            full = os.path.join(CHARS_DIR, entry)
+            if os.path.isdir(full) and not entry.startswith("_") and entry not in active_mids:
+                shutil.rmtree(full, ignore_errors=True)
+            elif os.path.isfile(full) and entry.endswith(".json") and entry not in ("index.json", "manifest.json"):
+                if entry[:-5] not in active_mids:
+                    try:
+                        os.remove(full)
+                    except Exception:
+                        pass
+        try:
+            atomic_write_text(
+                os.path.join(CHARS_DIR, "chars-loader.js"),
+                "/* Danbooru Prompt V1.1 · 外部角色文件夹 (tags/_characters_/) 同步加载器 */\nwindow.__EXT_CHAR_TREE__ = " + json.dumps(scan_char_tree(), ensure_ascii=False) + ";\n"
+            )
+        except Exception:
+            pass
+        write_json_pretty(os.path.join(CHARS_DIR, "index.json"), {
+            "app": "Danbooru Prompt",
+            "version": "1.1",
+            "type": "character_tree_manifest",
+            "majors": manifest_majors,
+        })
+        write_json_pretty(os.path.join(CHARS_DIR, "manifest.json"), {
+            "schema": "danbooru-prompt-external-characters-v2",
+            "version": "1.1",
+            "updatedAt": now_iso,
+            "majors": manifest_v2_majors,
+        })
+
+def sync_user_data_loader_from_disk():
+    udata = read_json_safe(USER_DATA_FILE)
+    if not isinstance(udata, dict):
+        return
     try:
-        with open(os.path.join(CHARS_DIR, "chars-loader.js"), "w", encoding="utf-8") as f:
-            f.write("/* Danbooru Prompt V1.0 · 外部角色文件夹 (tags/_characters_/) 同步加载器 */\nwindow.__EXT_CHAR_TREE__ = " + json.dumps(scan_char_tree(), ensure_ascii=False) + ";\n")
+        with WRITE_LOCK:
+            next_txt = "/* Danbooru Prompt · 用户操作数据外置加载器 */\nwindow.__EXT_USER_DATA__ = " + json.dumps(udata, ensure_ascii=False) + ";\n"
+            cur_txt = ""
+            if os.path.isfile(USER_DATA_LOADER_FILE):
+                with open(USER_DATA_LOADER_FILE, "r", encoding="utf-8") as f:
+                    cur_txt = f.read()
+            if cur_txt != next_txt:
+                atomic_write_text(USER_DATA_LOADER_FILE, next_txt)
     except Exception:
         pass
-    write_json_pretty(os.path.join(CHARS_DIR, "index.json"), {
-        "app": "Danbooru Prompt",
-        "version": "1.0",
-        "type": "character_tree_manifest",
-        "majors": manifest_majors,
-    })
 
 ACTIVE_PORT = 18177
 
@@ -480,75 +632,85 @@ LIBRARIES_DIR = os.path.join(ROOT_DIR, "libraries")
 VALID_LIB_KINDS = {"random_schemes", "templates", "presets"}
 
 def safe_lib_file_id(raw_id):
-    s = re.sub(r"[^a-zA-Z0-9_-]+", "_", str(raw_id or "")).strip("_")
-    return s or f"item_{int(time.time())}"
+    return re.sub(r"[^a-zA-Z0-9_-]+", "_", str(raw_id or "")).strip("_")
 
 def sync_libraries_loader():
-    results = {}
-    for kind in ("random_schemes", "templates", "presets"):
-        sub_dir = os.path.join(LIBRARIES_DIR, kind)
-        os.makedirs(sub_dir, exist_ok=True)
-        items = []
-        for fn in sorted(os.listdir(sub_dir)):
-            if not fn.endswith(".json") or fn == "index.json":
-                continue
-            try:
-                with open(os.path.join(sub_dir, fn), "r", encoding="utf-8") as f:
-                    obj = json.load(f)
-                if isinstance(obj, dict) and (obj.get("id") or obj.get("key")):
-                    items.append(obj)
-            except Exception:
-                pass
-        if kind == "presets":
-            def _pk(x):
-                k = str(x.get("key") or x.get("id") or "")
-                return (0, int(k[1:])) if (k.startswith("p") and k[1:].isdigit()) else (1, k)
-            items.sort(key=_pk)
-        with open(os.path.join(sub_dir, "index.json"), "w", encoding="utf-8") as f:
-            json.dump({
-                "version": "1.0",
+    with WRITE_LOCK:
+        results = {}
+        for kind in ("random_schemes", "templates", "presets"):
+            sub_dir = os.path.join(LIBRARIES_DIR, kind)
+            os.makedirs(sub_dir, exist_ok=True)
+            items = []
+            for fn in sorted(os.listdir(sub_dir)):
+                if not fn.endswith(".json") or fn == "index.json":
+                    continue
+                try:
+                    with open(os.path.join(sub_dir, fn), "r", encoding="utf-8") as f:
+                        obj = json.load(f)
+                    if isinstance(obj, dict) and (obj.get("id") or obj.get("key")):
+                        items.append(obj)
+                except Exception:
+                    pass
+            if kind == "presets":
+                def _pk(x):
+                    k = str(x.get("key") or x.get("id") or "")
+                    return (0, int(k[1:])) if (k.startswith("p") and k[1:].isdigit()) else (1, k)
+                items.sort(key=_pk)
+            write_json_pretty(os.path.join(sub_dir, "index.json"), {
+                "version": "1.1",
                 "kind": kind,
                 "count": len(items),
-                "items": [{"id": x.get("id") or x.get("key"), "name": x.get("name", ""), "file": safe_lib_file_id(x.get("id") or x.get("key")) + ".json"} for x in items]
-            }, f, ensure_ascii=False, indent=2)
-        results[kind] = items
-    with open(os.path.join(LIBRARIES_DIR, "libraries-loader.js"), "w", encoding="utf-8") as f:
-        f.write("/* Danbooru Prompt V1.0 · Unified Libraries Loader (libraries/{random_schemes,templates,presets}) */\n")
-        f.write("window.__EXT_LIBRARIES_LOADED__ = true;\n")
-        f.write("window.__EXT_RANDOM_SCHEMES__ = " + json.dumps(results["random_schemes"], ensure_ascii=False) + ";\n")
-        f.write("window.__EXT_TEMPLATES__ = " + json.dumps(results["templates"], ensure_ascii=False) + ";\n")
-        f.write("window.__EXT_PRESETS__ = " + json.dumps(results["presets"], ensure_ascii=False) + ";\n")
-    return results
+                "items": [{"id": x.get("id") or x.get("key"), "name": x.get("name", ""), "file": (safe_lib_file_id(x.get("id") or x.get("key")) or "item") + ".json"} for x in items]
+            })
+            results[kind] = items
+        loader_txt = (
+            "/* Danbooru Prompt V1.1 · Unified Libraries Loader (libraries/{random_schemes,templates,presets}) */\n"
+            "window.__EXT_LIBRARIES_LOADED__ = true;\n"
+            "window.__EXT_RANDOM_SCHEMES__ = " + json.dumps(results["random_schemes"], ensure_ascii=False) + ";\n"
+            "window.__EXT_TEMPLATES__ = " + json.dumps(results["templates"], ensure_ascii=False) + ";\n"
+            "window.__EXT_PRESETS__ = " + json.dumps(results["presets"], ensure_ascii=False) + ";\n"
+        )
+        atomic_write_text(os.path.join(LIBRARIES_DIR, "libraries-loader.js"), loader_txt)
+        return results
 
 def save_library_item(kind, item):
     if kind not in VALID_LIB_KINDS:
         raise ValueError(f"Invalid library kind: {kind}")
-    if not isinstance(item, dict) or not (item.get("id") or item.get("key")):
-        raise ValueError("Missing item id/key")
+    if not isinstance(item, dict):
+        raise ValueError("Invalid item payload")
     fid = safe_lib_file_id(item.get("id") or item.get("key"))
-    sub_dir = os.path.join(LIBRARIES_DIR, kind)
-    os.makedirs(sub_dir, exist_ok=True)
-    with open(os.path.join(sub_dir, fid + ".json"), "w", encoding="utf-8") as f:
-        json.dump(item, f, ensure_ascii=False, indent=2)
-    return sync_libraries_loader()
+    if not fid:
+        raise ValueError("Missing item id/key")
+    with WRITE_LOCK:
+        sub_dir = os.path.join(LIBRARIES_DIR, kind)
+        os.makedirs(sub_dir, exist_ok=True)
+        write_json_pretty(os.path.join(sub_dir, fid + ".json"), item)
+        return sync_libraries_loader()
 
 def delete_library_item(kind, raw_id):
     if kind not in VALID_LIB_KINDS:
         raise ValueError(f"Invalid library kind: {kind}")
     fid = safe_lib_file_id(raw_id)
-    fp = os.path.join(LIBRARIES_DIR, kind, fid + ".json")
-    if os.path.exists(fp):
-        os.remove(fp)
-    return sync_libraries_loader()
+    if not fid:
+        raise ValueError("Missing item id/key")
+    with WRITE_LOCK:
+        fp = os.path.join(LIBRARIES_DIR, kind, fid + ".json")
+        if os.path.exists(fp):
+            os.remove(fp)
+        return sync_libraries_loader()
 
 
 _OFFLINE_CACHE = {"alias": None, "cooc": None, "artist": None}
+_OFFLINE_MTIME = {"alias": 0.0, "cooc": 0.0, "artist": 0.0}
 
-def _load_js_global_json(rel_path):
+def _load_js_global_json(rel_path, cache_key=None):
     p = os.path.join(ROOT_DIR, rel_path)
     if not os.path.isfile(p):
         return None
     try:
+        st_mtime = os.path.getmtime(p)
+        if cache_key and _OFFLINE_CACHE.get(cache_key) is not None and _OFFLINE_MTIME.get(cache_key) == st_mtime:
+            return _OFFLINE_CACHE[cache_key]
         with open(p, "r", encoding="utf-8") as f:
             raw = f.read()
         eq = raw.find("=")
@@ -557,24 +719,22 @@ def _load_js_global_json(rel_path):
         jp = raw[eq + 1:].strip()
         if jp.endswith(";"):
             jp = jp[:-1].strip()
-        return json.loads(jp)
+        data = json.loads(jp)
+        if cache_key:
+            _OFFLINE_CACHE[cache_key] = data
+            _OFFLINE_MTIME[cache_key] = st_mtime
+        return data
     except Exception:
-        return None
+        return _OFFLINE_CACHE.get(cache_key) if cache_key else None
 
 def get_offline_alias_map():
-    if _OFFLINE_CACHE["alias"] is None:
-        _OFFLINE_CACHE["alias"] = _load_js_global_json("tags/_offline_db_/alias-loader.js") or {}
-    return _OFFLINE_CACHE["alias"]
+    return _load_js_global_json("tags/_offline_db_/alias-loader.js", "alias") or {}
 
 def get_offline_cooc_map():
-    if _OFFLINE_CACHE["cooc"] is None:
-        _OFFLINE_CACHE["cooc"] = _load_js_global_json("tags/_offline_db_/cooc-loader.js") or {}
-    return _OFFLINE_CACHE["cooc"]
+    return _load_js_global_json("tags/_offline_db_/cooc-loader.js", "cooc") or {}
 
 def get_offline_artist_db():
-    if _OFFLINE_CACHE["artist"] is None:
-        _OFFLINE_CACHE["artist"] = _load_js_global_json("tags/_offline_db_/artist-loader.js") or {"artists": {}, "tagToArtists": {}}
-    return _OFFLINE_CACHE["artist"]
+    return _load_js_global_json("tags/_offline_db_/artist-loader.js", "artist") or {"profiles": {}, "artists": {}, "tagToArtists": {}}
 
 class TagServerHandler(BaseHTTPRequestHandler):
     def log_message(self, format_str, *args):
@@ -605,11 +765,26 @@ class TagServerHandler(BaseHTTPRequestHandler):
         self.wfile.write(body)
 
     def _read_body_json(self):
-        length = int(self.headers.get("Content-Length") or 0)
-        if length <= 0:
+        raw_len = self.headers.get("Content-Length")
+        if raw_len is None or str(raw_len).strip() == "":
+            return {}
+        try:
+            length = int(raw_len)
+        except Exception:
+            raise ValueError("Invalid Content-Length")
+        if length < 0:
+            raise ValueError("Invalid Content-Length")
+        if length > MAX_BODY_BYTES:
+            raise ValueError("Request body too large")
+        if length == 0:
             return {}
         raw = self.rfile.read(length).decode("utf-8")
-        return json.loads(raw) if raw else {}
+        if not raw:
+            return {}
+        data = json.loads(raw)
+        if not isinstance(data, dict):
+            raise ValueError("JSON body must be an object")
+        return data
 
     def do_OPTIONS(self):
         self.send_response(204)
@@ -617,17 +792,29 @@ class TagServerHandler(BaseHTTPRequestHandler):
         self.end_headers()
 
     def do_GET(self):
-        parsed = urllib.parse.urlparse(self.path)
-        pathname = urllib.parse.unquote(parsed.path)
+        try:
+            parsed = urllib.parse.urlparse(self.path)
+            pathname = urllib.parse.unquote(parsed.path)
+        except Exception:
+            return self._send_json(400, {"ok": False, "error": "Invalid URL"})
 
         if pathname == "/api/libraries/list":
             return self._send_json(200, {"ok": True, "libraries": sync_libraries_loader()})
         if pathname == "/api/health":
-            return self._send_json(200, {"ok": True, "version": "1.0", "port": ACTIVE_PORT})
+            has_key = bool(os.environ.get("DEEPSEEK_API_KEY") or os.environ.get("OPENAI_API_KEY") or os.environ.get("LLM_API_KEY"))
+            model_name = os.environ.get("LLM_MODEL") or "deepseek-chat"
+            return self._send_json(200, {
+                "ok": True,
+                "version": "1.1",
+                "port": ACTIVE_PORT,
+                "tags": CACHED_TAG_COUNT,
+                "model": model_name,
+                "hasKey": has_key,
+            })
 
         if pathname == "/api/offline/meta":
             meta = read_json_safe(os.path.join(TAGS_DIR, "_offline_db_", "offline-meta.json")) or {}
-            return self._send_json(200, {"ok": True, "version": "1.0", "meta": meta})
+            return self._send_json(200, {"ok": True, "version": "1.1", "meta": meta})
 
         if pathname == "/api/tags/tree":
             cleaned = cleanup_redundant_tag_folders()
@@ -642,16 +829,24 @@ class TagServerHandler(BaseHTTPRequestHandler):
             return self._send_json(200, {"ok": True, "map": scan_char_images()})
 
         if pathname == "/api/layout":
-            return self._send_json(200, {"ok": True, "layout": read_json_safe(LAYOUT_FILE) or {}})
+            layout = read_json_safe(LAYOUT_FILE)
+            return self._send_json(200, {"ok": bool(layout), "layout": layout})
 
-        if pathname == "/api/userdata":
-            return self._send_json(200, {"ok": True, "data": read_json_safe(USER_DATA_FILE) or {}})
+        if pathname in ("/api/userdata", "/api/user-data"):
+            udata = read_json_safe(USER_DATA_FILE)
+            return self._send_json(200, {"ok": bool(udata), "data": udata})
 
         if pathname == "/api/help":
             md = ""
             if os.path.exists(HELP_FILE):
                 with open(HELP_FILE, "r", encoding="utf-8") as f:
                     md = f.read()
+                if md:
+                    try:
+                        with WRITE_LOCK:
+                            atomic_write_text(HELP_LOADER_FILE, "/* External Help Markdown Loader (synced with help.md) */\nwindow.__DEFAULT_HELP_MD__ = " + json.dumps(md, ensure_ascii=False) + ";\n")
+                    except Exception:
+                        pass
             return self._send_json(200, {"ok": True, "md": md})
 
         if pathname == "/api/changelog":
@@ -659,6 +854,12 @@ class TagServerHandler(BaseHTTPRequestHandler):
             if os.path.exists(CHANGELOG_FILE):
                 with open(CHANGELOG_FILE, "r", encoding="utf-8") as f:
                     md = f.read()
+                if md:
+                    try:
+                        with WRITE_LOCK:
+                            atomic_write_text(CHANGELOG_LOADER_FILE, "/* External Changelog Markdown Loader (synced with update.md) */\nwindow.__DEFAULT_CHANGELOG_MD__ = " + json.dumps(md, ensure_ascii=False) + ";\n")
+                    except Exception:
+                        pass
             return self._send_json(200, {"ok": True, "md": md})
 
         if pathname in ("/", "/index.html") or pathname.endswith(".html"):
@@ -677,7 +878,7 @@ class TagServerHandler(BaseHTTPRequestHandler):
         if rel.startswith("characters/"):
             rel = "tags/_characters_/" + rel[len("characters/"):]
         file_path = os.path.normpath(os.path.join(ROOT_DIR, rel))
-        if not file_path.startswith(ROOT_DIR + os.sep) and file_path != ROOT_DIR:
+        if not is_inside_dir(ROOT_DIR, file_path):
             return self._send_json(404, {"ok": False, "error": "Not found"})
         if not os.path.isfile(file_path):
             return self._send_json(404, {"ok": False, "error": "Not found"})
@@ -695,8 +896,11 @@ class TagServerHandler(BaseHTTPRequestHandler):
         self.wfile.write(data)
 
     def do_POST(self):
-        parsed = urllib.parse.urlparse(self.path)
-        pathname = urllib.parse.unquote(parsed.path)
+        try:
+            parsed = urllib.parse.urlparse(self.path)
+            pathname = urllib.parse.unquote(parsed.path)
+        except Exception:
+            return self._send_json(400, {"ok": False, "error": "Invalid URL"})
         try:
             body = self._read_body_json()
         except Exception as e:
@@ -756,7 +960,7 @@ class TagServerHandler(BaseHTTPRequestHandler):
                 with urllib.request.urlopen(req, timeout=7) as resp:
                     mj = json.loads(resp.read().decode("utf-8"))
                     mt = (mj.get("responseData") or {}).get("translatedText")
-                    if mt:
+                    if mt and not re.search(r"MYMEMORY WARNING|QUERY LENGTH LIMIT", str(mt), re.I):
                         return self._send_json(200, {"ok": True, "text": str(mt).strip(), "engine": "MyMemory"})
             except Exception:
                 pass
@@ -771,54 +975,163 @@ class TagServerHandler(BaseHTTPRequestHandler):
 
         if pathname == "/api/tags/op":
             action = body.get("action")
-            if action == "sync_all":
-                majors = reconcile_all_tag_files(body.get("majors", []))
-                return self._send_json(200, {"ok": True, "majors": majors})
-            if action == "save_sub":
-                major_id = body.get("majorId")
-                sub = body.get("sub")
-                major = body.get("major")
-                if not major_id or not sub or not sub.get("id"):
-                    return self._send_json(400, {"ok": False, "error": "Missing majorId or sub.id"})
-                write_sub_file(major_id, sub)
-                if major:
-                    write_major_file(major, False)
-                majors = scan_tag_tree()
-                sync_manifest(majors)
-                return self._send_json(200, {"ok": True, "majors": majors})
-            if action == "save_major":
-                major = body.get("major")
-                if not major or not major.get("id"):
-                    return self._send_json(400, {"ok": False, "error": "Missing major.id"})
-                write_major_file(major, bool(body.get("includeChildren")))
-                majors = scan_tag_tree()
-                sync_manifest(majors)
-                return self._send_json(200, {"ok": True, "majors": majors})
-            if action == "delete_sub":
-                mid = safe_id(body.get("majorId"))
-                sid = safe_id(body.get("subId"))
-                s_path = os.path.join(TAGS_DIR, mid, get_sub_file_name(mid, sid))
-                if os.path.exists(s_path):
-                    os.remove(s_path)
-                if body.get("major"):
-                    write_major_file(body["major"], False)
-                majors = scan_tag_tree()
-                sync_manifest(majors)
-                return self._send_json(200, {"ok": True, "majors": majors})
-            if action == "delete_major":
-                mid = safe_id(body.get("majorId"))
-                if not is_reserved_tag_dir(mid):
-                    shutil.rmtree(os.path.join(TAGS_DIR, mid), ignore_errors=True)
-                majors = scan_tag_tree()
-                sync_manifest(majors)
-                return self._send_json(200, {"ok": True, "majors": majors})
-            # Generic fallback: if majors provided, sync all
-            if isinstance(body.get("majors"), list):
-                majors = reconcile_all_tag_files(body["majors"])
-                return self._send_json(200, {"ok": True, "majors": majors})
-            majors = scan_tag_tree()
-            sync_manifest(majors)
-            return self._send_json(200, {"ok": True, "majors": majors})
+            try:
+                with WRITE_LOCK:
+                    if action == "sync_all":
+                        if not isinstance(body.get("majors"), list):
+                            return self._send_json(400, {"ok": False, "error": "majors 必须是数组"})
+                        majors = reconcile_all_tag_files(body["majors"])
+                        return self._send_json(200, {"ok": True, "majors": majors})
+                    if action == "save_sub":
+                        major_id = safe_id(body.get("majorId"))
+                        sub = body.get("sub")
+                        major = body.get("major")
+                        if is_reserved_tag_dir(major_id) or not isinstance(sub, dict) or not safe_id(sub.get("id")):
+                            return self._send_json(400, {"ok": False, "error": "Missing or invalid majorId or sub.id"})
+                        write_sub_file(major_id, sub)
+                        if isinstance(major, dict) and not is_reserved_tag_dir(major.get("id")):
+                            write_major_file(major, False)
+                        majors = scan_tag_tree()
+                        sync_manifest(majors)
+                        return self._send_json(200, {"ok": True, "majors": majors})
+                    if action == "save_major":
+                        major = body.get("major")
+                        if not isinstance(major, dict) or is_reserved_tag_dir(major.get("id")):
+                            return self._send_json(400, {"ok": False, "error": "Missing or invalid major.id"})
+                        write_major_file(major, bool(body.get("includeChildren")))
+                        majors = scan_tag_tree()
+                        sync_manifest(majors)
+                        return self._send_json(200, {"ok": True, "majors": majors})
+                    if action == "rename_major":
+                        o_id = safe_id(body.get("oldId"))
+                        n_id = safe_id(body.get("newId") or body.get("oldId"))
+                        major = body.get("major")
+                        if is_reserved_tag_dir(o_id) or is_reserved_tag_dir(n_id) or not isinstance(major, dict):
+                            return self._send_json(400, {"ok": False, "error": "Invalid oldId, newId, or major"})
+                        old_dir = os.path.join(TAGS_DIR, o_id)
+                        temp_backup = None
+                        if o_id != n_id and os.path.exists(old_dir):
+                            temp_backup = f"{old_dir}__backup_{int(time.time() * 1000)}"
+                            os.rename(old_dir, temp_backup)
+                        try:
+                            m_copy = dict(major)
+                            m_copy["id"] = n_id
+                            m_copy["name"] = body.get("name") or major.get("name") or n_id
+                            m_copy["icon"] = body.get("icon") or major.get("icon") or "📁"
+                            write_major_file(m_copy, True)
+                            if temp_backup and os.path.exists(temp_backup):
+                                shutil.rmtree(temp_backup, ignore_errors=True)
+                        except Exception as write_err:
+                            if temp_backup and os.path.exists(temp_backup):
+                                try:
+                                    os.rename(temp_backup, old_dir)
+                                except Exception:
+                                    pass
+                            return self._send_json(500, {"ok": False, "error": str(write_err)})
+                        majors = scan_tag_tree()
+                        sync_manifest(majors)
+                        return self._send_json(200, {"ok": True, "majors": majors})
+                    if action == "rename_sub":
+                        mid = safe_id(body.get("majorId"))
+                        o_sid = safe_id(body.get("oldSubId"))
+                        sub = body.get("sub")
+                        major = body.get("major")
+                        if is_reserved_tag_dir(mid) or not isinstance(sub, dict) or not safe_id(sub.get("id")):
+                            return self._send_json(400, {"ok": False, "error": "Missing or invalid majorId or sub.id"})
+                        n_sid = safe_id(sub.get("id"))
+                        if o_sid and o_sid != n_sid:
+                            old_path = os.path.join(TAGS_DIR, mid, get_sub_file_name(mid, o_sid))
+                            if os.path.exists(old_path):
+                                os.remove(old_path)
+                        write_sub_file(mid, sub)
+                        if isinstance(major, dict) and not is_reserved_tag_dir(major.get("id")):
+                            write_major_file(major, False)
+                        majors = scan_tag_tree()
+                        sync_manifest(majors)
+                        return self._send_json(200, {"ok": True, "majors": majors})
+                    if action == "delete_sub":
+                        mid = safe_id(body.get("majorId"))
+                        sid = safe_id(body.get("subId"))
+                        if is_reserved_tag_dir(mid) or not sid:
+                            return self._send_json(400, {"ok": False, "error": "Missing or invalid majorId or subId"})
+                        s_path = os.path.join(TAGS_DIR, mid, get_sub_file_name(mid, sid))
+                        if os.path.exists(s_path):
+                            os.remove(s_path)
+                        if isinstance(body.get("major"), dict) and not is_reserved_tag_dir(body["major"].get("id")):
+                            write_major_file(body["major"], False)
+                        majors = scan_tag_tree()
+                        sync_manifest(majors)
+                        return self._send_json(200, {"ok": True, "majors": majors})
+                    if action == "move_sub":
+                        from_mid = safe_id(body.get("fromMajorId"))
+                        to_mid = safe_id(body.get("toMajorId"))
+                        sid = safe_id(body.get("subId"))
+                        if is_reserved_tag_dir(from_mid) or is_reserved_tag_dir(to_mid) or not sid:
+                            return self._send_json(400, {"ok": False, "error": "Missing or invalid move_sub parameters"})
+                        old_sub_path = os.path.join(TAGS_DIR, from_mid, get_sub_file_name(from_mid, sid))
+                        if os.path.exists(old_sub_path):
+                            os.remove(old_sub_path)
+                        if isinstance(body.get("fromMajor"), dict) and not is_reserved_tag_dir(body["fromMajor"].get("id")):
+                            write_major_file(body["fromMajor"], False)
+                        if isinstance(body.get("sub"), dict):
+                            write_sub_file(to_mid, body["sub"])
+                        if isinstance(body.get("toMajor"), dict) and not is_reserved_tag_dir(body["toMajor"].get("id")):
+                            write_major_file(body["toMajor"], False)
+                        majors = scan_tag_tree()
+                        sync_manifest(majors)
+                        return self._send_json(200, {"ok": True, "majors": majors})
+                    if action == "promote_sub_to_major":
+                        old_mid = safe_id(body.get("oldMajorId"))
+                        sid = safe_id(body.get("subId"))
+                        if old_mid and sid and not is_reserved_tag_dir(old_mid):
+                            old_sub_path = os.path.join(TAGS_DIR, old_mid, get_sub_file_name(old_mid, sid))
+                            if os.path.exists(old_sub_path):
+                                os.remove(old_sub_path)
+                        if isinstance(body.get("updatedOldMajor"), dict) and not is_reserved_tag_dir(body["updatedOldMajor"].get("id")):
+                            write_major_file(body["updatedOldMajor"], False)
+                        if isinstance(body.get("newMajor"), dict):
+                            if is_reserved_tag_dir(body["newMajor"].get("id")):
+                                return self._send_json(400, {"ok": False, "error": "Invalid newMajor.id"})
+                            write_major_file(body["newMajor"], True)
+                        majors = scan_tag_tree()
+                        sync_manifest(majors)
+                        return self._send_json(200, {"ok": True, "majors": majors})
+                    if action == "demote_major_to_sub":
+                        o_mid = safe_id(body.get("oldMajorId"))
+                        if is_reserved_tag_dir(o_mid):
+                            return self._send_json(400, {"ok": False, "error": "Invalid or reserved oldMajorId"})
+                        shutil.rmtree(os.path.join(TAGS_DIR, o_mid), ignore_errors=True)
+                        if isinstance(body.get("targetMajor"), dict) and not is_reserved_tag_dir(body["targetMajor"].get("id")):
+                            write_major_file(body["targetMajor"], True)
+                        majors = scan_tag_tree()
+                        sync_manifest(majors)
+                        return self._send_json(200, {"ok": True, "majors": majors})
+                    if action == "move_tag":
+                        f_mid = safe_id(body.get("fromMajorId"))
+                        t_mid = safe_id(body.get("toMajorId"))
+                        if f_mid and not is_reserved_tag_dir(f_mid) and isinstance(body.get("fromSub"), dict):
+                            write_sub_file(f_mid, body["fromSub"])
+                        if t_mid and not is_reserved_tag_dir(t_mid) and isinstance(body.get("toSub"), dict):
+                            write_sub_file(t_mid, body["toSub"])
+                        majors = scan_tag_tree()
+                        sync_manifest(majors)
+                        return self._send_json(200, {"ok": True, "majors": majors})
+                    if action == "delete_major":
+                        mid = safe_id(body.get("majorId"))
+                        if is_reserved_tag_dir(mid):
+                            return self._send_json(400, {"ok": False, "error": "Invalid or reserved majorId"})
+                        legacy_file = os.path.join(TAGS_DIR, f"{mid}.json")
+                        if os.path.exists(legacy_file):
+                            os.remove(legacy_file)
+                        shutil.rmtree(os.path.join(TAGS_DIR, mid), ignore_errors=True)
+                        majors = scan_tag_tree()
+                        sync_manifest(majors)
+                        return self._send_json(200, {"ok": True, "majors": majors})
+                    return self._send_json(400, {"ok": False, "error": f"未知操作: {action}"})
+            except ValueError as ve:
+                return self._send_json(400, {"ok": False, "error": str(ve)})
+            except Exception as exc:
+                return self._send_json(500, {"ok": False, "error": str(exc)})
 
         if pathname == "/api/chars/op":
             if isinstance(body.get("majors"), list):
@@ -826,105 +1139,209 @@ class TagServerHandler(BaseHTTPRequestHandler):
             return self._send_json(200, {"ok": True, "majors": scan_char_tree()})
 
         if pathname == "/api/layout":
-            write_json_pretty(LAYOUT_FILE, body)
-            return self._send_json(200, {"ok": True})
+            layout_obj = {
+                "app": "Danbooru Prompt",
+                "version": "1.1",
+                "type": "layout_order",
+                "note": "仅影响页面大分类与小分类展示排序，不修改标签库数据文件",
+                "updatedAt": datetime.now(timezone.utc).isoformat(),
+                "majorOrder": body.get("majorOrder") if isinstance(body.get("majorOrder"), list) else [],
+                "subOrderByMajor": body.get("subOrderByMajor") if isinstance(body.get("subOrderByMajor"), dict) else {},
+                "allSubOrder": body.get("allSubOrder") if isinstance(body.get("allSubOrder"), list) else [],
+                "charSubOrderByMode": body.get("charSubOrderByMode") if isinstance(body.get("charSubOrderByMode"), dict) else {},
+            }
+            write_json_pretty(LAYOUT_FILE, layout_obj)
+            return self._send_json(200, {"ok": True, "layout": layout_obj})
 
-        if pathname == "/api/userdata":
-            write_json_pretty(USER_DATA_FILE, body)
-            try:
-                with open(USER_DATA_LOADER_FILE, "w", encoding="utf-8") as f:
-                    f.write("/* Danbooru Prompt V1.0 · 用户操作数据外置加载器 */\nwindow.__EXT_USER_DATA__ = " + json.dumps(body, ensure_ascii=False) + ";\n")
-            except Exception:
-                pass
-            return self._send_json(200, {"ok": True})
+        if pathname in ("/api/userdata", "/api/user-data"):
+            u_obj = {
+                "app": "Danbooru Prompt",
+                "version": "1.1",
+                "type": "user_operation_data",
+                "note": "保存用户的收藏、最近使用、提示词历史、存档、自定义词条、NSFW红底标记、随机组合规则与排序布局",
+                "updatedAt": datetime.now(timezone.utc).isoformat(),
+            }
+            if isinstance(body, dict):
+                u_obj.update(body)
+            for k in ("undoStack", "redoStack", "tagTreeBackup"):
+                u_obj.pop(k, None)
+            with WRITE_LOCK:
+                write_json_pretty(USER_DATA_FILE, u_obj)
+                try:
+                    atomic_write_text(
+                        USER_DATA_LOADER_FILE,
+                        "/* Danbooru Prompt V1.1 · 用户操作数据外置加载器 */\nwindow.__EXT_USER_DATA__ = " + json.dumps(u_obj, ensure_ascii=False) + ";\n"
+                    )
+                except Exception:
+                    pass
+            return self._send_json(200, {"ok": True, "data": u_obj})
 
         if pathname == "/api/char-img":
             act = str(body.get("action") or "upload").lower()
-            base_name = re.sub(r'[\\/:*?"<>|]+', " ", str(body.get("baseName") or "")).strip().lower()
+            valid_img_exts = {".png", ".jpg", ".jpeg", ".webp", ".gif"}
+            if act == "rename":
+                old_base = safe_img_base_name(body.get("oldBaseName"))
+                new_base = safe_img_base_name(body.get("newBaseName"))
+                if not old_base or not new_base:
+                    return self._send_json(400, {"ok": False, "error": "Missing oldBaseName or newBaseName"})
+                if old_base.lower() == new_base.lower():
+                    return self._send_json(200, {"ok": True, "renamed": False, "map": scan_char_images()})
+                with WRITE_LOCK:
+                    src_path = ""
+                    src_ext = ".png"
+                    for rdir, _, files in os.walk(IMG_DIR):
+                        for fn in sorted(files):
+                            b, ext = os.path.splitext(fn)
+                            if ext.lower() in valid_img_exts and b.lower() == old_base.lower():
+                                src_path = os.path.join(rdir, fn)
+                                src_ext = ext.lower()
+                                break
+                        if src_path:
+                            break
+                    if not src_path or not is_inside_dir(IMG_DIR, src_path):
+                        return self._send_json(200, {"ok": True, "renamed": False, "map": scan_char_images()})
+                    sub_rel = get_img_subdir_rel(new_base)
+                    tdir = os.path.join(IMG_DIR, sub_rel)
+                    dst_path = os.path.join(tdir, f"{new_base}{src_ext}")
+                    if not is_inside_dir(IMG_DIR, dst_path):
+                        return self._send_json(400, {"ok": False, "error": "Invalid target path"})
+                    os.makedirs(tdir, exist_ok=True)
+                    for rdir, _, files in os.walk(IMG_DIR):
+                        for fn in list(files):
+                            b, ext = os.path.splitext(fn)
+                            full = os.path.join(rdir, fn)
+                            if ext.lower() in valid_img_exts and b.lower() == new_base.lower() and os.path.realpath(full) != os.path.realpath(src_path):
+                                try:
+                                    os.remove(full)
+                                except Exception:
+                                    pass
+                    shutil.move(src_path, dst_path)
+                    rel_posix = sub_rel.replace(os.sep, "/") + f"/{new_base}{src_ext}"
+                    return self._send_json(200, {"ok": True, "renamed": True, "path": f"img/{rel_posix}", "baseName": new_base, "map": scan_char_images()})
+
+            base_name = safe_img_base_name(body.get("baseName"))
             if not base_name:
                 return self._send_json(400, {"ok": False, "error": "Missing baseName"})
-            if act == "delete":
-                for fn in list(os.listdir(IMG_DIR)):
-                    b, _ = os.path.splitext(fn)
-                    if b.lower() == base_name:
-                        try:
-                            os.remove(os.path.join(IMG_DIR, fn))
-                        except Exception:
-                            pass
-                return self._send_json(200, {"ok": True, "map": scan_char_images()})
-            data_url = str(body.get("dataUrl") or "")
-            m = re.match(r"^data:image/([a-zA-Z0-9+.-]+);base64,(.+)$", data_url, re.S)
-            if not m:
-                return self._send_json(400, {"ok": False, "error": "Invalid dataUrl"})
-            ext = "jpg" if m.group(1).lower() in ("jpeg", "jpg") else ("webp" if m.group(1).lower() == "webp" else "png")
-            sub_rel = get_img_subdir_rel(base_name)
-            tdir = os.path.join(IMG_DIR, sub_rel)
-            os.makedirs(tdir, exist_ok=True)
-            out_path = os.path.join(tdir, f"{base_name}.{ext}")
-            with open(out_path, "wb") as f:
-                f.write(base64.b64decode(m.group(2)))
-            rel_posix = sub_rel.replace(os.sep, "/") + f"/{base_name}.{ext}"
-            return self._send_json(200, {"ok": True, "path": f"img/{rel_posix}", "map": scan_char_images()})
+            with WRITE_LOCK:
+                for rdir, _, files in os.walk(IMG_DIR):
+                    for fn in list(files):
+                        b, ext = os.path.splitext(fn)
+                        if ext.lower() in valid_img_exts and b.lower() == base_name.lower():
+                            try:
+                                os.remove(os.path.join(rdir, fn))
+                            except Exception:
+                                pass
+                if act == "delete":
+                    return self._send_json(200, {"ok": True, "deleted": True, "map": scan_char_images()})
+                data_url = str(body.get("dataUrl") or "")
+                m = re.match(r"^data:image/([a-zA-Z0-9+.-]+);base64,(.+)$", data_url, re.S)
+                if not m:
+                    return self._send_json(400, {"ok": False, "error": "Invalid dataUrl"})
+                subtype = m.group(1).lower()
+                if body.get("preferPng"):
+                    ext = "png"
+                elif subtype in ("jpeg", "jpg"):
+                    ext = "jpg"
+                elif subtype == "webp":
+                    ext = "webp"
+                elif subtype == "gif":
+                    ext = "gif"
+                else:
+                    ext = "png"
+                sub_rel = get_img_subdir_rel(base_name)
+                tdir = os.path.join(IMG_DIR, sub_rel)
+                out_path = os.path.join(tdir, f"{base_name}.{ext}")
+                if not is_inside_dir(IMG_DIR, out_path):
+                    return self._send_json(400, {"ok": False, "error": "Invalid target path"})
+                os.makedirs(tdir, exist_ok=True)
+                atomic_write_bytes(out_path, base64.b64decode(m.group(2)))
+                rel_posix = sub_rel.replace(os.sep, "/") + f"/{base_name}.{ext}"
+                return self._send_json(200, {"ok": True, "path": f"img/{rel_posix}", "baseName": base_name, "map": scan_char_images()})
         if pathname == "/api/char-img/upload":
-            base_name = re.sub(r'[\\/:*?"<>|\x00-\x1f]+', " ", str(body.get("baseName") or "").strip()).strip()
+            base_name = safe_img_base_name(body.get("baseName"))
             data_url = str(body.get("dataUrl") or "")
-            m = re.match(r"^data:image/(png|jpeg|jpg|webp|gif);base64,(.+)$", data_url, re.I)
+            m = re.match(r"^data:image/(png|jpeg|jpg|webp|gif);base64,(.+)$", data_url, re.I | re.S)
             if not base_name or not m:
                 return self._send_json(400, {"ok": False, "error": "Invalid image payload"})
-            ext = ".jpg" if m.group(1).lower() == "jpeg" else f".{m.group(1).lower()}"
+            subtype = m.group(1).lower()
+            ext = ".png" if body.get("preferPng") else (".jpg" if subtype == "jpeg" else f".{subtype}")
             raw_bytes = base64.b64decode(m.group(2))
-            for old_ext in (".png", ".jpg", ".jpeg", ".webp", ".gif"):
-                old_p = os.path.join(IMG_DIR, base_name + old_ext)
-                if os.path.exists(old_p):
-                    os.remove(old_p)
-            out_file = os.path.join(IMG_DIR, base_name + ext)
-            with open(out_file, "wb") as f:
-                f.write(raw_bytes)
-            img_map = scan_char_images()
-            return self._send_json(200, {"ok": True, "path": f"img/{base_name}{ext}", "map": img_map})
+            sub_rel = get_img_subdir_rel(base_name)
+            tdir = os.path.join(IMG_DIR, sub_rel)
+            out_file = os.path.join(tdir, base_name + ext)
+            if not is_inside_dir(IMG_DIR, out_file):
+                return self._send_json(400, {"ok": False, "error": "Invalid target path"})
+            valid_img_exts = {".png", ".jpg", ".jpeg", ".webp", ".gif"}
+            with WRITE_LOCK:
+                for rdir, _, files in os.walk(IMG_DIR):
+                    for fn in list(files):
+                        b, oext = os.path.splitext(fn)
+                        if oext.lower() in valid_img_exts and b.lower() == base_name.lower():
+                            try:
+                                os.remove(os.path.join(rdir, fn))
+                            except Exception:
+                                pass
+                os.makedirs(tdir, exist_ok=True)
+                atomic_write_bytes(out_file, raw_bytes)
+                img_map = scan_char_images()
+                rel_posix = sub_rel.replace(os.sep, "/") + f"/{base_name}{ext}"
+                return self._send_json(200, {"ok": True, "path": f"img/{rel_posix}", "baseName": base_name, "map": img_map})
 
         if pathname == "/api/char-img/delete":
-            base_name = str(body.get("baseName") or "").strip().lower()
-            for fn in os.listdir(IMG_DIR):
-                b, ext = os.path.splitext(fn)
-                if b.lower() == base_name:
-                    try:
-                        os.remove(os.path.join(IMG_DIR, fn))
-                    except Exception:
-                        pass
-            return self._send_json(200, {"ok": True, "map": scan_char_images()})
+            base_name = safe_img_base_name(body.get("baseName")).lower()
+            if not base_name:
+                return self._send_json(400, {"ok": False, "error": "Missing baseName"})
+            valid_img_exts = {".png", ".jpg", ".jpeg", ".webp", ".gif"}
+            with WRITE_LOCK:
+                for rdir, _, files in os.walk(IMG_DIR):
+                    for fn in list(files):
+                        b, ext = os.path.splitext(fn)
+                        if ext.lower() in valid_img_exts and b.lower() == base_name:
+                            try:
+                                os.remove(os.path.join(rdir, fn))
+                            except Exception:
+                                pass
+                return self._send_json(200, {"ok": True, "deleted": True, "map": scan_char_images()})
 
         if pathname == "/api/offline/resolve-alias":
             amap = get_offline_alias_map()
             raw_list = body.get("tags") if isinstance(body.get("tags"), list) else ([body.get("tag")] if body.get("tag") else [])
             results = []
             for raw in raw_list:
-                k = re.sub(r"\s+", "_", str(raw or "").strip().lower())
-                target = amap.get(k) or amap.get(k.replace("_", " ")) or k
-                results.append({"input": raw, "canonical": str(target).replace("_", " "), "aliased": target != k})
+                k_sp = re.sub(r"\s+", " ", str(raw or "").strip().lower().replace("_", " ")).strip()
+                k_us = k_sp.replace(" ", "_")
+                target = amap.get(k_sp) or amap.get(k_us) or k_sp
+                canon = str(target).replace("_", " ")
+                results.append({"input": raw, "canonical": canon, "aliased": canon != k_sp})
             return self._send_json(200, {"ok": True, "results": results})
 
         if pathname == "/api/offline/recommend":
             cooc = get_offline_cooc_map()
             seeds = body.get("tags") if isinstance(body.get("tags"), list) else []
-            top_k = min(50, max(1, int(body.get("topK") or 12)))
-            seed_set = {re.sub(r"\s+", "_", str(s or "").strip().lower()) for s in seeds if str(s or "").strip()}
+            top_k = min(50, max(1, _safe_int(body.get("topK"), 12)))
+            seed_space_set = {
+                re.sub(r"\s+", " ", str(s or "").strip().lower().replace("_", " ")).strip()
+                for s in seeds if str(s or "").strip()
+            }
             scores = {}
-            for s in seed_set:
-                for pair in (cooc.get(s) or []):
+            for s_sp in seed_space_set:
+                s_us = s_sp.replace(" ", "_")
+                nbs = cooc.get(s_sp) or cooc.get(s_us) or []
+                for pair in nbs:
                     if not isinstance(pair, list) or len(pair) < 2:
                         continue
-                    nb, npmi = pair[0], float(pair[1] or 0)
-                    if nb in seed_set:
+                    nb_raw, npmi = pair[0], float(pair[1] or 0)
+                    nb_sp = re.sub(r"\s+", " ", str(nb_raw).strip().lower().replace("_", " ")).strip()
+                    if not nb_sp or nb_sp in seed_space_set:
                         continue
-                    rec = scores.get(nb)
+                    rec = scores.get(nb_sp)
                     if rec is None:
-                        rec = {"tag": str(nb).replace("_", " "), "raw": 0.0, "hits": 0, "sources": []}
-                        scores[nb] = rec
+                        rec = {"tag": nb_sp, "raw": 0.0, "hits": 0, "sources": []}
+                        scores[nb_sp] = rec
                     rec["raw"] += npmi
                     rec["hits"] += 1
-                    if len(rec["sources"]) < 4:
-                        rec["sources"].append(s.replace("_", " "))
+                    if len(rec["sources"]) < 4 and s_sp not in rec["sources"]:
+                        rec["sources"].append(s_sp)
             recs = [
                 {"tag": x["tag"], "score": round(x["raw"] * (1 + 0.25 * (x["hits"] - 1)), 4), "hits": x["hits"], "sources": x["sources"]}
                 for x in scores.values()
@@ -935,32 +1352,38 @@ class TagServerHandler(BaseHTTPRequestHandler):
         if pathname == "/api/offline/recommend-artists":
             adb = get_offline_artist_db()
             seeds = body.get("tags") if isinstance(body.get("tags"), list) else []
-            top_k = min(30, max(1, int(body.get("topK") or 12)))
+            top_k = min(30, max(1, _safe_int(body.get("topK"), 12)))
             t2a = adb.get("tagToArtists") or {}
-            arts = adb.get("artists") or {}
+            profiles = adb.get("profiles") or adb.get("artists") or {}
             am = {}
             for raw in seeds:
-                tk = re.sub(r"\s+", "_", str(raw or "").strip().lower())
-                for pair in (t2a.get(tk) or []):
+                tk_sp = re.sub(r"\s+", " ", str(raw or "").strip().lower().replace("_", " ")).strip()
+                if not tk_sp:
+                    continue
+                tk_us = tk_sp.replace(" ", "_")
+                cands = t2a.get(tk_sp) or t2a.get(tk_us) or []
+                for pair in cands:
                     if not isinstance(pair, list) or len(pair) < 2:
                         continue
-                    aname, sc = pair[0], float(pair[1] or 0)
-                    prev = am.get(aname)
+                    aname, sc = str(pair[0]), float(pair[1] or 0)
+                    aname_sp = aname.replace("_", " ").strip()
+                    prev = am.get(aname_sp)
                     if prev is None:
-                        prev = {"artist": "@" + str(aname).replace("_", " "), "raw": 0.0, "hits": 0, "matchedTags": []}
-                        am[aname] = prev
+                        prev = {"rawKey": aname, "artist": "@" + aname_sp, "raw": 0.0, "hits": 0, "matchedTags": []}
+                        am[aname_sp] = prev
                     prev["raw"] += sc
                     prev["hits"] += 1
-                    prev["matchedTags"].append(tk.replace("_", " "))
+                    if tk_sp not in prev["matchedTags"]:
+                        prev["matchedTags"].append(tk_sp)
             out = []
-            for r in am.values():
-                key = r["artist"][1:].replace(" ", "_")
-                prof = arts.get(key) or {}
+            for aname_sp, r in am.items():
+                key_us = aname_sp.replace(" ", "_")
+                prof = profiles.get(r["rawKey"]) or profiles.get(aname_sp) or profiles.get(key_us) or {}
                 out.append({
                     "artist": r["artist"],
                     "zh": prof.get("zh", ""),
-                    "posts": prof.get("posts", 0),
-                    "topTags": prof.get("top", []),
+                    "posts": prof.get("count", prof.get("posts", 0)),
+                    "topTags": prof.get("topTags", prof.get("top", [])),
                     "score": round(r["raw"] * (1 + 0.3 * (r["hits"] - 1)), 2),
                     "hits": r["hits"],
                     "matchedTags": r["matchedTags"],
@@ -1014,10 +1437,11 @@ def main():
     scan_char_images()
     cleanup_redundant_tag_folders()
     sync_manifest(scan_tag_tree())
+    sync_user_data_loader_from_disk()
 
     p_min = int(os.environ.get("PORT_MIN") or 18100)
     p_max = int(os.environ.get("PORT_MAX") or 18999)
-    pref = int(os.environ.get("PORT") or random.randint(p_min, p_max))
+    pref = int(os.environ.get("PORT") or 18177)
     ACTIVE_PORT = find_available_port(p_min, p_max, pref)
 
     try:
@@ -1028,7 +1452,7 @@ def main():
 
     server = ThreadingHTTPServer(("127.0.0.1", ACTIVE_PORT), TagServerHandler)
     url = f"http://127.0.0.1:{ACTIVE_PORT}/"
-    print(f"[Danbooru Prompt V1.0 Python 本地模块化服务] 已启动: {url}")
+    print(f"[Danbooru Prompt V1.1 Python 本地模块化服务] 已启动: {url}")
     if os.environ.get("AUTO_OPEN_BROWSER") == "1":
         try:
             webbrowser.open(url)

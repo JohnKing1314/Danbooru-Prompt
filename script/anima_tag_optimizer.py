@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 """
-Danbooru Prompt V1.2.4 · Anima 官方标签规范化与词库优化脚本 (script/anima_tag_optimizer.py)
+Danbooru Prompt V1.1 · Anima 官方标签规范化与词库优化脚本 (script/anima_tag_optimizer.py)
 规则说明：
 1. 全部视觉标签使用小写字母 (lowercase)。
 2. 常规标签统一使用空格 (spaces) 替代下划线 (_)，仅以下两类保留下划线或特殊符号：
@@ -33,8 +33,8 @@ T2S_MAP = str.maketrans({
 })
 
 KAOMOJI_SET = {
-    "_@", "+_+", "<o>_<o>", ">_<", "^_^", ">_@", "+_-",
-    ";d", ":3", ":d", ":p", ":o", "xd", "^^^", ">:)", ">:(", ":>=", "<3"
+    "@_@", "_@", "+_+", "<o>_<o>", ">_<", "^_^", ">_@", "+_-",
+    ";d", ":3", ":d", ":p", ":o", "o_o", "t_t", "x_x", "xd", "^^^", ">:)", ">:(", ":>=", "<3"
 }
 
 GARBLED_ZH_FIX_MAP = {
@@ -73,6 +73,11 @@ def format_anima_tag(raw_en, is_artist=False):
         s = "elbow gloves"
     elif s == "sex+A4A4:B445":
         s = "sex"
+    full_low = s.lower()
+    if not is_artist and is_kaomoji_tag(full_low):
+        return full_low
+    if not is_artist and re.match(r"^@[\s_]+\(", s):
+        return re.sub(r"\s+", " ", full_low.replace("_", " ")).strip()
     has_at = s.startswith("@") or is_artist
     body = s.lstrip("@").strip() if has_at else s
     low = body.lower().strip()

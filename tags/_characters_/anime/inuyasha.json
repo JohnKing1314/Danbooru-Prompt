@@ -2,7 +2,7 @@
   "id": "inuyasha",
   "name": "犬夜叉",
   "parentId": "anime",
-  "order": 18,
+  "order": 22,
   "file": "anime/inuyasha.json",
   "characters": [
     {
@@ -11,8 +11,8 @@
       "name": "犬夜叉",
       "tag": "inuyasha",
       "charZh": "犬夜叉（犬夜叉）",
-      "auto": "white hair|白发;long hair|长发;dog ears|狗耳;red clothes|红色服装",
-      "subName": ""
+      "isNew": false,
+      "auto": "white hair|白发;long hair|长发;dog ears|狗耳;red clothes|红色服装"
     },
     {
       "game": "犬夜叉",
@@ -20,8 +20,8 @@
       "name": "日暮戈薇",
       "tag": "higurashi kagome",
       "charZh": "日暮戈薇（犬夜叉）",
-      "auto": "black hair|黑发;long hair|长发;school uniform|校服",
-      "subName": ""
+      "isNew": false,
+      "auto": "black hair|黑发;long hair|长发;school uniform|校服"
     },
     {
       "game": "犬夜叉",
@@ -29,8 +29,8 @@
       "name": "桔梗",
       "tag": "kikyou (inuyasha)",
       "charZh": "桔梗（犬夜叉）",
-      "auto": "black hair|黑发;long hair|长发;miko|巫女",
-      "subName": ""
+      "isNew": false,
+      "auto": "black hair|黑发;long hair|长发;miko|巫女"
     },
     {
       "game": "犬夜叉",
@@ -38,8 +38,8 @@
       "name": "杀生丸",
       "tag": "sesshoumaru",
       "charZh": "杀生丸（犬夜叉）",
-      "auto": "white hair|白发;long hair|长发;tail|尾巴",
-      "subName": ""
+      "isNew": false,
+      "auto": "white hair|白发;long hair|长发;tail|尾巴"
     },
     {
       "game": "犬夜叉",
@@ -47,8 +47,8 @@
       "name": "珊瑚",
       "tag": "sango (inuyasha)",
       "charZh": "珊瑚（犬夜叉）",
-      "auto": "brown hair|棕发;long hair|长发;boomerang|回旋镖",
-      "subName": ""
+      "isNew": false,
+      "auto": "brown hair|棕发;long hair|长发;boomerang|回旋镖"
     },
     {
       "game": "犬夜叉",
@@ -56,9 +56,8 @@
       "name": "弥勒",
       "tag": "miroku (inuyasha)",
       "charZh": "弥勒（犬夜叉）",
-      "auto": "black hair|黑发;short hair|短发;staff|法杖",
-      "subName": ""
+      "isNew": false,
+      "auto": "black hair|黑发;short hair|短发;staff|法杖"
     }
-  ],
-  "count": 6
+  ]
 }

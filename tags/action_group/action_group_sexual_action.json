@@ -1,0 +1,4343 @@
+{
+  "id": "sexual_action",
+  "name": "亲密与性行为",
+  "icon": "💞",
+  "parentId": "action_group",
+  "level": 2,
+  "order": 8,
+  "file": "action_group/action_group_sexual_action.json",
+  "updatedAt": "2026-12-02T06:01:47.875Z",
+  "children": [],
+  "tags": [
+    {
+      "en": "teasing",
+      "zh": "戏弄",
+      "desc": "意在挑起对方某种情绪的挑逗行为",
+      "kw": "挑逗 / 捉弄 / 撩拨 / 逗弄 / 调戏 / 撩 / 逗 / 表情 / tease / 挑発",
+      "count": 4735,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "flirting",
+      "zh": "调情",
+      "desc": "向对方表达爱意的调情举动",
+      "kw": "打情骂俏 / 撩拨 / 撩骚 / 眉来眼去 / 抛媚眼 / 撩人 / 挑逗 / 献殷勤",
+      "count": 1437,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "striptease",
+      "zh": "脱衣舞",
+      "rating": "q",
+      "nsfw": true
+    },
+    {
+      "en": "breast rest",
+      "zh": "乳部承托",
+      "desc": "角色把胸部靠在某物或某人上。",
+      "kw": "胸部搁置 / 把胸搁在 / 胸放在上面 / 乳房搁置 / 搁乳 / 胸部倚靠 / 胸靠着 / 胸部托放 / 乳乗せ / 乗せ乳 / 卓上の乳 / おっぱいプレート",
+      "count": 13039,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "breast crush",
+      "zh": "乳压",
+      "desc": "用胸部压住或夹住对方",
+      "kw": "用胸部压 / 胸部夹击 / 胸压 / 乳房挤压 / 用胸夹住 / 胸部碾压 / 巨乳夹 / 奶子夹",
+      "count": 68,
+      "rating": "q",
+      "nsfw": true
+    },
+    {
+      "en": "breast press",
+      "zh": "胸部挤压",
+      "desc": "把胸部压向物体或他人的动作。",
+      "kw": "胸部按压 / 胸部压住 / 挤压胸部 / 胸部贴压 / 乳房压迫 / 乳房 / 姿势 / あててんのよ / つぶれおっぱい",
+      "count": 70553,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "breast pillow",
+      "zh": "乳枕",
+      "desc": "把头枕在女性胸部上的行为。",
+      "kw": "乳房枕头 / 奶枕 / 酥胸枕头 / 胸部枕头 / 把胸当枕头 / 身体枕 / 亲密 / ちちまくら / おっぱいまくら / おっぱい枕",
+      "count": 812,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "breast bondage",
+      "zh": "乳房束缚",
+      "desc": "用绳子紧缚胸部。",
+      "kw": "胸部捆绑 / 捆乳 / 绑胸 / 乳房紧缚 / 胸部绳缚 / 束缚 / SM",
+      "count": 5244,
+      "rating": "q",
+      "nsfw": true
+    },
+    {
+      "en": "breast contest",
+      "zh": "胸部相扑",
+      "desc": "两人胸对胸的较量",
+      "kw": "乳房比赛 / 乳相扑 / 胸部对决 / 胸战 / 比胸 / 奶子比拼 / 奶子对决 / 巨乳对决 / 闘乳 / 乳相撲",
+      "count": 599,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "breast smother",
+      "zh": "胸部窒息",
+      "desc": "用胸部捂住对方口鼻致呼吸困难",
+      "kw": "洗面奶 / 胸埋 / 胸捂口鼻 / 胸部压脸 / 埋胸杀 / 埋胸 / 身体接触 / ぱふぱふ",
+      "count": 2701,
+      "rating": "q",
+      "nsfw": true
+    },
+    {
+      "en": "breast torture",
+      "zh": "胸部拷问",
+      "count": 41,
+      "rating": "q",
+      "nsfw": true
+    },
+    {
+      "en": "object on breast",
+      "zh": "胸部上的物体",
+      "desc": "放在角色乳房上的物品",
+      "kw": "胸部置物 / 乳上物体 / 乳房置物 / 胸部放置物品 / 乳上放东西 / 胸部 / 物体",
+      "count": 1216,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "bound breasts",
+      "zh": "束胸",
+      "desc": "胸部被绳索、触手等束缚",
+      "kw": "胸部捆绑 / 被绑胸部 / 束缚胸部 / 捆绑胸部 / 胸部被束缚 / 胸部束缚",
+      "count": 340,
+      "rating": "q",
+      "nsfw": true
+    },
+    {
+      "en": "pillow humping",
+      "zh": "对枕头做爱抚动作",
+      "desc": "用胯部摩擦或顶撞枕头自慰。",
+      "kw": "骑枕头 / 蹭枕头 / 枕头自慰 / 枕头磨蹭 / 用枕头自慰 / 顶枕头 / 枕头摩擦 / 性行为 / pillow sex",
+      "count": 342,
+      "rating": "e",
+      "nsfw": true
+    },
+    {
+      "en": "nipple torture",
+      "zh": "乳头折磨",
+      "desc": "用夹子、针刺等方式让乳头疼痛的施虐行为",
+      "kw": "乳头酷刑 / 乳首责 / 乳首折磨 / 乳头责罚 / 乳头虐待 / 乳头拷问 / 乳头刑罚 / 乳头疼痛 / nipple pain",
+      "count": 425,
+      "rating": "q",
+      "nsfw": true
+    },
+    {
+      "en": "nipple injection",
+      "zh": "乳头注射",
+      "desc": "用注射器向乳头注入液体",
+      "kw": "乳头注药 / 注射乳头 / 乳头注射玩法 / 向乳头注射 / 乳头注入 / 医疗 / 成人",
+      "count": 151,
+      "rating": "q",
+      "nsfw": true
+    },
+    {
+      "en": "nipple penetration",
+      "zh": "乳头贯穿",
+      "desc": "物体插入乳头内部的玩法",
+      "kw": "乳头穿刺 / 乳首插入 / 乳首姦 / 乳头交 / 奶头插入 / 奶头穿刺 / 乳头侵入 / nipple fuck / ニプルファック",
+      "count": 751,
+      "rating": "e",
+      "nsfw": true
+    },
+    {
+      "en": "between breasts",
+      "zh": "乳间夹物",
+      "desc": "物体夹在乳房之间的状态，非插入行为。",
+      "kw": "乳间 / 胸部夹住 / 胸夹 / 夹在胸部之间 / 乳沟夹物 / 双乳之间 / 胸口夹物 / 胸部夹持 / おっぱいポケット",
+      "count": 66310,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "breasts on head",
+      "zh": "胸部压头",
+      "desc": "把胸部搁在别人头顶",
+      "kw": "胸部放在头上 / 乳房压头 / 胸部搁头 / 奶子压头 / 胸部贴头 / 姿势 / headboob / 胸部贴在头上 / のせてんのよ / 乗せてんのよ",
+      "count": 3077,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "breasts on glass",
+      "zh": "乳房贴玻璃",
+      "desc": "把胸部压在玻璃上",
+      "kw": "胸贴在玻璃上 / 乳房压玻璃 / 胸部压玻璃 / 奶子贴玻璃 / 巨乳压玻璃 / 乳房贴在玻璃上 / 身体接触 / 玻璃 / breasts against glass / 乳ワイパー",
+      "count": 4713,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "breasts on table",
+      "zh": "胸部压桌",
+      "desc": "胸部搁在桌面上",
+      "kw": "胸部搁桌上 / 乳房在桌上 / 胸放在桌子上 / 奶子搁桌 / 胸部搁在桌上 / 姿势 / 身体部位 / 卓上の乳",
+      "count": 2188,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "card between breasts",
+      "zh": "胸夹卡片",
+      "desc": "用胸部夹住卡片",
+      "kw": "乳间卡片 / 夹在胸部之间的卡片 / 胸夹卡 / 乳沟夹卡 / 胸间夹卡 / 姿势 / 卡片",
+      "count": 491,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "headphones on breasts",
+      "zh": "胸前戴耳机",
+      "count": 12,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "person between breasts",
+      "zh": "夹在胸部间的人",
+      "desc": "一个人被夹在他人乳房之间",
+      "kw": "夹在胸间 / 被乳房夹住 / 胸间夹人 / 夹在双乳之间 / 困在乳沟中 / 乳房夹住的人 / 夹在胸口 / 夹在乳房中间的人 / 全身パイズリ",
+      "count": 563,
+      "rating": "q",
+      "nsfw": true
+    },
+    {
+      "en": "breasts on another's back",
+      "zh": "胸贴他人背",
+      "desc": "从背后把胸贴上他人背部",
+      "kw": "胸贴背 / 乳房贴背 / 用胸贴背 / 胸部压背 / 胸抵背 / 背后胸压 / 奶贴背 / 胸部压在他人的背上 / breasts on back",
+      "count": 731,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "cheek-to-breast",
+      "zh": "脸贴胸",
+      "desc": "脸颊贴着他人的胸部",
+      "kw": "脸颊至胸 / 脸颊贴乳房 / 脸贴乳房 / 脸贴在胸上 / 亲密接触",
+      "count": 228,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "face to breasts",
+      "zh": "脸贴胸部",
+      "desc": "角色的脸贴在对方胸部或乳房上。",
+      "kw": "埋胸 / 脸埋胸部 / 脸贴胸 / 脸对乳房 / 脸埋进胸部 / 脸靠在胸前 / 亲密姿势 / 脸对胸部",
+      "count": 3815,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "face between breasts",
+      "zh": "脸埋胸",
+      "desc": "脸埋在对方双乳之间",
+      "kw": "乳间埋脸 / 洗面奶 / 胸埋 / 脸埋双乳间 / 乳房之间的脸 / 乳夹脸 / 姿势 / motorboating / face in breasts / 脸埋在胸部之间 / ぱふぱふ",
+      "count": 2052,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "nipple-to-nipple",
+      "zh": "乳头对乳头",
+      "desc": "两名角色乳头直接接触。",
+      "kw": "乳头至乳头 / 奶头相抵 / 乳头接触 / 奶头碰奶头 / 乳头互碰 / 乳首相触 / 乳头碰乳头 / nipple to nipple",
+      "count": 1053,
+      "rating": "q",
+      "nsfw": true
+    },
+    {
+      "en": "arm between breasts",
+      "zh": "手臂夹于胸间",
+      "desc": "手或手臂位于双乳之间",
+      "kw": "手臂置于胸部之间 / 手在双乳间 / 手臂穿过乳沟 / 手放在两胸之间 / 臂夹乳间 / 手夹在胸间 / 手臂夹在胸部之间 / 胸部 / hand between breasts",
+      "count": 2645,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "carried breast rest",
+      "zh": "托胸",
+      "desc": "用托盘等托着自己的乳房呈给他人或观众",
+      "kw": "用托盘托胸 / 托盘端乳 / 托乳 / 胸托 / 端乳房 / 乳房放托盘 / 姿势 / おっぱいプレート / おっぱいトレイ / 乗せ乳",
+      "count": 958,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "head between breasts",
+      "zh": "埋胸",
+      "desc": "头埋在他人双乳之间",
+      "kw": "头埋在双乳间 / 头夹在胸部之间 / 脸埋胸 / 胸夹头 / 脑袋夹在奶子中间 / 姿势 / 拥抱 / head in breasts / かまくらぱふぱふ",
+      "count": 4669,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "slapping with breasts",
+      "zh": "乳房拍打",
+      "desc": "用自己的胸部拍打对方。",
+      "kw": "胸部拍打 / 乳击 / 用胸攻击 / 奶子抽打 / 胸部打击 / 奶子拍击",
+      "count": 81,
+      "rating": "q",
+      "nsfw": true
+    },
+    {
+      "en": "multiple breast smother",
+      "zh": "多人胸部闷杀",
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "cooperative breast smother",
+      "zh": "多人胸部闷杀",
+      "desc": "两个或以上女孩用胸部闷压一个角色。",
+      "kw": "多人胸埋 / 合作洗面奶 / 多人洗面奶 / 胸部闷脸 / 奶子压脸 / 合作胸部窒息",
+      "count": 56,
+      "rating": "q",
+      "nsfw": true
+    },
+    {
+      "en": "breast-to-pectoral docking",
+      "zh": "胸贴胸对接",
+      "desc": "女性乳房与对方胸肌相互贴合挤压",
+      "kw": "乳房贴胸 / 乳房对胸肌 / 乳房压胸肌 / 女乳贴男胸 / 胸与胸肌相贴 / 胸乳对接 / 乳胸贴合 / 胸肌乳压",
+      "count": 384,
+      "rating": "q",
+      "nsfw": true
+    },
+    {
+      "en": "gagged",
+      "zh": "被堵嘴（塞嘴）",
+      "desc": "嘴被堵住无法说话",
+      "kw": "被堵嘴 / 堵嘴 / 塞嘴 / 被塞住嘴 / 口塞 / 堵口 / 束缚",
+      "count": 32632,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "tentacle gagged",
+      "zh": "触手口塞",
+      "count": 42,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "bondage",
+      "zh": "捆绑",
+      "desc": "为性快感用绳索等限制身体，非性目的用tied up",
+      "kw": "束缚 / 绳缚 / 紧缚 / SM捆绑 / 捆绑play / 绳艺 / 绑缚 / 捆缚 / tied up (sexual) / 緊縛 / ボンデージ / ボンテージ",
+      "count": 76593,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "hair bondage",
+      "zh": "发束拘束",
+      "desc": "用长发束缚他人的行为",
+      "kw": "长发束缚 / 发缚 / 头发捆绑 / 发丝束缚 / 用头发捆绑 / 束缚 / 头发 / 调教",
+      "count": 162,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "self bondage",
+      "zh": "自缚",
+      "desc": "角色把自己捆绑起来。",
+      "kw": "自我束缚 / 自绑 / 自己捆绑 / 束缚 / BDSM / 自縛",
+      "count": 215,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "tape bondage",
+      "zh": "胶带束缚",
+      "desc": "用胶带捆绑限制他人行动",
+      "kw": "胶带捆绑 / 胶带绑缚 / 胶带拘束 / 胶带固定 / 封箱胶带捆绑 / 胶带捆住 / 束缚 / bdsm",
+      "count": 1887,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "public bondage",
+      "zh": "公共场合束缚",
+      "desc": "在公共场合出于性目的束缚他人",
+      "kw": "公共场所束缚 / 公开束缚 / 户外捆绑 / 公共捆绑 / 公开性束缚 / 公共场合拘束 / BDSM / 户外",
+      "count": 257,
+      "rating": "q",
+      "nsfw": true
+    },
+    {
+      "en": "ribbon bondage",
+      "zh": "丝带捆绑",
+      "desc": "用丝带或缎带捆绑束缚角色",
+      "kw": "丝带束缚 / 缎带捆绑 / 缎带束缚 / 彩带捆绑 / 被丝带捆住 / 丝带缚 / 束缚 / リボン縛り",
+      "count": 3331,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "stealth bondage",
+      "zh": "隐秘束缚",
+      "desc": "在公共场合表面正常实则被束缚。",
+      "kw": "伪装拘束 / 隐形束缚 / 暗藏拘束 / 隐藏束缚 / 公共场合束缚 / 藏匿拘束 / 束缚",
+      "count": 191,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "predicament bondage",
+      "zh": "困境束缚",
+      "desc": "让被缚者在两难选择中挣扎的束缚方式。",
+      "kw": "两难束缚 / 惩罚束缚 / 强制束缚 / 逼选束缚 / 困境捆绑 / 束缚 / 调教 / 脱出芸",
+      "count": 437,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "tied up",
+      "zh": "捆绑",
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "human dog",
+      "zh": "人犬",
+      "desc": "四肢被束缚或截断只能像狗一样爬行的束缚玩法",
+      "kw": "人类狗 / 犬化 / 犬奴 / 犬缚 / 四肢束缚犬姿 / 狗奴 / 拟人 / ヒトイヌ",
+      "count": 451,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "panty gag",
+      "zh": "内裤口塞",
+      "desc": "把内裤塞进嘴里作为口塞",
+      "kw": "内裤堵嘴 / 内裤塞嘴 / 内裤口枷 / 内裤塞口 / 内裤堵口 / 内裤口塞物 / 口塞 / 束缚道具 / panty gagged / pantygag / パンツで口塞ぎ",
+      "count": 202,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "clothes gag",
+      "zh": "衣物口塞",
+      "desc": "把衣物塞进嘴里充当口塞。",
+      "kw": "衣物口枷 / 衣物塞嘴 / 衣物堵嘴 / 用衣服当口塞 / 衣物当作口塞 / 衣服口塞 / 颈部和领饰 / 口塞束缚 / clothes gagged / 衣服口塞",
+      "count": 280,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "bound tail",
+      "zh": "束缚尾巴",
+      "desc": "尾巴被绑住或绑在一起",
+      "kw": "尾巴被绑 / 捆绑尾巴 / 绑尾 / 尾巴捆住 / 性姿势 / 尾巴束缚",
+      "count": 147,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "bound penis",
+      "zh": "束缚阴茎",
+      "desc": "阴茎被绳索等捆绑束缚",
+      "kw": "被捆绑的阴茎 / 被绑阴茎 / 被绳缚阴茎 / 绑住阴茎 / 被捆的生殖器 / 阴茎捆缚 / 鸡儿被绑",
+      "count": 112,
+      "rating": "q",
+      "nsfw": true
+    },
+    {
+      "en": "bound together",
+      "zh": "捆绑在一起",
+      "desc": "两人或以上被捆绑在一起。",
+      "kw": "绑在一起 / 连缚 / 連縛 / 互相捆绑 / 被捆在一起 / 束缚 / 绑缚 / tied together / 연박",
+      "count": 1970,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "human chair",
+      "zh": "人肉座椅",
+      "desc": "坐在趴跪者的背上充当椅子",
+      "kw": "人椅 / 人体椅子 / 人形椅子 / 骑坐在人背上 / 趴跪当椅子 / 家具 / 人体家具 / 人充当的椅子 / 人间椅子",
+      "count": 934,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "tied to chair",
+      "zh": "绑在椅子上",
+      "desc": "角色被以各种方式绑在椅子上",
+      "kw": "被绑在椅子上 / 捆在椅子上 / 绑在座椅上 / 束缚在椅子上 / 束缚 / 椅子",
+      "count": 889,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "human table",
+      "zh": "人体桌",
+      "count": 15,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "human toilet",
+      "zh": "人体马桶",
+      "desc": "被绑缚或塞进马桶、当作便器使用的人",
+      "kw": "肉便器 / 人体厕所 / 人肉便器 / 人形便器 / 便器女 / 人体便所 / fetish / 人类厕所 / 便女 / 육변기 / 浴尿",
+      "count": 558,
+      "rating": "q",
+      "nsfw": true
+    },
+    {
+      "en": "human ashtray",
+      "zh": "人体烟灰缸",
+      "desc": "把人体当烟灰缸使用",
+      "kw": "人肉烟灰缸 / 人间灰皿 / 把人当烟灰缸 / 皮肤烟灰缸",
+      "count": 71,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "human stacking",
+      "zh": "人体堆叠",
+      "desc": "多人以性意味上下叠躺在一起",
+      "kw": "人肉叠叠乐 / 叠罗汉 / 叠人 / 人堆 / 性叠罗汉 / 多人动作 / 尻タワー",
+      "count": 639,
+      "rating": "q",
+      "nsfw": true
+    },
+    {
+      "en": "human furniture",
+      "zh": "人体家具（BDSM）",
+      "desc": "BDSM中把人当作家具使用，如当椅子。",
+      "kw": "人肉家具 / 人形家具 / 人类家具 / 活体家具 / 把人当家具 / 人肉椅子 / 家具 / 人形道具 / 人间家具",
+      "count": 1408,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "pecjob",
+      "zh": "胸交",
+      "desc": "将阴茎夹在对方胸肌间摩擦的性行为",
+      "kw": "胸肌性交 / 胸肌夹阴茎 / 胸肌乳交 / 胸肌paizuri / 胸肌夹丁丁 / 男性乳交 / 胸肌摩擦 / pecfuck / pec fuck / male paizuri / 男パイズリ",
+      "count": 334,
+      "rating": "e",
+      "nsfw": true
+    },
+    {
+      "en": "naizuri",
+      "zh": "平胸乳交",
+      "desc": "贫乳角色试图用不足的乳沟夹住阴茎摩擦。",
+      "kw": "贫乳擦 / 贫乳乳交 / 乳沟摩擦 / 无沟擦 / 无胸擦 / 无乳乳交 / 性行为 / ちっぱいズリ / 無い擦り / ナイズリ",
+      "count": 1060,
+      "rating": "e",
+      "nsfw": true
+    },
+    {
+      "en": "naizuri (flatchested paizuri)",
+      "zh": "平胸乳交",
+      "rating": "e",
+      "nsfw": true
+    },
+    {
+      "en": "paizuri",
+      "zh": "乳交",
+      "desc": "用乳房夹住阴茎进行摩擦的性行为",
+      "kw": "胸交 / 奶炮 / 乳炮 / 打奶炮 / 乳夹 / 乳挾 / 乳房摩擦 / 奶交 / tit fuck / titfuck / titjob / 大量挟射",
+      "count": 61192,
+      "rating": "e",
+      "nsfw": true
+    },
+    {
+      "en": "paizuri (tittyfuck)",
+      "zh": "乳交",
+      "rating": "e",
+      "nsfw": true
+    },
+    {
+      "en": "reverse paizuri",
+      "zh": "反向乳交",
+      "desc": "阴茎朝下插入胸部的反向乳交。",
+      "kw": "逆乳交 / 反向胸交 / 倒置乳交 / 逆向乳交 / 乳交 / 性行为 / 逆パイズリ / アナル舐めパイズリ",
+      "count": 447,
+      "rating": "e",
+      "nsfw": true
+    },
+    {
+      "en": "stealth paizuri",
+      "zh": "隐秘乳交",
+      "count": 32,
+      "rating": "e",
+      "nsfw": true
+    },
+    {
+      "en": "assisted paizuri",
+      "zh": "辅助乳交",
+      "desc": "由他人操纵乳房对自己进行乳交。",
+      "kw": "帮人乳交 / 他人协助乳交 / 共同乳交 / 协助性乳交 / 双人乳交 / paizuri变体 / 手控titjob",
+      "count": 145,
+      "rating": "e",
+      "nsfw": true
+    },
+    {
+      "en": "imminent paizuri",
+      "zh": "即将乳交",
+      "desc": "阴茎即将被夹入双乳之间的瞬间",
+      "kw": "乳交前一刻 / 即将被夹乳 / 乳交前夕 / 马上就要乳交 / 乳交预备 / 夹乳前瞬间 / 即将开始的乳交 / 乳交准备 / パイズリ事前 / ズリ事前",
+      "count": 546,
+      "rating": "q",
+      "nsfw": true
+    },
+    {
+      "en": "handsfree paizuri",
+      "zh": "免手乳交",
+      "desc": "双方都不用手的乳交",
+      "kw": "不用手乳交 / 无手胸交 / 空手乳交 / 无手打奶炮 / 无需用手乳交 / 乳交 / 性行为 / ノーハンドパイズリ",
+      "count": 2102,
+      "rating": "e",
+      "nsfw": true
+    },
+    {
+      "en": "straddling paizuri",
+      "zh": "骑乘式乳交",
+      "desc": "男方跨坐在女方身上自行进行乳交的玩法",
+      "kw": "骑乘乳交 / 骑乘位乳交 / 乳交 / 性行为 / 馬乗りパイズリ",
+      "count": 6466,
+      "rating": "e",
+      "nsfw": true
+    },
+    {
+      "en": "perpendicular paizuri",
+      "zh": "垂直乳交",
+      "desc": "阴茎朝向胸口插入的垂直方向乳交",
+      "kw": "纵向乳交 / 垂直方向的乳交 / 竖向乳交 / 乳交 / 性姿势 / 縦パイズリ",
+      "count": 2483,
+      "rating": "e",
+      "nsfw": true
+    },
+    {
+      "en": "sideways perpendicular paizuri",
+      "zh": "侧向垂直乳交",
+      "desc": "阴茎从侧面垂直方向摩擦乳房的乳交",
+      "kw": "侧向垂直乳交体位 / 侧垂直乳交 / 侧面垂直乳交 / 侧身垂直乳交 / 侧位垂直乳交 / 垂直侧向乳交 / 横乳 / 乳交",
+      "count": 249,
+      "rating": "e",
+      "nsfw": true
+    },
+    {
+      "en": "autopaizuri",
+      "zh": "自慰乳交",
+      "desc": "自己对自己进行乳交",
+      "kw": "自我乳交 / 自撸乳交 / 自己给自己乳交 / 自乳交行为 / 性行为 / セルフパイズリ",
+      "count": 271,
+      "rating": "e",
+      "nsfw": true
+    },
+    {
+      "en": "paizuri on lap",
+      "zh": "膝上乳交",
+      "desc": "接受方坐在施与方腿上进行的乳交",
+      "kw": "坐腿乳交 / 抱坐乳交 / 坐姿乳交 / 乳交 / 性行为 / 膝上パイズリ",
+      "count": 625,
+      "rating": "e",
+      "nsfw": true
+    },
+    {
+      "en": "implied paizuri",
+      "zh": "暗示乳交",
+      "desc": "画面未直接表现但暗示正在乳交",
+      "kw": "隐含乳交 / 隐晦乳交 / 乳交暗示 / 间接表现乳交 / 性暗示",
+      "count": 880,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "penis to breast",
+      "zh": "阴茎贴胸",
+      "desc": "阴茎戳或蹭着乳头、乳房的情色构图。",
+      "kw": "阴茎戳乳房 / 阴茎磨乳头 / 鸡巴蹭奶子 / 肉棒顶胸 / 丁丁戳奶 / 阴茎顶乳头 / 乳首摩擦 / penis to nipple / 贴在胸部的阴茎 / 乳首ズリ",
+      "count": 1309,
+      "rating": "q",
+      "nsfw": true
+    },
+    {
+      "en": "penis under breasts",
+      "zh": "胸下阴茎",
+      "desc": "阴茎夹在乳房下方",
+      "kw": "乳房下的阴茎 / 胸下肉棒 / 奶子下面的肉棒 / 丁丁在胸下 / 乳房下夹阴茎",
+      "count": 74,
+      "rating": "q",
+      "nsfw": true
+    },
+    {
+      "en": "penis under another's clothes",
+      "zh": "阴茎在他人衣下",
+      "desc": "阴茎插入并藏在另一个人的衣物下面",
+      "kw": "阴茎在他人衣服下 / 阴茎插在别人衣服里 / 鸡巴在他人衣下 / 棒棒伸进他人衣服 / 阴茎藏在别人衣服下 / 隔着衣服的阴茎 (他人) / 性暗示 / 隐蔽h / penis under clothes",
+      "count": 1281,
+      "rating": "q",
+      "nsfw": true
+    },
+    {
+      "en": "simulated paizuri",
+      "zh": "模拟乳交",
+      "desc": "对假阳具、卷寿司等棒状物进行乳交",
+      "kw": "假阳具乳交 / 道具乳交 / 仿真乳交 / 虚拟乳交 / 伪乳交 / 非阴茎乳交 / 棒状物乳交 / 模拟乳摩擦",
+      "count": 513,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "cooperative naizuri",
+      "zh": "协作式胸摩擦",
+      "desc": "多名贫乳女孩用胸部同时摩擦阴茎。",
+      "kw": "多人贫乳乳交 / 协作贫乳乳交 / 贫乳协作摩擦 / 多女贫乳擦 / 小平胸协作摩擦 / multiple naizuri",
+      "count": 63,
+      "rating": "e",
+      "nsfw": true
+    },
+    {
+      "en": "cooperative paizuri",
+      "zh": "多人乳交",
+      "desc": "两名以上女孩同时用胸部夹弄阴茎。",
+      "kw": "双人乳交 / 合作乳交 / 共同乳交 / 乳交 / multiple paizuri / wパイズリ / ダブルパイズリ",
+      "count": 3150,
+      "rating": "e",
+      "nsfw": true
+    },
+    {
+      "en": "paizuri over clothes",
+      "zh": "隔衣乳交",
+      "desc": "隔着衣服、没有肌肤接触的乳交",
+      "kw": "隔着衣物乳交 / 不脱衣乳交 / 衣物乳交 / 穿着衣服乳交 / 隔衣服乳交 / 乳交 / 性行为",
+      "count": 411,
+      "rating": "e",
+      "nsfw": true
+    },
+    {
+      "en": "paizuri under clothes",
+      "zh": "衣内乳交",
+      "desc": "穿着衣服进行的乳交；若完全隔着衣服无皮肤接触则用 paizuri over clothes。",
+      "kw": "隔衣乳交 / 穿衣服乳交 / 衣着乳交 / 不脱衣乳交 / 乳交 / 性行为 / 着衣パイズリ",
+      "count": 7780,
+      "rating": "e",
+      "nsfw": true
+    },
+    {
+      "en": "69",
+      "zh": "69式",
+      "desc": "两人互相倒置口交的性交体位",
+      "kw": "69体位 / 六九式 / 69姿势 / 性姿势 / 互相口交 / シックスナイン",
+      "count": 3795,
+      "rating": "e",
+      "nsfw": true
+    },
+    {
+      "en": "upright 69",
+      "zh": "站立式69",
+      "desc": "双方站立进行的69式性行为",
+      "kw": "站立69式 / 站姿69式 / 竖69 / 站立 69 式 / 69式 / 性位 / standing 69",
+      "count": 131,
+      "rating": "e",
+      "nsfw": true
+    },
+    {
+      "en": "sex",
+      "zh": "性交",
+      "desc": "阴茎或穿戴式器具插入阴道或肛门的行为",
+      "kw": "性爱 / 做爱 / 性行为 / 插入 / 啪啪啪 / 交合 / 房事 / 肉体关系 / fucking / fuck / 対面侧位 / 挿入",
+      "count": 406008,
+      "rating": "e",
+      "nsfw": true
+    },
+    {
+      "en": "ear sex",
+      "zh": "耳交",
+      "desc": "把耳朵作为性刺激部位，通过摩擦或插入进行",
+      "kw": "耳奸 / 耳朵性交 / 耳部性交 / 耳朵play / 耳穴插入 / 耳交 (舔耳) / 性行为 / 耳部play / ear fuck / 耳姦",
+      "count": 244,
+      "rating": "e",
+      "nsfw": true
+    },
+    {
+      "en": "group sex",
+      "zh": "群交",
+      "desc": "三人以上同时进行的性行为。",
+      "kw": "多人性交 / 群体性行为 / 多P / 群P / 多人 / 3P / 4P / 群体性爱 / groupsex / foursome / fivesome",
+      "count": 85432,
+      "rating": "e",
+      "nsfw": true
+    },
+    {
+      "en": "happy sex",
+      "zh": "愉悦性爱",
+      "desc": "参与者均表现出明显愉悦的性行为，与强奸或无感情性爱相对",
+      "kw": "开心性爱 / 幸福性爱 / 快乐性爱 / 愉悦性行为 / 快乐性行为 / 两情相悦的性爱 / 欢愉的性行为 / 快乐性交 / 幸福做爱 / 愛のあるセックス",
+      "count": 22384,
+      "rating": "e",
+      "nsfw": true
+    },
+    {
+      "en": "navel sex",
+      "zh": "肚脐性行为",
+      "rating": "e",
+      "nsfw": true
+    },
+    {
+      "en": "rough sex",
+      "zh": "粗暴性爱",
+      "desc": "动作粗暴激烈的性行为，注意与强奸区分",
+      "kw": "粗暴性行为 / 激烈性爱 / 暴力性爱 / 粗暴H / 粗鲁性爱 / 强硬性爱 / 性行为 / BDSM / 暴力的なセックス",
+      "count": 4871,
+      "rating": "e",
+      "nsfw": true
+    },
+    {
+      "en": "table sex",
+      "zh": "桌角自慰",
+      "rating": "e",
+      "nsfw": true
+    },
+    {
+      "en": "thigh sex",
+      "zh": "腿交",
+      "desc": "用阴茎在对方并拢的大腿间摩擦的性行为，俗称素股。",
+      "kw": "大腿交 / 股交 / 大腿摩擦 / 胯下摩擦 / 腿间性交 / 腿间摩擦 / 股间摩擦 / intercrural / sumata / straddle penis / intercrural sex",
+      "count": 5602,
+      "rating": "e",
+      "nsfw": true
+    },
+    {
+      "en": "armpit sex",
+      "zh": "腋交",
+      "desc": "用阴茎摩擦对方腋下的行为，并非真正插入。",
+      "kw": "腋下性爱 / 腋下摩擦 / 腋射 / 腋下交合 / 腋下蹭 / 腋摩擦 / 性行为 / 腋コキ / 脇コキ",
+      "count": 1303,
+      "rating": "e",
+      "nsfw": true
+    },
+    {
+      "en": "pillow sex",
+      "zh": "骑枕头自慰",
+      "rating": "e",
+      "nsfw": true
+    },
+    {
+      "en": "public sex",
+      "zh": "公开性行为",
+      "rating": "e",
+      "nsfw": true
+    },
+    {
+      "en": "clothed sex",
+      "zh": "着衣性行为",
+      "desc": "至少一方基本穿着衣服的性行为。",
+      "kw": "穿衣性交 / 着衣性爱 / 着衣做爱 / 穿衣服做爱 / 半穿衣性交 / 穿衣性爱 / 着衣H / 着衣セックス / 着衣交尾 / 着衣アナルセックス",
+      "count": 55364,
+      "rating": "e",
+      "nsfw": true
+    },
+    {
+      "en": "kneepit sex",
+      "zh": "膝窝性交",
+      "desc": "把阴茎夹在对方膝窝中摩擦",
+      "kw": "膝窝交 / 膝盖窝性交 / 膝弯性交 / 膝下交 / 膝窝摩擦 / 性交 / 姿势 / knee pit sex / 膝裏コキ",
+      "count": 438,
+      "rating": "e",
+      "nsfw": true
+    },
+    {
+      "en": "stealth sex",
+      "zh": "隐奸",
+      "desc": "在旁人附近偷偷进行的性行为，不让其察觉",
+      "kw": "偷偷做爱 / 隐秘性行为 / 私下啪啪 / 暗地性交 / 隐蔽性行为 / 暗处性交 / 秘密性爱 / 隐秘性交 / hidden sex / 隠奸 / 隠姦",
+      "count": 2665,
+      "rating": "e",
+      "nsfw": true
+    },
+    {
+      "en": "building sex",
+      "zh": "建筑性行为",
+      "count": 27,
+      "rating": "e",
+      "nsfw": true
+    },
+    {
+      "en": "imminent sex",
+      "zh": "正要做爱",
+      "rating": "q",
+      "nsfw": true
+    },
+    {
+      "en": "pregnant sex",
+      "zh": "孕期性行为",
+      "rating": "e",
+      "nsfw": true
+    },
+    {
+      "en": "tentacle sex",
+      "zh": "触手性交",
+      "desc": "触手对口腔、阴道或肛门进行插入的性行为。",
+      "kw": "触手交 / 触手play / 触手插入 / 触手侵犯 / 触手凌辱 / 触手交合 / 触手玩弄 / 触手姦",
+      "count": 15263,
+      "rating": "e",
+      "nsfw": true
+    },
+    {
+      "en": "teddy bear sex",
+      "zh": "泰迪熊性行为",
+      "desc": "用泰迪熊摩擦生殖器自慰或把熊当对象性行为",
+      "kw": "泰迪熊自慰 / 与泰迪熊做爱 / 骑泰迪熊 / 摩擦泰迪熊 / 泰迪熊性交 / 玩具 / 性玩具",
+      "count": 117,
+      "rating": "e",
+      "nsfw": true
+    },
+    {
+      "en": "underwater sex",
+      "zh": "水中性行为",
+      "desc": "参与者浸在水中进行的性行为",
+      "kw": "水中性爱 / 水下做爱 / 水中结合 / 水下性行为 / 水中性交 / 性行为 / 水中セックス / 水中結合",
+      "count": 332,
+      "rating": "e",
+      "nsfw": true
+    },
+    {
+      "en": "emotionless sex",
+      "zh": "面无表情的性爱",
+      "desc": "性爱中面无表情、毫无兴致",
+      "kw": "无表情性爱 / 无感情性爱 / 冷漠性爱 / 性爱中面无表情 / 毫无兴致的性爱 / 无表情做爱 / 性交 / 无感情 / expressionless sex / 无感情的性爱 / 无関心",
+      "count": 2336,
+      "rating": "e",
+      "nsfw": true
+    },
+    {
+      "en": "frontal thigh sex",
+      "zh": "正面大腿交合",
+      "desc": "双方面对面、胸贴胸进行的大腿交合。其中一种特别流行的姿势是女方腹部贴腹部地趴在伴侣身上、脚踝交叉，据称参考自真实NSFW账号“petitesweettreat”的照片。",
+      "kw": "性行为 / 股交 / 面对面",
+      "count": 610,
+      "rating": "e",
+      "nsfw": true
+    },
+    {
+      "en": "anal",
+      "zh": "肛交",
+      "desc": "肛门插入的性行为，包括阴茎、手指、玩具等",
+      "kw": "肛门性交 / 后庭 / 菊花 / 爆菊 / 走后门 / 肛门插入 / 肛内 / 肛门 / anal sex / anal penetration / 肛门的 / アナル",
+      "count": 77090,
+      "rating": "e",
+      "nsfw": true
+    },
+    {
+      "en": "triple anal",
+      "zh": "三穴",
+      "desc": "肛门同时被三根阴茎或物体插入。",
+      "kw": "三根同插肛门 / 三棒入肛 / 三屌入肛 / 三根齐插肛门 / 肛门三插 / 三根同时插入肛门 / 性行为",
+      "count": 103,
+      "rating": "e",
+      "nsfw": true
+    },
+    {
+      "en": "imminent anal",
+      "zh": "即将肛交",
+      "desc": "插入肛门的行为即将发生但尚未开始",
+      "kw": "即将插入后庭 / 肛门插入前一刻 / 即将进入肛门 / 后庭插入在即 / 肛交 / 性行为",
+      "count": 2502,
+      "rating": "q",
+      "nsfw": true
+    },
+    {
+      "en": "multiple anal",
+      "zh": "多重肛门插入",
+      "desc": "多个物体同时插入肛门的性行为",
+      "kw": "多根入肛 / 多物肛交 / 多根肛交 / 多根插入后庭 / 多物入肛 / 多根入肛门 / 肛交",
+      "count": 905,
+      "rating": "e",
+      "nsfw": true
+    },
+    {
+      "en": "rape",
+      "zh": "强奸",
+      "desc": "对非自愿对象实施的强制性性行为。",
+      "kw": "强暴 / 凌辱 / 轮奸 / 性侵 / 硬上 / 强制性交 / 强迫 / 陵辱 / レイプ / 輪姦 / 強姦",
+      "count": 48806,
+      "rating": "e",
+      "nsfw": true
+    },
+    {
+      "en": "assisted rape",
+      "zh": "协助强奸",
+      "desc": "不直接参与但协助他人实施强奸。",
+      "kw": "帮助强奸 / 协助性侵 / 帮助实施强奸 / 从犯强奸 / 帮凶强奸 / 协从强奸 / 辅助强奸 / 性行为",
+      "count": 1150,
+      "rating": "e",
+      "nsfw": true
+    },
+    {
+      "en": "imminent rape",
+      "zh": "即将被强奸",
+      "desc": "即将遭到强奸但尚未发生插入",
+      "kw": "即将被强暴 / 即将遭强奸 / 强奸前夕 / 强暴未遂 / 快要被强奸 / 即将发生的强奸 / about to be raped / 即将强奸 / 要被超了 / レイプフラグ",
+      "count": 8508,
+      "rating": "q",
+      "nsfw": true
+    },
+    {
+      "en": "eye sex",
+      "zh": "眼交",
+      "count": 40,
+      "rating": "e",
+      "nsfw": true
+    },
+    {
+      "en": "vaginal",
+      "zh": "阴道性交",
+      "desc": "以任何方式插入阴道的性行为。",
+      "kw": "阴道插入 / 阴道交 / 插入阴道 / 阴道性行为 / 阴交 / 阴道 / 生殖器 / 女性 / vaginal penetration / vaginal sex / 阴道的 / 膣の",
+      "count": 297252,
+      "rating": "e",
+      "nsfw": true
+    },
+    {
+      "en": "triple vaginal",
+      "zh": "三重阴道性交",
+      "desc": "被三个物体同时插入阴道的性行为",
+      "kw": "三根入阴 / 阴道三插 / 三根齐插 / 三棒入阴 / 三重阴道插入 / 阴道被三根插入",
+      "count": 85,
+      "rating": "e",
+      "nsfw": true
+    },
+    {
+      "en": "imminent vaginal",
+      "zh": "即将插入阴道",
+      "desc": "阴道插入即将发生但尚未发生的瞬间",
+      "kw": "阴道插入前一刻 / 即将被插入 / 将要插入 / 快要插入时 / 插入前瞬间 / 阴道插入前 / 即将发生的阴道性交 / 阴道性交",
+      "count": 8555,
+      "rating": "q",
+      "nsfw": true
+    },
+    {
+      "en": "multiple vaginal",
+      "zh": "多物插入阴道",
+      "desc": "多个物体同时插入阴道",
+      "kw": "多根插入阴道 / 阴道多物插入 / 多棒插入阴道 / 阴道多根 / 多插入阴道 / 多个阴道 / 性交 / 多重插入",
+      "count": 543,
+      "rating": "e",
+      "nsfw": true
+    },
+    {
+      "en": "gangbang",
+      "zh": "轮奸",
+      "desc": "三人以上对同一人进行的群体性行为",
+      "kw": "多P / 群P / 多人性交 / 多对一性交 / 轮暴 / 群体性侵 / 车轮战 / 多人轮上 / gang bang / gang rape / gangrape / gangsex",
+      "count": 25525,
+      "rating": "e",
+      "nsfw": true
+    },
+    {
+      "en": "imminent gangbang",
+      "zh": "即将轮奸",
+      "desc": "即将遭到多人轮奸",
+      "kw": "即将群P / 即将被轮 / 群交在即 / 马上被轮 / 即将多P / 即将被群P / 群P在即",
+      "count": 786,
+      "rating": "q",
+      "nsfw": true
+    },
+    {
+      "en": "spitroast",
+      "zh": "串烧位",
+      "desc": "前后同时被插入且为他人进行口交的体位",
+      "kw": "前后夹击 / 前后双插 / 夹心双插 / 口交双插 / 一前一后夹攻 / 夹心位 / 性交姿势 / 串烧性爱 / 串刺しファック",
+      "count": 7062,
+      "rating": "e",
+      "nsfw": true
+    },
+    {
+      "en": "reverse spitroast",
+      "zh": "逆串烧位",
+      "desc": "两端各有一名女性夹住第三人的反向夹击",
+      "kw": "反向串烧性爱 / 逆串烧 / 反转前后夹击 / 反向三明治 / 两端女夹击 / 逆火车便当 / 性交姿势 / 逆位串烧性爱",
+      "count": 1218,
+      "rating": "e",
+      "nsfw": true
+    },
+    {
+      "en": "threesome",
+      "zh": "三人行（3P）",
+      "desc": "恰好三人参与的性行为",
+      "kw": "3P / 三P / 三人性爱 / 三人行 / 三人性交 / 群交 / 3p",
+      "count": 45725,
+      "rating": "e",
+      "nsfw": true
+    },
+    {
+      "en": "ccc threesome",
+      "zh": "三人行（三伪娘）",
+      "rating": "e",
+      "nsfw": true
+    },
+    {
+      "en": "ddd threesome",
+      "zh": "扶她三人行",
+      "desc": "仅由扶他角色组成的三人群交",
+      "kw": "扶他3P / 扶他三人组 / 三扶他群交 / 扶他三人性交 / DDD三人行 / 3P / 性行为 / 三人行 / ttt threesome",
+      "count": 143,
+      "rating": "e",
+      "nsfw": true
+    },
+    {
+      "en": "fdd threesome",
+      "zh": "FDD_三人行",
+      "desc": "两名扶她与一名女性的三人性爱",
+      "kw": "双扶她一女三人行 / 两伪娘一女三人行 / 两扶她与一女3P / FDD 三人行 / 三人行 / 性交姿势 / ttf threesome / ddf threesome",
+      "count": 912,
+      "rating": "e",
+      "nsfw": true
+    },
+    {
+      "en": "ffc threesome",
+      "zh": "三人行（两女一伪娘）",
+      "rating": "e",
+      "nsfw": true
+    },
+    {
+      "en": "ffd threesome",
+      "zh": "两女一扶她三人行（FFD）",
+      "desc": "两名女性与一名扶她的三人性爱场景",
+      "kw": "两女一扶她3P / 双女一扶她3P / 女女扶她三人行 / FFD三人行 / 两女一男三人行 / 三人行 / 性交 / fft threesome / dff threesome",
+      "count": 828,
+      "rating": "e",
+      "nsfw": true
+    },
+    {
+      "en": "fff threesome",
+      "zh": "三女3P",
+      "desc": "三名女性之间的三人性爱。",
+      "kw": "女女女三人性爱 / 3女3P / 三女三人行 / 女性三人性爱 / 百合3P / 女女女三人行 / 群交",
+      "count": 2852,
+      "rating": "e",
+      "nsfw": true
+    },
+    {
+      "en": "ffm threesome",
+      "zh": "两女一男三人行",
+      "desc": "两女一男的三人性爱",
+      "kw": "两女一男3P / 二女一男3P / 双飞 / 一男二女 / 两女一男性交 / 二女一男做爱 / 三人行 / mff threesome",
+      "count": 19499,
+      "rating": "e",
+      "nsfw": true
+    },
+    {
+      "en": "ffo threesome",
+      "zh": "三人行（两女一其他）",
+      "rating": "e",
+      "nsfw": true
+    },
+    {
+      "en": "mcc threesome",
+      "zh": "三人行（一女两伪娘）",
+      "rating": "e",
+      "nsfw": true
+    },
+    {
+      "en": "mdd threesome",
+      "zh": "一男两扶她三人行（MDD）",
+      "desc": "一名男性与两名扶他角色的三人性行为",
+      "kw": "一男两扶她三人行 / 双扶他一男 / 一男二扶他 / 一男两扶他 / 一男两扶她 / 两扶他一男 / 二扶他一男 / MDD 三人行 / ttm threesome / ddm threesome",
+      "count": 225,
+      "rating": "e",
+      "nsfw": true
+    },
+    {
+      "en": "mfd threesome",
+      "zh": "男/女/扶他_3P",
+      "desc": "一名男性、一名女性和一名扶她参与的三P",
+      "kw": "男女扶她3P / 男女扶他三人行 / 一男一女一扶她 / 男女+扶她三人 / 混合三人行 / 男/女/扶她三人行 / 男 / 女 / mtf threesome",
+      "count": 178,
+      "rating": "e",
+      "nsfw": true
+    },
+    {
+      "en": "mfo threesome",
+      "zh": "三人行（一男一女一其他）",
+      "count": 29,
+      "rating": "e",
+      "nsfw": true
+    },
+    {
+      "en": "mmc threesome",
+      "zh": "三人行（两男一伪娘）",
+      "count": 29,
+      "rating": "e",
+      "nsfw": true
+    },
+    {
+      "en": "mmd threesome",
+      "zh": "三人行（两女一扶她）",
+      "desc": "两名男性与一名扶她的三人性行为",
+      "kw": "两男一扶她 / 双男一扶她 / 男男扶她 / 二男一扶她3P / 两男一扶她三人性行为 / mmt threesome / dmm threesome",
+      "count": 100,
+      "rating": "e",
+      "nsfw": true
+    },
+    {
+      "en": "mmf threesome",
+      "zh": "两男一女三人行",
+      "desc": "两男一女之间的三人性行为",
+      "kw": "二男一女 / 一女两男 / 男女男 / 两男一女3P / 二男一女3P / 两男共享一女 / 三人行 / fmm threesome",
+      "count": 18956,
+      "rating": "e",
+      "nsfw": true
+    },
+    {
+      "en": "mmm threesome",
+      "zh": "三男3P",
+      "desc": "三名男性之间的性行为",
+      "kw": "三男三人行 / 男男男三人性行为 / 三男性交 / 三男同床 / 三人行 / 男同 / 成人",
+      "count": 1546,
+      "rating": "e",
+      "nsfw": true
+    },
+    {
+      "en": "mmo threesome",
+      "zh": "三人行（两男一其他）",
+      "rating": "e",
+      "nsfw": true
+    },
+    {
+      "en": "oof threesome",
+      "zh": "三人行（两其他一女）",
+      "rating": "e",
+      "nsfw": true
+    },
+    {
+      "en": "oom threesome",
+      "zh": "三人行（两其他一男）",
+      "rating": "e",
+      "nsfw": true
+    },
+    {
+      "en": "doggystyle",
+      "zh": "后入式",
+      "desc": "四肢着地，从后方进入的性交体位。",
+      "kw": "后背位 / 背后位 / 後背位 / 犬式 / 后入 / 后入体位 / 四肢着地后入 / 性姿势 / doggy style",
+      "count": 43241,
+      "rating": "e",
+      "nsfw": true
+    },
+    {
+      "en": "missionary",
+      "zh": "传教士位",
+      "desc": "一方仰卧、双方面对面的性交体位",
+      "kw": "传教士式 / 正常位 / 男上女下位 / 面对面体位 / 传教士姿势 / 传教士体势 / 性姿势 / 性交姿势 / missionary position / 传教士位 / 屈曲位",
+      "count": 51322,
+      "rating": "e",
+      "nsfw": true
+    },
+    {
+      "en": "double anal",
+      "zh": "双重肛交",
+      "desc": "两根阴茎同时插入肛门",
+      "kw": "双根肛交 / 双屌入肛 / 两根插入肛门 / 双插肛 / 双阴茎肛交 / 双枪入肛 / 肛交 / double anal penetration",
+      "count": 733,
+      "rating": "e",
+      "nsfw": true
+    },
+    {
+      "en": "double vaginal",
+      "zh": "双阴道性交",
+      "desc": "两根阴茎同时插入同一阴道。",
+      "kw": "一穴二本 / 两根同时插入阴道 / 双根入穴 / 双屌入穴 / 双阴茎入阴道 / 性行为 / 双穴 / double vaginal penetration",
+      "count": 396,
+      "rating": "e",
+      "nsfw": true
+    },
+    {
+      "en": "double penetration",
+      "zh": "双插",
+      "desc": "两处孔穴同时被插入，或一处孔穴被两物插入",
+      "kw": "双穴 / 两穴 / 二穴 / 双穴插入 / 双重贯穿 / 双管齐下 / 双枪插入 / doublepenetration / dp / 2穴 / 二穴責め",
+      "count": 14845,
+      "rating": "e",
+      "nsfw": true
+    },
+    {
+      "en": "implied sex",
+      "zh": "暗示性交",
+      "desc": "画面或台词暗示正在发生性行为，但未明确画出",
+      "kw": "隐晦性爱 / 性暗示 / 暗含性行为 / 间接性行为 / 暗指性爱 / これ絶対入ってるよね",
+      "count": 14953,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "tentaclejob",
+      "zh": "触手交",
+      "desc": "用触手刺激阴茎的行为",
+      "kw": "触手性交 / 触手 / hentai",
+      "count": 565,
+      "rating": "e",
+      "nsfw": true
+    },
+    {
+      "en": "mating press",
+      "zh": "种付位",
+      "desc": "类似正常位，上位者身体几乎完全遮住下位者只露出腿，利于受孕的体位",
+      "kw": "授精体位 / 种付姿势 / 播种位 / 交配体位 / 交配压 / 体位 / 性姿势 / 種付けプレス",
+      "count": 6572,
+      "rating": "e",
+      "nsfw": true
+    },
+    {
+      "en": "standing sex",
+      "zh": "站立位性交",
+      "desc": "承受方以单脚或双脚站立的性交体位。",
+      "kw": "站姿性交 / 站立位 / 站立做爱 / 站交 / 站姿做爱 / 性姿势 / 立位 / 対面立位 / 立位 / 立ちバック",
+      "count": 24328,
+      "rating": "e",
+      "nsfw": true
+    },
+    {
+      "en": "standing doggystyle",
+      "zh": "站立后入",
+      "desc": "接收方站立弯腰的后入式体位",
+      "kw": "站立后入式 / 站立背入 / 站姿后入 / 站立后入体位 / 站立后位 / 站着后入 / 站立后背式 / 站立式交配 / standing doggy style",
+      "count": 1966,
+      "rating": "e",
+      "nsfw": true
+    },
+    {
+      "en": "standing missionary",
+      "zh": "站立传教士式",
+      "desc": "两人面对面站立的性交姿势",
+      "kw": "站立传教士体位 / 站立传教士 / 面对面站立式 / 站姿正常位 / 站立位正常位 / 性姿势 / 对站式 / 対面立位",
+      "count": 875,
+      "rating": "e",
+      "nsfw": true
+    },
+    {
+      "en": "anal training",
+      "zh": "肛门训练",
+      "rating": "q",
+      "nsfw": true
+    },
+    {
+      "en": "anal insertion",
+      "zh": "肛门插入",
+      "rating": "e",
+      "nsfw": true
+    },
+    {
+      "en": "anal object insertion",
+      "zh": "肛门异物插入",
+      "desc": "将无生命物体插入肛门的行为",
+      "kw": "肛门插入异物 / 肛内异物插入 / 肛门塞物 / 后穴异物插入 / 肛门被异物插入 / 异物进入肛门 / 肛塞异物 / 性行为 / anal insertion / anal object push / 肛门物体插入",
+      "count": 20778,
+      "rating": "e",
+      "nsfw": true
+    },
+    {
+      "en": "sexual animal insertion",
+      "zh": "动物异物插入",
+      "desc": "将动物（如鱼、蛞蝓、蠕虫等）插入阴道或肛门。如果是人被插入，请使用“unbirthing”标签。",
+      "kw": "性行为 / 插入 / 猎奇",
+      "count": 104,
+      "rating": "e",
+      "nsfw": true
+    },
+    {
+      "en": "vaginal object insertion",
+      "zh": "阴道异物插入",
+      "desc": "将无生命物体插入阴道。",
+      "kw": "阴道塞入 / 阴道插入物体 / 阴道放入异物 / 异物插入阴道 / 阴道插入异物 / 阴道物体插入 / 性行为 / 插入 / vaginal insertion / vaginal object push",
+      "count": 18041,
+      "rating": "e",
+      "nsfw": true
+    },
+    {
+      "en": "oyakodon (sex)",
+      "zh": "亲子丼（性行为）",
+      "desc": "同时与母女二人进行的三明治式三人性行为",
+      "kw": "亲子盖饭 / 母女丼 / 母娘丼 / 亲子饭 / 亲子三明治 / 亲子丼 / 乱伦 / 性行为 / 亲子丼",
+      "count": 1044,
+      "rating": "e",
+      "nsfw": true
+    },
+    {
+      "en": "sex from behind",
+      "zh": "后背位",
+      "desc": "从后方进入的性交体位，包括狗爬式等",
+      "kw": "后入 / 背后位 / 从后方进入 / 背入式 / 后位性交 / 后方体位 / 性行为 / taken from behind / from behind position / penetration from behind / 背面侧位",
+      "count": 110525,
+      "rating": "e",
+      "nsfw": true
+    },
+    {
+      "en": "sexual coaching",
+      "zh": "性指导",
+      "desc": "在性行为中从旁指导或鼓励他人的角色",
+      "kw": "性爱指导 / 性教练 / 性行为指导 / 床上指导 / 性教育 / coaching (sexual) / 女性协力者",
+      "count": 1116,
+      "rating": "q",
+      "nsfw": true
+    },
+    {
+      "en": "reverse cowgirl",
+      "zh": "反向骑乘",
+      "rating": "e",
+      "nsfw": true
+    },
+    {
+      "en": "shimaidon (sex)",
+      "zh": "姐妹丼",
+      "desc": "与两个（或更多）姐妹进行的群体性行为。",
+      "kw": "姐妹双飞 / 姊妹丼",
+      "count": 2793,
+      "rating": "e",
+      "nsfw": true
+    },
+    {
+      "en": "same-sex bathing",
+      "zh": "同性共浴",
+      "desc": "两名以上同性角色一起泡澡或淋浴",
+      "kw": "同性洗澡 / 同性入浴 / 同性泡澡 / 同性沐浴 / 同性一起洗澡 / 同性一起泡澡 / 共浴 / 洗澡场景 / shared bathing",
+      "count": 15241,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "mixed-sex bathing",
+      "zh": "混浴",
+      "desc": "不同性别的人一起泡澡或淋浴。",
+      "kw": "男女共浴 / 混合沐浴 / 男女同浴 / 男女一起洗澡 / 浴室 / 场景 / coed bathing / mixed bathing / 水中結合",
+      "count": 9372,
+      "rating": "q",
+      "nsfw": true
+    },
+    {
+      "en": "mixed-sex combat",
+      "zh": "男女混战",
+      "desc": "男性和女性之间的打斗场面",
+      "kw": "男女格斗 / 男女对战 / 男女对打 / 混合性别战斗 / 混合性别格斗 / 男女打斗 / 男女搏斗 / 男女互斗 / mixed gender duel / ミックスファイト",
+      "count": 736,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "sex with insects",
+      "zh": "虫奸",
+      "desc": "人与昆虫或类昆虫生物的性行为",
+      "kw": "与昆虫性交 / 昆虫性交 / 人虫交 / 虫交 / 昆虫奸 / 昆虫性行为 / 蟲姦 / 性行为",
+      "count": 623,
+      "rating": "e",
+      "nsfw": true
+    },
+    {
+      "en": "piledriver (sex)",
+      "zh": "桩式（体位）",
+      "desc": "受方倒置、攻方从上插入的性交体位",
+      "kw": "打桩机体位 / 倒挂金钩性交 / 倒插体位 / 打桩机性交 / 倒挂式性交 / 桩式 (体位) / 性体位",
+      "count": 1249,
+      "rating": "e",
+      "nsfw": true
+    },
+    {
+      "en": "cowgirl position",
+      "zh": "骑乘位",
+      "desc": "女方骑在躺着的男方身上，面向对方的体位。",
+      "kw": "女上位 / 女上骑乘 / 跨坐位 / 骑马位 / 骑乘 / 女上 / 坐上位 / 跨骑位 / cowgirl (position) / 密着骑乘位 / 骑上位 / 騎乗位",
+      "count": 57546,
+      "rating": "e",
+      "nsfw": true
+    },
+    {
+      "en": "reverse cowgirl position",
+      "zh": "背面骑乘位",
+      "desc": "女方背对男方跨坐的性交体位",
+      "kw": "反向骑乘位 / 背向女上位 / 背面骑乘 / 反向牛仔式 / 背骑位 / 后入位 / 性姿势 / reverse cowgirl / 背面騎乗位",
+      "count": 12586,
+      "rating": "e",
+      "nsfw": true
+    },
+    {
+      "en": "squatting cowgirl position",
+      "zh": "蹲式骑乘位",
+      "desc": "女方蹲跨在上方的骑乘位，非跪姿",
+      "kw": "M字骑乘位 / 女上蹲踞位 / 蹲骑乘位 / 蜘蛛骑乘位 / 蹲姿骑乘 / 骑乘位蹲姿 / 蹲式乘骑位 / m字騎乗位 / スパイダー騎乗位",
+      "count": 11718,
+      "rating": "e",
+      "nsfw": true
+    },
+    {
+      "en": "reverse squatting cowgirl position",
+      "zh": "背面蹲姿骑乘位",
+      "desc": "女方蹲跨在男方身上背对的骑乘体位",
+      "kw": "反向蹲姿骑乘位 / 蹲踞式背面骑乘位 / 蹲姿逆骑乘位 / 背面蹲式女上位 / 反向蹲骑位 / reverse squat cowgirl / 背对女上位",
+      "count": 1026,
+      "rating": "e",
+      "nsfw": true
+    },
+    {
+      "en": "daisy chain (sex)",
+      "zh": "菊花链（性行为）",
+      "count": 37,
+      "rating": "e",
+      "nsfw": true
+    },
+    {
+      "en": "sexual harassment",
+      "zh": "性骚扰",
+      "desc": "未经同意的性暗示或身体接触等骚扰行为。",
+      "kw": "性侵扰 / 骚扰 / 非礼 / 咸猪手 / 轻薄 / 调戏 / 职场性骚扰 / 性行为 / セクハラ",
+      "count": 763,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "tentacles on male",
+      "zh": "触手缠绕男性",
+      "desc": "男性角色被触手束缚或与触手发生性行为",
+      "kw": "触手与男性 / 男性被触手 / 触手捆男性 / 触手玩弄男性 / 男性触手交合 / 触手男 / 触手 / 男性 / tentacles with male",
+      "count": 1748,
+      "rating": "q",
+      "nsfw": true
+    },
+    {
+      "en": "tentacle on penis",
+      "zh": "触手缠绕阴茎",
+      "desc": "用触手刺激或缠绕阴茎",
+      "kw": "触手抚弄阴茎 / 触手玩弄下体 / 触手与阴茎接触 / 触手性刺激 / 触手阴茎 / 性行为 / 阴茎刺激 / tentacle job / tentaclejob / tentacles on penis",
+      "count": 701,
+      "rating": "q",
+      "nsfw": true
+    },
+    {
+      "en": "teamwork (sexual)",
+      "zh": "多人协作（性行为）",
+      "desc": "多人联手以同一种非插入方式服务同一人",
+      "kw": "协力性行为 / 合作性行为 / 团队性行为 / 合作行为 / 多人性交 / 群交",
+      "count": 12462,
+      "rating": "e",
+      "nsfw": true
+    },
+    {
+      "en": "suspended congress",
+      "zh": "火车便当式",
+      "desc": "受方被抬起悬空并面对伴侣插入的性交体位。",
+      "kw": "火车便当 / 站立抱起式 / 悬吊式体位 / 站抱式 / 抱插式 / 抬起插入式 / 悬空体位 / 站立体位抱起 / stand and carry / 駅弁 / 駅弁（体位） / 駅弁ファック",
+      "count": 3238,
+      "rating": "e",
+      "nsfw": true
+    },
+    {
+      "en": "reverse suspended congress",
+      "zh": "逆火车便当式",
+      "desc": "被抱起从背后插入的体位",
+      "kw": "背后悬空位 / 反向火车便当 / 背后火车便当 / 反向悬空性交 / 悬空后入 / 背后悬空插入 / 逆悬挂式性交 / 性姿势 / reverse stand and carry / 背面駅弁 / 逆駅弁 / 駅弁",
+      "count": 9508,
+      "rating": "e",
+      "nsfw": true
+    },
+    {
+      "en": "simulated thigh sex",
+      "zh": "模拟夹腿性行为",
+      "count": 31,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "simulated armpit sex",
+      "zh": "模拟腋下性行为",
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "consensual tentacles",
+      "zh": "自愿触手",
+      "desc": "触手性行为中接受方明显自愿。",
+      "kw": "合意触手 / 双方自愿触手 / 非强制触手 / 非强迫触手 / 自愿触手性行为 / 纯爱触手 / 触手 / 成人 / consentacles",
+      "count": 1888,
+      "rating": "q",
+      "nsfw": true
+    },
+    {
+      "en": "grabbed by tentacles",
+      "zh": "被触手抓住",
+      "desc": "角色被触手缠住或抓住",
+      "kw": "被触手缠住 / 触手抓取 / 触手缠绕 / 被触手捆绑 / 触手抓住 / 被触手控制 / 触手束缚 / 触手play",
+      "count": 5154,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "tentacles under clothes",
+      "zh": "衣下触手",
+      "desc": "触手伸入角色衣物之下",
+      "kw": "触手入衣 / 触手钻入衣物 / 触手在衣服下 / 触手探入衣衫 / 触手",
+      "count": 2170,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "tentacles in thighhighs",
+      "zh": "触手过膝袜",
+      "count": 22,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "enema",
+      "zh": "灌肠",
+      "desc": "把液体经肛门注入肠道",
+      "kw": "浣肠 / 灌肠术 / 洗肠 / 道具 / 医疗 / 浣腸 / 灌腸",
+      "count": 861,
+      "rating": "q",
+      "nsfw": true
+    },
+    {
+      "en": "insertion",
+      "zh": "插入",
+      "rating": "e",
+      "nsfw": true
+    },
+    {
+      "en": "food insertion",
+      "zh": "食物塞入",
+      "desc": "将食物插入阴道或肛门",
+      "kw": "食物插入下体 / 食物插穴 / 食物入体 / 插入 / food in pussy",
+      "count": 1030,
+      "rating": "e",
+      "nsfw": true
+    },
+    {
+      "en": "tail insertion",
+      "zh": "尾巴插入",
+      "desc": "用尾巴对他人进行插入的性行为",
+      "kw": "尾巴性交 / 尾插入 / 用尾巴插入 / 插入 / 性玩具 / 尾巴",
+      "count": 411,
+      "rating": "e",
+      "nsfw": true
+    },
+    {
+      "en": "large insertion",
+      "zh": "巨物插入",
+      "desc": "巨大阳具或粗大物体塞入性器的状态",
+      "kw": "巨大插入 / 粗大插入 / 大物插入 / 巨型插入 / 超大插入 / 巨根插入 / 大体量插入 / extreme insertion / huge insertion",
+      "count": 3282,
+      "rating": "e",
+      "nsfw": true
+    },
+    {
+      "en": "animal insertion",
+      "zh": "动物插入",
+      "desc": "将动物如鱼、虫等插入阴道或肛门的行为",
+      "kw": "动物塞入 / 动物插入行为 / 活物插入 / 动物放入体内 / 性行为 / 异物插入",
+      "count": 102,
+      "rating": "e",
+      "nsfw": true
+    },
+    {
+      "en": "object insertion",
+      "zh": "异物插入",
+      "desc": "无生命物体插入阴道、肛门或尿道，不包括阴茎、手指和触手。",
+      "kw": "异物塞入 / 插入异物 / 异物play / 塞入异物 / 异物插入play / 塞异物 / 性行为 / 插入玩具 / insertion / 异物挿入 / 異物挿入",
+      "count": 38620,
+      "rating": "e",
+      "nsfw": true
+    },
+    {
+      "en": "foreskin insertion",
+      "zh": "包皮插入",
+      "desc": "将手指或舌头等伸入包皮内的行为。",
+      "kw": "插入包皮 / 伸入包皮 / 包皮内插入 / 玩包皮 / 包皮插入式 / 插入 / 性行为",
+      "count": 588,
+      "rating": "e",
+      "nsfw": true
+    },
+    {
+      "en": "urethral insertion",
+      "zh": "尿道插入",
+      "desc": "将物体插入男性或女性尿道的行为",
+      "kw": "尿道play / 尿道刺激 / 尿道扩张 / 插尿道 / 尿道插入物 / 尿道异物插入 / 尿道调教 / 尿道プレイ / urethral object push / 尿道ファック",
+      "count": 1845,
+      "rating": "e",
+      "nsfw": true
+    },
+    {
+      "en": "multiple insertions",
+      "zh": "多重插入",
+      "desc": "多个物体同时插入身体孔洞",
+      "kw": "多根插入 / 同时插入多个 / 复数插入 / 多个物体塞入 / 性行为",
+      "count": 432,
+      "rating": "e",
+      "nsfw": true
+    },
+    {
+      "en": "assisted object insertion",
+      "zh": "协助插入物体",
+      "desc": "他人协助将物体插入口、肛门或阴道等",
+      "kw": "辅助插入物体 / 帮助插入物体 / 协助插入异物 / 辅助异物插入 / 插入 / 性行为",
+      "count": 553,
+      "rating": "e",
+      "nsfw": true
+    },
+    {
+      "en": "masturbation",
+      "zh": "自慰",
+      "desc": "刺激自身性敏感部位以获得性快感的行为",
+      "kw": "手淫 / 自渎 / 自慰行为 / 自我安慰 / 手活 / 打飞机 / 撸管 / 手冲 / masturbate / masturbating / onani / オナニー",
+      "count": 52363,
+      "rating": "e",
+      "nsfw": true
+    },
+    {
+      "en": "male masturbation",
+      "zh": "男性自慰",
+      "desc": "男性角色的自慰行为",
+      "kw": "男自慰 / 男性手淫 / 男手淫 / 打飞机 / 撸管 / 自渎 / 手冲 / 撸 / masturbation (male) / 男オナニー / せんずり / 女装オナニー",
+      "count": 9267,
+      "rating": "e",
+      "nsfw": true
+    },
+    {
+      "en": "tail masturbation",
+      "zh": "尾巴自慰",
+      "desc": "角色用尾巴对自己进行性刺激。",
+      "kw": "尾部手淫 / 用尾巴自慰 / 尾巴手淫 / 尾巴自渎 / 尾巴插入自慰 / 尾巴抚慰下体 / 尾巴自慰行为 / 自慰",
+      "count": 297,
+      "rating": "e",
+      "nsfw": true
+    },
+    {
+      "en": "female masturbation",
+      "zh": "女性自慰",
+      "desc": "女性角色用自己手指、性玩具等自慰，不包括扶她。",
+      "kw": "女性手淫 / 自慰女 / 女性自我安慰 / 手淫女 / 自慰 / 手淫 / 性行为 / masturbation (female) / 手マンオナニー / オナニー女",
+      "count": 37597,
+      "rating": "e",
+      "nsfw": true
+    },
+    {
+      "en": "clothed masturbation",
+      "zh": "着衣自慰",
+      "desc": "隔着衣物进行自慰的行为。",
+      "kw": "自慰 / 色情",
+      "count": 973,
+      "rating": "e",
+      "nsfw": true
+    },
+    {
+      "en": "stealth masturbation",
+      "zh": "隐秘自慰",
+      "desc": "在旁人附近偷偷进行的自慰",
+      "kw": "悄悄自慰 / 偷摸自慰 / 暗中自慰 / 隐藏自慰 / 秘密自慰 / 偷着自慰 / 自慰 / hidden masturbation",
+      "count": 605,
+      "rating": "e",
+      "nsfw": true
+    },
+    {
+      "en": "futanari masturbation",
+      "zh": "扶她自慰",
+      "desc": "扶她角色自我取悦的行为。",
+      "kw": "扶他自慰 / 扶她自摸 / 扶他自摸 / 扶她自渎 / 扶她手淫 / 扶他手淫 / 扶她自我取悦 / 双性人 / newhalf masturbation",
+      "count": 3872,
+      "rating": "e",
+      "nsfw": true
+    },
+    {
+      "en": "dildo riding",
+      "zh": "假阳具骑乘",
+      "desc": "骑乘固定在地面或墙上的假阳具。",
+      "kw": "骑坐假阳具 / 骑乘按摩棒 / 骑假阳具 / 性玩具 / H动作",
+      "count": 2660,
+      "rating": "e",
+      "nsfw": true
+    },
+    {
+      "en": "urethral beads",
+      "zh": "尿道拉珠",
+      "desc": "为性刺激而插入尿道的串珠",
+      "kw": "尿道串珠 / 尿道珠子 / 尿道插珠 / 尿道玩具 / 尿道用串珠 / 性玩具",
+      "count": 343,
+      "rating": "e",
+      "nsfw": true
+    },
+    {
+      "en": "public vibrator",
+      "zh": "公共场合跳蛋",
+      "desc": "在公共场合使用跳蛋等振动器",
+      "kw": "公共场合使用振动器 / 公开跳蛋 / 当众振动器 / 公共场所跳蛋 / 公共场合使用跳蛋 / 跳蛋 / 性玩具 / 公开震动器",
+      "count": 852,
+      "rating": "q",
+      "nsfw": true
+    },
+    {
+      "en": "vibrator in anus",
+      "zh": "肛门跳蛋",
+      "desc": "插入肛门内的振动器。",
+      "kw": "肛门振动器 / 肛内振动器 / 肛门按摩棒 / 后庭震动棒 / 插入肛门的振动器 / 后庭跳蛋 / 性玩具 / 肛门玩具 / 肛门里的震动器",
+      "count": 635,
+      "rating": "e",
+      "nsfw": true
+    },
+    {
+      "en": "living fleshlight",
+      "zh": "活体飞机杯",
+      "desc": "被当作自慰器具使用的人",
+      "kw": "人肉飞机杯 / 活人飞机杯 / 人体飞机杯 / 移动飞机杯 / 真人飞机杯 / 人肉自慰器",
+      "count": 798,
+      "rating": "q",
+      "nsfw": true
+    },
+    {
+      "en": "mutual masturbation",
+      "zh": "互相自慰",
+      "desc": "两名以上的人同时互相手淫",
+      "kw": "互相手淫 / 相互自慰 / 互慰 / 互相打飞机 / 互相打手枪 / 互撸 / 性行为 / masturbating each other / 相互オナニー",
+      "count": 1178,
+      "rating": "e",
+      "nsfw": true
+    },
+    {
+      "en": "implied masturbation",
+      "zh": "暗示自慰",
+      "desc": "姿势表情等暗示角色正在自慰",
+      "kw": "暗示自渎 / 表情暗示自慰 / 姿势暗示自慰 / 疑似手淫 / 行为 / 暗示",
+      "count": 1431,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "simulated masturbation",
+      "zh": "模拟自慰",
+      "count": 20,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "masturbation under clothes",
+      "zh": "衣内自慰",
+      "desc": "把手伸进衣服内进行自慰。",
+      "kw": "衣服内自慰 / 着衣自慰 / 伸入衣服自慰 / 手伸进衣服自慰 / 隔衣手淫 / 自慰 / 色情 / 伸入衣服下手淫",
+      "count": 1648,
+      "rating": "e",
+      "nsfw": true
+    },
+    {
+      "en": "masturbation through clothes",
+      "zh": "隔衣自慰",
+      "desc": "隔着衣服触摸自己自慰，不直接接触性器官。",
+      "kw": "隔着衣物自慰 / 隔裤自慰 / 不脱衣自慰 / 衣外自慰 / 隔着内裤自慰 / 隔裙自慰 / 自慰 / masturbation through clothing / masturbation over clothes",
+      "count": 3422,
+      "rating": "e",
+      "nsfw": true
+    },
+    {
+      "en": "facial",
+      "zh": "颜射",
+      "desc": "精液射在角色脸上的情形",
+      "kw": "脸部射精 / 脸上射精 / 面部射精 / 颜面射精 / 射脸上 / 精液敷脸 / 颜射场景 / 脸部 / cum on face / 顔射",
+      "count": 62919,
+      "rating": "e",
+      "nsfw": true
+    },
+    {
+      "en": "happy facial",
+      "zh": "开心颜射",
+      "desc": "被颜射后露出开心表情",
+      "kw": "愉悦颜射 / 快乐颜射 / 幸福颜射 / 颜射微笑 / 高潮表情 / 幸福表情 / 面部表情",
+      "count": 604,
+      "rating": "e",
+      "nsfw": true
+    },
+    {
+      "en": "bukkake",
+      "zh": "精浴",
+      "desc": "多名男性射精致身体被大量精液覆盖",
+      "kw": "颜射 / 射满身 / 多人射精 / 全身射精 / 射一身 / 群交 / 性行为 / bukakke / cum everywhere / cum covered / bukake",
+      "count": 17173,
+      "rating": "e",
+      "nsfw": true
+    },
+    {
+      "en": "creampie",
+      "zh": "内射",
+      "rating": "e",
+      "nsfw": true
+    },
+    {
+      "en": "cum bath",
+      "zh": "精液浴",
+      "desc": "多到可让人半身浸入的大量精液",
+      "kw": "精子浴 / 精液池 / 精液风吕 / 大量精液浸泡 / 精液澡 / 泡精液 / 精液泡澡 / 成人场景 / 精液風呂 / ザーメン風呂",
+      "count": 283,
+      "rating": "e",
+      "nsfw": true
+    },
+    {
+      "en": "cum through clothes",
+      "zh": "隔衣射精",
+      "desc": "隔着衣服射精，精液渗透到布外",
+      "kw": "透过衣服射精 / 隔着衣服射精 / 隔着裤子射精 / 穿透衣物射精 / 衣物射精 / 精液透过衣服 / 精液 / 透过衣服",
+      "count": 1145,
+      "rating": "e",
+      "nsfw": true
+    },
+    {
+      "en": "squirting",
+      "zh": "潮吹",
+      "rating": "e",
+      "nsfw": true
+    },
+    {
+      "en": "autofacial",
+      "zh": "自射面部",
+      "desc": "男性或扶他把精液射到自己脸上的性行为",
+      "kw": "自己颜射 / 射自己脸 / 自己脸上射精 / 自脸射 / 给自己颜射 / 自我颜射 / 自我面射 / 颜射 / self facial / セルフ顔射",
+      "count": 631,
+      "rating": "e",
+      "nsfw": true
+    },
+    {
+      "en": "cum in ass",
+      "zh": "肛门内射",
+      "desc": "射精在肛门内的性行为",
+      "kw": "肛内射精 / 肛门中出 / 内射肛门 / 肛内中出 / 直肠内射精 / 射精 / 肛交 / semen in anus / anal nakadashi / anal creampie / アナル中出し",
+      "count": 21947,
+      "rating": "e",
+      "nsfw": true
+    },
+    {
+      "en": "cum in nose",
+      "zh": "精液从鼻子流出",
+      "desc": "精液从鼻子或鼻孔流出的场景",
+      "kw": "鼻射 / 射进鼻子里 / 鼻子流精 / 鼻孔流精 / 精液从鼻孔流出 / 鼻内射精 / 射精 / 鼻部 / 鼻子精液溢出 / 鼻ザー / 鼻からザーメン",
+      "count": 1810,
+      "rating": "e",
+      "nsfw": true
+    },
+    {
+      "en": "cum in navel",
+      "zh": "肚脐内射",
+      "desc": "精液积在肚脐处或肚脐上。",
+      "kw": "精液在肚脐 / 肚脐精液 / 肚脐眼精液 / 精液肚脐 / 肚脐里射精 / 肚脐积精 / 精液积在肚脐 / 肚脐灌精",
+      "count": 336,
+      "rating": "q",
+      "nsfw": true
+    },
+    {
+      "en": "cum in pussy",
+      "zh": "阴道内射",
+      "desc": "射精在阴道内，俗称内射、中出。",
+      "kw": "中出 / 体内射精 / 膣内射精 / 阴道射精 / 阴道中出 / 体内射 / 射在阴道里 / cum inside / vaginal nakadashi / vaginal creampie / nakadashi",
+      "count": 148128,
+      "rating": "e",
+      "nsfw": true
+    },
+    {
+      "en": "cum in clothes",
+      "zh": "衣服内的精液",
+      "desc": "精液在衣物内侧或下面，区别于射在衣服表面",
+      "kw": "射进衣服 / 衣服里射精 / 内射衣物 / 衣物内射 / 精液在衣服里 / 着衣射精 / 射在衣服内侧 / 射进衣服内 / cum under clothes / cum inside clothes / cum inside thighhigh / 衣服里的精液",
+      "count": 2478,
+      "rating": "q",
+      "nsfw": true
+    },
+    {
+      "en": "cum in panties",
+      "zh": "射进内裤里",
+      "desc": "精液留在内裤内或被内裤覆盖。",
+      "kw": "内裤里射精 / 精液在内裤里 / 内裤精液 / 射在内裤里 / 内裤内射精 / 内裤包裹精液 / 内裤兜精液 / 精液内裤 / 内裤里的精液 / パンツ内射精",
+      "count": 622,
+      "rating": "q",
+      "nsfw": true
+    },
+    {
+      "en": "cum in urethra",
+      "zh": "尿道内射精",
+      "desc": "尿道内可见精液，常见于射精或X光透视",
+      "kw": "尿道射精 / 尿道可见精液 / 尿道精液 / 尿道内射 / 尿道中出 / 尿道内有精液 / 精液尿道",
+      "count": 378,
+      "rating": "e",
+      "nsfw": true
+    },
+    {
+      "en": "cum in container",
+      "zh": "容器中的精液",
+      "desc": "精液射入容器中，常为后饮",
+      "kw": "射进容器 / 精液在容器里 / 精液容器 / 射入杯中 / 射在杯子里 / 射进杯子 / 精液射入容器 / 容器",
+      "count": 1943,
+      "rating": "q",
+      "nsfw": true
+    },
+    {
+      "en": "cum on legs",
+      "zh": "射在腿上",
+      "desc": "精液沾在角色腿上。",
+      "kw": "腿上射精 / 射在腿部 / 精液在腿上 / 腿上有精液 / 精液沾腿 / 腿射 / 腿部射精 / 体液 / cum on thighs / cum on leg",
+      "count": 7322,
+      "rating": "q",
+      "nsfw": true
+    },
+    {
+      "en": "cum on male",
+      "zh": "射在男性身上",
+      "desc": "精液沾在男性角色身上",
+      "kw": "精液在男性身上 / 男性身上精液 / 精液沾男性 / 射在男人身上 / 男体精液 / 液体 / cum on boy",
+      "count": 3958,
+      "rating": "q",
+      "nsfw": true
+    },
+    {
+      "en": "cum on self",
+      "zh": "射在自己身上",
+      "desc": "男性或扶他自射在自己身上",
+      "kw": "自射 / 射自己 / 精液在自己身上 / 射精在自己身上 / 精液 / 射精",
+      "count": 2739,
+      "rating": "e",
+      "nsfw": true
+    },
+    {
+      "en": "cum on chest",
+      "zh": "胸部上的精液",
+      "desc": "精液在胸口；女性乳房用 cum_on_breasts",
+      "kw": "胸口射精 / 射在胸膛 / 胸上精液 / 精液在胸口 / 胸口精液 / 射胸口 / 胸前精液",
+      "count": 990,
+      "rating": "q",
+      "nsfw": true
+    },
+    {
+      "en": "cum on floor",
+      "zh": "射在地板上",
+      "desc": "精液沾在地板上",
+      "kw": "射在地上 / 精液在地上 / 地面精液 / 地板上的精液 / 射了一地 / 地板上精液 / 精液 / 体液",
+      "count": 1028,
+      "rating": "q",
+      "nsfw": true
+    },
+    {
+      "en": "cum on penis",
+      "zh": "射在阴茎上",
+      "desc": "性行为中或之后阴茎上沾有精液",
+      "kw": "阴茎沾满精液 / 阴茎上的精液 / 精液在阴茎上 / 射在鸡巴上 / 沾精的阴茎 / 精液 / 阴茎",
+      "count": 6297,
+      "rating": "q",
+      "nsfw": true
+    },
+    {
+      "en": "cum on pussy",
+      "zh": "阴部上的精液",
+      "desc": "精液滴在外阴上而非射入。",
+      "kw": "精液在阴部 / 射在外阴 / 小穴上的精液 / 射在阴户上 / 外阴精液 / 体外射精 / 射在小穴上",
+      "count": 1780,
+      "rating": "q",
+      "nsfw": true
+    },
+    {
+      "en": "cum on facial",
+      "zh": "颜射",
+      "rating": "e",
+      "nsfw": true
+    },
+    {
+      "en": "cum on armpits",
+      "zh": "腋下精液",
+      "desc": "精液沾在腋下部位",
+      "kw": "射在腋下 / 腋下射精 / 精液在腋窝 / 精液沾腋下 / 腋窝精液 / 射腋窝 / 腋窝满是精液",
+      "count": 796,
+      "rating": "q",
+      "nsfw": true
+    },
+    {
+      "en": "cum on eyewear",
+      "zh": "眼镜精液",
+      "desc": "精液沾在眼镜等眼部佩饰上",
+      "kw": "射在眼镜上 / 眼镜上精液 / 精液射眼镜 / 眼镜被射 / 眼饰射液 / 精液在眼镜上 / 眼镜 / 射精 / cum on glasses / 眼鏡はかけるもの",
+      "count": 1235,
+      "rating": "q",
+      "nsfw": true
+    },
+    {
+      "en": "cum on fingers",
+      "zh": "手指精液",
+      "desc": "手指上沾满精液。",
+      "kw": "手指沾精 / 精液涂满手指 / 手指上有精液 / 精液满手 / 满手精液 / 沾满精液的手指 / 精液手指 / semen on fingers",
+      "count": 1410,
+      "rating": "q",
+      "nsfw": true
+    },
+    {
+      "en": "cum on glasses",
+      "zh": "射在眼镜上",
+      "rating": "q",
+      "nsfw": true
+    },
+    {
+      "en": "cum on legwear",
+      "zh": "射在腿袜上",
+      "desc": "精液沾在袜子、丝袜等腿部穿着的衣物上",
+      "kw": "射在丝袜上 / 射在连裤袜上 / 射在袜子上 / 射在大腿袜上 / 射在打底裤上 / 射在腿饰上 / 精液在腿袜上 / 腿袜污染 / cum on pantyhose / cum on socks / cum on leggings / cum on thighhighs",
+      "count": 2324,
+      "rating": "q",
+      "nsfw": true
+    },
+    {
+      "en": "cum on upper body",
+      "zh": "射在上半身",
+      "rating": "q",
+      "nsfw": true
+    },
+    {
+      "en": "ejaculation",
+      "zh": "射精",
+      "desc": "男性或扶她角色将精液射出体外",
+      "kw": "射液 / 射出 / 喷射 / 射了 / 精液喷射 / 排精 / 喷精 / 精液 / ejaculation between breasts / 大量射精 / 大量挟射 / 强制射精",
+      "count": 75133,
+      "rating": "e",
+      "nsfw": true
+    },
+    {
+      "en": "female ejaculation",
+      "zh": "潮吹",
+      "desc": "女性在性高潮时从阴道喷出液体，俗称潮喷。",
+      "kw": "潮喷 / 女性射精 / 喷水 / 潮吹液 / 潮喷水 / 高潮喷液 / 阴道喷液 / 潮喷现象 / squirting (sex) / 潮吹き / 潮吹き(女の子の射精)",
+      "count": 16840,
+      "rating": "e",
+      "nsfw": true
+    },
+    {
+      "en": "handsfree ejaculation",
+      "zh": "无手射精",
+      "desc": "不直接刺激阴茎而达到射精，常见于前列腺高潮。",
+      "kw": "无接触射精 / 不用手射精 / 免提射精 / 前列腺高潮射精 / 前高射精 / 无撸射精 / 不手淫射精 / 射精 / untouched ejaculation / ところてん / メスイキ / トコロテン",
+      "count": 4767,
+      "rating": "e",
+      "nsfw": true
+    },
+    {
+      "en": "internal cumshot",
+      "zh": "体内射精（断面图）",
+      "desc": "以断面或透视视角表现体内射精",
+      "kw": "体内射精截面图 / 子宫内射精 / 内射截面 / 内射透视 / 内射X光 / 内部射精图 / 阴道内射断面 / 精液在子宫内 / cum in uterus / internal / semen in uterus",
+      "count": 13005,
+      "rating": "e",
+      "nsfw": true
+    },
+    {
+      "en": "audible internal cumshot",
+      "zh": "可听见的内射",
+      "desc": "带声音作品中能听到内射声响",
+      "kw": "可听见内射 / 内射射精声 / 体内射精声 / 可听内射 / 内部射精音 / 内射声",
+      "count": 975,
+      "rating": "e",
+      "nsfw": true
+    },
+    {
+      "en": "squirting liquid",
+      "zh": "潮吹",
+      "desc": "从容器等喷出的水或其他液体，非射液或喷奶",
+      "kw": "液体喷射 / 喷水 / 喷出液体 / 水柱喷射 / 液体飞溅",
+      "count": 248,
+      "rating": "e",
+      "nsfw": true
+    },
+    {
+      "en": "simulated facial",
+      "zh": "模拟颜射",
+      "desc": "用暗示性液体在脸上模拟颜射效果。",
+      "kw": "假颜射 / 仿真颜射 / 液体颜射 / 模拟射液 / 模拟射精在脸上 / 颜射 / 模拟 / 成人 / suggestive fluid on face / 颜射",
+      "count": 317,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "simulated bukkake",
+      "zh": "疑似颜射",
+      "desc": "用牛奶等食物液体在脸上或身上模仿颜射",
+      "kw": "仿真颜射 / 假颜射 / 食物液体颜射 / 牛奶颜射 / 模拟射精 / 颜射 / 謎の白い液体",
+      "count": 214,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "ejaculation under clothes",
+      "zh": "射精在衣服下",
+      "desc": "隔着衣服射精在裤子内",
+      "kw": "着衣内射 / 着衣射精 / 衣服内射精 / 裤内射精 / 射在衣服里 / 衣内射精 / 射精 / 着衣内射精",
+      "count": 980,
+      "rating": "e",
+      "nsfw": true
+    },
+    {
+      "en": "female ejaculation through clothes",
+      "zh": "隔衣潮吹",
+      "desc": "隔着衣物喷出爱液",
+      "kw": "隔衣潮喷 / 隔着衣物潮吹 / 透过衣物潮吹 / 隔裤潮吹 / 衣物内潮吹 / 隔衣喷液 / 隔着内裤潮吹 / 衣物潮喷 / female ejaculation through clothing",
+      "count": 707,
+      "rating": "e",
+      "nsfw": true
+    },
+    {
+      "en": "ejaculating while penetrated",
+      "zh": "被插入时射精",
+      "desc": "男性或扶她角色在被插入时射精",
+      "kw": "边被插边射精 / 被插射精 / 插入同时射精 / 被插入射精 / 被贯穿射精 / 被插入时高潮射精 / 插入时射精 / 射精 / cum while penetrated / ejaculation when penetrated / ところてん / メスイキ",
+      "count": 6244,
+      "rating": "e",
+      "nsfw": true
+    },
+    {
+      "en": "cbt",
+      "zh": "下体虐待（CBT）",
+      "desc": "对男性生殖器施加痛苦的性癖。",
+      "kw": "虐屌 / 阴茎与睾丸折磨 / 鸡巴折磨 / 屌刑 / 男根折磨 / 生殖器折磨 / 蛋蛋折磨 / CBT",
+      "count": 1067,
+      "rating": "q",
+      "nsfw": true
+    },
+    {
+      "en": "fart",
+      "zh": "放屁",
+      "desc": "从肛门排出肠内气体",
+      "kw": "屁 / 放气 / 排气 / 放臭屁 / 下风 / 幽默 / おなら / オナラ / 방귀",
+      "count": 562,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "orgy",
+      "zh": "乱交",
+      "desc": "多对或多组人同时进行性行为的群交",
+      "kw": "群交 / 群P / 多人性交 / 乱交派对 / 群体性行为 / 多人运动 / 杂交 / 群p / 男女女男",
+      "count": 9136,
+      "rating": "e",
+      "nsfw": true
+    },
+    {
+      "en": "abuse",
+      "zh": "虐待",
+      "desc": "对他人施加身体或精神上的虐待",
+      "kw": "凌辱 / 欺凌 / 施虐 / 凌虐 / 暴力 / 虐待行为 / リンチ",
+      "count": 1626,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "samba",
+      "zh": "桑巴",
+      "desc": "源自巴西的舞蹈与音乐，服饰鲜艳暴露",
+      "kw": "桑巴舞 / 森巴 / 巴西桑巴 / 桑巴舞蹈 / 舞蹈 / 巴西风格 / サンバ",
+      "count": 168,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "caught",
+      "zh": "被抓现行",
+      "desc": "正在做尴尬事时被抓现行",
+      "kw": "被撞见 / 被看到 / 被抓到 / 被捉奸 / 被逮到 / 被撞破 / 被当场抓住 / 被目击 / 捉奸 / 被抓到了 / オナバレ",
+      "count": 5629,
+      "rating": "q",
+      "nsfw": true
+    },
+    {
+      "en": "chikan",
+      "zh": "痴汉",
+      "desc": "在拥挤处未经同意抚摸他人身体的色狼",
+      "kw": "色狼 / 电车痴汉 / 性骚扰者 / 咸猪手 / 猥亵男 / 性骚扰 / 场景 / 痴漢",
+      "count": 1470,
+      "rating": "q",
+      "nsfw": true
+    },
+    {
+      "en": "edging",
+      "zh": "边缘控制",
+      "rating": "q",
+      "nsfw": true
+    },
+    {
+      "en": "folded",
+      "zh": "折叠体位",
+      "desc": "双腿向后弯折至极限、身体对折的姿势",
+      "kw": "对折 / 折叠姿势 / 折体 / 屈曲位 / 身体对折 / 折身 / 对折体位 / まんぐり返し / ちんぐり返し",
+      "count": 18586,
+      "rating": "e",
+      "nsfw": true
+    },
+    {
+      "en": "legjob",
+      "zh": "夹腿",
+      "desc": "用大腿夹住阴茎摩擦的性行为",
+      "kw": "大腿夹 / 腿间性交 / 腿间摩擦 / 大腿摩擦",
+      "count": 81,
+      "rating": "e",
+      "nsfw": true
+    },
+    {
+      "en": "orgasm",
+      "zh": "高潮",
+      "desc": "性刺激引起的性高潮反应",
+      "kw": "性高潮 / 绝顶 / 强制绝顶 / 连续绝顶 / 高潮反应 / 性高潮反应 / 絶頂 / 連続絶頂 / 強制絶頂 / 仰け反り絶頂",
+      "count": 26372,
+      "rating": "q",
+      "nsfw": true
+    },
+    {
+      "en": "peeing",
+      "zh": "排尿",
+      "desc": "从膀胱排出尿液的行为",
+      "kw": "撒尿 / 小便 / 尿尿 / 排泄 / 放尿 / 尿出来 / 尿裤子 / 尿急 / watersports / oshikko / pissing / urination",
+      "count": 15467,
+      "rating": "q",
+      "nsfw": true
+    },
+    {
+      "en": "ageplay",
+      "zh": "年龄扮演",
+      "desc": "扮演不同年龄段的角色扮演",
+      "kw": "年龄游戏 / 年龄角色扮演 / 扮演年龄 / 年龄差扮演 / 年龄回归扮演 / 角色扮演年龄 / age play",
+      "count": 558,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "backjob",
+      "zh": "背部摩擦",
+      "rating": "e",
+      "nsfw": true
+    },
+    {
+      "en": "bathing",
+      "zh": "沐浴",
+      "desc": "身体半浸在水中清洗的沐浴行为",
+      "kw": "洗澡 / 入浴 / 泡澡 / 洗浴 / 泡汤 / 浸浴 / 浴中 / 泡水 / 水浴び",
+      "count": 18483,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "mixed bathing",
+      "zh": "混浴",
+      "rating": "q",
+      "nsfw": true
+    },
+    {
+      "en": "shared bathing",
+      "zh": "共浴/鸳鸯浴",
+      "desc": "多人一起泡澡或淋浴。",
+      "kw": "一起洗澡 / 共同沐浴 / 混浴 / 一起泡澡 / 一同入浴 / 同浴 / 洗澡 / 场景 / 2girls1tub / shared bathtub",
+      "count": 24826,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "buttjob",
+      "zh": "臀交",
+      "desc": "用臀沟夹住阴茎摩擦而不插入的性行为",
+      "kw": "臀部摩擦 / 臀沟摩擦 / 股沟摩擦 / 股间性交 / 性行为 / hotdogging / shirikoki / assjob / 尻コキ",
+      "count": 3343,
+      "rating": "e",
+      "nsfw": true
+    },
+    {
+      "en": "chained",
+      "zh": "锁链束缚",
+      "desc": "用锁链将角色捆住或拴住。",
+      "kw": "被锁链束缚 / 锁链捆绑 / 铁链束缚 / 锁链铐住 / 被锁链绑住 / 链子束缚 / 锁链拘束 / 被锁链铐住",
+      "count": 5280,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "cumshot",
+      "zh": "射精",
+      "rating": "e",
+      "nsfw": true
+    },
+    {
+      "en": "hairjob",
+      "zh": "发交",
+      "desc": "用头发摩擦生殖器的性行为",
+      "kw": "头发榨精 / 用头发摩擦生殖器 / 头发撸管 / 头发手交 / 发责 / 性行为 / 成人 / 髪コキ / 髪コキチンカス掃除",
+      "count": 1783,
+      "rating": "e",
+      "nsfw": true
+    },
+    {
+      "en": "humping",
+      "zh": "磨蹭",
+      "desc": "隔着衣物用下身磨蹭对方或物体",
+      "kw": "隔着衣物磨蹭 / 用下身蹭 / 蹭蹭 / 骑蹭 / 抽送 / 性行为 / 动作",
+      "count": 1911,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "dry humping",
+      "zh": "隔衣磨裆",
+      "desc": "隔着衣服模拟性行为的摩擦动作。",
+      "kw": "隔衣摩擦 / 着衣摩擦 / 衣物摩擦 / 蹭裆 / 磨蹭 / 干磨蹭 / 穿着衣服磨 / clothed humping / 着衣磨裆 / 裆部摩擦（隔衣） / 隔衣摩擦裆部",
+      "count": 1265,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "table humping",
+      "zh": "蹭桌角",
+      "desc": "为自慰用裆部摩擦桌角等家具",
+      "kw": "磨桌子 / 桌角摩擦 / 磨桌自慰 / 角磨 / 蹭桌子 / 性行为 / 桌角自慰 / tablesex / table sex / 角オナ / 角オナニー",
+      "count": 1244,
+      "rating": "e",
+      "nsfw": true
+    },
+    {
+      "en": "milking",
+      "zh": "挤奶",
+      "rating": "q",
+      "nsfw": true
+    },
+    {
+      "en": "mooning",
+      "zh": "露臀",
+      "desc": "拉下下装露出臀部的行为。",
+      "kw": "露出臀部 / 露屁股 / 露出屁股 / 晒臀 / 亮臀 / 展示臀部 / 动作行为 / 暴露行为",
+      "count": 158,
+      "rating": "q",
+      "nsfw": true
+    },
+    {
+      "en": "nosejob",
+      "zh": "鼻交",
+      "count": 28,
+      "rating": "e",
+      "nsfw": true
+    },
+    {
+      "en": "pegging",
+      "zh": "逆肛交",
+      "desc": "女性用穿戴式假阳具肛交男性的性行为",
+      "kw": "反向肛交 / 女攻肛交 / 女性用假阳具肛交 / 穿戴式假阳具肛交 / 第四爱 / 女攻男 / 逆插入 / 逆アナル",
+      "count": 753,
+      "rating": "e",
+      "nsfw": true
+    },
+    {
+      "en": "shibari",
+      "zh": "绳缚",
+      "desc": "用绳索缠绕身体的日式绑缚",
+      "kw": "日式绳缚 / 紧缚 / 捆绑 / 绳索束缚 / 绳艺 / 绑缚 / 捆缚 / 缚绳 / rope bondage / ropebondage / 束缚 / 紧缚労动",
+      "count": 25558,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "smother",
+      "zh": "窒息",
+      "desc": "用胸、臀或身体压住对方面部使其窒息",
+      "kw": "闷绝 / 压脸窒息 / 胸压窒息 / 臀压窒息 / 覆盖 / 闷住 / 姿势",
+      "count": 330,
+      "rating": "q",
+      "nsfw": true
+    },
+    {
+      "en": "tailjob",
+      "zh": "尾交",
+      "desc": "用可缠绕的尾巴代替手进行的性刺激",
+      "kw": "尾巴撸管 / 尾巴手活 / 尾巴摩擦 / 尾部手交 / 性行为 / 尾巴",
+      "count": 885,
+      "rating": "e",
+      "nsfw": true
+    },
+    {
+      "en": "torture",
+      "zh": "拷问",
+      "desc": "残忍的肉体或精神折磨与羞辱行为。",
+      "kw": "折磨 / 酷刑 / 拷打 / 刑讯 / 虐待 / 刑具 / 拷問",
+      "count": 1892,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "tickle torture",
+      "zh": "挠痒拷问",
+      "desc": "被强制挠痒至崩溃的折磨",
+      "kw": "挠痒痒拷问 / 瘙痒拷问 / 挠痒折磨 / 挠痒刑讯 / 强制挠痒 / 胳肢拷问 / 拷问 / 互动",
+      "count": 903,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "clitoris torture",
+      "zh": "阴蒂折磨",
+      "desc": "用道具对阴蒂施加剧烈刺激或疼痛",
+      "kw": "阴蒂虐待 / 阴蒂刺激 / 阴蒂责罚 / 阴蒂拷问 / BDSM / 性折磨 / clit torture",
+      "count": 112,
+      "rating": "q",
+      "nsfw": true
+    },
+    {
+      "en": "imminent torture",
+      "zh": "即将受刑",
+      "count": 27,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "post orgasm torture",
+      "zh": "高潮后调教",
+      "desc": "高潮后继续刺激的行为。",
+      "kw": "高潮后刺激 / 事后折磨 / 射精后折磨 / 高潮后过度刺激 / 贤者时间折磨 / BDSM / 折磨",
+      "count": 100,
+      "rating": "q",
+      "nsfw": true
+    },
+    {
+      "en": "walk-in",
+      "zh": "闯入",
+      "desc": "角色闯入他人正在进行的敏感场景，令在场者惊讶或尴尬",
+      "kw": "进错房间 / 突然闯入 / 意外撞见 / 无意撞见 / 尴尬撞见 / 误入 / 走进 / walk in",
+      "count": 4628,
+      "rating": "q",
+      "nsfw": true
+    },
+    {
+      "en": "wingjob",
+      "zh": "翼交",
+      "count": 32,
+      "rating": "e",
+      "nsfw": true
+    },
+    {
+      "en": "breeding",
+      "zh": "播种",
+      "rating": "q",
+      "nsfw": true
+    },
+    {
+      "en": "catfight",
+      "zh": "女生扭打",
+      "desc": "两名女性互相抓挠扭打，通常不持武器",
+      "kw": "女人打架 / 女性互殴 / 女子打架 / 两女互撕 / 女性肉搏 / 猫打架 / 格斗 / 猫斗 / cat fight / 打架 / 掐架 / 斗殴",
+      "count": 897,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "fivesome",
+      "zh": "五人行",
+      "desc": "五人同时进行的性行为。",
+      "kw": "5P / 五人乱交 / 五人做爱 / 五人交欢 / 五人淫趴 / 五人群p / 多人性爱",
+      "count": 5161,
+      "rating": "e",
+      "nsfw": true
+    },
+    {
+      "en": "flashing",
+      "zh": "闪露",
+      "desc": "故意掀开衣物短暂露出私密部位。",
+      "kw": "私密露出 / 露阴 / 露点 / 突然露出 / 闪现露出 / 掀衣露胸 / 撩起衣服露出 / 露出私处",
+      "count": 8089,
+      "rating": "q",
+      "nsfw": true
+    },
+    {
+      "en": "stealth flashing",
+      "zh": "隐蔽露出",
+      "desc": "只对观众或特定对象露出的隐蔽暴露",
+      "kw": "偷偷露出 / 暗中露出 / 隐秘暴露 / 秘密露出 / 潜性暴露 / 秘密露体 / 暴露 / 偷窥 / stealth exhibitionism",
+      "count": 618,
+      "rating": "q",
+      "nsfw": true
+    },
+    {
+      "en": "foreplay",
+      "zh": "前戏",
+      "desc": "性行为前亲吻抚摸等铺垫行为",
+      "kw": "性前戏 / 爱抚 / 前奏 / 性前奏 / 挑逗 / 预热 / 性行为 / 亲密 / 前戯",
+      "count": 1427,
+      "rating": "q",
+      "nsfw": true
+    },
+    {
+      "en": "foursome",
+      "zh": "四人行",
+      "desc": "四人同时进行的性交行为。",
+      "kw": "4P / 四人做爱 / 四人乱交 / 四人组性爱 / 四人性行为 / 四人一起 / 四人群p",
+      "count": 16547,
+      "rating": "e",
+      "nsfw": true
+    },
+    {
+      "en": "frottage",
+      "zh": "紧贴摩擦",
+      "desc": "用性器官摩擦他人身体的行为",
+      "kw": "裆部摩擦 / 下体摩擦 / 身体摩擦 / 蹭身体 / 干磨 / 蹭蹭 / 性器摩擦 / 股间蹭 / frotting / 裆部摩擦（总称） / 裆部触碰 / 兜合わせ",
+      "count": 2522,
+      "rating": "e",
+      "nsfw": true
+    },
+    {
+      "en": "frotting",
+      "zh": "股间摩擦",
+      "rating": "e",
+      "nsfw": true
+    },
+    {
+      "en": "glansjob",
+      "zh": "龟头责",
+      "desc": "只刺激龟头而不碰阴茎体的性行为，常见用手掌或布料摩擦。",
+      "kw": "龟头刺激 / 龟头摩擦 / 龟头按摩 / 龟头爱抚 / 只刺激龟头 / 龟头撸 / 手淫 / 性行为 / 亀頭責め",
+      "count": 2150,
+      "rating": "e",
+      "nsfw": true
+    },
+    {
+      "en": "cloth glansjob",
+      "zh": "布料龟头按摩",
+      "desc": "用绷紧的布（纱布/内裤等）摩擦龟头进行刺激",
+      "kw": "布擦龟头 / 布巾搓龟头 / 布料龟头刺激 / 纱布龟头摩擦 / 内裤龟头摩擦 / 龟头布擦 / 布磨龟头",
+      "count": 66,
+      "rating": "e",
+      "nsfw": true
+    },
+    {
+      "en": "grinding",
+      "zh": "磨蹭",
+      "desc": "一种性行为，女性用阴部摩擦伴侣的阴茎而不插入",
+      "kw": "磨豆腐 / 摩擦 / 女同性行为 / 性行为",
+      "count": 42,
+      "rating": "e",
+      "nsfw": true
+    },
+    {
+      "en": "knotting",
+      "zh": "结蒂",
+      "desc": "犬科交配时阴茎膨胀卡在对方体内。",
+      "kw": "阴茎锁结 / 犬类交配锁结 / 交配锁结 / 狗结 / 交配膨胀锁住 / 阴茎膨胀卡住 / 锁结交配 / 成结",
+      "count": 513,
+      "rating": "e",
+      "nsfw": true
+    },
+    {
+      "en": "leg lock",
+      "zh": "腿锁",
+      "desc": "用双腿缠住对方躯干的姿势，常见于性爱中",
+      "kw": "用双腿夹住 / 大腿锁 / 夹腰 / 腿缠绕 / 腿部固定 / 夹住对方 / 姿势 / 格斗 / legs lock / legs around waist / だいしゅきホールド",
+      "count": 6514,
+      "rating": "q",
+      "nsfw": true
+    },
+    {
+      "en": "mounting",
+      "zh": "骑乘位",
+      "desc": "插入方攀爬到承受方身上并缠抱离地的性交体位，常从背后。",
+      "kw": "攀骑位 / 攀附位 / 缠抱位 / 猴抱位 / 背挂位 / 挂抱位 / 反车站便当 / 逆车站体位 / 逆駅弁",
+      "count": 725,
+      "rating": "e",
+      "nsfw": true
+    },
+    {
+      "en": "pull out",
+      "zh": "体外射精",
+      "desc": "射精前将阴茎抽出体外的避孕方式",
+      "kw": "外射 / 拔出 / 抽出 / 体外排精 / 射外面 / 拔出外射 / 体外 / 动作 / 膣外射精 / 外出し",
+      "count": 388,
+      "rating": "e",
+      "nsfw": true
+    },
+    {
+      "en": "ice play",
+      "zh": "冰块玩法",
+      "count": 34,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "pet play",
+      "zh": "宠物扮演",
+      "desc": "一方扮演宠物的性癖玩法",
+      "kw": "宠物游戏 / 宠物调教 / 人宠扮演 / 宠物化玩法 / 性行为 / BDSM / 折磨 / petboy / 宠物扮演游戏 / ペットプレイ / ヒトイヌ",
+      "count": 4058,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "wax play",
+      "zh": "滴蜡",
+      "desc": "用蜡烛把热蜡滴在对方身上的BDSM玩法",
+      "kw": "蜡滴 / 滴蜡play / 滴蜡玩法 / 热蜡游戏 / 滴蜡调教 / 蜡油play / 性行为 / 蜡调教 / ろうそくプレイ / 蝋燭プレイ / 蠟燭プレイ / 蝋燭責め",
+      "count": 254,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "fire play",
+      "zh": "火焰调教",
+      "count": 25,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "pony play",
+      "zh": "小马扮演",
+      "desc": "BDSM宠物扮演中，被支配方扮成小马供支配方骑乘或驾驭",
+      "kw": "小马调教 / 小马宠物扮演 / 小马角色扮演 / 小马游戏 / 小马玩赏 / 角色扮演 / BDSM / ponyplay / ポニープレイ / ポニーガール / ポニーボーイ",
+      "count": 517,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "puppy play",
+      "zh": "小狗玩法",
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "animal play",
+      "zh": "动物扮演play",
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "neglect play",
+      "zh": "冷落调教",
+      "desc": "BDSM中长时间放置束缚的受虐方的玩法",
+      "kw": "放置play / 忽视调教 / BDSM放置 / 放置玩法 / 玩法 / 调教 / 放置プレイ",
+      "count": 434,
+      "rating": "q",
+      "nsfw": true
+    },
+    {
+      "en": "pussyjob",
+      "zh": "素股",
+      "desc": "未插入仅用阴部摩擦阴茎的性行为。",
+      "kw": "阴部摩擦 / 外阴摩擦 / 股间磨蹭 / 阴部蹭 / 非插入摩擦 / 性行为 / 磨阴",
+      "count": 6076,
+      "rating": "e",
+      "nsfw": true
+    },
+    {
+      "en": "sounding",
+      "zh": "尿道探针",
+      "desc": "将物体插入男性尿道的行为。",
+      "kw": "尿道扩张 / 尿道刺激 / 尿道玩弄 / 尿道棒 / 尿道调教 / 男性尿道插入 / 尿道插入术 / 尿道責め",
+      "count": 1096,
+      "rating": "e",
+      "nsfw": true
+    },
+    {
+      "en": "twerking",
+      "zh": "电臀舞",
+      "desc": "抖动臀部与腰部的挑逗性舞蹈",
+      "kw": "抖臀舞 / 扭臀舞 / 甩臀 / 电臀 / 舞蹈 / 姿势 / twerk",
+      "count": 419,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "ass press",
+      "zh": "臀部按压",
+      "desc": "用力把臀部压向人或物使其变形",
+      "kw": "屁股按压 / 用屁股压 / 屁股贴压 / 臀部压挤 / 屁股挤压 / 臀压 / 屁股按 / 臀部贴紧",
+      "count": 1177,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "ass on glass",
+      "zh": "屁股贴玻璃",
+      "desc": "臀部明显压在玻璃上",
+      "kw": "屁股在玻璃上 / 臀部在玻璃上 / 臀部贴玻璃 / 玻璃压臀 / 臀部",
+      "count": 595,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "bulge to ass",
+      "zh": "凸起抵臀",
+      "desc": "凸起贴在臀部上的情形",
+      "kw": "凸起贴臀 / 勃起顶臀 / 勃起贴臀 / 顶臀 / 鼓包贴臀 / 身体部位 / 臀部 / bulge on ass",
+      "count": 896,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "collaring",
+      "zh": "戴项圈",
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "lap dance",
+      "zh": "大腿舞",
+      "count": 37,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "pole dance",
+      "zh": "钢管舞",
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "me!me!me! dance (meme)",
+      "zh": "Me!Me!Me!舞蹈（模因）",
+      "desc": "《Me!Me!Me!》动画音乐视频中出现的特定舞蹈",
+      "kw": "抖臀舞 / 摇臀舞 / Me!Me!Me!舞 / zero two舞 / 动漫抖臀舞 / 日本动画舞蹈 / 著名抖臀舞 / 二次元摇摆舞 / zero two dance / hip sway dance",
+      "count": 183,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "entangled",
+      "zh": "被缠住",
+      "desc": "角色被绳索或线缆等缠绕无法脱身。",
+      "kw": "缠绕 / 被缠绕 / 缠住 / 被绕住 / 被绳索缠住 / 被线缆缠住 / 缠身 / 纠缠 / tangled up / 意外缠住",
+      "count": 1240,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "wind lift",
+      "zh": "风吹掀起",
+      "desc": "风把裙子、遮阳伞等物品掀起的画面",
+      "kw": "风吹裙子 / 风掀起裙子 / 裙摆飞扬 / 风吹裙摆 / 风掀衣 / 裙角飞扬 / 微风掀起 / 风吹衣物 / skirt blow / windlift / ecchi no kaze / 风力掀起",
+      "count": 19330,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "tail lock",
+      "zh": "尾锁",
+      "desc": "性交时用尾巴缠住对方躯干以拉近身体",
+      "kw": "尾巴缠绕 / 尾巴锁技 / 尾巴绞 / 尾巴缠身 / 尾巴固定",
+      "count": 66,
+      "rating": "q",
+      "nsfw": true
+    },
+    {
+      "en": "resisting",
+      "zh": "抗拒",
+      "desc": "拒绝对方亲昵或性方面要求的行为",
+      "kw": "反抗 / 拒绝 / 拒绝亲昵 / 挣扎 / 动作 / 表情 / 状态",
+      "count": 141,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "showering",
+      "zh": "淋浴",
+      "desc": "淋浴的动作，也可指被雨淋。",
+      "kw": "冲澡 / 洗澡 / 冲凉 / 洗浴 / 淋浴中 / 花洒淋浴 / シャワー",
+      "count": 6774,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "streaking",
+      "zh": "裸奔",
+      "desc": "在公共场所裸奔的露出行为。",
+      "kw": "裸奔行为 / 公共场合裸奔 / 裸体奔跑 / 暴露狂裸奔 / 动作行为 / 暴露行为",
+      "count": 115,
+      "rating": "q",
+      "nsfw": true
+    },
+    {
+      "en": "tribadism",
+      "zh": "磨豆腐",
+      "desc": "两名女性互相摩擦外阴的性行为。",
+      "kw": "磨镜 / 女女摩擦 / 阴部摩擦 / 阴唇摩擦 / 剪刀式 / 女女性行为 / scissoring / 磨鲍 / 貝合わせ / 가위치기",
+      "count": 5076,
+      "rating": "e",
+      "nsfw": true
+    },
+    {
+      "en": "tribadism (scissoring)",
+      "zh": "磨豆腐（剪刀式）",
+      "rating": "e",
+      "nsfw": true
+    },
+    {
+      "en": "voyeurism",
+      "zh": "窥淫癖",
+      "desc": "偷看他人性行为或私密活动的行为或癖好。",
+      "kw": "偷窥 / 窥视 / 偷看 / 窥视癖 / 偷看癖 / 偷窥行为 / 偷窥狂 / voyeur / 出歯亀 / 盗撮 / 窥视症",
+      "count": 3267,
+      "rating": "q",
+      "nsfw": true
+    },
+    {
+      "en": "zoophilia",
+      "zh": "兽交",
+      "desc": "描绘人与动物发生性行为的题材。",
+      "kw": "人兽交 / 兽奸 / 人兽性交 / 恋兽癖 / 和动物性交 / 人与动物交配 / 动物性行为 / 恋兽 / 人兽",
+      "count": 14503,
+      "rating": "e",
+      "nsfw": true
+    },
+    {
+      "en": "ass-to-ass",
+      "zh": "臀部相贴",
+      "desc": "两人将臀部紧贴在一起",
+      "kw": "臀贴臀 / 屁股对屁股 / 贴臀 / 对臀 / 屁股相贴 / 臀部紧贴 / 背对背(屁股对屁股) / ass to ass",
+      "count": 1500,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "bedwetting",
+      "zh": "尿床",
+      "desc": "睡眠中不自主排尿的现象",
+      "kw": "遗尿 / 夜尿症 / 睡梦中尿床 / 尿床现象 / 失禁 / 生理 / おねしょ",
+      "count": 234,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "bestiality",
+      "zh": "兽交",
+      "desc": "人类与动物或非人形生物之间的性行为",
+      "kw": "人兽 / 兽奸 / 异种奸 / 异种和奸 / 人兽性交 / 兽姦 / 兽交行为 / beastiality / zoophilia / 熊奸 / 狼奸",
+      "count": 13438,
+      "rating": "e",
+      "nsfw": true
+    },
+    {
+      "en": "prone bone",
+      "zh": "俯卧后入位",
+      "desc": "受方俯卧、由后方插入的体位。",
+      "kw": "趴着后入 / 俯卧位后入 / 俯卧后入式 / 卧姿后入 / 背面后入 / 俯卧背入 / 俯卧式 / 性姿势 / 寝バック",
+      "count": 6852,
+      "rating": "e",
+      "nsfw": true
+    },
+    {
+      "en": "discipline",
+      "zh": "调教",
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "domination",
+      "zh": "支配",
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "choke hold",
+      "zh": "锁喉",
+      "desc": "勒住颈部使对方窒息或失血的格斗技",
+      "kw": "绞技 / 锁颈 / 扼喉 / 扼颈 / 窒息锁 / 颈部绞技 / 勒颈 / 格斗 / stranglehold / 絞技",
+      "count": 1519,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "pocky kiss",
+      "zh": "百奇之吻",
+      "desc": "两人从两端同吃一根百奇，最终接吻。",
+      "kw": "百奇游戏 / 百奇接吻 / 百力滋游戏 / 百琪接吻 / Pocky之吻 / 接吻 / 日本零食 / pocky game / ポッキーゲーム",
+      "count": 2895,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "egg laying",
+      "zh": "产卵",
+      "desc": "角色从阴道或肛门排出蛋状物",
+      "kw": "下蛋 / 生蛋 / 产蛋 / 排出卵 / 生物行为 / egglaying / oviposition / 産卵",
+      "count": 1147,
+      "rating": "q",
+      "nsfw": true
+    },
+    {
+      "en": "nantaimori",
+      "zh": "男体盛",
+      "desc": "在男性身体上摆放刺身/寿司等食物的宴席方式。",
+      "kw": "男体宴 / 男子裸体宴 / 男性人体盛 / 男体料理 / 男体盛宴会 / 女体盛 / 食物摆盘 / 日本文化 / serving food on male",
+      "count": 136,
+      "rating": "q",
+      "nsfw": true
+    },
+    {
+      "en": "nyotaimori",
+      "zh": "女体盛",
+      "desc": "在女性身体上盛放食物供人食用。",
+      "kw": "女体刺身 / 女体宴 / 人体宴 / 裸体盛 / 女体盛放食物 / 女体拼盘 / 日本风 / 食物 / serving food on female / 女体盛り",
+      "count": 400,
+      "rating": "q",
+      "nsfw": true
+    },
+    {
+      "en": "punishment",
+      "zh": "惩罚",
+      "desc": "作为惩罚手段施加的责罚",
+      "kw": "处罚 / 惩戒 / 责罚 / 受罚 / 责打 / 罚 / 刑罚 / 调教 / 罰",
+      "count": 559,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "crotch rub",
+      "zh": "胯部摩擦",
+      "desc": "用自己的裆部摩擦物体以自慰",
+      "kw": "蹭裆 / 磨裆 / 裆部摩擦 / 摩擦下体 / 蹭下体 / 磨蹭裆部 / 用裆部摩擦 / 蹭阴 / 裆部摩擦（物体）",
+      "count": 3253,
+      "rating": "e",
+      "nsfw": true
+    },
+    {
+      "en": "sandwiched",
+      "zh": "被夹在中间",
+      "desc": "一个人被夹在紧密相邻的两人之间。",
+      "kw": "夹在中间 / 被夹 / 夹心 / 被夹击 / 夹在两人之间 / 三明治式夹击 / 三明治 / 姿势",
+      "count": 13080,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "scissoring",
+      "zh": "剪刀式",
+      "rating": "e",
+      "nsfw": true
+    },
+    {
+      "en": "sixty-nine",
+      "zh": "69式",
+      "rating": "e",
+      "nsfw": true
+    },
+    {
+      "en": "submission",
+      "zh": "服从",
+      "desc": "角色放弃抵抗、顺从欲望或让对手获胜。",
+      "kw": "屈服 / 臣服 / 投降 / 顺从姿态 / 认输 / 委身 / 姿势",
+      "count": 159,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "tianhuaban",
+      "zh": "偷偷自慰",
+      "rating": "e",
+      "nsfw": true
+    },
+    {
+      "en": "boy on top",
+      "zh": "男上位",
+      "desc": "男性位于上方，不限于性场景",
+      "kw": "男性在上 / 男上 / 男性在上面 / 男方在上 / 男人在上体位 / 男上姿势 / 正常位 / guy on top / male on top",
+      "count": 11666,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "man on top",
+      "zh": "男上位",
+      "rating": "q",
+      "nsfw": true
+    },
+    {
+      "en": "girl on top",
+      "zh": "女上位",
+      "desc": "女孩位于另一角色上方的姿势，不一定性相关",
+      "kw": "女性上位 / 女上男下 / 女方在上 / 女孩在上面 / 女性骑乘位 / 女骑位 / 骑乘位 / 性姿势 / female on top / 逆正常位",
+      "count": 94744,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "woman on top",
+      "zh": "女上位",
+      "rating": "q",
+      "nsfw": true
+    },
+    {
+      "en": "love train",
+      "zh": "火车便当（性行为）",
+      "desc": "多人排成一行进行性行为，常在背后位",
+      "kw": "人列 / 多人连排 / 成排后入 / 人形列车 / 多人接龙 / 爱之列车 / 性行为 / 火车式性行为 / ちんちん電車",
+      "count": 209,
+      "rating": "e",
+      "nsfw": true
+    },
+    {
+      "en": "unbirthing",
+      "zh": "逆产",
+      "desc": "角色被塞入阴道甚至进入子宫的性癖",
+      "kw": "吞入体内 / 体内吞入 / 逆分娩 / 子宫回归 / 胎内吞入 / 吞入子宫 / 性行为 / unbirth / 胎内回帰",
+      "count": 167,
+      "rating": "e",
+      "nsfw": true
+    },
+    {
+      "en": "undressing",
+      "zh": "正在脱衣",
+      "desc": "正在脱衣服的过程，分不清穿脱时也可用。",
+      "kw": "脱衣服 / 脱衣中 / 脱衣过程 / 脱衣物 / 动作 / undress / strip / stripping / taking off clothes",
+      "count": 69918,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "public use",
+      "zh": "公共肉便器",
+      "desc": "角色明确表示想与多人发生性关系，常带有公用标记或文字",
+      "kw": "公车 / 公用便器 / 共用肉便器 / 多人用肉便器 / 供多人享用 / 公用 / 公开使用",
+      "count": 1629,
+      "rating": "q",
+      "nsfw": true
+    },
+    {
+      "en": "toilet use",
+      "zh": "上厕所",
+      "desc": "角色正在使用马桶的场景",
+      "kw": "使用马桶 / 蹲马桶 / 排便 / 小便 / 大便 / 排泄 / 解手 / using toilet",
+      "count": 2153,
+      "rating": "q",
+      "nsfw": true
+    },
+    {
+      "en": "wakamezake",
+      "zh": "股间酒",
+      "desc": "女性夹紧大腿形成杯状、从胯间饮酒的性行为",
+      "kw": "海藻酒 / 下体饮酒 / 胯间饮酒 / 大腿酒杯 / 腿间酒 / 阴部饮酒 / 阴毛酒 / 若布酒 / thigh cup / lapcup / lap cup / liquid between thighs",
+      "count": 977,
+      "rating": "q",
+      "nsfw": true
+    },
+    {
+      "en": "bubble bath",
+      "zh": "泡泡浴",
+      "desc": "充满泡沫的泡泡浴",
+      "kw": "泡沫浴 / 气泡浴 / 泡泡浴缸 / 泡泡澡 / 泡沫澡 / 泡澡 / 沐浴 / 泡风吕 / 泡風呂",
+      "count": 746,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "clothed bath",
+      "zh": "着衣入浴",
+      "desc": "穿着衣服淋浴或泡澡",
+      "kw": "穿衣洗澡 / 穿着衣服洗澡 / 着衣沐浴 / 穿衣泡澡 / 穿着衣服入浴 / 着衣淋浴 / 着衣洗澡 / 洗澡 / clothed shower / bathing with clothes on / showering with clothes on",
+      "count": 582,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "defloration",
+      "zh": "破处",
+      "desc": "处女膜破裂出血，暗示失去处子之身",
+      "kw": "破瓜 / 处女丧失 / 失去处女 / 破身 / 初夜落红 / 处女膜破裂 / virgin / 処女 / 処女丧失 / 処女喪失",
+      "count": 6435,
+      "rating": "e",
+      "nsfw": true
+    },
+    {
+      "en": "dovefucking",
+      "zh": "鸽子交配",
+      "count": 11,
+      "rating": "e",
+      "nsfw": true
+    },
+    {
+      "en": "face in ass",
+      "zh": "脸埋臀部",
+      "desc": "脸埋在他人臀缝之间",
+      "kw": "脸贴臀部 / 颜面压迫 / 屁股埋脸 / 脸埋屁股 / 骑脸 / 股间埋脸 / 脸埋在屁股里 / 脸坐 / head between ass / 颜面圧迫",
+      "count": 1123,
+      "rating": "q",
+      "nsfw": true
+    },
+    {
+      "en": "face to pecs",
+      "zh": "脸贴胸肌",
+      "desc": "角色的脸贴在另一角色的胸肌上",
+      "kw": "脸埋在胸肌 / 脸贴胸 / 把脸贴在胸肌上 / 脸靠胸肌 / 面部贴胸肌 / 姿势 / 身体接触",
+      "count": 470,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "facesitting",
+      "zh": "坐脸",
+      "rating": "q",
+      "nsfw": true
+    },
+    {
+      "en": "head on ass",
+      "zh": "头枕臀部",
+      "desc": "头压在他人臀部上，非脸埋股间",
+      "kw": "头靠臀部 / 头枕屁股 / 头靠在屁股上 / 头枕臀 / 尻枕 / 头靠屁股 / 姿势 / head on butt / ass pillow / buttsnuggle",
+      "count": 524,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "humiliation",
+      "zh": "羞辱",
+      "desc": "使人失去尊严的羞辱行为",
+      "kw": "屈辱 / 侮辱 / 丢脸 / 耻辱 / 羞耻 / 受辱 / 情绪 / 主题 / degradation / shame (humiliated)",
+      "count": 6529,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "small penis humiliation",
+      "zh": "小阴茎羞辱",
+      "desc": "性虐待场景中嘲笑对方阴茎小",
+      "kw": "小JJ羞辱 / 小鸡鸡羞辱 / 短小羞辱 / 阴茎羞辱 / 丁丁小羞辱 / 嘲笑小弟弟 / 羞辱 / fetish",
+      "count": 833,
+      "rating": "q",
+      "nsfw": true
+    },
+    {
+      "en": "intercrural",
+      "zh": "股间交",
+      "rating": "e",
+      "nsfw": true
+    },
+    {
+      "en": "molestation",
+      "zh": "猥亵",
+      "desc": "违背意愿的猥亵或性抚摸，常发生在公共场所。",
+      "kw": "猥亵行为 / 非礼 / 性骚扰 / 咸猪手 / 痴汉行为 / 强制猥亵 / 猥琐 / 骚扰 / molesting / molester / 痴汉 / 痴漢",
+      "count": 3808,
+      "rating": "q",
+      "nsfw": true
+    },
+    {
+      "en": "sleep molestation",
+      "zh": "睡奸",
+      "desc": "对熟睡中的人进行性侵犯。",
+      "kw": "睡眠奸 / 眠奸 / 睡眠性侵 / 睡眠猥亵 / 睡梦奸 / 睡梦中侵犯 / 性行为 / somnophilia / 睡姦 / 睡眠姦",
+      "count": 4530,
+      "rating": "q",
+      "nsfw": true
+    },
+    {
+      "en": "compensated molestation",
+      "zh": "金钱交易猥亵",
+      "desc": "给受害者金钱补偿的猥亵行为。",
+      "kw": "有偿猥亵 / 付钱猥亵 / 补偿性骚扰 / 给钱猥亵 / 金钱补偿性骚扰",
+      "count": 79,
+      "rating": "q",
+      "nsfw": true
+    },
+    {
+      "en": "full nelson",
+      "zh": "背后扣颈式",
+      "desc": "从背后锁住对方双肩与后颈的摔跤招式。",
+      "kw": "全尼尔森 / 双肩下握颈锁 / 背后锁颈 / 穿臂锁颈 / 锁肩颈 / 双臂锁喉 / 性姿势 / 锁技 / フルネルソン",
+      "count": 5120,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "have to pee",
+      "zh": "憋尿",
+      "desc": "憋尿、双腿夹紧或按住裆部的表现",
+      "kw": "尿急 / 想尿尿 / 内急 / 要小便 / 尿意 / 忍尿 / 表情 / 生理反应 / need to pee / おしっこ我慢 / おしがま / おもらし寸前",
+      "count": 3750,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "scissorhold",
+      "zh": "剪刀脚",
+      "desc": "用双腿夹住对方头部或颈部并用力挤压的锁技",
+      "kw": "剪刀腿 / 双腿夹头 / 头部剪刀 / 剪刀绞 / 腿锁头 / 夹头锁 / 剪刀固定 / 摔跤 / headscissors / 太もも絞め / 幸せ投げ",
+      "count": 781,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "peeing self",
+      "zh": "尿裤子",
+      "desc": "直接尿在衣服上而不先脱衣",
+      "kw": "尿湿裤子 / 尿湿衣服 / 着衣放尿 / 直接尿在衣服上 / 尿在自己身上 / 不脱衣小便 / 尿在身上 / peeing pants / peeing panties / 恐怖失禁 / お漏らし",
+      "count": 5433,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "asphyxiation",
+      "zh": "窒息",
+      "desc": "因各种原因无法呼吸的状态，包括噎住、溺水、勒颈等。",
+      "kw": "无法呼吸 / 缺氧 / 窒息状态 / 呼吸受阻 / 窒息向 / 窒息感 / 窒息play / BDSM / suffocation",
+      "count": 4584,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "giving birth",
+      "zh": "分娩",
+      "desc": "生下婴儿的分娩过程",
+      "kw": "生产 / 生孩子 / 临盆 / 生育 / 顺产 / 产子 / 分娩过程 / birth / 出産 / 출산",
+      "count": 651,
+      "rating": "q",
+      "nsfw": true
+    },
+    {
+      "en": "food on body",
+      "zh": "食物沾身",
+      "desc": "食物沾在或铺在身上。",
+      "kw": "身上有食物 / 食物放在身上 / 食物铺身 / 食物涂抹 / 身体摆食物 / 食物在身体上 / 食物置于身上",
+      "count": 7790,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "chocolate on body",
+      "zh": "身上沾有巧克力",
+      "desc": "巧克力沾在或涂在身体上。",
+      "kw": "巧克力在身体上 / 身上有巧克力 / 身体涂巧克力 / 巧克力涂身 / 巧克力抹身 / 巧克力 / 身体涂抹",
+      "count": 3598,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "presenting another's body",
+      "zh": "展示他人身体",
+      "desc": "以挑逗方式摆弄展示他人身体。",
+      "kw": "展示他人肉体 / 摆弄他人身体 / 展示裸体 / 展示他人躯体 / 呈现他人身体 / 挑逗展示他人身体 / 展示姿势 / 性暗示姿势",
+      "count": 506,
+      "rating": "q",
+      "nsfw": true
+    },
+    {
+      "en": "cream on body",
+      "zh": "身上沾满奶油",
+      "desc": "身体多部位沾满奶油",
+      "kw": "身上涂满奶油 / 奶油涂身 / 全身奶油 / 身体沾奶油 / 奶油抹身体 / 涂奶油在身上 / 身上沾着奶油 / 食物",
+      "count": 605,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "ball busting",
+      "zh": "碎蛋",
+      "desc": "踢打睾丸制造疼痛的虐恋行为，多为女性主导。",
+      "kw": "虐蛋 / 踢蛋 / 踢睾丸 / 打睾丸 / 睾丸虐待 / 蛋击 / 踩蛋 / 蛋刑 / tamakeri / ballbusting / 金的 / 玉蹴り",
+      "count": 631,
+      "rating": "q",
+      "nsfw": true
+    },
+    {
+      "en": "cunt busting",
+      "zh": "阴部击打",
+      "desc": "为性目的击打女性阴部的行为。",
+      "kw": "下体击打 / 打阴部 / 打逼 / 阴部拍打 / 虐阴 / 击打小穴",
+      "count": 66,
+      "rating": "q",
+      "nsfw": true
+    },
+    {
+      "en": "hogtie carry",
+      "zh": "捆绑搬运",
+      "desc": "抓住背后的缚绳把人像行李一样搬起",
+      "kw": "驷马捆绑搬运 / 猪缚搬运 / 拎着束缚者 / 抓绳搬运",
+      "count": 79,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "pole dancing",
+      "zh": "钢管舞",
+      "desc": "利用钢管等杆状物进行的舞蹈，常带色情意味",
+      "kw": "钢管舞表演 / 钢管舞蹈 / 跳钢管舞 / 钢管舞女 / 舞蹈 / 表演 / ポールダンス",
+      "count": 3595,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "belly dancing",
+      "zh": "肚皮舞",
+      "desc": "强调躯干动作的中东肚皮舞。",
+      "kw": "东方舞 / 中东舞 / 摆腹舞 / ベリーダンス / 벨리댄스",
+      "count": 445,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "male on futa",
+      "zh": "男上扶她",
+      "desc": "男性作为主导方与扶她（双性）角色发生性行为，通常男性插入",
+      "kw": "男性上扶她 / 男×扶她 / 男上扶他 / 男性主导扶她 / 男操扶她 / 男插扶她 / 男对扶她 / 性行为 / 男×ふた",
+      "count": 1431,
+      "rating": "e",
+      "nsfw": true
+    },
+    {
+      "en": "female on futa",
+      "zh": "女对扶他",
+      "desc": "女性在与扶她的性行为中处于主导或上方。",
+      "kw": "女上扶她 / 女性主导的扶她 / 女攻扶她受 / 扶她受女性攻 / 女性骑乘扶她 / 性行为 / 扶她",
+      "count": 244,
+      "rating": "e",
+      "nsfw": true
+    },
+    {
+      "en": "futa with futa",
+      "zh": "扶她对扶她",
+      "desc": "两个扶她角色之间的性行为。",
+      "kw": "扶她百合 / 双扶她 / 两个扶她 / 扶她之间 / 扶她配扶她 / futanari / futa on futa / ふた×ふた / ふたゆり / ふた男女",
+      "count": 3461,
+      "rating": "e",
+      "nsfw": true
+    },
+    {
+      "en": "impregnation",
+      "zh": "受孕",
+      "desc": "描绘精子与卵子结合，或女性称被内射后怀孕。",
+      "kw": "怀孕 / 使怀孕 / 受精 / 授精 / 怀上 / 妊娠 / 怀孕场景 / 内射怀孕 / impregnate",
+      "count": 5737,
+      "rating": "q",
+      "nsfw": true
+    },
+    {
+      "en": "futa on male",
+      "zh": "扶她对男性",
+      "desc": "扶她作为主动方与男性发生性行为",
+      "kw": "扶她×男 / 扶她上男 / 扶她干男 / 扶她男受 / 扶她肏男 / 扶她插入男 / 双性人 / futaonmale / ふた×男 / ふたショタ / ふた×男の娘",
+      "count": 2360,
+      "rating": "e",
+      "nsfw": true
+    },
+    {
+      "en": "futa with male",
+      "zh": "扶她与男性",
+      "desc": "扶她与男性角色之间的性行为",
+      "kw": "扶他和男性 / 扶她男 / 扶他男性 / 扶他×男 / 扶她×男 / hentai / futa on male / male on futa / ふた×男 / ふたショタ",
+      "count": 4806,
+      "rating": "e",
+      "nsfw": true
+    },
+    {
+      "en": "cuntboy with male",
+      "zh": "扶他与男性",
+      "desc": "无阴茎男体角色与非同类男性发生性行为",
+      "kw": "无阴茎男×男性 / 无鸡巴男与男性 / 无屌男与男性 / 无阴茎伪娘与男性 / 无阴茎男性和男人 / 无阴茎男角色与普通男性 / 无阴茎男与男 / 两性人与男性",
+      "count": 691,
+      "rating": "e",
+      "nsfw": true
+    },
+    {
+      "en": "newhalf with male",
+      "zh": "扶他与男性",
+      "desc": "至少一名有男性器官的跨性别者与男性发生性行为的画面",
+      "kw": "跨性别女性与男性 / 变性女性与男性 / 有男性器官的女性与男性 / 人妖与男子 / 跨性别女与男 / 成人 / hentai / male with newhalf",
+      "count": 378,
+      "rating": "e",
+      "nsfw": true
+    },
+    {
+      "en": "multitasking",
+      "zh": "一心多用",
+      "desc": "同时进行多项活动，常指做爱时还做别的事",
+      "kw": "一心二用 / 同时做多件事 / 边做边玩 / 做爱时还做其他事 / 同时处理多任务 / 多任务并行 / 动作 / 同时做许多事 / ながらプレイ",
+      "count": 1721,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "penis in eye",
+      "zh": "眼交",
+      "count": 38,
+      "rating": "e",
+      "nsfw": true
+    },
+    {
+      "en": "penis on ass",
+      "zh": "阴茎贴在臀部上",
+      "desc": "阴茎搭在他人臀部上，常暗示即将插入。",
+      "kw": "阴茎放在屁股上 / 阴茎搭在臀部 / 生殖器贴臀 / 阴茎蹭臀 / 阴茎在臀部上 / 性姿势 / 色情",
+      "count": 1865,
+      "rating": "q",
+      "nsfw": true
+    },
+    {
+      "en": "penis on face",
+      "zh": "阴茎贴脸",
+      "desc": "阴茎搁在角色脸上，常戳或压着脸颊",
+      "kw": "阴茎放在脸上 / 鸡巴贴脸 / 肉棒贴脸 / 鸡巴放脸上 / 肉棒搁在脸上 / 阴茎压脸 / 丁丁在脸上 / 面部射精 / 阴茎放脸上 / 顔面チンポ置き / 頬ズリ / w頬ズリ",
+      "count": 8895,
+      "rating": "q",
+      "nsfw": true
+    },
+    {
+      "en": "penis on head",
+      "zh": "阴茎放在头上",
+      "desc": "阴茎搁在角色头顶上",
+      "kw": "头上阴茎 / 阴茎在头顶 / 阴茎搁头顶 / 头上放阴茎 / 阴茎在头上 / 成人",
+      "count": 952,
+      "rating": "q",
+      "nsfw": true
+    },
+    {
+      "en": "penis on pussy",
+      "zh": "阴茎贴在小穴上",
+      "desc": "阴茎搁在女性阴部上方，常暗示即将插入",
+      "kw": "鸡巴贴在小穴上 / 肉棒贴逼 / 阴茎压在阴部上 / 鸡巴放在小穴上 / 肉棒贴在小穴上 / 阴茎贴在外阴上 / 阴茎搁在小穴上 / 阴茎在阴部上 / 贴在小穴上的阴茎 / 阴茎压在外阴上",
+      "count": 1433,
+      "rating": "q",
+      "nsfw": true
+    },
+    {
+      "en": "penis over eyes",
+      "zh": "阴茎遮眼",
+      "desc": "阴茎挡住双眼，常用来遮挡身份",
+      "kw": "鸡巴遮眼 / 丁丁遮眼 / 老二遮眼 / 肉棒遮眼 / JJ遮眼 / 阳具遮眼 / 棒棒遮眼 / 阴茎在眼睛上 / 目隠し竿 / チンポ目隠し",
+      "count": 2061,
+      "rating": "q",
+      "nsfw": true
+    },
+    {
+      "en": "panties on penis",
+      "zh": "内裤缠在阴茎上",
+      "desc": "内裤缠绕在阴茎上摩擦",
+      "kw": "内裤套弄 / 内裤手交 / 内裤摩擦 / 内裤撸管 / 内裤打飞机 / 内裤套在阴茎上 / 性癖 / panty on penis / pantyjob / パンツコキ / パンコキ",
+      "count": 668,
+      "rating": "q",
+      "nsfw": true
+    },
+    {
+      "en": "penis on stomach",
+      "zh": "阴茎在肚子上",
+      "desc": "阴茎搁在他人肚子上",
+      "kw": "鸡巴放在肚子上 / 肉棒在肚子上 / 阴茎搁在腹部 / 阴茎放在肚皮上 / 腹部射精 / 成人 / 腹部上的阴茎",
+      "count": 1058,
+      "rating": "q",
+      "nsfw": true
+    },
+    {
+      "en": "cumdrip from penis",
+      "zh": "阴茎滴精",
+      "desc": "射精后精液从阴茎大量滴落。",
+      "kw": "阴茎滴落精液 / 鸡巴滴精 / 龟头滴精 / 精液从阴茎滴落 / 阴茎流精 / 老二滴精 / 肉棒滴精 / 鸡鸡滴精",
+      "count": 3199,
+      "rating": "q",
+      "nsfw": true
+    },
+    {
+      "en": "penis over one eye",
+      "zh": "阴茎遮住一只眼睛",
+      "desc": "阴茎只遮住一只眼睛的画面。",
+      "kw": "阴茎遮挡单眼 / 阴茎遮住一眼 / 阴茎盖住一只眼 / 阴茎遮单眼 / 阴茎遮盖一眼 / 生殖器遮住一眼 / 阴茎遮住一只眼 / 面部遮挡",
+      "count": 841,
+      "rating": "q",
+      "nsfw": true
+    },
+    {
+      "en": "prostitution",
+      "zh": "卖淫",
+      "desc": "为金钱提供性服务",
+      "kw": "援交 / 性交易 / 性服务 / 卖淫行为 / 风俗 / prostitute / 売春 / 娼妇 / 援助交际",
+      "count": 4065,
+      "rating": "q",
+      "nsfw": true
+    },
+    {
+      "en": "gun in pussy",
+      "zh": "枪支插入",
+      "count": 34,
+      "rating": "e",
+      "nsfw": true
+    },
+    {
+      "en": "phone in pussy",
+      "zh": "手机塞入阴道",
+      "count": 11,
+      "rating": "e",
+      "nsfw": true
+    },
+    {
+      "en": "pussy juice on fingers",
+      "zh": "手指上的爱液",
+      "desc": "手指上沾有爱液，多出现在指交之后",
+      "kw": "手指沾爱液 / 爱液在手指上 / 手指上有淫水 / 手指有蜜汁 / 手指沾淫水 / 爱液 / 体液 / 情色",
+      "count": 1295,
+      "rating": "q",
+      "nsfw": true
+    },
+    {
+      "en": "boy sandwich",
+      "zh": "男孩三明治",
+      "desc": "角色被两个男孩夹在中间。",
+      "kw": "男生三明治 / 少男三明治 / 被男孩夹在中间 / 男性三明治 / 男孩夹心 / 男孩夹击 / 双男夹一女 (三明治) / 三明治姿势 / sandwich (male)",
+      "count": 1641,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "girl sandwich",
+      "zh": "左拥右抱",
+      "desc": "一个人（多为男性）被两个女孩左右夹在中间",
+      "kw": "被两个女孩夹在中间 / 两面包夹芝士 / 左拥右抱两女 / 双美夹击 / 两女夹一男 / 左拥右抱美人 / 两边搂着女孩 / 女孩三明治 / 両手に花",
+      "count": 10209,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "boy and girl sandwich",
+      "zh": "男孩和女孩三明治",
+      "desc": "被夹在一男一女之间的角色",
+      "kw": "男女三明治 / 一男一女夹击 / 男女夹心 / 男女前后夹击 / 男女夹攻 / 姿势 / 性交",
+      "count": 534,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "body soaping",
+      "zh": "身体涂抹肥皂",
+      "desc": "用身体为对方涂抹肥皂的行为。",
+      "kw": "用身体洗 / 三助 / 洗体 / 身体抹皂 / 用身体涂肥皂 / 全身涂满肥皂 / 洗澡 / 泡沫",
+      "count": 134,
+      "rating": "q",
+      "nsfw": true
+    },
+    {
+      "en": "through wall",
+      "zh": "穿墙",
+      "desc": "角色身体一半在墙中，可为穿墙、卡住或性拘束",
+      "kw": "卡在墙里 / 卡墙 / 墙中 / 壁尻 / 墙洞拘束 / 透视 / 墙透 / wall stuck / stuck in wall / 壁穴 / 尻壁",
+      "count": 3791,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "orgasm denial",
+      "zh": "剥夺高潮",
+      "desc": "BDSM玩法，禁止或控制高潮",
+      "kw": "高潮控制 / 射精禁止 / 射精管理 / 边缘控制 / 高潮管理 / BDSM / 调教 / 绝顶禁止 / 绝顶管理 / 絶頂禁止 / 絶頂管理",
+      "count": 661,
+      "rating": "q",
+      "nsfw": true
+    },
+    {
+      "en": "skull fucking",
+      "zh": "颅交",
+      "desc": "从眼、耳、鼻等非口腔孔洞插入颅骨的行为。",
+      "kw": "颅奸 / 脑交 / 眼窝奸 / 眼奸 / 耳奸 / 鼻奸 / 耳交 / 脳奸",
+      "count": 129,
+      "rating": "e",
+      "nsfw": true
+    },
+    {
+      "en": "mecha on girl",
+      "zh": "机甲×女性",
+      "desc": "机甲或机器人与女性角色发生性行为。",
+      "kw": "机甲x少女 / 机甲与少女 / 机甲性行为 / 机甲干少女 / 机器人x女性 / 机甲交合",
+      "count": 78,
+      "rating": "e",
+      "nsfw": true
+    },
+    {
+      "en": "over the knee",
+      "zh": "腿上俯卧",
+      "desc": "一人俯卧/弯腰趴在另一人膝上，常用于打屁股。",
+      "kw": "趴膝 / 按在膝上 / 膝上趴 / 伏膝 / 趴在膝头 / 跪伏膝上 / 过膝 / 袜子 / オーバーザニー",
+      "count": 1028,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "public nudity",
+      "zh": "公共场合裸露",
+      "desc": "在可能被公众看到的场合裸露身体",
+      "kw": "公开裸露 / 户外裸露 / 野外裸露 / 公共场合裸体 / 公开露出 / 公众裸体 / 裸体 / 野外露出 / 야외노출",
+      "count": 6121,
+      "rating": "q",
+      "nsfw": true
+    },
+    {
+      "en": "golden shower",
+      "zh": "黄金浴",
+      "desc": "被他人尿淋的行为，俗称圣水",
+      "kw": "圣水 / 淋尿 / 尿淋 / 被尿淋 / 尿液淋身 / 圣水洗礼 / 尿浴 / peeing on another",
+      "count": 475,
+      "rating": "q",
+      "nsfw": true
+    },
+    {
+      "en": "clothes theft",
+      "zh": "偷衣服",
+      "desc": "偷走他人的衣服。",
+      "kw": "偷衣物 / 衣服偷窃 / 偷走衣服 / 窃取衣物 / 偷衣 / 盗窃衣物 / 场景 / 恶作剧 / clothes thief / clothing thief / stealing clothes",
+      "count": 1069,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "belly-to-belly",
+      "zh": "腹部贴合",
+      "desc": "两人腹部贴在一起的姿势",
+      "kw": "贴腹 / 腹贴腹 / 肚贴肚 / 肚子相贴 / 腹部紧贴 / 肚皮贴肚皮 / 摔跤 / 姿势 / stomach-to-stomach / belly to belly",
+      "count": 612,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "projectile cum",
+      "zh": "精液飞射",
+      "desc": "精液从阴茎射出并在空中飞行",
+      "kw": "射精液 / 精液射出 / 精液飞溅 / 精液喷射 / 射在空中 / 喷射射精 / 射精 / 液体 / 射精中 / 精液流 / 精液轨迹",
+      "count": 12549,
+      "rating": "e",
+      "nsfw": true
+    },
+    {
+      "en": "skinny dipping",
+      "zh": "裸泳",
+      "desc": "裸体游泳或跳水嬉戏",
+      "kw": "裸体游泳 / 天体游泳 / 裸泳嬉水 / 裸体戏水 / 光身子游泳 / 游泳 / 裸体",
+      "count": 788,
+      "rating": "q",
+      "nsfw": true
+    },
+    {
+      "en": "double buttjob",
+      "zh": "双人臀交",
+      "rating": "e",
+      "nsfw": true
+    },
+    {
+      "en": "anvil position",
+      "zh": "铁砧位",
+      "count": 42,
+      "rating": "e",
+      "nsfw": true
+    },
+    {
+      "en": "amazon position",
+      "zh": "亚马逊式",
+      "desc": "女性上位、双腿折叠压向对方的性交体位",
+      "kw": "亚马逊姿势 / 亚马逊骑乘 / 反向打桩式 / 女上折叠体位 / 折叠腿女上位 / 性交体位 / 后入式 / ちんぐり騎乗位 / 種搾りプレス",
+      "count": 1586,
+      "rating": "e",
+      "nsfw": true
+    },
+    {
+      "en": "cradle position",
+      "zh": "抱位",
+      "desc": "像抱婴儿一样将伴侣抱在腿上进行哺乳/手交的体位",
+      "kw": "摇篮体位 / 怀抱式 / 婴儿抱式 / 摇篮抱体位 / 怀中体位 / 哺乳手交体位 / 抱婴体位",
+      "count": 90,
+      "rating": "q",
+      "nsfw": true
+    },
+    {
+      "en": "butterfly position",
+      "zh": "蝴蝶位",
+      "rating": "e",
+      "nsfw": true
+    },
+    {
+      "en": "pectoral press",
+      "zh": "胸肌按压",
+      "desc": "用胸肌压向物体或他人的动作",
+      "kw": "胸肌挤压 / 胸部按压 / 胸肌贴压 / 胸肌压向 / 胸部挤压 / 姿势 / 动作",
+      "count": 1336,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "washing another",
+      "zh": "帮他人洗澡",
+      "desc": "帮他人洗头发或身体的行为",
+      "kw": "帮别人洗澡 / 给他人洗澡 / 为他人洗澡 / 替他人洗澡 / 帮人洗澡 / 照顾洗澡 / 为他人洗浴 / 洗澡",
+      "count": 728,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "undressing another",
+      "zh": "给他人脱衣",
+      "desc": "正在脱掉他人的衣服",
+      "kw": "脱别人衣服 / 帮别人脱衣 / 替他人宽衣 / 脱他人的衣服 / 脱衣他人 / 互动 / 脱衣行为",
+      "count": 3603,
+      "rating": "q",
+      "nsfw": true
+    },
+    {
+      "en": "oppai challenge",
+      "zh": "欧派挑战",
+      "desc": "在公共场合露出乳房的挑战，可自拍或看向镜头。",
+      "kw": "胸部露出挑战 / 公开露胸挑战 / 露胸挑战 / 奶子挑战 / 胸器挑战 / 露欧派挑战 / 胸部挑战 / 公开露出胸部 / おっぱいチャレンジ",
+      "count": 299,
+      "rating": "q",
+      "nsfw": true
+    },
+    {
+      "en": "tawawa challenge",
+      "zh": "月曜挑战",
+      "desc": "把手机等物放在胸前不掉落的现实挑战梗",
+      "kw": "胸前放手机挑战 / 胸托手机挑战 / 周一的丰满挑战 / 丰满挑战 / 奶茶挑战 / 网络挑战 / meme / たわわチャレンジ",
+      "count": 317,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "bubble tea challenge",
+      "zh": "珍珠奶茶挑战",
+      "desc": "将奶茶放在胸部上不用手饮用的挑战",
+      "kw": "不用手喝奶茶挑战 / 胸部放奶茶挑战 / 奶子奶茶挑战 / 奶茶挑战 / 珍奶挑战 / 饮品 / 游戏 / tapioca challenge / 手放しタピオカ / タピオカチャレンジ / タピ岡チャレンジ",
+      "count": 1628,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "through clothes",
+      "zh": "隔着衣服",
+      "desc": "隔着衣物进行的性行为",
+      "kw": "隔衣性行为 / 隔衣物 / 隔着衣物 / 不脱衣做爱 / 穿着衣服做 / 隔布 / 衣物间摩擦 / 透视 / 布越し",
+      "count": 4017,
+      "rating": "q",
+      "nsfw": true
+    },
+    {
+      "en": "buttjob over clothes",
+      "zh": "隔衣臀交",
+      "desc": "隔着衣物用臀部摩擦阴茎",
+      "kw": "隔衣臀推 / 隔裤臀交 / 隔着衣物臀交 / 隔衣臀部摩擦 / 隔着内裤臀交 / 衣物臀交 / 隔裤臀推 / 性行为",
+      "count": 703,
+      "rating": "q",
+      "nsfw": true
+    },
+    {
+      "en": "handjob over clothes",
+      "zh": "隔着衣服手交",
+      "desc": "隔着衣服给他人手交",
+      "kw": "隔衣手交 / 隔衣撸 / 隔着裤子手淫 / 隔裤手交 / 隔着衣服打飞机 / 隔衣打手枪 / 隔着裤子撸管 / 隔衣手淫 / 隔着衣服手淫",
+      "count": 509,
+      "rating": "e",
+      "nsfw": true
+    },
+    {
+      "en": "shibari over clothes",
+      "zh": "隔衣束缚",
+      "desc": "在衣服外面进行绳缚，不脱衣。",
+      "kw": "着衣紧缚 / 着衣绳缚 / 着衣捆绑 / 隔衣捆绑 / 隔衣绳缚 / 穿衣服捆绑 / 衣物外绳缚 / 衣服上捆绑",
+      "count": 7869,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "shibari under clothes",
+      "zh": "衣下缚",
+      "desc": "在衣服下面进行绳缚。",
+      "kw": "衣服下绳缚 / 衣下捆绑 / 隐藏绳缚 / 内穿绳缚 / 绳艺 / 束缚",
+      "count": 674,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "cunnilingus through clothes",
+      "zh": "隔衣舔阴",
+      "desc": "隔着至少一层衣物舔阴，多为内裤",
+      "kw": "隔内裤舔 / 隔裤舔阴 / 隔衣物舔 / 穿着内裤舔阴 / 隔布舔阴 / 隔着内裤舔阴 / 隔裤口交 / 隔衣口交",
+      "count": 678,
+      "rating": "q",
+      "nsfw": true
+    },
+    {
+      "en": "cuffs-to-collar",
+      "zh": "袖口连领口",
+      "desc": "手铐与项圈相连以限制行动的束缚方式。",
+      "kw": "手铐连接项圈 / 手铐项圈相连 / 铐连项圈 / 手铐与项圈连接 / 束缚手铐项圈 / 服装 / 束缚",
+      "count": 661,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "viewer on leash",
+      "zh": "观众被牵绳牵着",
+      "desc": "第一人称视角下观众自己被牵着牵绳",
+      "kw": "第一人称被牵绳 / POV被牵绳 / 被遛狗绳牵住 / 狗视角 / 被牵绳视角 / 牵绳POV / 被牵着 / 牵绳 / pov leashed",
+      "count": 1054,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "mating (animal)",
+      "zh": "动物交配",
+      "desc": "动物之间的交配行为",
+      "kw": "交尾 / 动物交尾 / 交配 / 配种 / 交配行为 / 性行为 / 繁殖",
+      "count": 228,
+      "rating": "e",
+      "nsfw": true
+    },
+    {
+      "en": "male penetrated",
+      "zh": "男性被插入",
+      "desc": "男性角色被插入的性行为画面",
+      "kw": "被插入的男性 / 男性遭插入 / 男性受方 / 男受 / 男性被进入 / 男性承受方 / 性交 / 后入",
+      "count": 19321,
+      "rating": "e",
+      "nsfw": true
+    },
+    {
+      "en": "sitting on face",
+      "zh": "颜面骑乘",
+      "desc": "跨坐或蹲坐在他人脸上的姿势",
+      "kw": "坐脸 / 脸上坐 / 骑脸 / 坐脸上 / 颜骑 / 跨坐脸部 / 姿势 / 亲密接触 / facesitting / sit on face / face sitting / 坐在脸上",
+      "count": 5454,
+      "rating": "q",
+      "nsfw": true
+    },
+    {
+      "en": "sitting between legs",
+      "zh": "坐在双腿之间",
+      "desc": "坐在他人张开的双腿之间",
+      "kw": "坐在腿间 / 两腿之间坐着 / 坐在两腿间 / 坐大腿之间 / 坐在别人腿间 / 腿间坐 / 坐姿 / 腿间 / sitting between lap",
+      "count": 694,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "bulges touching",
+      "zh": "隔衣裆部接触",
+      "desc": "隔着衣物阴茎相互接触。",
+      "kw": "男性裆部互触 / 隔衣裆部摩擦（二男） / 下体隔衣接触 / 阴茎隔衣物相碰 / 裤裆对碰 / 隔衣生殖器触碰 / 男生下体相贴 / 凸起处接触 / 兜合わせ",
+      "count": 296,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "penises touching",
+      "zh": "阴茎接触",
+      "desc": "两个或多个阴茎相互接触摩擦",
+      "kw": "阴茎相贴 / 阴茎互蹭 / 鸡鸡相碰 / 丁丁相触 / 阴茎摩擦 / 肉棒相触 / 阳具相贴 / penis touching / 兜合わせ",
+      "count": 1927,
+      "rating": "e",
+      "nsfw": true
+    },
+    {
+      "en": "testicles touching",
+      "zh": "睾丸相触",
+      "desc": "两名角色睾丸相互接触，被衣物遮住时用鼓包相触",
+      "kw": "蛋蛋相碰 / 睾丸互触 / 蛋碰蛋 / 阴囊接触 / 身体接触 / balls touching",
+      "count": 163,
+      "rating": "q",
+      "nsfw": true
+    },
+    {
+      "en": "pectoral docking",
+      "zh": "胸肌对接",
+      "desc": "两人胸肌贴紧的姿势或动作。",
+      "kw": "胸肌贴贴 / 胸肌相贴 / 对胸 / 胸对胸 / 胸肌贴合 / 胸部对接 / 胸肌碰撞 / 雄乳相贴 / pectoral to pectoral",
+      "count": 689,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "symmetrical docking",
+      "zh": "对称胸部对撞",
+      "desc": "两名女性将大小相近的胸部互相贴紧。",
+      "kw": "对称胸对胸 / 胸部对撞 / 对称乳合 / 胸贴胸（等大） / 乳房相贴 / 奶子相贴 / 对称对接 / breast to breast / 乳合わせ / 胸合わせ / おっぱいキス",
+      "count": 14242,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "asymmetrical docking",
+      "zh": "不对称胸部对撞",
+      "desc": "两女胸部相贴但乳房大小或位置不对称。",
+      "kw": "不对称乳合 / 错位乳合 / 非对称胸贴 / 非对称贴胸 / 不对称乳房相贴 / 不对称胸对胸 / 不对称胸部紧贴 / 非对称对接 / 非对称胸部对撞 / 乳合わせ / 胸合わせ / おっぱいキス",
+      "count": 15015,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "cleanup fellatio",
+      "zh": "事后清理口交",
+      "desc": "用口交清理阴茎上残留的精液",
+      "kw": "清理口交 / 善后口交 / 口交清理 / 事后口活 / 事后清理 (口交) / 成人 / H场景 / お掃除フェラ",
+      "count": 961,
+      "rating": "e",
+      "nsfw": true
+    },
+    {
+      "en": "imminent fellatio",
+      "zh": "即将口交",
+      "desc": "即将开始口交的瞬间",
+      "kw": "快要口交 / 口交前 / 准备口交 / 马上口交 / 即将口活 / 口交准备",
+      "count": 3593,
+      "rating": "q",
+      "nsfw": true
+    },
+    {
+      "en": "futa with female",
+      "zh": "扶她与女性",
+      "desc": "扶她与女性角色之间的性互动",
+      "kw": "扶她女女 / 扶她×女 / 扶她女性互动 / 扶她与女 / 扶她女性性行为 / 扶她女性性爱 / 性行为 / 扶她性爱 / futa on female / female on futa / ふた×女 / ふたゆり",
+      "count": 26056,
+      "rating": "e",
+      "nsfw": true
+    },
+    {
+      "en": "cuntboy with female",
+      "zh": "带女阴茎少年",
+      "count": 32,
+      "rating": "e",
+      "nsfw": true
+    },
+    {
+      "en": "newhalf with female",
+      "zh": "扶他与女性",
+      "desc": "至少一名有男性器官的跨性别者与一名女性的性行为场景",
+      "kw": "人妖与女性 / 男娘与女性 / 跨性别女性与女性 / 扶她与女性 / 伪娘配女性 / newhalf / 互动 / female with newhalf",
+      "count": 457,
+      "rating": "e",
+      "nsfw": true
+    },
+    {
+      "en": "public indecency",
+      "zh": "公开场合",
+      "desc": "在公共场合进行裸露、自慰或性行为等猥亵行为。",
+      "kw": "公开猥亵 / 公共场合猥亵 / 当众性行为 / 公共场合性行为 / 公开性行为 / 公共场合裸露 / 公众场合裸露 / 公开露出 / public / public sex / 露出症",
+      "count": 20853,
+      "rating": "q",
+      "nsfw": true
+    },
+    {
+      "en": "deep penetration",
+      "zh": "深度插入",
+      "desc": "阴茎完全没入、只剩睾丸在外的深度插入。",
+      "kw": "完全插入 / 一插到底 / 深插入 / 插到根部 / 全根没入 / 顶到底 / 捅到底 / balls deep / 子宮をノック",
+      "count": 10575,
+      "rating": "e",
+      "nsfw": true
+    },
+    {
+      "en": "guided penetration",
+      "zh": "引导插入",
+      "desc": "一方引导另一方插入",
+      "kw": "扶持插入 / 引导进入 / 手扶插入 / 引导交合 / 性交 / 性行为 / assisted penetration",
+      "count": 1882,
+      "rating": "e",
+      "nsfw": true
+    },
+    {
+      "en": "triple penetration",
+      "zh": "三重插入",
+      "desc": "三个口或同一口被三个物体同时插入",
+      "kw": "三穴 / 三穴齐插 / 三穴同时插入 / 三孔插入 / 三开口插入 / 多重插入 / 插入",
+      "count": 1905,
+      "rating": "e",
+      "nsfw": true
+    },
+    {
+      "en": "covered penetration",
+      "zh": "遮挡下的性交",
+      "desc": "插入动作被衣物或物体遮挡，常可见轮廓",
+      "kw": "遮挡插入 / 衣物遮挡插入 / 隐藏插入 / 裙子遮挡插入 / 隔衣插入 / 遮挡性交 / 被遮挡的插入 / 遮掩插入 / これ絶対入ってるよね",
+      "count": 1434,
+      "rating": "e",
+      "nsfw": true
+    },
+    {
+      "en": "cervical penetration",
+      "zh": "宫颈贯穿",
+      "desc": "阴茎穿透子宫颈，常以截面图或X光视角表现。",
+      "kw": "宫颈插入 / 子宫颈插入 / 子宫口插入 / 子宫颈贯穿 / 子宫颈入 / 插入 / 性交 / 子宫奸 / 子宮姦",
+      "count": 1025,
+      "rating": "e",
+      "nsfw": true
+    },
+    {
+      "en": "imminent penetration",
+      "zh": "即将插入",
+      "desc": "即将发生插入但尚未发生；仅用于裸体情境",
+      "kw": "插入直前 / 即将进入 / 将要插入 / 插入前 / 马上插入 / 准备插入 / 即将发生插入 / 性行为 / imminent sex / imminent insertion / 事前 / 挿入直前",
+      "count": 22575,
+      "rating": "q",
+      "nsfw": true
+    },
+    {
+      "en": "versatile slime penetration",
+      "zh": "多功能史莱姆侵入",
+      "desc": "史莱姆娘被插入耳朵或背部等异常部位",
+      "kw": "史莱姆非性器官插入 / 史莱姆奇怪部位插入 / 史莱姆身体插入",
+      "count": 70,
+      "rating": "e",
+      "nsfw": true
+    },
+    {
+      "en": "upright straddle",
+      "zh": "直立跨坐",
+      "desc": "一方坐着、另一方跨坐其上的面对面体位",
+      "kw": "对坐体位 / 对面坐位 / 跨坐体位 / 坐姿跨坐 / 莲花坐姿 / 面对面跨坐 / 姿势 / 性姿势 / 对面座位 / 対面座位",
+      "count": 8142,
+      "rating": "e",
+      "nsfw": true
+    },
+    {
+      "en": "reverse upright straddle",
+      "zh": "背向跨坐",
+      "desc": "女方背对坐在男方腿上被从后插入的体位。",
+      "kw": "背面骑乘位 / 反向跨坐 / 背对坐位 / 背坐位 / 反向骑乘 / 背面座位 / 性姿势 / 背面坐位 / 背面座位",
+      "count": 6641,
+      "rating": "e",
+      "nsfw": true
+    },
+    {
+      "en": "peeing on viewer",
+      "zh": "对观众排尿",
+      "desc": "角色朝着观看者方向撒尿的画面",
+      "kw": "向观看者撒尿 / 对观众小便 / 朝屏幕撒尿 / 对镜头撒尿 / 性行为 / 面向观众小便 / 第四面墙排尿",
+      "count": 114,
+      "rating": "q",
+      "nsfw": true
+    },
+    {
+      "en": "beach volleyball",
+      "zh": "沙滩排球",
+      "desc": "在沙滩上进行的排球运动",
+      "kw": "沙排 / 海滩排球 / 沙滩排球运动 / 沙滩排球(运动) / 运动 / 沙滩排球赛 / 沙滩排球（运动） / ビーチバレー",
+      "count": 1047,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "futa with cuntboy",
+      "zh": "扶她与伪娘",
+      "count": 30,
+      "rating": "e",
+      "nsfw": true
+    },
+    {
+      "en": "cuntboy with cuntboy",
+      "zh": "双性人互助",
+      "count": 23,
+      "rating": "e",
+      "nsfw": true
+    },
+    {
+      "en": "assisted exposure",
+      "zh": "被脱衣",
+      "desc": "因他人的动作导致身体被暴露",
+      "kw": "剥开衣服 / 被剥衣 / 被扒衣 / 他人脱衣 / 被人脱衣服 / 协助暴露 / 被迫露出 / 被掀衣 / 曝光身体 / 脱がす / 脱がせる / 水着剥ぎ",
+      "count": 6450,
+      "rating": "q",
+      "nsfw": true
+    },
+    {
+      "en": "futa with newhalf",
+      "zh": "扶他与伪娘互动",
+      "desc": "扶她（双性）与变性人角色之间的性行为",
+      "kw": "扶他与变性人 / 扶她与人妖 / 双性与变性人 / newhalf with futa",
+      "count": 60,
+      "rating": "e",
+      "nsfw": true
+    },
+    {
+      "en": "newhalf with newhalf",
+      "zh": "伪娘与伪娘",
+      "desc": "两名有男性器官的跨性别者之间的性行为",
+      "kw": "伪娘互搞 / 药娘互搞 / 跨性别女性互交 / 扶她与扶她 / 成人 / 双人",
+      "count": 160,
+      "rating": "e",
+      "nsfw": true
+    },
+    {
+      "en": "cock in thighhigh",
+      "zh": "阴茎插在过膝袜里",
+      "rating": "q",
+      "nsfw": true
+    },
+    {
+      "en": "projectile cumdrip",
+      "zh": "喷射精液",
+      "desc": "从肛门或阴道口射出的空中精液流",
+      "kw": "飞溅精液 / 射精液 / 精液喷射 / 精液飞溅 / 喷出精液 / 射精液流 / 空中精液流 / 精液射出",
+      "count": 634,
+      "rating": "e",
+      "nsfw": true
+    },
+    {
+      "en": "electrostimulation",
+      "zh": "电击",
+      "desc": "用低频电流刺激性器官的性癖。",
+      "kw": "电击刺激 / 电刺激调教 / 电击调教 / 电刑 / 电疗 / 电流刺激 / 电击快感",
+      "count": 366,
+      "rating": "q",
+      "nsfw": true
+    },
+    {
+      "en": "cooperative hairjob",
+      "zh": "多人发交",
+      "count": 26,
+      "rating": "e",
+      "nsfw": true
+    },
+    {
+      "en": "cooperative pussyjob",
+      "zh": "合作素股",
+      "desc": "多人用阴部同时摩擦同一根阴茎",
+      "kw": "协作素股 / 多人素股 / 合作阴部摩擦 / 多人阴部摩擦 / 协作式阴部夹弄 / 多人阴部夹弄 / pussy sandwich / cooperative grinding (sexual)",
+      "count": 370,
+      "rating": "e",
+      "nsfw": true
+    },
+    {
+      "en": "sensory deprivation",
+      "zh": "感官剥夺",
+      "desc": "同时戴耳机和眼罩以剥夺听觉与视觉",
+      "kw": "感觉阻断 / 剥夺感官 / 屏蔽听觉视觉 / 感官封闭 / BDSM / 折磨 / 束缚",
+      "count": 161,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "surrounded by hands",
+      "zh": "被手包围",
+      "desc": "角色或物体被附近至少三四只手包围",
+      "kw": "被手环绕 / 被手簇拥 / 众多手包围 / 被多只手包围 / 手群包围 / 被手围绕 / 被手淹没 / 被手围住 / swarming hands",
+      "count": 5502,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "fellatio under mask",
+      "zh": "面罩下口交",
+      "desc": "戴着面罩或面纱进行口交",
+      "kw": "蒙面口交 / 面罩口交 / 口罩口交 / 面具口交 / 面纱口交 / 隔面罩口交 / 戴面罩口交 / 面具下口交 / fellatio under veil / フェベチオ / マスクフェラ",
+      "count": 604,
+      "rating": "e",
+      "nsfw": true
+    },
+    {
+      "en": "object on pectorals",
+      "zh": "胸肌上放置物体",
+      "desc": "放在角色胸肌上的物品。",
+      "kw": "胸肌上放东西 / 胸上物品 / 胸肌上的物件 / 放在胸肌上的物品 / 胸肌上放置物",
+      "count": 95,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "strangling with hair",
+      "zh": "头发勒颈",
+      "count": 40,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "standing cunnilingus",
+      "zh": "站立舔阴",
+      "desc": "对方站立时进行的舔阴行为。",
+      "kw": "站立口交 / 站姿舔阴 / 站着舔阴 / 站立口爱 / 站式舔阴 / 站立口淫 / 站姿口交 / 性行为",
+      "count": 837,
+      "rating": "e",
+      "nsfw": true
+    },
+    {
+      "en": "clitoral stimulation",
+      "zh": "阴蒂刺激",
+      "desc": "以各种方式刺激或爱抚阴蒂",
+      "kw": "玩弄阴蒂 / 刺激阴蒂 / 阴蒂爱抚 / 揉阴蒂 / 摩擦阴蒂 / 阴蒂责弄 / 性刺激 / 自慰 / clitoris stimulation / クリ責め",
+      "count": 6178,
+      "rating": "e",
+      "nsfw": true
+    },
+    {
+      "en": "uncommon stimulation",
+      "zh": "不常见的刺激",
+      "desc": "通过角、尾巴等罕用或非人类部位获得性刺激",
+      "kw": "非常规刺激 / 异常刺激 / 另类刺激 / 非典型刺激 / 罕见刺激 / 特殊刺激 / 非人类部位刺激 / 角尾巴刺激 / fantastic arousal",
+      "count": 2178,
+      "rating": "q",
+      "nsfw": true
+    },
+    {
+      "en": "surrounded by penises",
+      "zh": "被阴茎包围",
+      "desc": "角色被许多无名阴茎包围，常见于轮奸场面",
+      "kw": "被丁丁包围 / 阴茎包围 / 丁丁包围 / 被肉棒包围 / 肉棒包围 / 众茎环绕 / 成人场景 / 丁丁包围网 / チンコ包囲網",
+      "count": 25768,
+      "rating": "q",
+      "nsfw": true
+    },
+    {
+      "en": "naked school attendance",
+      "zh": "裸体到校",
+      "desc": "全裸或半裸去学校并当作日常。",
+      "kw": "裸体上学 / 全裸上学 / 裸身到校 / 赤裸上学 / 裸体 / 学校",
+      "count": 661,
+      "rating": "q",
+      "nsfw": true
+    },
+    {
+      "en": "under another's clothes",
+      "zh": "藏在他人衣服下",
+      "desc": "角色藏在他人衣服底下",
+      "kw": "钻在别人衣服里 / 藏进他人衣服下 / 躲在别人衣服下面 / 在他人衣物下 / 藏在衣服底下 / 躲在他人衣内 / 在他人衣服里 / 姿势",
+      "count": 512,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "reverse nursing fingering",
+      "zh": "逆哺乳指交",
+      "desc": "一边吸乳一边用手指插入对方的性行为。",
+      "kw": "反向哺乳指交 / 哺乳指交 / 边喂奶边指交 / 边吸乳边指交 / 逆向哺乳手指抠弄 / 性行为 / 手指插入",
+      "count": 712,
+      "rating": "e",
+      "nsfw": true
+    },
+    {
+      "en": "simulated testicle stimulation",
+      "zh": "模拟睾丸刺激",
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "kissing another during penetration",
+      "zh": "插入时亲吻他人",
+      "desc": "在一方进行插入性交的同时，与第三方接吻。",
+      "kw": "一边被插一边亲吻别人 / 性交中亲吻另一人 / 被插入时接吻 / 3P中亲吻第三方 / 做爱时亲吻另一人 / 插入中与第三人接吻 / 插入时与他人接吻 / 性交中接吻",
+      "count": 1179,
+      "rating": "e",
+      "nsfw": true
+    },
+    {
+      "en": "nipple stimulation (female on male)",
+      "zh": "女性刺激男性乳头",
+      "desc": "女性角色刺激男性角色的乳头",
+      "kw": "女对男乳头刺激 / 女性玩弄男性乳头 / 女给男乳首刺激 / 女性刺激男乳头 / 乳头刺激 (女对男) / 乳头爱抚 / 乳头舔舐",
+      "count": 919,
+      "rating": "q",
+      "nsfw": true,
+      "isPhrase": true
+    },
+    {
+      "en": "pussy juice drip through clothes",
+      "zh": "爱液透衣滴落",
+      "desc": "爱液透过衣物渗出",
+      "kw": "爱液透过衣服 / 淫液透衣 / 爱液湿透衣物 / 下体爱液渗出衣物 / 隔衣爱液滴落 / 液体 / 色情",
+      "count": 2207,
+      "rating": "q",
+      "nsfw": true,
+      "isPhrase": true
+    }
+  ]
+}

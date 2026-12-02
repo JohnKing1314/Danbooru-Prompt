@@ -3,18 +3,21 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Danbooru Prompt V1.0</title>
+<title>Danbooru Prompt V1.1</title>
 <link id="pageFavicon" rel="icon" href="logo_chibi.ico">
 <link rel="stylesheet" href="js/app-styles.css">
+<link rel="stylesheet" href="materials/glass-theme.css">
 </head>
 <body>
 <div id="appRoot"></div>
+<script src="js/server-port.js"></script>
 <script>
-if (!window.__ACTIVE_SERVER_BASE__) {
-  window.__ACTIVE_SERVER_BASE__ = (typeof location !== 'undefined' && /^https?:$/.test(location.protocol)) ? location.origin : "http://127.0.0.1:8177";
+if (typeof location !== 'undefined' && /^https?:$/.test(location.protocol)) {
+  window.__ACTIVE_SERVER_BASE__ = location.origin;
+} else if (!window.__ACTIVE_SERVER_BASE__) {
+  window.__ACTIVE_SERVER_BASE__ = "http://127.0.0.1:18177";
 }
 </script>
-<script src="js/ico-assets.js"></script>
 <script src="js/app-layout.js"></script>
 <script>
 (function(){
@@ -35,10 +38,12 @@ if (!window.__ACTIVE_SERVER_BASE__) {
 <script src="js/help-loader.js"></script>
 <script src="js/changelog-loader.js"></script>
 <script src="materials/materials-loader.js"></script>
+<script src="materials/glass-fx.js"></script>
 <script src="libraries/libraries-loader.js"></script>
 <script src="js/user-data-loader.js"></script>
 <script src="js/tag-fs-data.js"></script>
 <script src="js/external-fs-engine.js"></script>
+<script src="js/ai.js"></script>
 <script src="js/app.js"></script>
 </body>
 </html>

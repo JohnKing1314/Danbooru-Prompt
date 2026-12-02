@@ -1,0 +1,54 @@
+{
+  "id": "concept_meta_group",
+  "name": "其他",
+  "icon": "🧩",
+  "level": 1,
+  "order": 8,
+  "file": "concept_meta_group/concept_meta_group.json",
+  "subDir": "concept_meta_group",
+  "updatedAt": "2026-12-02T06:01:47.911Z",
+  "children": [
+    {
+      "id": "festival_event",
+      "name": "节日与活动",
+      "icon": "🎊",
+      "order": 1,
+      "file": "concept_meta_group/concept_meta_group_festival_event.json"
+    },
+    {
+      "id": "theme_concept",
+      "name": "概念与情境梗",
+      "icon": "💡",
+      "order": 2,
+      "file": "concept_meta_group/concept_meta_group_theme_concept.json"
+    },
+    {
+      "id": "effect_element",
+      "name": "元素与特效",
+      "icon": "✨",
+      "order": 3,
+      "file": "concept_meta_group/concept_meta_group_effect_element.json"
+    },
+    {
+      "id": "text_symbol",
+      "name": "文字与符号打码",
+      "icon": "🔤",
+      "order": 4,
+      "file": "concept_meta_group/concept_meta_group_text_symbol.json"
+    },
+    {
+      "id": "meta_info",
+      "name": "元数据与媒介",
+      "icon": "🗂",
+      "order": 5,
+      "file": "concept_meta_group/concept_meta_group_meta_info.json"
+    },
+    {
+      "id": "uncategorized",
+      "name": "其他待整理",
+      "icon": "📌",
+      "order": 6,
+      "file": "concept_meta_group/concept_meta_group_uncategorized.json"
+    }
+  ]
+}

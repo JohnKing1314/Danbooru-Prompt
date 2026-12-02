@@ -8,7 +8,7 @@
   "children": [
     {
       "id": "hot_anime",
-      "name": "热门番剧",
+      "name": "孤独摇滚",
       "order": 1,
       "count": 79,
       "file": "anime/hot_anime.json"

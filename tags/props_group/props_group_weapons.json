@@ -1,0 +1,1250 @@
+{
+  "id": "weapons",
+  "name": "武器与军火",
+  "icon": "⚔️",
+  "parentId": "props_group",
+  "level": 2,
+  "order": 4,
+  "file": "props_group/props_group_weapons.json",
+  "updatedAt": "2026-12-02T06:01:47.893Z",
+  "children": [],
+  "tags": [
+    {
+      "en": "axe",
+      "zh": "斧头",
+      "desc": "用于砍伐或劈砍的斧头",
+      "kw": "斧子 / 斧 / 战斧 / 板斧 / 斧类武器 / 武器 / ax / バトルアックス",
+      "count": 21801,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "battle axe",
+      "zh": "战斧",
+      "desc": "专门为战斗设计的斧类武器",
+      "kw": "战斗斧 / 军用斧 / 战士斧 / 双手斧 / 长柄战斧 / 阔斧 / 斧头 / 武器 / war axe / 戦斧",
+      "count": 4009,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "double-sided axe",
+      "zh": "双刃斧",
+      "desc": "两侧都开刃的斧头",
+      "kw": "双面斧 / 双锋斧 / 双刃战斧 / 两面斧 / 斧头 / 武器",
+      "count": 803,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "gun",
+      "zh": "枪",
+      "desc": "以火药发射子弹的管式武器。",
+      "kw": "枪械 / 枪支 / 火器 / 手枪 / 步枪 / 持枪 / 枪炮 / 武器 / guns / firearm / 铳口 / 铳器",
+      "count": 201225,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "ray gun",
+      "zh": "射线枪",
+      "desc": "1950年代科幻风格的射线手枪",
+      "kw": "激光枪 / 光线枪 / 射线手枪 / 科幻枪 / 光枪 / 能量枪 / raygun / 光线铳 / 光線銃",
+      "count": 1114,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "water gun",
+      "zh": "水枪",
+      "desc": "以射出水流为主的玩具枪。",
+      "kw": "玩具水枪 / 水手枪 / 呲水枪 / 滋水枪 / 射水枪 / 水铁炮 / 玩具 / watergun / water pistol / squirt gun / 水鉄砲",
+      "count": 10432,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "energy gun",
+      "zh": "能量枪",
+      "desc": "发射光束或能量弹的枪械",
+      "kw": "光束枪 / 光线枪 / 能量枪械 / 镭射枪 / 激光枪 / 能量手枪 / 能量武器 / 科幻枪械 / 光线铳",
+      "count": 7710,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "gatling gun",
+      "zh": "加特林机枪",
+      "desc": "多根枪管旋转射击的重机枪",
+      "kw": "加特林 / 格林机枪 / 多管机枪 / 转管机枪 / 旋转机枪 / 加特林机关枪 / 火神炮 / 机炮 / gatling / ガトリングガン / ガトリング砲",
+      "count": 3264,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "lunatic gun",
+      "zh": "狂气之枪",
+      "desc": "铃仙在东方绀珠传中使用的兔耳手枪",
+      "kw": "狂气之铳 / 月狂枪 / 狂气手枪 / 铃仙的枪 / 兔耳枪 / 狂气枪 / 铃仙·优昙华院·因幡的枪 / 武器 / ルナティックガン",
+      "count": 669,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "submachine gun",
+      "zh": "冲锋枪",
+      "desc": "使用手枪弹、可全自动射击的短管枪械",
+      "kw": "短机关枪 / 轻机枪 / 自动手枪 / 微型冲锋枪 / 微冲 / 手提机枪 / 小型冲锋枪 / 自动冲锋枪 / smg / 短机関铳 / サブマシンガン / 短機関銃",
+      "count": 14003,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "anti-aircraft gun",
+      "zh": "高射炮",
+      "desc": "用于击落飞机的防空炮",
+      "kw": "防空炮 / 防空火炮 / 对空炮 / 高炮 / 对空武器 / 军事装备 / aa gun / 対空炮 / 対空砲 / 高射砲",
+      "count": 961,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "thompson submachine gun",
+      "zh": "汤普森冲锋枪",
+      "desc": "1919年发明的美国.45口径汤普森冲锋枪",
+      "kw": "汤姆逊冲锋枪 / 汤姆森冲锋枪 / 汤普森枪 / 芝加哥打字机 / 汤米枪 / 武器 / 冲锋枪 / tommy gun / トミーガン / シカゴタイプライター / トンプソン・サブマシンガン",
+      "count": 616,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "bomb",
+      "zh": "炸弹",
+      "desc": "靠引信引爆的爆炸性武器。",
+      "kw": "爆弹 / 爆炸物 / 炸弹装置 / 武器 / 爆弾",
+      "count": 3819,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "mace",
+      "zh": "钉头锤",
+      "desc": "顶端带重头、靠重击伤人的武器",
+      "kw": "钉锤 / 锤矛 / 狼牙棒 / 晨星锤 / 战锤 / 武器 / メイス",
+      "count": 3581,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "spiked mace",
+      "zh": "狼牙棒",
+      "desc": "头部为尖刺球的钉头锤",
+      "kw": "尖刺狼牙棒 / 钉头锤 / 尖刺钉头锤 / 晨星锤 / 武器 / 锤类 / morning star (weapon) / モーニングスター",
+      "count": 887,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "wand",
+      "zh": "魔杖",
+      "desc": "用于施展魔法的短杖。",
+      "kw": "魔法杖 / 法杖 / 魔法棒 / 魔法手杖 / 魔法道具 / 奇幻 / 杖 / magic wand / 魔法权杖 / 杖 / 魔法の杖",
+      "count": 30672,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "star wand",
+      "zh": "星魔杖",
+      "desc": "顶端有星星的魔杖",
+      "kw": "星星魔杖 / 星形魔杖 / 星星法杖 / 星杖 / 五角星魔杖 / 星星魔法杖 / 魔法道具 / 武器",
+      "count": 1589,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "heart wand",
+      "zh": "心形魔杖",
+      "desc": "顶端带心形的魔杖。",
+      "kw": "爱心魔杖 / 心形法杖 / 爱心法杖 / 心形魔法杖 / 爱心魔法杖 / 心形手杖 / 心形权杖 / 爱心权杖",
+      "count": 926,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "ak-12",
+      "zh": "AK-12突击步枪",
+      "desc": "俄罗斯卡拉什尼科夫AK-12突击步枪",
+      "kw": "AK12步枪 / 卡拉什尼科夫AK-12 / AK-12自动步枪 / 俄制AK-12 / AK-12步枪 / AK-12 / 枪械 / 武器 / ak-19",
+      "count": 611,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "an-94",
+      "zh": "AN-94步枪",
+      "desc": "俄罗斯AN-94突击步枪",
+      "kw": "阿巴坎 / 阿巴坎步枪 / AN94突击步枪 / AN-94自动步枪 / AN94自动步枪 / AN-94 / 突击步枪 / 俄罗斯步枪 / アバカン",
+      "count": 558,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "ar-15",
+      "zh": "AR-15步枪",
+      "desc": "阿玛莱特公司设计的半自动步枪，常见于民用和游戏",
+      "kw": "AR15 / 阿玛莱特15 / AR-15突击步枪 / M16民用版 / AR-15卡宾枪 / 阿玛莱特15步枪 / AR-15 / 突击步枪",
+      "count": 2019,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "blade",
+      "zh": "刀刃",
+      "desc": "已弃用标签，请使用武器列表中的相关标签",
+      "kw": "武器 / 刀剑",
+      "count": 1385,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "knife",
+      "zh": "小刀",
+      "desc": "带短刃和手柄的刀",
+      "kw": "刀子 / 匕首 / 短刀 / 刀具 / 利刃 / 食物 / knives / ナイフ",
+      "count": 92660,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "combat knife",
+      "zh": "战斗刀",
+      "desc": "兼具格斗与实用功能的战斗刀",
+      "kw": "格斗刀 / 军用刀 / 战术刀 / 战斗匕首 / 军用匕首 / 军刀 / コンバットナイフ",
+      "count": 1509,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "kitchen knife",
+      "zh": "菜刀",
+      "desc": "处理食材用的菜刀。",
+      "kw": "厨刀 / 厨房刀 / 料理刀 / 刀子 / 刀具 / 厨具 / 包丁 / 水果刀",
+      "count": 3151,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "throwing knife",
+      "zh": "飞刀",
+      "desc": "专为投掷设计的刀具。",
+      "kw": "投掷刀 / 掷刀 / 投掷用小刀 / 武器 / 刀具 / throwing knives / 投げナイフ",
+      "count": 1277,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "kunai",
+      "zh": "苦无",
+      "desc": "忍者常用的投掷与近战两用短刃",
+      "kw": "苦无短刃 / 苦无手里剑 / 忍者苦无 / 苦无匕首 / 忍具 / 武器 / 日本风 / 苦無 / くない",
+      "count": 7075,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "lance",
+      "zh": "骑枪",
+      "desc": "骑兵冲锋或马上比武使用的长杆武器。",
+      "kw": "长枪 / 骑士枪 / 骑兵长矛 / 马上枪 / 长矛 / 枪矛 / 武器 / 枪 / ランス",
+      "count": 6676,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "m16a1",
+      "zh": "M16A1步枪",
+      "desc": "M16的早期型号，使用三角握把和20发弹匣",
+      "kw": "M16A1自动步枪 / M16A1突击步枪 / M16早期型 / M16步枪早期型号 / 三角握把步枪 / M16A1 / 突击步枪 / 武器",
+      "count": 670,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "rifle",
+      "zh": "步枪",
+      "desc": "从肩部发射、枪管内有膛线的长枪",
+      "kw": "来复枪 / 来福枪 / 长步枪 / 突击步枪 / 步枪枪械 / 步枪武器 / 卡宾枪 / 枪械 / rifles / 小铳 / ライフル / 小銃",
+      "count": 57587,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "beam rifle",
+      "zh": "光束步枪",
+      "desc": "《高达》中机体手持的光束步枪",
+      "kw": "光束枪 / 激光步枪 / 能量步枪 / 镭射步枪 / 科幻武器 / ビームライフル",
+      "count": 4410,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "battle rifle",
+      "zh": "战斗步枪",
+      "desc": "使用全威力弹药的战斗步枪",
+      "kw": "全威力步枪 / 军用战斗步枪 / 枪械 / 武器 / バトルライフル",
+      "count": 2449,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "kalashnikov rifle",
+      "zh": "卡拉什尼科夫步枪",
+      "desc": "以AK-47为基础的卡拉什尼科夫步枪",
+      "kw": "AK步枪 / AK系列 / 卡拉什尼科夫枪 / 卡氏步枪 / AK-47 / AK-74 / AK系列步枪 / 枪械 / kalashinkov rifle / kalashnikov / カラシニコフ",
+      "count": 3992,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "anti-materiel rifle",
+      "zh": "反器材步枪",
+      "desc": "专门攻击车辆器材等硬目标的大口径步枪",
+      "kw": "反器材狙击步枪 / 反器材枪 / 反坦克步枪 / 反装甲步枪 / 对物步枪 / 枪械 / 武器 / anti material rifle / anti-material rifle / anti-tank rifle / anti materiel rifle",
+      "count": 3372,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "spear",
+      "zh": "长枪",
+      "desc": "长杆顶端带尖刃的刺击类长柄武器",
+      "kw": "矛 / 枪矛 / 刺枪 / 长柄枪 / 武器 / 冷兵器 / spears / 槍",
+      "count": 30535,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "bishamonten's spear",
+      "zh": "毗沙门天之矛",
+      "desc": "《东方Project》中寅丸星持有的长矛",
+      "kw": "毗沙门天矛 / 毗沙门天的矛 / 毗沙门天长矛 / 寅丸星的矛 / 毘沙门天之枪 / 神话武器 / 日本神话 / 武器 / 鋒",
+      "count": 962,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "staff",
+      "zh": "法杖",
+      "desc": "用于施法或战斗的长棍法杖。",
+      "kw": "长杖 / 权杖 / 魔杖 / 杖 / 手杖 / 战斗杖 / 施法杖 / 木杖",
+      "count": 85160,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "bo staff",
+      "zh": "长棍",
+      "desc": "武术中使用的长棍，约六尺长。",
+      "kw": "棍 / 棍棒 / 齐眉棍 / 长棒 / 武术棍 / 少林棍 / 棒 / 武器",
+      "count": 1963,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "mage staff",
+      "zh": "法师法杖",
+      "desc": "施法者用来引导魔法的华丽法杖",
+      "kw": "魔法杖 / 法杖 / 魔法棒 / 魔杖 / 施法杖 / 法师杖 / 武器 / 魔法",
+      "count": 7090,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "wooden staff",
+      "zh": "木杖",
+      "desc": "木头制成的杖或长棍",
+      "kw": "木质长杖 / 木制长杖 / 木棍法杖 / 木质法杖 / 木手杖 / 木制杖 / 武器 / 法杖",
+      "count": 528,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "sword",
+      "zh": "长剑",
+      "desc": "用于砍击或刺击的刃具，有护手、握柄和刀刃",
+      "kw": "刀剑 / 宝剑 / 佩剑 / 手持剑 / 武器 / 冷兵器 / swords / 刀剣 / 大刀 / 大剣",
+      "count": 382064,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "long sword",
+      "zh": "长剑",
+      "desc": "双手持握的西洋长剑。",
+      "kw": "西洋长剑 / 欧式长剑 / 双手长剑 / 手半剑 / 长刃剑 / 武器 / 剑类",
+      "count": 608,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "whip sword",
+      "zh": "蛇腹剑",
+      "desc": "由多节相连、能像鞭子一样挥动的剑",
+      "kw": "鞭剑 / 鞭子剑 / 链剑 / 节剑 / 多节剑 / 软鞭剑 / 武器 / 剑类 / 蛇腹剣 / ガリアンソード",
+      "count": 1057,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "short sword",
+      "zh": "短剑",
+      "desc": "可单手挥动但长于匕首的短刃剑",
+      "kw": "短刀 / 短刃剑 / 单手短剑 / 短柄剑 / 短刃 / 武器 / 剑 / 短剣 / ショートソード",
+      "count": 3859,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "space sword",
+      "zh": "太空剑",
+      "desc": "水手天王星施展「太空剑爆破」时所用的剑",
+      "kw": "天王星之剑 / 空间剑 / 宇宙剑 / 太空剑刃 / 太空剑（美少女战士） / 科幻 / 武器",
+      "count": 142,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "broken sword",
+      "zh": "断剑",
+      "desc": "剑刃从柄处折断的剑。",
+      "kw": "折断的剑 / 残剑 / 破剑 / 半截剑 / 断裂的剑 / 武器 / 剑",
+      "count": 1293,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "buster sword",
+      "zh": "破坏剑",
+      "desc": "《最终幻想7》克劳德的大剑。",
+      "kw": "克劳德大剑 / 扎克斯之剑 / FF7破坏剑 / 最终幻想破坏剑 / 武器 / 剑 / 幻想 / バスターソード",
+      "count": 2663,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "energy sword",
+      "zh": "能量剑",
+      "desc": "刀刃由能量而非实体材料构成的剑。",
+      "kw": "光剑 / 光束军刀 / 能量刃 / 激光剑 / 光刀 / 光束剑 / 科幻 / 武器 / light sword / beam saber / beam sword / レーザーブレード",
+      "count": 9342,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "master sword",
+      "zh": "大师之剑",
+      "desc": "《塞尔达传说》中林克的标志性武器，又称退魔之剑",
+      "kw": "大师剑 / 退魔之剑 / 退魔剑 / 塞尔达大师剑 / 林克之剑 / 主角之剑 / 武器 / 塞尔达 / マスターソード",
+      "count": 3005,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "wooden sword",
+      "zh": "木剑",
+      "desc": "木制剑，区别于竹剑或木刀",
+      "kw": "木制剑 / 木头剑 / 训练木剑 / 练习木剑 / 武器 / 木剣",
+      "count": 2950,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "crystal sword",
+      "zh": "水晶剑",
+      "desc": "剑身由水晶或冰构成的剑",
+      "kw": "水晶之剑 / 冰剑 / 晶体剑 / 宝石剑 / 剑 / 武器 / 魔法 / ice sword",
+      "count": 646,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "flaming sword",
+      "zh": "燃烧的剑",
+      "desc": "由火焰构成或熊熊燃烧的剑",
+      "kw": "火焰剑 / 炎剑 / 冒火剑 / 烈焰剑 / 着火剑 / 剑 / 武器 / burning sword / fire sword / flame sword / fiery sword",
+      "count": 2157,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "glowing sword",
+      "zh": "发光的剑",
+      "desc": "散发着光芒的剑",
+      "kw": "发光剑 / 光剑 / 光芒剑 / 亮剑 / 光效剑 / 荧光剑 / 闪光的剑 / 魔法剑",
+      "count": 4588,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "planted sword",
+      "zh": "插在地上的剑",
+      "desc": "剑尖明显插在地上的剑",
+      "kw": "剑插地 / 插地剑 / 剑立地上 / 剑插地面 / 剑刺入地面 / 立剑 / 插地之剑 / 剑 / sword in ground / sword stuck in ground",
+      "count": 9068,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "floating sword",
+      "zh": "漂浮的剑",
+      "desc": "无外力支撑自行漂浮在空中的剑。",
+      "kw": "浮剑 / 悬浮剑 / 飞剑 / 浮空剑 / 漂浮剑 / 浮游剑 / 剑 / 武器 / floating swords / flying sword",
+      "count": 1287,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "two-handed sword",
+      "zh": "双手剑",
+      "desc": "为双手握持而设计的大型剑",
+      "kw": "双手大剑 / 双手长剑 / 重剑 / 巨剑 / 剑 / 武器 / 両手剣",
+      "count": 641,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "aegis sword (xenoblade)",
+      "zh": "天之圣杯之剑",
+      "desc": "异度神剑2中焰与光使用的圣杯之剑",
+      "kw": "圣杯之剑 / 焰与光之剑 / 天之圣杯剑 / 异度神剑2圣杯剑 / 天之圣杯之剑 (异度神剑) / 武器 / 剑 / 游戏道具",
+      "count": 956,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "cannon",
+      "zh": "大炮",
+      "desc": "口径20毫米以上的火炮",
+      "kw": "加农炮 / 火炮 / 炮 / 大砲 / 火砲 / 炮台 / 炮管 / 重炮 / cannons / 炮兵 / 砲兵",
+      "count": 19716,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "arm cannon",
+      "zh": "手炮",
+      "desc": "覆盖或取代手臂的炮，常见于改造人或机器人。",
+      "kw": "手臂炮 / 臂部加农炮 / 手臂加农炮 / 臂装炮 / 手臂炮管 / 机械臂炮 / 手臂大炮 / 臂炮兵器 / z buster / zero buster / x buster / mega buster",
+      "count": 14958,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "beam cannon",
+      "zh": "光束炮",
+      "desc": "发射能量光束的炮",
+      "kw": "光束加农炮 / 能量炮 / 激光炮 / 光线炮 / 粒子炮 / 炮 / 武器 / 科幻",
+      "count": 1823,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "energy cannon",
+      "zh": "能量炮",
+      "desc": "发射能量的炮",
+      "kw": "能量大炮 / 能源炮 / 光线炮 / 光束炮 / 能量加农炮 / 武器 / 科幻",
+      "count": 1567,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "shoulder cannon",
+      "zh": "肩部加农炮",
+      "desc": "角色肩上架设的枪炮，多见于远程机甲",
+      "kw": "肩炮 / 肩扛炮 / 肩装炮 / 肩部炮 / 肩膀上炮 / 肩载加农炮 / 肩部火炮 / 肩部大炮",
+      "count": 2146,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "dagger",
+      "zh": "匕首",
+      "desc": "用于刺击的双刃短刀匕首",
+      "kw": "短剑 / 短刀 / 双刃匕首 / 刺剑 / 武器 / 刀 / daggers / ダガー",
+      "count": 21551,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "nameless dagger (fate)",
+      "zh": "无铭短剑",
+      "desc": "Fate系列中美杜莎所使用的短剑",
+      "kw": "无名匕首 / 无铭短剑（Fate） / Fate无铭短剑 / 美杜莎短剑 / 无名匕首 (Fate) / 武器 / 匕首 / nameless dagger / 无铭短剣 / 無銘短剣",
+      "count": 628,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "katana",
+      "zh": "武士刀",
+      "desc": "日本传统的单刃弯刀。",
+      "kw": "日本刀 / 太刀 / 打刀 / 刀 / 弯刀 / 东洋刀 / 倭刀 / 刀剑 / katanas",
+      "count": 84906,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "pistol",
+      "zh": "手枪",
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "quiver",
+      "zh": "箭袋",
+      "desc": "装箭矢的容器，多挂在背后或腰间",
+      "kw": "箭壶 / 矢筒 / 箭囊 / 背箭筒 / 武器 / 容器",
+      "count": 8161,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "rapier",
+      "zh": "西洋剑",
+      "desc": "细长的刺击用西洋剑",
+      "kw": "刺剑 / 细剑 / 迅捷剑 / 西洋细剑 / 武器 / 剑类 / 击剑 / レイピア",
+      "count": 7143,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "scythe",
+      "zh": "镰刀",
+      "desc": "长柄大刃的农具，常作死神武器",
+      "kw": "大镰刀 / 死神镰刀 / 大镰 / 长柄镰刀 / 镰刀武器 / 武器 / 农具 / 镰刀（长柄） / 大鎌 / デスサイズ",
+      "count": 21641,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "sheath",
+      "zh": "刀鞘",
+      "desc": "刀剑等有刃武器的鞘。",
+      "kw": "剑鞘 / 鞘 / 刀剑鞘 / 刀剑套 / 剑套",
+      "count": 70787,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "knife sheath",
+      "zh": "匕首鞘",
+      "desc": "收纳刀或短匕的刀鞘",
+      "kw": "小刀鞘 / 刀鞘 / 刀套 / 匕首套 / 短刀鞘 / 刀具护套 / knife holster",
+      "count": 2050,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "shield",
+      "zh": "盾牌",
+      "desc": "手持或戴在前臂的防御盾牌。",
+      "kw": "盾 / 护盾 / 圆盾 / 方盾 / 塔盾 / 防盾 / 武器 / 防具 / shields",
+      "count": 39209,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "arm shield",
+      "zh": "臂盾",
+      "desc": "绑在手臂上的盾",
+      "kw": "手臂盾 / 臂甲盾 / 绑臂盾 / 手盾 / 盾牌 / 护甲 / 装备",
+      "count": 2126,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "riot shield",
+      "zh": "防暴盾牌",
+      "desc": "防暴用的手持防护盾牌",
+      "kw": "防暴盾 / 防爆盾 / 防爆盾牌 / 镇暴盾 / 镇暴盾牌 / 警用防暴盾 / 盾牌 / 防护装备 / ライオットシールド",
+      "count": 321,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "hylian shield",
+      "zh": "海利亚盾",
+      "desc": "《塞尔达传说》系列中海利亚骑士的传统盾牌",
+      "kw": "海拉尔盾 / 海拉鲁盾 / 海利亚之盾 / 塞尔达盾 / 海利亚盾牌 / 海拉尔之盾 / 盾牌 / 武器",
+      "count": 833,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "ballistic shield",
+      "zh": "防弹盾牌",
+      "desc": "警用或军用防弹战术盾牌。",
+      "kw": "弹道盾 / 防弹盾 / 战术盾牌 / 防弹护盾 / 警用防弹盾 / 战术防弹盾 / 盾牌 / 军事装备 / 防弾盾 / 防弾シールド / バリスティックシールド / バリスティック・シールド",
+      "count": 1065,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "bayonet",
+      "zh": "刺刀",
+      "desc": "装在枪口上用于近身刺击的刺刀。",
+      "kw": "枪刺 / 刺刀剑 / 刺刀武器 / 刺刀匕首 / 刺刀刀 / 武器 / 刀具 / 军刀 / 铳剣 / 銃剣",
+      "count": 1953,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "buckler",
+      "zh": "小圆盾",
+      "desc": "直径二十到四十厘米的小圆盾",
+      "kw": "小型圆盾 / 小盾 / 圆盾 / 手盾 / 盾牌 / 武器 / 中世纪 / バックラー",
+      "count": 648,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "d-sword",
+      "zh": "妄想之剑",
+      "desc": "《混沌之子》中的妄想之剑",
+      "kw": "D剑 / 妄想剑 / 迪剑 / D之剑 / 武器 / 剑",
+      "count": 671,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "grenade",
+      "zh": "手榴弹",
+      "desc": "用手投掷的小型爆炸物。",
+      "kw": "手雷 / 菠萝弹 / 手投弹 / 武器 / grenades / 手榴弾",
+      "count": 5706,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "smoke grenade",
+      "zh": "烟雾弹",
+      "desc": "释放大量烟雾的手投弹药",
+      "kw": "烟幕弹 / 发烟弹 / 烟雾手榴弹 / 烟幕手榴弹 / 烟罐 / 武器 / 道具 / 発烟弾 / 発煙弾",
+      "count": 521,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "halberd",
+      "zh": "戟",
+      "desc": "带斧刃与枪尖的长柄武器",
+      "kw": "长戟 / 长柄斧 / 斧枪 / 长柄战斧 / 长柄斧枪 / 戟斧 / 长柄武器 / 斧戟 / pole axe / pollaxe / poleaxe / ハルバード",
+      "count": 2874,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "handgun",
+      "zh": "手枪",
+      "desc": "单手可持的短枪管火器。",
+      "kw": "短枪 / 手铳 / 小手枪 / 手枪枪械 / 枪械 / 武器 / 手持 / hand gun / pistol / 拳铳 / 拳銃",
+      "count": 55475,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "longbow",
+      "zh": "长弓",
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "missile",
+      "zh": "导弹",
+      "desc": "以发动机推进的远程爆炸性武器，含制导与非制导型",
+      "kw": "飞弹 / 制导导弹 / 飞弹武器 / 武器 / 军事 / 诱导弾 / ミサイル",
+      "count": 3343,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "polearm",
+      "zh": "长柄武器",
+      "desc": "刃部装在长杆末端的近战武器",
+      "kw": "长杆武器 / 长兵器 / 长柄兵刃 / 长柄冷兵器 / 长柄近战武器 / 长枪 / 矛 / 长枪 / ポールウェポン",
+      "count": 76320,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "saber (weapon)",
+      "zh": "军刀",
+      "desc": "骑兵与军官使用的大型单刃弯刀。",
+      "kw": "马刀 / 佩刀 / 骑兵刀 / 弯刀 / 指挥刀 / 武器 / 刀剑 / サーベル",
+      "count": 1676,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "z saber",
+      "zh": "Z光剑",
+      "desc": "《洛克人》Zero的绿色能量光剑",
+      "kw": "Z光刃 / Zero光剑 / Z光束剑 / Z型光剑 / 光剑 / 武器 / 科幻",
+      "count": 1203,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "scepter",
+      "zh": "权杖",
+      "desc": "象征权力、常镶有宝石的礼仪性短杖",
+      "kw": "权仗 / 王杖 / 节杖 / 宝杖 / 仪式杖 / 君主权杖 / 武器 / 魔法 / sceptre / 笏 / セプター",
+      "count": 4320,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "shotgun",
+      "zh": "霰弹枪",
+      "desc": "发射弹丸或独头弹的滑膛枪，近距离威力大",
+      "kw": "散弹枪 / 猎枪 / 霰弹鎗 / 散弹鎗 / 喷子 / 鸟枪 / 枪械 / 武器 / 散弾铳 / ショットガン / 散弾銃",
+      "count": 8328,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "torpedo",
+      "zh": "鱼雷",
+      "desc": "在水中航行攻击目标的自推进爆炸武器",
+      "kw": "魚雷 / 重型鱼雷 / 武器 / 军事 / 导弹",
+      "count": 9632,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "chokutou",
+      "zh": "直刀",
+      "desc": "日本古代的直刃单刃刀",
+      "kw": "日本直刀 / 直刃刀 / 日本刀 / 和风 / 武器",
+      "count": 656,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "crossbow",
+      "zh": "弩",
+      "desc": "靠机械装置上弦发射弩箭的弩",
+      "kw": "十字弓 / 弩弓 / 十字弩 / 劲弩 / 弩机 / 武器 / 远程武器 / クロスボウ / ボウガン",
+      "count": 3102,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "naginata",
+      "zh": "薙刀",
+      "desc": "长柄弯刃组成的日本薙刀",
+      "kw": "日本薙刀 / 长柄刀 / 薙刀术 / 长柄薙刀 / 武器 / 日本风",
+      "count": 3037,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "nunchaku",
+      "zh": "双节棍",
+      "desc": "两节短棍用链条或绳索连接的传统武器",
+      "kw": "双截棍 / 二节棍 / 两节棍 / 双节棒 / 武器 / 中国风 / nunchuks / ヌンチャク",
+      "count": 794,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "revolver",
+      "zh": "左轮手枪",
+      "desc": "带旋转弹巢的多发手枪",
+      "kw": "左轮枪 / 转轮手枪 / 轮转手枪 / 左轮 / 转轮枪 / 手枪 / 武器 / 回転式拳铳 / リボルバー / 回転式拳銃",
+      "count": 9831,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "scabbard",
+      "zh": "剑鞘",
+      "desc": "刀剑、刺刀等长刃武器所用的鞘",
+      "kw": "刀鞘 / 剑套 / 刀剑鞘 / 武器鞘 / 鞘 / 武器配件 / sword sheath / 硬质鞘",
+      "count": 18969,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "scimitar",
+      "zh": "弯刀",
+      "desc": "源自西亚、刀身弧曲的单手弯刀",
+      "kw": "阿拉伯弯刀 / 西亚弯刀 / 弧刀 / 新月刀 / 波斯弯刀 / 半月弯刀 / 武器 / 刀剑 / シミター / シャムシール",
+      "count": 559,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "shuriken",
+      "zh": "手里剑",
+      "desc": "日本传统的投掷用手里剑，常见十字形或星形",
+      "kw": "飞镖 / 忍者镖 / 十字镖 / 十字飞镖 / 日本飞镖 / 手里剣 / 忍具 / 武器 / throwing stars / ninja star / 手裏剣",
+      "count": 4200,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "gun sling",
+      "zh": "枪背带",
+      "desc": "用于背负或悬挂枪械的背带。",
+      "kw": "枪带 / 枪用背带 / 枪械背带 / 枪绳 / 枪挂带 / 枪械配件 / 武器 / sling (firearms) / sling",
+      "count": 3668,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "greatsword",
+      "zh": "巨剑",
+      "desc": "需双手挥动的巨大长剑",
+      "kw": "大剑 / 双手剑 / 双手大剑 / 重剑 / 武器 / 剑",
+      "count": 5364,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "gun on back",
+      "zh": "背枪",
+      "desc": "背在背上的枪械",
+      "kw": "背着枪 / 枪背在背上 / 枪背身后 / 枪在背上 / 背负枪械 / 背后挂枪 / 背上的枪 / 武器 / rifle on back",
+      "count": 1248,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "sword on back",
+      "zh": "背剑",
+      "desc": "把剑背在背上的状态。",
+      "kw": "背上的剑 / 背着剑 / 背上背剑 / 剑背在背上 / 剑在背后 / 背负剑 / 身后背剑 / 背后的剑",
+      "count": 7970,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "shield on back",
+      "zh": "背负盾牌",
+      "desc": "盾牌背在背后",
+      "kw": "背盾 / 盾牌背在背后 / 背挂盾牌 / 背后盾牌 / 后背盾牌 / 背上的盾牌 / 盾牌 / 武器",
+      "count": 1587,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "machine gun",
+      "zh": "机关枪",
+      "desc": "可长时间自动连射的机枪。",
+      "kw": "机枪 / 机关枪械 / 连射机枪 / 重机枪 / 轻机枪 / 枪械 / 武器 / machinegun / general-purpose machine gun / 机関铳 / 泛用机関铳",
+      "count": 9294,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "heavy machine gun",
+      "zh": "重机枪",
+      "desc": "使用大口径弹药、通常需架设的重机枪",
+      "kw": "重型机枪 / 重机关枪 / 武器 / 枪械 / 重机関铳 / 重機関銃 / 중기관총",
+      "count": 808,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "light machine gun",
+      "zh": "轻机枪",
+      "desc": "可由单人操作的轻机枪。",
+      "kw": "轻机关枪 / 轻机 / 班用机枪 / 分队支援武器 / 机枪 / 分队支援火器 / 軽机 / 軽机関铳 / 軽機関銃",
+      "count": 2104,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "grenade pin",
+      "zh": "手榴弹保险销",
+      "desc": "手榴弹上拔下的保险销或拉环。",
+      "kw": "手榴弹拉环 / 手榴弹插销 / 手雷保险销 / 手雷拉环 / 手榴弹安全销 / 手榴弹保险拉环 / 手榴弹别针 / 武器",
+      "count": 3016,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "missile pod",
+      "zh": "导弹吊舱",
+      "desc": "军用载具上储存并发射导弹的装置",
+      "kw": "导弹发射器 / 火箭发射巢 / 导弹荚舱 / 火箭吊舱 / 导弹发射舱 / 机载导弹吊舱 / 导弹挂架 / 导弹荚 / rocket pod",
+      "count": 1845,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "energy arrow",
+      "zh": "能量箭",
+      "desc": "由能量、光或魔法凝聚成的箭矢",
+      "kw": "能量箭矢 / 光箭 / 魔法箭 / 虚拟箭 / 魔力箭 / 能量之箭 / 灵箭 / 箭矢 / light arrow / magic arrow / virtual arrow",
+      "count": 580,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "shell casing",
+      "zh": "弹壳",
+      "desc": "射击后留下的空弹壳。",
+      "kw": "子弹壳 / 空弹壳 / 药筒 / 弹壳残片 / 枪械配件 / 弹药 / shell casings / bullet casings / 薬荚 / 薬莢",
+      "count": 5058,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "flamethrower",
+      "zh": "火焰喷射器",
+      "desc": "喷出燃烧胶状燃料的武器",
+      "kw": "喷火器 / 火焰放射器 / 火炎喷射器 / 喷火枪 / 燃烧武器 / 武器 / 火焰武器 / 火炎放射器",
+      "count": 1243,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "sniper rifle",
+      "zh": "狙击步枪",
+      "desc": "配瞄准镜、用于远距离精准射击的步枪",
+      "kw": "狙击枪 / 狙击步 / 狙击武器 / 远程步枪 / 枪械 / 武器 / 军事 / 狙撃铳 / 狙撃銃 / スナイパーライフル / マークスマンライフル",
+      "count": 12542,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "sword tassel",
+      "zh": "剑穗",
+      "desc": "系在剑柄上、用于缠腕防脱手的装饰穗子",
+      "kw": "剑穗子 / 刀穗 / 剑缨 / 刀穗子 / 剑绳 / 佩剑穗 / 刀剑穗 / 流苏 / portepee / saber knot / sabre knot / sword knot",
+      "count": 1137,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "assault rifle",
+      "zh": "突击步枪",
+      "desc": "具备选择射击方式的步兵用自动步枪。",
+      "kw": "自动步枪 / 突击来福枪 / 攻击步枪 / 军用突击步枪 / 武器 / 枪械 / 突撃铳 / アサルトライフル / 突撃銃",
+      "count": 24709,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "hatchet (axe)",
+      "zh": "短柄斧",
+      "desc": "单手使用的小型斧头",
+      "kw": "手斧 / 短斧 / 小手斧 / 单手斧 / 短柄小斧 / 短柄手斧 / 短柄战斧 / 轻便斧 / western hatchet",
+      "count": 504,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "shotgun shell",
+      "zh": "霰弹枪弹壳",
+      "desc": "霰弹枪使用的管状弹药外壳",
+      "kw": "霰弹弹壳 / 散弹枪弹壳 / 散弹弹壳 / 猎枪弹壳 / 霰弹枪子弹 / 散弹 / 霰弹壳 / 霰弹枪外壳 / shotgun shells",
+      "count": 1514,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "torpedo tubes",
+      "zh": "鱼雷发射管",
+      "desc": "发射鱼雷用的圆筒形发射管",
+      "kw": "鱼雷管 / 鱼雷发射器 / 武器 / 军事 / 装备 / 鱼雷発射管 / 魚雷発射管",
+      "count": 3969,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "ammunition box",
+      "zh": "弹药盒",
+      "desc": "存放弹药的箱子。",
+      "kw": "弹药箱 / 子弹盒 / 弹箱 / 弹药匣 / 军事 / 道具 / 箱子 / ammo box / box magazine / munitionskiste / 弾薬箱",
+      "count": 713,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "sword of hisou",
+      "zh": "绯想之剑",
+      "desc": "东方Project中比那名居天子的武器，能变形并找出敌人弱点。",
+      "kw": "绯想剑 / 比那名居天子的剑 / 天子之剑 / 绯想之剑（天子） / 武器 / 剑 / 幻想 / 緋想の剣",
+      "count": 3291,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "brass knuckles",
+      "zh": "指虎",
+      "desc": "套在手指上增强拳击威力的金属武器。",
+      "kw": "手指虎 / 铁指虎 / 拳刺 / 铁拳头 / 指节铜环 / 指节套 / 金属拳套 / 铁四指 / メリケンサック",
+      "count": 1191,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "tachi (weapon)",
+      "zh": "太刀",
+      "desc": "早于打刀、主要供武士骑马使用的日本刀",
+      "kw": "日本太刀 / 太刀型日本刀 / 武器 / 日本刀 / 和风",
+      "count": 587,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "yamato (sword)",
+      "zh": "阎魔刀",
+      "desc": "《鬼泣》中维吉尔所持的传奇魔剑",
+      "kw": "阎魔刀（鬼泣） / 阎魔刀(维吉尔) / 閻魔刀 / 鬼泣阎魔刀 / 日本刀 / 武器 / 閻魔刀(やまと)",
+      "count": 635,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "rifle cartridge",
+      "zh": "步枪弹",
+      "desc": "步枪使用的枪弹",
+      "kw": "步枪子弹 / 步枪弹药 / 步枪枪弹 / 步枪弹壳 / 弹药 / 子弹 / ライフル実包",
+      "count": 816,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "galaxia (sword)",
+      "zh": "银河剑",
+      "desc": "《星之卡比》中金属骑士的金色佩剑",
+      "kw": "银河之剑 / 宝剑银河 / 星之卡比银河剑 / 伽拉西亚 (剑) / 武器 / 剑 / 宝剣ギャラクシア",
+      "count": 519,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "rocket launcher",
+      "zh": "火箭筒",
+      "desc": "单兵发射火箭弹的武器",
+      "kw": "火箭发射器 / 火箭炮 / 单兵火箭筒 / 反坦克火箭筒 / 火箭弹发射器 / 肩扛式火箭筒 / 无后坐力炮 / 无反动炮 / missile launcher / recoilless rifle / ロケットランチャー / 無反動砲",
+      "count": 4245,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "grenade launcher",
+      "zh": "榴弹发射器",
+      "desc": "发射榴弹的武器。",
+      "kw": "榴弹炮 / 枪榴弹发射器 / 榴弹枪 / 榴弹筒 / 榴弹投射器 / 武器 / 枪械 / グレネードランチャー",
+      "count": 1777,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "torpedo launcher",
+      "zh": "鱼雷发射管",
+      "desc": "用于发射鱼雷的圆柱形装置",
+      "kw": "鱼雷发射器 / 武器 / 军事",
+      "count": 2285,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "underbarrel grenade launcher",
+      "zh": "下挂榴弹发射器",
+      "desc": "装在步枪等武器枪管下方的榴弹发射器",
+      "kw": "枪挂榴弹发射器 / 下挂式榴弹发射器 / 枪管下挂榴弹发射器 / 下挂榴弹 / 武器 / 枪械附件",
+      "count": 559,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "bazooka (gundam)",
+      "zh": "高达火箭筒",
+      "desc": "《高达》系列中机体使用的大型火箭筒",
+      "kw": "高达火箭炮 / 钢弹火箭筒 / MS火箭筒 / 机体用火箭筒 / 火箭筒(高达) / 武器 / 发射器 / 火箭发射器 / バズーカ(ガンダムシリーズ)",
+      "count": 750,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "glaive (polearm)",
+      "zh": "长柄刀",
+      "desc": "欧洲长柄武器，杆端装有单刃刀身。",
+      "kw": "长柄砍刀 / 阔刃长柄刀 / 欧洲长柄刀 / 长柄武器 / 戈矛类长刀 / 单刃刀 / glaive",
+      "count": 1674,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "spear the gungnir",
+      "zh": "神枪冈格尼尔",
+      "desc": "蕾米莉亚·斯卡蕾特的符卡，源自奥丁之枪。",
+      "kw": "冈格尼尔 / 斯皮尔·冈格尼尔 / 奥丁之枪 / 蕾米莉亚的符卡 / 冈格尼尔之枪 / 武器 / 长矛 / 神话 / 神槍「スピア・ザ・グングニル」 / スピア・ザ・グングニル",
+      "count": 2604,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "sword of the creator",
+      "zh": "天帝之剑",
+      "desc": "《火焰纹章 风花雪月》中贝雷特的专属武器",
+      "kw": "天帝剑 / 创世之剑 / 创造者之剑 / 风花雪月天帝之剑 / 贝雷特的剑 / 武器 / 剑",
+      "count": 680,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "dragonslayer (sword)",
+      "zh": "屠龙剑",
+      "desc": "剑风传奇中格斯使用的巨剑",
+      "kw": "斩龙剑 / 屠龙巨剑 / 龙杀剑 / 屠龙大剑 / 嘎子巨剑 / 格斯巨剑 / 斩龙巨剑 / 屠龙刀 / ドラゴン殺し / ドラゴンころし",
+      "count": 643,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "staff of selection (fate)",
+      "zh": "选定之杖",
+      "desc": "《Fate/Grand Order》中阿尔托莉雅·Caster的选定之杖",
+      "kw": "阿尔托莉雅·卡斯特的杖 / 卡斯特的杖 / 术阶阿尔托莉雅的杖 / Fate / 法杖 / 武器",
+      "count": 667,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "sword of st. catherine (fate)",
+      "zh": "圣凯瑟琳之剑（Fate）",
+      "desc": "Fate系列贞德持有的圣凯瑟琳之剑",
+      "kw": "圣凯瑟琳之剑 / 圣卡特琳娜之剑 / 圣加大利纳之剑 / 圣凯瑟琳剑 / 贞德的圣凯瑟琳之剑 / 圣凯瑟琳之剑（命运系列） / 圣凯瑟琳之剑 (Fate) / 武器",
+      "count": 682,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "lance of longinus (evangelion)",
+      "zh": "朗基努斯之枪",
+      "desc": "《新世纪福音战士》中的红色双叉长枪，可穿透A.T.力场。",
+      "kw": "朗基努斯枪 / 隆基努斯之枪 / 隆基努斯枪 / 朗基努斯之矛 / EVA朗基努斯枪 / 朗基努斯之枪 (EVA) / 武器 / 科幻 / lance of longinus / holy lance / longinus no yari / spear of destiny",
+      "count": 1018,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "staff of homa (genshin impact)",
+      "zh": "护摩之杖（原神）",
+      "desc": "《原神》中胡桃的五星长柄武器。",
+      "kw": "护摩之杖 / 护摩杖 / 护摩 / 护摩之杖 (原神) / 武器 / 法杖 / 護摩の杖",
+      "count": 575,
+      "rating": "g",
+      "nsfw": false,
+      "isPhrase": true
+    }
+  ]
+}

@@ -1,71 +1,98 @@
 {
-  "version": 3,
+  "schema": "danbooru-prompt-external-tags-v2",
+  "version": "1.1",
   "type": "tag_tree_manifest",
-  "updatedAt": "2026-11-22T14:04:42.467Z",
+  "updatedAt": "2026-12-02T11:14:21.000Z",
   "majors": [
     {
       "id": "style_group",
-      "name": "画风",
+      "name": "画风与构图",
       "icon": "🎨",
       "order": 1,
       "file": "style_group/style_group.json",
-      "subDir": "style_group"
+      "subDir": "style_group",
+      "subCount": 6,
+      "tagCount": 3438
     },
     {
       "id": "character_base",
-      "name": "人物基础",
+      "name": "人物特征",
       "icon": "👤",
       "order": 2,
       "file": "character_base/character_base.json",
-      "subDir": "character_base"
-    },
-    {
-      "id": "action_group",
-      "name": "动作",
-      "icon": "🏃",
-      "order": 3,
-      "file": "action_group/action_group.json",
-      "subDir": "action_group"
+      "subDir": "character_base",
+      "subCount": 21,
+      "tagCount": 2343
     },
     {
       "id": "outfit_group",
       "name": "服饰",
       "icon": "👗",
-      "order": 4,
+      "order": 3,
       "file": "outfit_group/outfit_group.json",
-      "subDir": "outfit_group"
+      "subDir": "outfit_group",
+      "subCount": 18,
+      "tagCount": 5164
+    },
+    {
+      "id": "action_group",
+      "name": "动作",
+      "icon": "🏃",
+      "order": 4,
+      "file": "action_group/action_group.json",
+      "subDir": "action_group",
+      "subCount": 8,
+      "tagCount": 2994
+    },
+    {
+      "id": "body_state_group",
+      "name": "体液",
+      "icon": "💧",
+      "order": 5,
+      "file": "body_state_group/body_state_group.json",
+      "subDir": "body_state_group",
+      "subCount": 3,
+      "tagCount": 181
     },
     {
       "id": "props_group",
-      "name": "道具",
+      "name": "道具与生物",
       "icon": "🎒",
-      "order": 5,
+      "order": 6,
       "file": "props_group/props_group.json",
-      "subDir": "props_group"
+      "subDir": "props_group",
+      "subCount": 8,
+      "tagCount": 2903
     },
     {
       "id": "scene_group",
       "name": "场景",
       "icon": "🏙️",
-      "order": 6,
+      "order": 7,
       "file": "scene_group/scene_group.json",
-      "subDir": "scene_group"
+      "subDir": "scene_group",
+      "subCount": 5,
+      "tagCount": 1023
     },
     {
-      "id": "uncategorized_group",
-      "name": "未分类",
-      "icon": "📦",
-      "order": 7,
-      "file": "uncategorized_group/uncategorized_group.json",
-      "subDir": "uncategorized_group"
+      "id": "concept_meta_group",
+      "name": "其他",
+      "icon": "🧩",
+      "order": 8,
+      "file": "concept_meta_group/concept_meta_group.json",
+      "subDir": "concept_meta_group",
+      "subCount": 6,
+      "tagCount": 1359
     },
     {
       "id": "negative",
       "name": "负面提示词",
       "icon": "⛔",
-      "order": 8,
+      "order": 9,
       "file": "negative/negative.json",
-      "subDir": "negative"
+      "subDir": "negative",
+      "subCount": 1,
+      "tagCount": 128
     }
   ]
 }

@@ -3,31 +3,31 @@
   "name": "场景",
   "icon": "🏙️",
   "level": 1,
-  "order": 6,
+  "order": 7,
   "file": "scene_group/scene_group.json",
   "subDir": "scene_group",
-  "updatedAt": "2026-11-18T05:36:30.205Z",
+  "updatedAt": "2026-12-02T06:01:47.900Z",
   "children": [
     {
       "id": "indoor",
-      "name": "室内建筑",
+      "name": "室内与设施",
       "icon": "🏠",
       "order": 1,
       "file": "scene_group/scene_group_indoor.json"
     },
     {
+      "id": "urban",
+      "name": "城市与人文建筑",
+      "icon": "🌃",
+      "order": 2,
+      "file": "scene_group/scene_group_urban.json"
+    },
+    {
       "id": "nature",
       "name": "自然风光",
       "icon": "🌲",
-      "order": 2,
-      "file": "scene_group/scene_group_nature.json"
-    },
-    {
-      "id": "urban",
-      "name": "城市街道",
-      "icon": "🌃",
       "order": 3,
-      "file": "scene_group/scene_group_urban.json"
+      "file": "scene_group/scene_group_nature.json"
     },
     {
       "id": "fantasy_scifi",

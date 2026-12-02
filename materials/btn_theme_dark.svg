@@ -1,17 +1,31 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
   <defs>
-    <linearGradient id="g_btn_theme_dark" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#f59e0b"/>
-      <stop offset="100%" stop-color="#ea580c"/>
+    <linearGradient id="bg_btn_theme_dark" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2e2418" stop-opacity="0.92"/>
+      <stop offset="100%" stop-color="#17151a" stop-opacity="0.96"/>
     </linearGradient>
-    <filter id="s_btn_theme_dark" x="-10%" y="-10%" width="120%" height="120%">
-      <feDropShadow dx="0" dy="2" stdDeviation="2" flood-color="#000" flood-opacity="0.28"/>
-    </filter>
+    <radialGradient id="glow_btn_theme_dark" cx="24%" cy="18%" r="72%">
+      <stop offset="0%" stop-color="#fbbf24" stop-opacity="0.46"/>
+      <stop offset="55%" stop-color="#fbbf24" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#17151a" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="sheen_btn_theme_dark" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.42"/>
+      <stop offset="48%" stop-color="#ffffff" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="stroke_btn_theme_dark" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.58"/>
+      <stop offset="50%" stop-color="#fbbf24" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0.16"/>
+    </linearGradient>
   </defs>
-  <rect x="3" y="3" width="58" height="58" rx="16" fill="url(#g_btn_theme_dark)" stroke="rgba(255,255,255,0.38)" stroke-width="2"/>
-  <g filter="url(#s_btn_theme_dark)">
-    <path d="M32 12a14 14 0 0 0-9 24.7c1.6 1.4 2.5 3.3 2.5 5.3h13c0-2 .9-3.9 2.5-5.3A14 14 0 0 0 32 12z" fill="rgba(255,255,255,0.28)" stroke="#fff" stroke-width="3.4" stroke-linejoin="round"/>
-          <line x1="26" y1="47" x2="38" y2="47" stroke="#fff" stroke-width="3.6" stroke-linecap="round"/>
-          <line x1="28" y1="53" x2="36" y2="53" stroke="#fff" stroke-width="3.6" stroke-linecap="round"/>
+  <rect x="3" y="3" width="58" height="58" rx="16" fill="url(#bg_btn_theme_dark)"/>
+  <rect x="3" y="3" width="58" height="58" rx="16" fill="url(#glow_btn_theme_dark)"/>
+  <path d="M19 4h26c8.2 0 15 6.8 15 15v5c-10 4.5-21 6.5-28 6.5S14 28.5 4 24v-5C4 10.8 10.8 4 19 4z" fill="url(#sheen_btn_theme_dark)"/>
+  <rect x="3.75" y="3.75" width="56.5" height="56.5" rx="15.25" fill="none" stroke="url(#stroke_btn_theme_dark)" stroke-width="1.6"/>
+  <g stroke-linecap="round" stroke-linejoin="round">
+    <path d="M37.5 16.5a15.5 15.5 0 1 0 10.2 25.8 12.2 12.2 0 0 1-14.6-15.6 12 12 0 0 1 4.4-10.2z" fill="#fbbf24" fill-opacity="0.30" stroke="#f8fafc" stroke-width="2.6"/>
+    <circle cx="44" cy="21" r="2.2" fill="#fde68a"/>
   </g>
 </svg>

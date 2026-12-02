@@ -2,7 +2,7 @@
   "id": "nikke",
   "name": "妮姬",
   "parentId": "games",
-  "order": 15,
+  "order": 10,
   "file": "games/nikke.json",
   "characters": [
     {
@@ -11,8 +11,8 @@
       "name": "拉比",
       "tag": "rapi (nikke)",
       "charZh": "拉比（妮姬）",
-      "auto": "brown hair|棕发;long hair|长发;red eyes|红瞳",
-      "subName": ""
+      "isNew": false,
+      "auto": "brown hair|棕发;long hair|长发;red eyes|红瞳"
     },
     {
       "game": "妮姬",
@@ -20,8 +20,8 @@
       "name": "阿妮斯",
       "tag": "anis (nikke)",
       "charZh": "阿妮斯（妮姬）",
-      "auto": "pink hair|粉发;short hair|短发;blue eyes|蓝瞳",
-      "subName": ""
+      "isNew": false,
+      "auto": "pink hair|粉发;short hair|短发;blue eyes|蓝瞳"
     },
     {
       "game": "妮姬",
@@ -29,8 +29,8 @@
       "name": "尼恩",
       "tag": "neon (nikke)",
       "charZh": "尼恩（妮姬）",
-      "auto": "blue hair|蓝发;short hair|短发;blue eyes|蓝瞳",
-      "subName": ""
+      "isNew": false,
+      "auto": "blue hair|蓝发;short hair|短发;blue eyes|蓝瞳"
     },
     {
       "game": "妮姬",
@@ -38,8 +38,8 @@
       "name": "玛丽安",
       "tag": "marian (nikke)",
       "charZh": "玛丽安（妮姬）",
-      "auto": "white hair|白发;long hair|长发;blue eyes|蓝瞳",
-      "subName": ""
+      "isNew": false,
+      "auto": "white hair|白发;long hair|长发;blue eyes|蓝瞳"
     },
     {
       "game": "妮姬",
@@ -47,8 +47,8 @@
       "name": "白雪",
       "tag": "snow white (nikke)",
       "charZh": "白雪（妮姬）",
-      "auto": "white hair|白发;short hair|短发;red eyes|红瞳",
-      "subName": ""
+      "isNew": false,
+      "auto": "white hair|白发;short hair|短发;red eyes|红瞳"
     },
     {
       "game": "妮姬",
@@ -56,8 +56,8 @@
       "name": "斯卡蕾特",
       "tag": "scarlet (nikke)",
       "charZh": "斯卡蕾特（妮姬）",
-      "auto": "red hair|红发;long hair|长发;red eyes|红瞳",
-      "subName": ""
+      "isNew": false,
+      "auto": "red hair|红发;long hair|长发;red eyes|红瞳"
     },
     {
       "game": "妮姬",
@@ -65,8 +65,8 @@
       "name": "爱丽丝",
       "tag": "alice (nikke)",
       "charZh": "爱丽丝（妮姬）",
-      "auto": "pink hair|粉发;long hair|长发;blue eyes|蓝瞳",
-      "subName": ""
+      "isNew": false,
+      "auto": "pink hair|粉发;long hair|长发;blue eyes|蓝瞳"
     },
     {
       "game": "妮姬",
@@ -74,8 +74,8 @@
       "name": "毒蛇",
       "tag": "viper (nikke)",
       "charZh": "毒蛇（妮姬）",
-      "auto": "black hair|黑发;long hair|长发;red eyes|红瞳",
-      "subName": ""
+      "isNew": false,
+      "auto": "black hair|黑发;long hair|长发;red eyes|红瞳"
     },
     {
       "game": "妮姬",
@@ -83,8 +83,8 @@
       "name": "普丽瓦蒂",
       "tag": "privaty (nikke)",
       "charZh": "普丽瓦蒂（妮姬）",
-      "auto": "black hair|黑发;short hair|短发;purple eyes|紫瞳",
-      "subName": ""
+      "isNew": false,
+      "auto": "black hair|黑发;short hair|短发;purple eyes|紫瞳"
     },
     {
       "game": "妮姬",
@@ -92,8 +92,8 @@
       "name": "迪塞尔",
       "tag": "diesel (nikke)",
       "charZh": "迪塞尔（妮姬）",
-      "auto": "brown hair|棕发;long hair|长发;brown eyes|棕瞳",
-      "subName": ""
+      "isNew": false,
+      "auto": "brown hair|棕发;long hair|长发;brown eyes|棕瞳"
     },
     {
       "game": "妮姬",
@@ -101,8 +101,8 @@
       "name": "拉普拉斯",
       "tag": "laplace (nikke)",
       "charZh": "拉普拉斯（妮姬）",
-      "auto": "black hair|黑发;short hair|短发;red eyes|红瞳",
-      "subName": ""
+      "isNew": false,
+      "auto": "black hair|黑发;short hair|短发;red eyes|红瞳"
     },
     {
       "game": "妮姬",
@@ -110,8 +110,8 @@
       "name": "桃乐丝",
       "tag": "dorothy (nikke)",
       "charZh": "桃乐丝（妮姬）",
-      "auto": "blonde hair|金发;long hair|长发;blue eyes|蓝瞳",
-      "subName": ""
+      "isNew": false,
+      "auto": "blonde hair|金发;long hair|长发;blue eyes|蓝瞳"
     },
     {
       "game": "妮姬",
@@ -119,8 +119,8 @@
       "name": "红帽",
       "tag": "red hood (nikke)",
       "charZh": "红帽（妮姬）",
-      "auto": "black hair|黑发;long hair|长发;red eyes|红瞳",
-      "subName": ""
+      "isNew": false,
+      "auto": "black hair|黑发;long hair|长发;red eyes|红瞳"
     },
     {
       "game": "妮姬",
@@ -128,8 +128,8 @@
       "name": "摩登尼亚",
       "tag": "modernia (nikke)",
       "charZh": "摩登尼亚（妮姬）",
-      "auto": "white hair|白发;long hair|长发;red eyes|红瞳",
-      "subName": ""
+      "isNew": false,
+      "auto": "white hair|白发;long hair|长发;red eyes|红瞳"
     },
     {
       "game": "妮姬",
@@ -137,8 +137,8 @@
       "name": "皇冠",
       "tag": "crown (nikke)",
       "charZh": "皇冠（妮姬）",
-      "auto": "black hair|黑发;long hair|长发;red eyes|红瞳",
-      "subName": ""
+      "isNew": false,
+      "auto": "black hair|黑发;long hair|长发;red eyes|红瞳"
     },
     {
       "game": "妮姬",
@@ -146,8 +146,8 @@
       "name": "布兰科",
       "tag": "blanc (nikke)",
       "charZh": "布兰科（妮姬）",
-      "auto": "white hair|白发;long hair|长发",
-      "subName": ""
+      "isNew": false,
+      "auto": "white hair|白发;long hair|长发"
     },
     {
       "game": "妮姬",
@@ -155,8 +155,8 @@
       "name": "诺瓦尔",
       "tag": "noir (nikke)",
       "charZh": "诺瓦尔（妮姬）",
-      "auto": "black hair|黑发;long hair|长发",
-      "subName": ""
+      "isNew": false,
+      "auto": "black hair|黑发;long hair|长发"
     },
     {
       "game": "妮姬",
@@ -164,8 +164,8 @@
       "name": "露菲",
       "tag": "rupee (nikke)",
       "charZh": "露菲（妮姬）",
-      "auto": "blonde hair|金发;long hair|长发",
-      "subName": ""
+      "isNew": false,
+      "auto": "blonde hair|金发;long hair|长发"
     },
     {
       "game": "妮姬",
@@ -173,8 +173,8 @@
       "name": "森提",
       "tag": "senti (nikke)",
       "charZh": "森提（妮姬）",
-      "auto": "pink hair|粉发;short hair|短发",
-      "subName": ""
+      "isNew": false,
+      "auto": "pink hair|粉发;short hair|短发"
     },
     {
       "game": "胜利女神：妮姬",
@@ -182,8 +182,8 @@
       "name": "灰姑娘",
       "tag": "cinderella (nikke)",
       "charZh": "灰姑娘（胜利女神）",
-      "auto": "white hair|白发;twintails|双马尾;very long hair|超长发;red eyes|红眼;bodysuit|紧身衣;small breasts|小胸",
-      "subName": ""
+      "isNew": false,
+      "auto": "white hair|白发;twintails|双马尾;very long hair|超长发;red eyes|红眼;bodysuit|紧身衣;small breasts|小胸"
     },
     {
       "game": "胜利女神：妮姬",
@@ -191,8 +191,8 @@
       "name": "伊莱格",
       "tag": "elegg (nikke)",
       "charZh": "伊莱格（胜利女神）",
-      "auto": "blonde hair|金发;short hair|短发;hair over eyes|刘海遮眼;blue eyes|蓝眼;jacket|夹克;small breasts|小胸",
-      "subName": ""
+      "isNew": false,
+      "auto": "blonde hair|金发;short hair|短发;hair over eyes|刘海遮眼;blue eyes|蓝眼;jacket|夹克;small breasts|小胸"
     },
     {
       "game": "胜利女神：妮姬",
@@ -200,8 +200,8 @@
       "name": "马尔恰娜",
       "tag": "marciana (nikke)",
       "charZh": "马尔恰娜（胜利女神）",
-      "auto": "black hair|黑发;long hair|长发;purple eyes|紫眼;midriff|露腰;skirt|裙子;navel piercing|脐钉",
-      "subName": ""
+      "isNew": false,
+      "auto": "black hair|黑发;long hair|长发;purple eyes|紫眼;midriff|露腰;skirt|裙子;navel piercing|脐钉"
     }
   ]
 }

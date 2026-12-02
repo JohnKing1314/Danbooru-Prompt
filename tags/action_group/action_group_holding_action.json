@@ -1,0 +1,3813 @@
+{
+  "id": "holding_action",
+  "name": "持物与操作",
+  "icon": "🤲",
+  "parentId": "action_group",
+  "level": 2,
+  "order": 5,
+  "file": "action_group/action_group_holding_action.json",
+  "updatedAt": "2026-12-02T06:01:47.870Z",
+  "children": [],
+  "tags": [
+    {
+      "en": "typing",
+      "zh": "打字",
+      "desc": "敲击键盘或手机输入文字的动作",
+      "kw": "敲键盘 / 键盘输入 / 输入文字 / 打字中 / 键入 / 动作 / 电脑使用",
+      "count": 1039,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "drawing",
+      "zh": "绘画",
+      "desc": "指绘画作品或绘画行为",
+      "kw": "艺术 / 画作",
+      "count": 340,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "drawing (action)",
+      "zh": "绘画（动作）",
+      "desc": "角色正在用笔等工具进行绘画的动作。",
+      "kw": "作画 / 正在画画 / 绘画动作 / 画图动作 / 作画中 / 绘画中 / 绘画 / 动作",
+      "count": 5260,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding",
+      "zh": "手持",
+      "desc": "用手拿着可携带的物品",
+      "kw": "拿着 / 手拿 / 捧着 / 握持 / 持物 / 手拿物品 / 举着 / 提着 / hold / holding object",
+      "count": 2279915,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding axe",
+      "zh": "握着斧头",
+      "desc": "手里握着斧头，大小不限",
+      "kw": "手持斧子 / 拿斧头 / 握斧 / 手持战斧 / 手拿斧头 / 持斧 / 手持武器 / holding tomahawk",
+      "count": 11492,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding bag",
+      "zh": "提着包",
+      "desc": "手里提着购物袋或手提包。",
+      "kw": "提包 / 拿包 / 手持包 / 拎着手提包 / 拿着背包 / 手提包 / 提着袋子 / 拿着包 / holding backpack / holding purse",
+      "count": 39891,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding bow",
+      "zh": "持弓",
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding box",
+      "zh": "端着箱子",
+      "desc": "手里拿着箱子或盒子。",
+      "kw": "手持箱子 / 拿盒子 / 搬箱子 / 抱箱子 / 捧着盒子 / 拿着盒子 / 持物",
+      "count": 11827,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding bra",
+      "zh": "拿着胸罩",
+      "desc": "手里拿着未穿的胸罩",
+      "kw": "手持胸罩 / 拎着胸罩 / 拿着文胸 / 手持文胸 / 摘下的胸罩拿手里 / 内衣 / 物品",
+      "count": 1558,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "holding can",
+      "zh": "拿着易拉罐",
+      "desc": "手里拿着金属罐，如易拉罐",
+      "kw": "拿罐子 / 握着罐子 / 手持易拉罐 / 拿易拉罐 / 握着易拉罐 / 手拿罐子 / 持罐 / 拿金属罐",
+      "count": 18640,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding cat",
+      "zh": "抱着猫",
+      "desc": "用双臂把猫抱在怀里",
+      "kw": "抱猫 / 搂着猫 / 怀抱猫 / 双手抱猫 / 抱着猫咪 / 猫 / 动物 / 抱持",
+      "count": 7693,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding cup",
+      "zh": "拿着杯子",
+      "desc": "手里握着杯子，各种杯型皆可",
+      "kw": "拿杯子 / 端杯子 / 握着杯子 / 手持杯 / 拿杯 / 持杯 / 动作 / holding glass / holding mug / holding teacup / holding sakazuki",
+      "count": 115281,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding dog",
+      "zh": "抱着狗",
+      "desc": "用双臂把狗抱在怀里",
+      "kw": "抱狗 / 抱狗狗 / 怀抱小狗 / 搂着狗 / 双手抱狗 / 抱宠物狗 / 宠物 / 狗狗",
+      "count": 1385,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding egg",
+      "zh": "手持鸡蛋",
+      "desc": "手里拿着鸡蛋。",
+      "kw": "拿着鸡蛋 / 捧着鸡蛋 / 抱着鸡蛋 / 手握鸡蛋 / 握住鸡蛋 / 手拿鸡蛋 / 抓鸡蛋 / 拿着蛋",
+      "count": 1445,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding ema",
+      "zh": "手持绘马",
+      "desc": "手里拿着神社的绘马木牌。",
+      "kw": "手拿绘马 / 拿着绘马 / 手捧绘马 / 握着绘马 / 绘马 / 神社用品 / 日本风",
+      "count": 298,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding fan",
+      "zh": "拿着扇子",
+      "desc": "手里拿着折扇或团扇",
+      "kw": "手持扇子 / 握扇 / 手拿折扇 / 持扇子 / 执扇 / 中国风 / 古风",
+      "count": 33739,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding gem",
+      "zh": "手持宝石",
+      "desc": "手中握着宝石或晶体。",
+      "kw": "握住宝石 / 拿着宝石 / 手握宝石 / 捧着宝石 / 手拿宝石 / 抓握宝石 / 宝石 / 持有 / holding gemstone",
+      "count": 1631,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding gun",
+      "zh": "拿着枪",
+      "desc": "手里握着枪械，不含水枪",
+      "kw": "手持枪 / 拿枪 / 握枪 / 手持枪械 / 拿枪械 / 端枪 / 手拿枪 / 武器",
+      "count": 107186,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding hat",
+      "zh": "拿着帽子",
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding jar",
+      "zh": "抱着罐子",
+      "desc": "手中捧着或抱着罐子",
+      "kw": "手持罐子 / 捧着罐子 / 拿罐子 / 握罐子 / 拿着罐子 / 动作 / 手持物品 / 容器",
+      "count": 1258,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding key",
+      "zh": "持有钥匙",
+      "desc": "手里握着钥匙，常做出开锁或出示动作",
+      "kw": "拿着钥匙 / 手持钥匙 / 握着钥匙 / 手拿钥匙 / 持有 / 钥匙 / 物品",
+      "count": 1824,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding map",
+      "zh": "手持地图",
+      "desc": "手里拿着地图，多在寻路或旅行场景",
+      "kw": "拿着地图 / 手拿地图 / 握着地图 / 持地图 / 看地图 / 道具 / 动作",
+      "count": 1765,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding mop",
+      "zh": "拿着拖把",
+      "desc": "双手握着拖把，多在做清洁",
+      "kw": "手握拖把 / 持拖把 / 拖地中 / 握拖把 / 动作 / 清洁",
+      "count": 2202,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding oar",
+      "zh": "握住船桨",
+      "desc": "手握船桨，用于划船推进",
+      "kw": "手持船桨 / 拿船桨 / 握桨 / 持桨 / 抓船桨 / 手拿桨 / 拿着桨 / 船桨",
+      "count": 597,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding orb",
+      "zh": "握住球",
+      "desc": "手里托着一个或多个光球。",
+      "kw": "手持光球 / 捧球 / 托球 / 握住宝珠 / 拿球 / 手持圆球 / 捧光球 / 拿着球体",
+      "count": 1108,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding pen",
+      "zh": "拿笔",
+      "desc": "手里握着钢笔或圆珠笔",
+      "kw": "拿着笔 / 握笔 / 手持钢笔 / 拿着圆珠笔 / 手里握笔 / 持钢笔 / 文具 / 动作",
+      "count": 15559,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding saw",
+      "zh": "手持锯子",
+      "desc": "手里握着木工用的锯子。",
+      "kw": "拿着锯子 / 持锯 / 握锯 / 手持锯 / 手拿锯子 / 道具 / 动作 / holding hacksaw",
+      "count": 350,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding toy",
+      "zh": "抱着玩具",
+      "desc": "手里拿着玩具或玩偶",
+      "kw": "拿玩具 / 抱玩具 / 手持玩具 / 拿着玩偶 / 抱玩偶 / 手持玩偶 / 拿着玩具 / 持玩具",
+      "count": 2072,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding wig",
+      "zh": "拿着假发",
+      "desc": "手里拿着假发，可正在摘除",
+      "kw": "手持假发 / 拿着假发套 / 拎着假发 / 举着假发 / 摘下假发 / 持有 / 假发",
+      "count": 252,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding ball",
+      "zh": "抱着球",
+      "desc": "手拿球类物体，不含精灵球等特定球。",
+      "kw": "拿着球 / 手拿球 / 持球 / 手握球 / 拿球 / 球类",
+      "count": 14513,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding bell",
+      "zh": "手持铃铛",
+      "desc": "手里拿着可以摇响的铃铛",
+      "kw": "拿着铃铛 / 手持铃 / 握铃 / 拎着铃铛 / 手拿铃铛 / 铃铛 / 持物",
+      "count": 1482,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding belt",
+      "zh": "握住皮带",
+      "desc": "手里拿着未系的腰带",
+      "kw": "手持皮带 / 手中皮带 / 拿着皮带 / 握腰带 / 手拿腰带 / 抓着腰带 / 动作 / 姿势",
+      "count": 215,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding bird",
+      "zh": "抱着鸟",
+      "desc": "用手托着或抱着小鸟",
+      "kw": "拿鸟 / 捧着鸟 / 手托鸟 / 手握鸟 / 怀抱小鸟 / 手拿小鸟 / 手拿鸟 / 拿着鸟",
+      "count": 984,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding bomb",
+      "zh": "拿着炸弹",
+      "desc": "手里拿着炸弹等爆炸物",
+      "kw": "手持炸弹 / 手握炸弹 / 持有炸弹 / 拿着爆炸物 / 举着炸弹 / 道具 / 武器",
+      "count": 621,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding bone",
+      "zh": "拿着骨头",
+      "desc": "手里拿着一根骨头",
+      "kw": "握骨头 / 手持骨头 / 手拿骨头 / 握骨 / 抓骨头 / 拿根骨头 / 握着骨头 / 持骨",
+      "count": 814,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding book",
+      "zh": "抱着书",
+      "desc": "手里拿着一本或多本书",
+      "kw": "手拿书 / 拿书 / 捧书 / 拿着书 / 手持书本 / 拿着书本 / 道具",
+      "count": 76337,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding bowl",
+      "zh": "端着碗",
+      "desc": "手里端着碗。",
+      "kw": "拿碗 / 手持碗 / 捧碗 / 端碗 / 碗 / 餐具",
+      "count": 12077,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding cage",
+      "zh": "手持笼子",
+      "desc": "手里提着或抓着关动物的笼子",
+      "kw": "握住笼子 / 拿着笼子 / 手提笼子 / 抓着笼子 / 拎着笼子 / 提着笼子 / 手持鸟笼 / 拿着鸟笼",
+      "count": 605,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding cake",
+      "zh": "拿着蛋糕",
+      "desc": "手里端着蛋糕，整块或切件均可。",
+      "kw": "手持蛋糕 / 端蛋糕 / 捧蛋糕 / 托着蛋糕 / 拿蛋糕 / 手拿蛋糕 / 举着蛋糕 / 持有",
+      "count": 2859,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding cane",
+      "zh": "拿着手杖",
+      "desc": "手里拄着或拿着手杖",
+      "kw": "拄着拐杖 / 持手杖 / 握着手杖 / 拿着拐杖 / 拄拐 / 手持拐杖 / 拿文明棍 / 持杖 / holding walking stick",
+      "count": 5602,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding card",
+      "zh": "手持卡片",
+      "desc": "手里拿着卡片，含扑克牌与集换卡",
+      "kw": "拿着卡片 / 握卡片 / 手持牌 / 拿牌 / 持卡 / 持物 / 卡片 / holding cards / holding playing card",
+      "count": 16093,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding club",
+      "zh": "手持棍棒",
+      "desc": "手握棍棒类钝器。",
+      "kw": "拿棍棒 / 握棍棒 / 持棍 / 拿棒子 / 手持棒子 / 持棒 / 拿着木棒 / 持物 / 棍棒",
+      "count": 1401,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding coat",
+      "zh": "拿着外套",
+      "desc": "手里拿着脱下的外套，并未穿在身上",
+      "kw": "手持外套 / 拿着大衣 / 拿外套 / 手拿外套 / 提着外套 / 脱下的外套拿在手里 / 动作 / 持有",
+      "count": 733,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding coin",
+      "zh": "拿着硬币",
+      "desc": "手里捏着一枚硬币",
+      "kw": "手拿硬币 / 捏着硬币 / 手持硬币 / 握硬币 / 手持物品",
+      "count": 2276,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding comb",
+      "zh": "握住梳子",
+      "desc": "手里拿着梳子",
+      "kw": "拿梳子 / 手持梳子 / 拿着梳子 / 握梳子 / 手拿梳子 / 持梳 / 梳子 / 梳妆工具",
+      "count": 1272,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding dice",
+      "zh": "拿着骰子",
+      "desc": "手里拿着成对的骰子",
+      "kw": "手持骰子 / 握着骰子 / 手拿骰子 / 捏骰子 / 骰子 / 道具",
+      "count": 461,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding doll",
+      "zh": "抱玩偶",
+      "desc": "手里抱着娃娃玩偶",
+      "kw": "抱娃娃 / 拿着玩偶 / 手持玩偶 / 抱着娃娃 / 玩偶 / 抱持",
+      "count": 9142,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding fish",
+      "zh": "拿着鱼",
+      "desc": "手里提着或捧着一条鱼。",
+      "kw": "拿鱼 / 提鱼 / 抱鱼 / 手握鱼 / 抓鱼 / 捧着鱼 / 拿着一条鱼 / 动作",
+      "count": 1969,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding flag",
+      "zh": "手持旗帜",
+      "desc": "手里举着或握着旗帜/旗杆。",
+      "kw": "举旗 / 拿着旗帜 / 手持旗子 / 握旗 / 举着旗 / 持旗 / 手拿旗帜 / 手举旗帜",
+      "count": 8083,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding food",
+      "zh": "拿着食物",
+      "desc": "手里拿着各类食物。",
+      "kw": "手拿食物 / 手持食品 / 手捧食物 / 拿食物 / 端着食物 / 持有食物 / 手抓食物",
+      "count": 160292,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding fork",
+      "zh": "拿着餐叉",
+      "desc": "手里拿着进食用的叉子",
+      "kw": "拿着叉子 / 手握叉子 / 手拿叉子 / 持叉 / 抓着叉子 / 持物 / 餐具",
+      "count": 19244,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding frog",
+      "zh": "手持青蛙",
+      "desc": "手里托着一只青蛙",
+      "kw": "手拿青蛙 / 捧着青蛙 / 拿着青蛙 / 手持物品 / 握住青蛙",
+      "count": 118,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding gift",
+      "zh": "拿着礼物",
+      "desc": "手里拿着包装好的礼物",
+      "kw": "捧着礼物 / 手拿礼物 / 抱着礼物 / 手持礼品 / 拿礼物 / 持物 / 礼物 / holding present",
+      "count": 18687,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding hose",
+      "zh": "握软管",
+      "desc": "手里握着水管软管",
+      "kw": "拿水管 / 握水管 / 手持软管 / 拿着软管 / 持软管 / 手握水管 / 手持水管 / 拿着水管",
+      "count": 3254,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding leaf",
+      "zh": "拿着叶子",
+      "desc": "手里捏着或托着一片树叶。",
+      "kw": "手持叶子 / 握叶子 / 拿树叶 / 手拿叶片 / 举着叶子 / 持有 / 植物",
+      "count": 4146,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding lyre",
+      "zh": "手持里拉琴",
+      "desc": "手里拿着里拉琴",
+      "kw": "拿着里拉琴 / 手拿里拉琴 / 持里拉琴 / 弹里拉琴 / 里拉琴 / 乐器",
+      "count": 591,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding mace",
+      "zh": "手持钉头锤",
+      "desc": "手里拿着钉头锤",
+      "kw": "拿钉头锤 / 握钉头锤 / 手拿钉头锤 / 持钉头锤 / 手持钉锤 / 拿着晨星锤 / 武器 / 持物",
+      "count": 1606,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding mask",
+      "zh": "拿着面具",
+      "desc": "手中拿着面具，可能正要戴上或摘下。",
+      "kw": "手持面具 / 手拿面具 / 拿着面罩 / 手持面罩 / 持面具 / 道具 / 面具",
+      "count": 10535,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding menu",
+      "zh": "手持菜单",
+      "desc": "手里拿着餐厅菜单，多在点餐时",
+      "kw": "拿着菜单 / 手拿菜单 / 握菜单 / 翻阅菜单 / 手持菜谱 / 持有物 / 菜单",
+      "count": 1485,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding nail",
+      "zh": "手持钉子",
+      "desc": "手里捏着一枚金属钉子",
+      "kw": "拿着钉子 / 手握钉子 / 捏着钉子 / 手持铁钉 / 拿着铁钉 / 握着钉子 / 持物 / 钉子",
+      "count": 386,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding pill",
+      "zh": "拿着药片",
+      "desc": "手中拿着一粒药丸或药片。",
+      "kw": "手持药丸 / 手握药片 / 拿着药丸 / 手拿药 / 持药片 / 拿药片 / 药丸 / 药物",
+      "count": 302,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding pipe",
+      "zh": "拿着烟斗",
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding pole",
+      "zh": "握住杆子",
+      "desc": "握住杆子或扶手",
+      "kw": "握杆 / 扶杆 / 抓杆 / 握住柱子 / 握扶手 / 手扶杆子 / 抓住杆子 / 持杆",
+      "count": 1789,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding ring",
+      "zh": "握住戒指",
+      "desc": "手里捏着戒指，可准备戴上",
+      "kw": "拿着戒指 / 手持戒指 / 捏着戒指 / 捧戒指 / 戒指在手 / 戒指 / 道具",
+      "count": 809,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding rock",
+      "zh": "握住岩石",
+      "desc": "手里握着一块石头",
+      "kw": "手握石头 / 拿着岩石 / 举着石头 / 手持石块 / 拿着石头 / 持有 / 岩石",
+      "count": 513,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding rope",
+      "zh": "握住绳子",
+      "desc": "手中握着绳子或绳索",
+      "kw": "手持绳子 / 握绳 / 拿着绳子 / 抓绳 / 握着粗绳 / 绳子 / 持有",
+      "count": 1562,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding sack",
+      "zh": "拎着袋子",
+      "desc": "手里拎着大袋子",
+      "kw": "拿着大袋子 / 拎着布袋 / 提着袋子 / 拎着包袱 / 拿着麻袋 / 麻袋 / 道具",
+      "count": 6378,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding sign",
+      "zh": "手持招牌",
+      "desc": "手里拿着告示牌",
+      "kw": "手拿招牌 / 举着招牌 / 拿着招牌 / 手持牌子 / 手持标语牌 / 拿着牌子 / 持物 / 动作",
+      "count": 6474,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding sock",
+      "zh": "手持袜子",
+      "desc": "手里拿着一只袜子",
+      "kw": "拿着袜子 / 手持一只袜子 / 握袜子 / 拿袜子 / 袜子 / 持物 / 物品",
+      "count": 287,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding star",
+      "zh": "拿着星星",
+      "desc": "手中拿着星形装饰物或星星",
+      "kw": "手拿星星 / 握着星星 / 持有星星 / 捧星星 / 拿星星 / 持有 / 星星",
+      "count": 1005,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding tray",
+      "zh": "端托盘",
+      "desc": "手端托盘或茶盘的动作",
+      "kw": "端着托盘 / 手持托盘 / 举托盘 / 托着盘子 / 托盘 / 服务托盘 / 餐具",
+      "count": 31914,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding vial",
+      "zh": "手持小药瓶",
+      "desc": "手中拿着小药瓶",
+      "kw": "拿着小药瓶 / 手持药瓶 / 手握小瓶 / 拿着试管瓶 / 手持试剂瓶 / 手拿小玻璃瓶 / 拿着小瓶 / 道具",
+      "count": 457,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding wand",
+      "zh": "手持魔杖",
+      "desc": "手里握着魔法杖",
+      "kw": "拿着魔杖 / 握住魔杖 / 举魔杖 / 持法杖 / 拿着 / 魔法道具",
+      "count": 18313,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding whip",
+      "zh": "握着鞭子",
+      "desc": "手中握着鞭子，常见于调教或骑马场景。",
+      "kw": "手持鞭子 / 持鞭 / 拿鞭 / 抓鞭子 / 鞭子 / 道具",
+      "count": 4817,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "holding arrow",
+      "zh": "握着箭矢",
+      "desc": "手里拿着弓用的箭矢",
+      "kw": "拿着箭 / 手持箭矢 / 握箭 / 拿箭 / 手拿箭 / 持箭 / 武器 / 动作",
+      "count": 6823,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding baton",
+      "zh": "手持指挥棒",
+      "desc": "手中握着指挥棒。",
+      "kw": "拿指挥棒 / 握指挥棒 / 手持指挥杖 / 持指挥棒 / 拿着接力棒 / 持棒 / 运动道具 / バトン",
+      "count": 1386,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding bento",
+      "zh": "手持便当",
+      "desc": "手里提着或端着日式便当盒",
+      "kw": "拿着便当 / 手提便当 / 拎着便当 / 端着便当 / 手持日式便当 / 拿便当 / 日本风 / 食物",
+      "count": 755,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding boots",
+      "zh": "手持靴子",
+      "desc": "角色正用手提着靴子。",
+      "kw": "拎着靴子 / 拿着 / 靴子",
+      "count": 514,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding broom",
+      "zh": "手持扫帚",
+      "desc": "手里握着扫帚或扫把。",
+      "kw": "拿着扫帚 / 握扫帚 / 手持扫把 / 拿扫把 / 拿扫帚 / 持物 / 扫帚 / 清洁",
+      "count": 12423,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding brush",
+      "zh": "握住刷子",
+      "desc": "手里拿着刷子，如发刷或牙刷",
+      "kw": "拿刷子 / 手持刷子 / 握刷子 / 抓着刷子 / 拿着发刷 / 拿牙刷 / 拿着刷子 / 笔",
+      "count": 4459,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding cable",
+      "zh": "手持线缆",
+      "desc": "手里握着电线或数据线",
+      "kw": "拿着线缆 / 手持电线 / 拿数据线 / 握着电缆 / 手持线材 / 抓线 / 拿着数据线 / 持物",
+      "count": 509,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding candy",
+      "zh": "手持糖果",
+      "desc": "手里拿着糖果，而非含在嘴里",
+      "kw": "拿糖果 / 握着糖果 / 手拿糖 / 举着糖果 / 拿着糖果 / 持糖 / 拿着 / 糖果",
+      "count": 18468,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding chain",
+      "zh": "手持锁链",
+      "desc": "手里握着金属锁链",
+      "kw": "握锁链 / 拿锁链 / 手持链子 / 手牵锁链 / 拿着链子 / 持链 / 道具",
+      "count": 2031,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding chalk",
+      "zh": "拿着粉笔",
+      "desc": "手里捏着一小段粉笔",
+      "kw": "手持粉笔 / 握着粉笔 / 拿粉笔 / 手拿粉笔 / 粉笔 / 持物 / 教学",
+      "count": 914,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding chibi",
+      "zh": "手持Q版小人",
+      "desc": "手里拿着Q版小人或玩偶。",
+      "kw": "拿着Q版角色 / 手拿Q版人 / 持Q版玩偶 / 拿Q版手办 / 手持萌版小人 / 拿着Q版娃娃 / 抱着Q版 / 姿势",
+      "count": 705,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding cigar",
+      "zh": "握雪茄",
+      "desc": "手里夹着雪茄，区别于香烟。",
+      "kw": "持雪茄 / 拿雪茄 / 夹雪茄 / 手里握雪茄 / 手持雪茄 / 夹着雪茄 / 手拿雪茄 / 抽雪茄",
+      "count": 1121,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding cloth",
+      "zh": "拿着布",
+      "desc": "手里拿着一块布料。",
+      "kw": "手拿布料 / 持布 / 握布 / 抓着布 / 拿布料 / 手持布 / 拿着布料 / 持物",
+      "count": 925,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding crepe",
+      "zh": "拿着可丽饼",
+      "desc": "手里拿着可丽饼",
+      "kw": "手拿可丽饼 / 手持可丽饼 / 握可丽饼 / 拿着法式薄饼 / 持物 / 食物 / 甜点",
+      "count": 2299,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding cross",
+      "zh": "手持十字架",
+      "desc": "手里拿着十字架",
+      "kw": "拿着十字架 / 手握十字架 / 执十字架 / 手托十字架 / 持十字架 / 宗教物品",
+      "count": 1842,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding crown",
+      "zh": "手捧王冠",
+      "desc": "手里捧着王冠",
+      "kw": "拿着王冠 / 手持皇冠 / 捧着冠 / 手握皇冠 / 拿着冠冕 / 拿着皇冠 / 手持 / 皇冠",
+      "count": 751,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding donut",
+      "zh": "手持甜甜圈",
+      "desc": "手里拿着甜甜圈",
+      "kw": "拿着甜甜圈 / 手拿甜甜圈 / 吃甜甜圈 / 举着甜甜圈 / 握甜甜圈 / 捧着甜甜圈 / 持有 / 食物 / holding doughnut",
+      "count": 1845,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding drink",
+      "zh": "手持饮料",
+      "desc": "手里拿着饮料",
+      "kw": "拿着饮料 / 手拿饮料 / 端饮料 / 握着饮料杯 / 拿饮品 / 持物 / 动作",
+      "count": 10930,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding flail",
+      "zh": "手持连枷",
+      "desc": "手里握着带链条的连枷",
+      "kw": "拿着连枷 / 手持链枷 / 挥动连枷 / 拿连枷 / 武器 / 近战武器",
+      "count": 279,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding flask",
+      "zh": "手持烧瓶",
+      "desc": "角色手中拿着烧瓶或小酒壶。",
+      "kw": "拿着烧瓶 / 握住烧瓶 / 手持酒壶 / 拿着酒壶 / 手拿烧瓶 / 握烧瓶 / 烧酒瓶 / 持有物品",
+      "count": 1645,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding flute",
+      "zh": "手持长笛",
+      "desc": "手里拿着长笛、竖笛等吹奏乐器",
+      "kw": "手持笛子 / 拿长笛 / 拿笛子 / 手持竖笛 / 拿竖笛 / 握着长笛 / 手持物品 / 持乐器 / holding recorder",
+      "count": 2658,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding fruit",
+      "zh": "拿着水果",
+      "desc": "角色手里拿着苹果、桃等水果",
+      "kw": "手拿水果 / 持水果 / 握着水果 / 手中水果 / 持有物 / 水果 / holding apple / holding peach / holding strawberry / holding cherry",
+      "count": 22299,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding gohei",
+      "zh": "手持御币",
+      "desc": "手里拿着神道教仪式用的御币",
+      "kw": "拿御币 / 手持御幣 / 握着御币 / 持御币 / 手中拿着御币 / 拿着御币 / 御币 / 日本风",
+      "count": 7790,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding gourd",
+      "zh": "手持葫芦",
+      "desc": "手里拿着或抱着一个葫芦",
+      "kw": "抱着葫芦 / 拿葫芦 / 捧葫芦 / 提着葫芦 / 握着葫芦 / 拿着葫芦 / 道具 / 中国风",
+      "count": 839,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding heart",
+      "zh": "手持爱心",
+      "desc": "角色手持或抱着爱心形状的符号或物品。",
+      "kw": "拿着爱心 / 捧着爱心 / 抱着心 / 握着爱心 / 手握爱心 / 手持心形 / 拿着心 / 手势",
+      "count": 2194,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding knife",
+      "zh": "拿着刀",
+      "desc": "手握刀具，尖端朝下时属反手持刀。",
+      "kw": "手持刀 / 拿刀 / 握刀 / 手持刀具 / 手里拿刀 / 持刀者 / 武器 / holding karambit",
+      "count": 43090,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding kunai",
+      "zh": "手持苦无",
+      "desc": "手中握着忍者用的苦无。",
+      "kw": "拿着苦无 / 握苦无 / 手拿苦无 / 握着苦无 / 苦无 / 武器 / 忍具",
+      "count": 844,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding ladle",
+      "zh": "手持长柄勺",
+      "desc": "手里拿着长柄勺",
+      "kw": "拿着汤勺 / 手拿长柄勺 / 持勺 / 拿着长勺 / 持物 / 厨具",
+      "count": 4062,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding leash",
+      "zh": "手持牵绳",
+      "desc": "手里牵着宠物牵引绳的一端",
+      "kw": "手持牵引绳 / 牵着绳子 / 手拉牵引绳 / 手持狗绳 / 手握牵绳 / 牵着宠物绳 / 手拿牵绳 / 手持遛狗绳",
+      "count": 10472,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding manga",
+      "zh": "拿着漫画",
+      "desc": "手里拿着漫画或漫画书",
+      "kw": "手持漫画 / 手拿漫画 / 拿着漫画书 / 捧漫画 / 手持漫画书 / 持有 / 漫画",
+      "count": 442,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding money",
+      "zh": "拿着钱",
+      "desc": "手里拿着硬币或纸币",
+      "kw": "拿钱 / 手持钞票 / 手里拿钱 / 拿着纸币 / 拿硬币 / 手拿钱 / 持物 / holding banknote",
+      "count": 2286,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding ofuda",
+      "zh": "手持御札",
+      "desc": "手持神道符纸或御札。",
+      "kw": "手持符咒 / 手持灵符 / 手持符纸 / 手持咒符 / 手持护符 / 拿着御札 / 手持神符 / 御币",
+      "count": 3013,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding paper",
+      "zh": "拿着纸",
+      "desc": "手里拿着纸张，数量不限。",
+      "kw": "拿纸 / 手持纸 / 拿纸张 / 手中拿纸 / 拿着纸张 / 手拿文件 / 拿一叠纸 / 拿着张纸",
+      "count": 16764,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding petal",
+      "zh": "拿着花瓣",
+      "desc": "手中拿着或托着花瓣",
+      "kw": "手持花瓣 / 托着花瓣 / 捻花瓣 / 拿花瓣 / 握花瓣 / 拈花瓣 / 捧着花瓣 / 手拿花瓣",
+      "count": 995,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding phone",
+      "zh": "拿手机",
+      "desc": "双手拿着手机，夹在肩颈处另有标签",
+      "kw": "握手机 / 手持电话 / 手拿手机 / 持手机 / 拿着手机 / 双手拿手机 / 手机 / holding cellphone",
+      "count": 106082,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding photo",
+      "zh": "手持照片",
+      "desc": "手里拿着照片。",
+      "kw": "拿着照片 / 握照片 / 手举照片 / 持物",
+      "count": 2178,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding pizza",
+      "zh": "手持披萨",
+      "desc": "手里拿着披萨，整块或切片均可",
+      "kw": "拿披萨 / 端着披萨 / 举着披萨 / 握披萨 / 拿比萨 / 手拿披萨饼 / 披萨",
+      "count": 2740,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding plant",
+      "zh": "拿着植物",
+      "desc": "手里捧着或提着整株植物。",
+      "kw": "手持植物 / 捧着植物 / 提着植物 / 拿植物 / 抱植物 / 持植物 / 动作",
+      "count": 1860,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding plate",
+      "zh": "端盘子",
+      "desc": "手里端着盘子或碟子。",
+      "kw": "端着盘子 / 拿盘子 / 托着盘子 / 捧盘子 / 持盘 / 手拿盘子 / 持物 / 动作",
+      "count": 24759,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding pocky",
+      "zh": "手持百奇",
+      "desc": "手里拿着百奇饼干棒",
+      "kw": "拿着百奇 / 手拿百奇 / 拿百奇饼干 / 手持饼干棒 / 拿百奇饼干棒 / 拿着Pocky / 零食 / 动作",
+      "count": 1741,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding quill",
+      "zh": "手持羽毛笔",
+      "desc": "手里拿着羽毛笔。",
+      "kw": "手持鹅毛笔 / 拿羽毛笔 / 握羽毛笔 / 持鹅毛笔 / 手拿羽毛笔 / 举着羽毛笔 / 拿着羽毛笔 / 羽毛笔",
+      "count": 2452,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding razor",
+      "zh": "手持剃刀",
+      "desc": "手里拿着剃须刀或刮刀",
+      "kw": "拿剃刀 / 拿着剃刀 / 手握剃刀 / 持剃刀 / 剃刀在手 / 剃须刀 / 工具 / 持物",
+      "count": 332,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding reins",
+      "zh": "握住缰绳",
+      "desc": "手里握着缰绳，多在马背上",
+      "kw": "牵着缰绳 / 拿着缰绳 / 握缰 / 拉缰绳 / 持缰 / 握着缰绳 / 持有 / 道具",
+      "count": 1504,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding ruler",
+      "zh": "手持尺子",
+      "desc": "手里拿着直尺，可量长度或当教具。",
+      "kw": "拿尺子 / 手持直尺 / 握尺子 / 拿着尺子 / 手拿尺子 / 持尺 / 手执尺子 / 动作",
+      "count": 396,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding scale",
+      "zh": "手持秤",
+      "desc": "手里拿着天平或秤",
+      "kw": "拿着秤 / 手持天平 / 拿天平 / 握着秤 / 持秤 / 手拿秤 / 端着天平 / 拿着天平",
+      "count": 503,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding sheet",
+      "zh": "手持床单",
+      "desc": "手里拿着床单，区别于拉拽床单",
+      "kw": "拿着床单 / 手握床单 / 拎着床单 / 抓着床单 / 床单 / 姿势",
+      "count": 429,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding shirt",
+      "zh": "拿着衬衫",
+      "desc": "手里拿着脱下的衬衫",
+      "kw": "手持衬衫 / 拎着衬衫 / 提着衬衫 / 拿衬衫 / 拿着衬衣 / 手拿衬衫 / 抓着衬衫 / 动作",
+      "count": 1620,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding shoes",
+      "zh": "拿着鞋子",
+      "desc": "角色用手拿着一只或一双鞋子的动作",
+      "kw": "拿鞋子 / 动作 / 鞋子",
+      "count": 4320,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding skull",
+      "zh": "手持头骨",
+      "desc": "手里托着头骨或骷髅",
+      "kw": "握住头骨 / 手持骷髅 / 拿着头骨 / 捧着骷髅 / 手握骷髅头 / 手托头骨 / 持物 / 头骨",
+      "count": 2224,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding snake",
+      "zh": "手持蛇",
+      "desc": "手里握着一条活蛇",
+      "kw": "拿蛇 / 握着蛇 / 手中蛇 / 拿着蛇 / 持蛇 / 动物互动",
+      "count": 226,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding spear",
+      "zh": "手持长矛",
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding spoon",
+      "zh": "拿着汤勺",
+      "desc": "手里握着汤匙或勺子",
+      "kw": "拿着勺子 / 手拿勺子 / 握着汤匙 / 手持汤匙 / 拿汤勺 / 手拿汤匙 / 持汤勺",
+      "count": 18721,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding spork",
+      "zh": "手持叉勺",
+      "desc": "手中拿着前端带齿的叉勺",
+      "kw": "拿叉勺 / 手拿叉勺 / 握着叉勺 / 持叉勺 / 手持叉子勺 / 拿着叉勺 / 持物 / 叉勺",
+      "count": 554,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding staff",
+      "zh": "持杖",
+      "desc": "手中握着法杖或长棍",
+      "kw": "手持法杖 / 握法杖 / 手持杖 / 拿法杖 / 握着法杖 / 手拿法杖 / 拿长杖",
+      "count": 52705,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding stick",
+      "zh": "手持棍子",
+      "desc": "手中拿着一根棍子",
+      "kw": "握住棍子 / 拿棍子 / 握着棍棒 / 持棍 / 握棍 / 手持物品",
+      "count": 5379,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding strap",
+      "zh": "手拉着肩带/吊环",
+      "desc": "手抓着背包或挎包的肩带",
+      "kw": "手持背带 / 手抓住肩带 / 手提着包带 / 手扶肩带 / 抓背带 / 握持带子 / 手拎带子 / 手拉包带 / 手持物品固定带",
+      "count": 9866,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding sword",
+      "zh": "持剑",
+      "desc": "手持剑或刀，含拔剑、背剑等姿态。",
+      "kw": "拿剑 / 握剑 / 手持剑 / 持刀 / 拿刀 / 握刀 / 武器 / 剑 / holding katana / holding rapier / 剣士 / 手持刀剑",
+      "count": 187036,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding tongs",
+      "zh": "手持钳子",
+      "desc": "手中拿着夹子或钳子",
+      "kw": "握住钳子 / 拿着钳子 / 手持夹子 / 拿着夹子 / 握着夹子 / 动作 / 手持",
+      "count": 879,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding torch",
+      "zh": "握住火炬",
+      "desc": "手里举着燃烧的火把",
+      "kw": "举火炬 / 手持火把 / 拿着火把 / 握着火把 / 擎火炬 / 举火把 / 拿火炬 / 拿着火炬",
+      "count": 1479,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding towel",
+      "zh": "拿着毛巾",
+      "desc": "手里拿着毛巾，可擦身或铺开",
+      "kw": "手持毛巾 / 手拿毛巾 / 拿着浴巾 / 手持浴巾 / 拿毛巾 / 毛巾 / 道具",
+      "count": 10524,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding whisk",
+      "zh": "拿着打蛋器",
+      "desc": "手中拿着打蛋器。",
+      "kw": "握住打蛋器 / 手持打蛋器 / 拿打蛋器 / 握打蛋器 / 动作 / 厨房",
+      "count": 1872,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding anchor",
+      "zh": "手持船锚",
+      "desc": "手里提着沉重的船锚",
+      "kw": "拿着船锚 / 手持锚 / 举着船锚 / 握锚 / 拿着锚 / 持物 / 锚",
+      "count": 643,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding animal",
+      "zh": "抱着动物",
+      "desc": "用手臂抱着猫狗等小动物",
+      "kw": "抱动物 / 抱着宠物 / 抱宠物 / 怀抱动物 / 搂着动物 / 手持 / 动物 / holding bat (animal)",
+      "count": 26382,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding basket",
+      "zh": "提着篮子",
+      "desc": "手里提着盛放物品的篮子。",
+      "kw": "拎着篮子 / 手提篮子 / 拿着篮子 / 提篮子 / 拎篮子 / 持篮子 / 手挽篮子 / 提着篮",
+      "count": 8113,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding bottle",
+      "zh": "拿着瓶子",
+      "desc": "手里握着瓶子，多为饮品瓶",
+      "kw": "持瓶 / 手握瓶子 / 握瓶 / 手持饮料瓶 / 拿瓶子 / 拎瓶 / 持物",
+      "count": 33848,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding branch",
+      "zh": "手持树枝",
+      "desc": "手里拿着带叶的树枝。",
+      "kw": "拿树枝 / 手拿树枝 / 握着树枝 / 举着树枝 / 手持枝条 / 拿着树枝 / 拿着 / 动作",
+      "count": 2679,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding bucket",
+      "zh": "提桶",
+      "desc": "手里提着盛水的桶",
+      "kw": "拿着水桶 / 拎桶 / 手提水桶 / 拿水桶 / 提着桶 / 拎着水桶 / 姿势 / 动作",
+      "count": 3046,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding bullet",
+      "zh": "手拿子弹",
+      "desc": "手中拿着一颗子弹",
+      "kw": "手持子弹 / 拿着子弹 / 捏着子弹 / 手握子弹 / 指间夹子弹 / 捧着子弹 / 子弹 / 武器",
+      "count": 464,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding burger",
+      "zh": "手持汉堡",
+      "desc": "手里拿着汉堡，而非用嘴叼着",
+      "kw": "拿着汉堡 / 手拿汉堡 / 握着汉堡 / 手持汉堡包 / 汉堡 / 食物",
+      "count": 3624,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding camera",
+      "zh": "手持相机",
+      "desc": "手里拿着相机或摄影机",
+      "kw": "拿着相机 / 握相机 / 持相机 / 手持摄影机 / 动作 / holding camcorder",
+      "count": 15966,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding candle",
+      "zh": "拿着蜡烛",
+      "desc": "手里拿着点燃的蜡烛。",
+      "kw": "手持蜡烛 / 手拿蜡烛 / 握蜡烛 / 举着蜡烛 / 托蜡烛 / 掌心蜡烛 / 蜡烛 / 道具",
+      "count": 1290,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding cannon",
+      "zh": "手持大炮",
+      "desc": "手里抱着或扛着火炮",
+      "kw": "拿着大炮 / 握住大炮 / 扛着火炮 / 抱着大炮 / 手持火炮 / 拿着火炮 / 抓大炮 / 武器",
+      "count": 606,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding carrot",
+      "zh": "拿着胡萝卜",
+      "desc": "角色手里拿着胡萝卜。",
+      "kw": "手持胡萝卜 / 握着胡萝卜 / 拿胡萝卜 / 持物 / 蔬菜",
+      "count": 1303,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding clover",
+      "zh": "拿着三叶草",
+      "desc": "手里拿着三叶草。",
+      "kw": "握三叶草 / 手持三叶草 / 拿着苜蓿 / 拿着幸运草 / 植物 / 幸运符",
+      "count": 381,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding collar",
+      "zh": "抓着衣领",
+      "desc": "角色用手抓住或揪住衣领。",
+      "kw": "揪着衣领 / 拉住衣领 / 扯住衣领 / 拽住衣领 / 握住衣领 / 提衣领 / 抓衣领 / 动作",
+      "count": 558,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding condom",
+      "zh": "拿着避孕套",
+      "desc": "手里拿着安全套",
+      "kw": "拿着安全套 / 手持避孕套 / 手拿避孕套 / 拿套 / 拿着套 / 动作",
+      "count": 6185,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "holding cookie",
+      "zh": "拿着饼干",
+      "desc": "手里拿着饼干，而非叼在嘴里",
+      "kw": "手拿饼干 / 手持饼干 / 握饼干 / 拿饼干 / 手持 / 饼干 / 食物",
+      "count": 1201,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding crayon",
+      "zh": "手持蜡笔",
+      "desc": "手里握着蜡笔",
+      "kw": "拿着蜡笔 / 手握蜡笔 / 握蜡笔 / 拿着彩色蜡笔 / 手持油画棒 / 动作 / 绘画工具 / 蜡笔",
+      "count": 561,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding dagger",
+      "zh": "手持匕首",
+      "desc": "手里握着匕首，常为反手持握。",
+      "kw": "握匕首 / 拿着匕首 / 手持短刀 / 手持短剑 / 手握匕首 / 持短刀 / 武器 / 匕首",
+      "count": 9247,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding duster",
+      "zh": "手持掸子",
+      "desc": "手里拿着除尘用的掸子",
+      "kw": "拿掸子 / 手持鸡毛掸子 / 拿鸡毛掸子 / 拿着除尘掸 / 手拿掸子 / 握着掸子 / 拿着掸子 / 清洁工具",
+      "count": 1038,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding flower",
+      "zh": "拿花",
+      "desc": "手里拿着一朵或多朵花",
+      "kw": "手拿花 / 执花 / 拿着花 / 手持花 / 手捧花 / 捏花 / 持花 / 手に花",
+      "count": 43807,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding folder",
+      "zh": "手持文件夹",
+      "desc": "手里拿着纸质文件夹",
+      "kw": "拿着文件夹 / 手持文件 / 拿文件夹 / 捧着文件夹 / 文件夹 / 物品 / 办公用品",
+      "count": 640,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding gloves",
+      "zh": "手持手套",
+      "desc": "手里拿着脱下的手套",
+      "kw": "持手套 / 手拿手套 / 拿着脱下的手套 / 握着手套 / 手套拿在手里 / 提着脱下的手套 / 持物 / holding single glove",
+      "count": 739,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding guitar",
+      "zh": "手持吉他",
+      "desc": "手里拿着六弦吉他。",
+      "kw": "拿着吉他 / 抱吉他 / 持吉他 / 手握吉他 / 拿吉他 / 捧着吉他 / 握吉他 / 手持物品",
+      "count": 7356,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding hammer",
+      "zh": "握着锤子",
+      "desc": "手里握着锤子（通常指金属锤）。",
+      "kw": "拿锤子 / 手持锤子 / 举锤 / 握锤 / 手持铁锤 / 拿着锤子 / 手拿锤子 / 拎锤子",
+      "count": 8139,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding helmet",
+      "zh": "拿着头盔",
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding jacket",
+      "zh": "手持夹克",
+      "desc": "参见 holding unworn jacket。",
+      "kw": "拿着夹克 / 动作 / 手拿外套 / 持物",
+      "count": 2867,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding kettle",
+      "zh": "提水壶",
+      "desc": "手里提着烧水用的水壶，可正在倒水",
+      "kw": "拿水壶 / 握着水壶 / 手拿水壶 / 拎水壶 / 提烧水壶 / 拿着水壶 / 持有物品",
+      "count": 487,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding laptop",
+      "zh": "拿着笔记本电脑",
+      "desc": "手里拿着笔记本电脑",
+      "kw": "手持笔记本电脑 / 拿笔记本 / 抱着笔记本 / 举着笔记本电脑 / 拿着 / 电脑",
+      "count": 543,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding letter",
+      "zh": "拿着信",
+      "desc": "手里拿着信件。",
+      "kw": "手持信 / 手拿信件 / 拿着信件 / 握着信 / 拿信 / 手持信件 / 手拿信 / 攥着信",
+      "count": 3050,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding mallet",
+      "zh": "握木槌",
+      "desc": "双手或单手握着木槌，区别于金属锤子。",
+      "kw": "手持木槌 / 拿着木槌 / 握着木槌 / 举木槌 / 拿槌子 / 手持槌 / 握槌 / 拿着小木槌",
+      "count": 1210,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding marker",
+      "zh": "手持马克笔",
+      "desc": "手里拿着马克笔",
+      "kw": "拿着马克笔 / 手持记号笔 / 拿着记号笔 / 握马克笔 / 拿马克笔 / 手持 / 文具",
+      "count": 1520,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding mirror",
+      "zh": "手持镜子",
+      "desc": "手里拿着镜子，多为手持梳妆镜。",
+      "kw": "拿着镜子 / 握镜 / 手镜 / 动作 / 持物",
+      "count": 2172,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding needle",
+      "zh": "拿着缝衣针",
+      "desc": "手里拿着缝衣针或织针。",
+      "kw": "手持针 / 拿针 / 握着针 / 举着针 / 手持缝针 / 拿着针 / 针 / 工具",
+      "count": 2665,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding paddle",
+      "zh": "握住短桨",
+      "desc": "手握船用的短桨",
+      "kw": "手持船桨 / 握桨 / 拿桨 / 握船桨 / 手持短桨 / 划桨 / 持桨 / 拿着桨",
+      "count": 1186,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding pencil",
+      "zh": "手持铅笔",
+      "desc": "手里握着铅笔，区别于钢笔。",
+      "kw": "拿铅笔 / 手拿铅笔 / 握着铅笔 / 持铅笔 / 握铅笔 / 手握铅笔 / 拿着铅笔 / 文具",
+      "count": 5726,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding pillow",
+      "zh": "抱着枕头",
+      "desc": "双手抱着枕头，多在床上",
+      "kw": "抱枕头 / 搂着枕头 / 紧抱枕头 / 手持枕头 / 枕头 / 抱持",
+      "count": 4866,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding rabbit",
+      "zh": "抱着兔子",
+      "desc": "抱着活体兔子，不是毛绒玩具。",
+      "kw": "抱兔子 / 抱着兔 / 怀抱兔子 / 手抱兔子 / 捧着兔子 / 抱着小兔 / 抱兔 / 抱兔兔 / holding bunny",
+      "count": 938,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding racket",
+      "zh": "拿着球拍",
+      "desc": "手里拿着网球拍或羽毛球拍",
+      "kw": "握球拍 / 手持球拍 / 拿球拍 / 握着球拍 / 持拍 / 球拍 / 运动",
+      "count": 726,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding rattle",
+      "zh": "拿着拨浪鼓",
+      "desc": "角色手持拨浪鼓。",
+      "kw": "手握拨浪鼓 / 手持拨浪鼓 / 攥着拨浪鼓 / 拿拨浪鼓 / 拿着摇铃 / 动作 / 玩具",
+      "count": 555,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding ribbon",
+      "zh": "手持缎带",
+      "desc": "手里拿着缎带或丝带",
+      "kw": "拿着缎带 / 手持丝带 / 拿丝带 / 手拿缎带 / 握着缎带 / 手拿丝带 / 动作 / 缎带",
+      "count": 2988,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding saucer",
+      "zh": "拿着茶托",
+      "desc": "手里托着茶托（杯碟）",
+      "kw": "手持茶托 / 端着茶托 / 托着杯碟 / 拿着杯碟 / 手持杯碟 / 持物 / 茶具",
+      "count": 3380,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding scroll",
+      "zh": "手持卷轴",
+      "desc": "手里拿着卷起的卷轴。",
+      "kw": "持卷 / 拿卷轴 / 手握卷轴 / 手持画卷 / 手拿卷轴 / 捧着卷轴 / 拿着卷轴 / 卷轴",
+      "count": 2453,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding scythe",
+      "zh": "手持镰刀",
+      "desc": "双手握着长柄镰刀",
+      "kw": "拿着镰刀 / 握镰刀 / 持镰刀 / 拿大镰刀 / 手执镰刀 / 武器 / 道具",
+      "count": 11128,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding sheath",
+      "zh": "握着刀鞘",
+      "desc": "手里握着刀剑的鞘",
+      "kw": "手持刀鞘 / 拿着剑鞘 / 握鞘 / 持鞘 / 手拿刀鞘 / 握剑鞘 / 拿着刀鞘 / 动作 / holding scabbard",
+      "count": 6796,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding shield",
+      "zh": "手持盾牌",
+      "desc": "手持盾牌，区别于绑在手臂的盾",
+      "kw": "举盾 / 拿盾 / 持盾 / 握着盾牌 / 盾牌 / 武器",
+      "count": 12480,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding shorts",
+      "zh": "拿着短裤",
+      "desc": "手持脱下的短裤",
+      "kw": "手持短裤 / 拿着脱下的短裤 / 短裤拿在手里 / 拎着短裤 / 握着短裤 / 手持物品 / 拿短裤",
+      "count": 109,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding shovel",
+      "zh": "握住铁锹",
+      "desc": "手里握着铁锹",
+      "kw": "手持铁锹 / 拿铁锹 / 握铁锹 / 手持铲子 / 拿铲子 / 拿着铲子 / 持铲姿势",
+      "count": 2046,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding sickle",
+      "zh": "手持镰刀",
+      "desc": "手里握着短柄镰刀",
+      "kw": "拿着镰刀 / 握住镰刀 / 持镰刀 / 抱着镰刀 / 手拿镰刀 / 武器 / 农具",
+      "count": 403,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding skewer",
+      "zh": "手持烤串",
+      "desc": "手里拿着竹签或烤串",
+      "kw": "拿烤串 / 手持串 / 手拿竹签 / 握串 / 拿串 / 手持竹签 / 拿着串烧 / 持物",
+      "count": 2258,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding sponge",
+      "zh": "手持海绵",
+      "desc": "手里握着清洁用海绵",
+      "kw": "握住海绵 / 拿着海绵 / 手拿海绵 / 握着海绵 / 持海绵 / 清洁工具 / 海绵",
+      "count": 944,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding string",
+      "zh": "握住细绳",
+      "desc": "手里捏着一根细绳",
+      "kw": "手持细绳 / 捏着绳子 / 拿着线 / 握绳 / 牵着绳子 / 动作 / 持有",
+      "count": 895,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding stylus",
+      "zh": "手持手写笔",
+      "desc": "手中拿着触控笔/手写笔",
+      "kw": "拿着触控笔 / 拿着手写笔 / 手握着触控笔 / 触摸笔在手 / 持物 / 触控笔",
+      "count": 3405,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding teapot",
+      "zh": "握住茶壶",
+      "desc": "手里握着带壶嘴的茶壶",
+      "kw": "拿茶壶 / 手持茶壶 / 端着茶壶 / 握着茶壶 / 提茶壶 / 举着茶壶 / 拿着茶壶 / 动作",
+      "count": 2744,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding ticket",
+      "zh": "手持票",
+      "desc": "手中拿着一张或多张票",
+      "kw": "拿着票 / 手持车票 / 手持门票 / 持票 / 手拿票据 / 握着票 / 手中握票 / 动作",
+      "count": 748,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding tissue",
+      "zh": "手持纸巾",
+      "desc": "手里拿着抽取式纸巾。",
+      "kw": "拿着纸巾 / 手拿纸巾 / 手持面纸 / 手持面巾纸 / 拿抽纸 / 持物 / 纸巾",
+      "count": 327,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding tripod",
+      "zh": "持有三脚架",
+      "desc": "手中拿着三脚架",
+      "kw": "手持三脚架 / 拿三脚架 / 举着三脚架 / 拿着三脚架 / 拿着 / 摄影器材",
+      "count": 306,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding trophy",
+      "zh": "手持奖杯",
+      "desc": "手里举着比赛奖杯",
+      "kw": "拿着奖杯 / 举着奖杯 / 捧奖杯 / 捧杯 / 端着奖杯 / 持奖杯 / 获奖捧杯 / 奖杯",
+      "count": 667,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding trowel",
+      "zh": "手持泥铲",
+      "desc": "手里拿着园艺用的小泥铲",
+      "kw": "拿着泥铲 / 手握泥铲 / 手持园艺铲 / 拿小铲子 / 握着抹泥铲 / 拿着小铲子 / 工具 / 园艺",
+      "count": 361,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding turret",
+      "zh": "持有炮塔",
+      "desc": "手里抱着舰炮炮塔",
+      "kw": "手持炮塔 / 抱着炮塔 / 拿炮塔 / 抱炮塔 / 手提炮塔 / 手持舰炮炮塔 / 搬炮塔 / 武器",
+      "count": 245,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding violin",
+      "zh": "手持小提琴",
+      "desc": "手中拿着小提琴",
+      "kw": "拿着小提琴 / 持小提琴 / 演奏小提琴 / 夹着小提琴 / 手拿小提琴 / 手持物品",
+      "count": 3427,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding wallet",
+      "zh": "手持钱包",
+      "desc": "手里拿着钱包或皮夹",
+      "kw": "拿着钱包 / 手拿皮夹 / 握着钱包 / 手持皮夹 / 持有 / 钱包 / 物品",
+      "count": 755,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding weapon",
+      "zh": "手持武器",
+      "desc": "手中拿着各种武器",
+      "kw": "拿着武器 / 握武器 / 持武器 / 手拿武器 / 持有武器 / 手持兵器 / 握持武器 / 武器",
+      "count": 436459,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding wreath",
+      "zh": "手持花环",
+      "desc": "手里捧着或举着花环",
+      "kw": "拿着花环 / 手捧花环 / 举花环 / 握花环 / 手持着花环 / 手拿花环 / 捧着花环 / 手持",
+      "count": 571,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding wrench",
+      "zh": "拿着扳手",
+      "desc": "手里握着维修用扳手",
+      "kw": "手持扳手 / 握扳手 / 举着扳手 / 拿扳手 / 手拿扳手 / 手执扳手 / 持扳手 / 工具",
+      "count": 2627,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding balloon",
+      "zh": "拿着气球",
+      "desc": "用手握住气球或气球线。",
+      "kw": "握住气球 / 牵气球 / 手持气球 / 拿气球 / 抓气球 / 捏气球线 / 持气球 / 气球",
+      "count": 4828,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding bandaid",
+      "zh": "拿着创可贴",
+      "desc": "手里拿着创可贴。",
+      "kw": "手持创可贴 / 握创可贴 / 拿创可贴 / 手拿创可贴 / 医疗用品",
+      "count": 245,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding blanket",
+      "zh": "拿着毯子",
+      "desc": "手持叠好的毯子。",
+      "kw": "手拿毯子 / 抱毯子 / 拎着毯子 / 拿着毛毯 / 抱着毯子 / 持物 / 毯子",
+      "count": 1358,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding bouquet",
+      "zh": "手捧花束",
+      "desc": "手里捧着一束鲜花。",
+      "kw": "拿着花束 / 捧花束 / 持花束 / 抱着花束 / 手拿花束 / 手持 / 花束",
+      "count": 27863,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding chakram",
+      "zh": "手持环刃",
+      "desc": "手里拿着环形的投掷武器环刃。",
+      "kw": "拿着环刃 / 持有环刃 / 手拿环刃 / 手持查克拉姆 / 手持轮刃 / 握着环刃 / 环刃 / 手持武器",
+      "count": 298,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding cleaver",
+      "zh": "手持菜刀",
+      "desc": "手里握着宽刃菜刀或斩骨刀。",
+      "kw": "拿着菜刀 / 持斩骨刀 / 握菜刀 / 手拿菜刀 / 举菜刀 / 手持斩骨刀 / 拿着剁刀 / 持物",
+      "count": 708,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding clothes",
+      "zh": "拿着衣服",
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding compact",
+      "zh": "持有粉饼盒",
+      "desc": "手里拿着粉饼盒",
+      "kw": "拿着粉饼盒 / 手拿粉饼盒 / 手持化妆镜盒 / 持粉盒 / 端粉饼盒 / 握粉饼盒 / 持物 / 化妆品",
+      "count": 291,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding crowbar",
+      "zh": "手持撬棍",
+      "desc": "手里握着带弯曲端的撬棍工具或武器。",
+      "kw": "握撬棍 / 拿撬棍 / 举着撬棍 / 手持铁撬 / 握着撬棒 / 拿铁撬棍 / 手持撬杠 / 拿着撬棍",
+      "count": 1188,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding crystal",
+      "zh": "手持水晶",
+      "desc": "手里托着或握着水晶或结晶",
+      "kw": "手拿水晶 / 捧着水晶 / 握着水晶 / 手托水晶 / 持水晶 / 拿着水晶 / 水晶 / 魔法道具",
+      "count": 352,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding diploma",
+      "zh": "手持毕业证书",
+      "desc": "手里拿着毕业证书",
+      "kw": "拿着毕业证书 / 手拿毕业证书 / 举着毕业证书 / 持有毕业证书 / 手中毕业证书 / 手握毕业证书 / 毕业证书 / 道具",
+      "count": 422,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding drawing",
+      "zh": "手持画稿",
+      "desc": "手里拿着手绘的画稿",
+      "kw": "拿着画 / 手持画作 / 拿着素描 / 手持图画 / 拿着画作 / 动作 / 持有物品 / holding picture",
+      "count": 822,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding dustpan",
+      "zh": "手持簸箕",
+      "desc": "手里拿着配合扫帚的簸箕",
+      "kw": "拿着簸箕 / 手拿簸箕 / 持簸箕 / 手持畚箕 / 动作 / 清洁工具",
+      "count": 156,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding eyeball",
+      "zh": "手持眼球",
+      "desc": "手里拿着摘下的眼球",
+      "kw": "拿着眼球 / 手拿眼球 / 握着眼球 / 抓着眼球 / 眼球 / 道具 / holding eye",
+      "count": 666,
+      "rating": "g",
+      "nsfw": false,
+      "gore": true
+    },
+    {
+      "en": "holding eyewear",
+      "zh": "拿着眼镜",
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding feather",
+      "zh": "拿着羽毛",
+      "desc": "手里拿着或拈着一根羽毛。",
+      "kw": "握羽毛 / 手持羽毛 / 拈着羽毛 / 拿羽毛 / 持物 / 羽毛 / 道具",
+      "count": 1305,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding goggles",
+      "zh": "手持护目镜",
+      "desc": "手里拿着护目镜",
+      "kw": "拿着护目镜 / 手持风镜 / 手拿护目镜 / 摘下护目镜 / 护目镜拿在手上 / 持有物品 / 护目镜",
+      "count": 562,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding grenade",
+      "zh": "拿着手榴弹",
+      "desc": "手持手榴弹或手雷的姿态。",
+      "kw": "手持手榴弹 / 握着手榴弹 / 拿手榴弹 / 手持手雷 / 握着手雷 / 拿着手雷 / 武器 / 手榴弹",
+      "count": 765,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding id card",
+      "zh": "手持身份证",
+      "desc": "手里拿着身份证件",
+      "kw": "拿着身份证 / 手持证件 / 手拿身份证 / 举着身份证 / 手持身份证明 / 手持身份证件 / 身份证 / 手持物品",
+      "count": 697,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding jewelry",
+      "zh": "手持珠宝",
+      "desc": "手里拿着珠宝首饰",
+      "kw": "拿着珠宝 / 手拿珠宝 / 握着首饰 / 拿首饰 / 手持首饰 / 拿珠宝首饰 / 珠宝 / 首饰",
+      "count": 3002,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding lantern",
+      "zh": "提着灯笼",
+      "desc": "手里提着灯笼，多用于夜间或祭典场景",
+      "kw": "手持灯笼 / 拿灯笼 / 提灯 / 手拿灯笼 / 拿着灯笼 / 灯具 / 手持",
+      "count": 7078,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding legwear",
+      "zh": "手持腿部衣物",
+      "desc": "手里拿着脱下的袜子、丝袜等腿部穿着物。",
+      "kw": "拿着袜子 / 手持丝袜 / 手拿裤袜 / 拿着脱下的袜子 / 手里拿着袜子 / 手持腿部穿着物 / 手持腿部穿戴 / 腿部穿戴",
+      "count": 294,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding lighter",
+      "zh": "手持打火机",
+      "desc": "手中拿着打火机。",
+      "kw": "拿着打火机 / 握住打火机 / 举着打火机 / 手拿打火机 / 持打火机 / 手持火机 / 动作 / 打火机",
+      "count": 1626,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding machete",
+      "zh": "手持开山刀",
+      "desc": "手里拿着开山刀",
+      "kw": "拿开山刀 / 握着砍刀 / 手持大砍刀 / 手持砍刀 / 拿着开山刀 / 持开山刀 / 武器 / 持握",
+      "count": 270,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding maracas",
+      "zh": "手持沙锤",
+      "desc": "双手握着沙锤，多为演奏姿态",
+      "kw": "拿着沙锤 / 手握沙锤 / 持沙锤 / 沙锤演奏 / 沙锤 / 乐器",
+      "count": 869,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding necktie",
+      "zh": "手拿领带",
+      "desc": "手持领带",
+      "kw": "拿着领带 / 姿势 / 配件",
+      "count": 817,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding notepad",
+      "zh": "拿着记事本",
+      "desc": "手里拿着记事本",
+      "kw": "手持记事本 / 拿着便签本 / 手拿记事本 / 持记事本 / 拿记事本 / 拿着笔记本 / 持有物 / 记事本",
+      "count": 1416,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding omikuji",
+      "zh": "手持御神签",
+      "desc": "手里拿着御神签。",
+      "kw": "手拿御神签 / 拿着神签 / 手持神签 / 握着御神签 / 捧御神签 / 拿着御神签 / 神签 / 日本风",
+      "count": 395,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding panties",
+      "zh": "拿着内裤",
+      "desc": "手持已脱下的内裤，区别于调整内裤等仍穿在身上的情况",
+      "kw": "手持内裤 / 手拿内裤 / 拎着内裤 / 抓着内裤 / 捏着内裤 / 脱下的内裤拿在手里 / 手里拿着脱下的内裤 / 持物 / パンツであやとり",
+      "count": 4964,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "holding pickaxe",
+      "zh": "手持镐",
+      "desc": "双手握着镐，用于挖矿或战斗。",
+      "kw": "手持镐子 / 拿着镐 / 握镐 / 手握铁镐 / 手持十字镐 / 举着镐 / 持镐 / 工具",
+      "count": 1076,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding pointer",
+      "zh": "手持教鞭",
+      "desc": "手里拿着教鞭或指示棒",
+      "kw": "拿教鞭 / 持教鞭 / 握教鞭 / 手持指示棒 / 拿指示棒 / 拿着教鞭 / 教鞭 / 教学道具",
+      "count": 1262,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding pokemon",
+      "zh": "抱着宝可梦",
+      "desc": "手持或抱着宝可梦",
+      "kw": "拿着宝可梦 / 抱宝可梦 / 手持宝可梦 / 抱口袋妖怪 / 拿着精灵宝可梦 / 动作 / 宝可梦",
+      "count": 7360,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding polearm",
+      "zh": "手持长柄武器",
+      "desc": "手里拿着长柄武器。",
+      "kw": "持长柄武器 / 手握长柄武器 / 手持长枪 / 拿长柄武器 / 持枪 / 手持长矛 / 手持长柄 / 握长柄武器 / holding naginata / holding spear / holding lance / holding halberd",
+      "count": 35528,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding pumpkin",
+      "zh": "手持南瓜",
+      "desc": "手里抱着南瓜，可为万圣节南瓜灯",
+      "kw": "抱着南瓜 / 拿南瓜 / 捧南瓜 / 握南瓜 / 持有南瓜 / 手持南瓜灯 / 拿着南瓜 / 持有 / holding jack-o'-lantern",
+      "count": 1040,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding sandals",
+      "zh": "手持凉鞋",
+      "desc": "角色手持凉鞋的动作",
+      "kw": "拿着凉鞋 / 动作 / 鞋类",
+      "count": 702,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding scalpel",
+      "zh": "手持手术刀",
+      "desc": "手里拿着手术刀。",
+      "kw": "拿着手术刀 / 握着手术刀 / 手拿手术刀 / 持手术刀 / 手术刀 / 医疗器械",
+      "count": 452,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding scepter",
+      "zh": "手持权杖",
+      "desc": "手里握着象征王权的权杖",
+      "kw": "握权杖 / 拿权杖 / 持权杖 / 手执权杖 / 举权杖 / 杖持 / 握着权杖 / 执权杖",
+      "count": 2202,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding spatula",
+      "zh": "握住锅铲",
+      "desc": "手里握着厨房用的锅铲",
+      "kw": "拿着锅铲 / 手持锅铲 / 握着锅铲 / 拿锅铲 / 手拿锅铲 / 抓着锅铲 / 拿着刮刀 / 动作",
+      "count": 2091,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding syringe",
+      "zh": "手持注射器",
+      "desc": "手中拿着注射器",
+      "kw": "拿着注射器 / 手拿注射器 / 持注射器 / 手持针筒 / 拿着针筒 / 拿注射器 / 注射器 / 道具",
+      "count": 6992,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding tanzaku",
+      "zh": "拿着短册",
+      "desc": "手中拿着写愿望的短册纸条",
+      "kw": "手持短册 / 拿短册 / 握短册 / 拿着诗笺 / 手持诗笺 / 拿七夕短册 / 动作 / 日本风",
+      "count": 595,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding torpedo",
+      "zh": "握住鱼雷",
+      "desc": "手里抱着或握着鱼雷",
+      "kw": "抱鱼雷 / 手持鱼雷 / 拿鱼雷 / 抬鱼雷 / 抓鱼雷 / 扛鱼雷 / 鱼雷持握 / 拿着鱼雷",
+      "count": 700,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding toy gun",
+      "zh": "手持玩具枪",
+      "desc": "手中拿着玩具枪",
+      "kw": "拿玩具枪 / 手持玩具手枪 / 拿着玩具枪 / 握住玩具枪 / 玩具枪在手 / 玩具枪 / 持枪姿势",
+      "count": 262,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding trumpet",
+      "zh": "手持小号",
+      "desc": "手里握着铜管乐器小号",
+      "kw": "拿着小号 / 手拿小号 / 握着小号 / 手持小喇叭 / 拿着喇叭 / 持有 / 乐器 / 动作",
+      "count": 787,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding ukulele",
+      "zh": "手持尤克里里",
+      "desc": "手中持有尤克里里",
+      "kw": "拿着尤克里里 / 抱尤克里里 / 拿乌克丽丽 / 手持乌克丽丽 / 弹尤克里里 / 持尤克里里 / 尤克里里 / 乐器",
+      "count": 338,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding utensil",
+      "zh": "手持餐具",
+      "desc": "手中拿着厨具或餐具",
+      "kw": "拿着餐具 / 手持厨具 / 手握餐具 / 拿着厨具 / 手持器具 / 手持工具 / 动作 / 厨具",
+      "count": 536,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding whistle",
+      "zh": "拿着哨子",
+      "desc": "手里拿着哨子，可能准备吹响",
+      "kw": "握着哨子 / 手持哨子 / 手拿哨子 / 拿哨子 / 持哨 / 拿着口哨 / 动作 / 道具",
+      "count": 1127,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding bandages",
+      "zh": "拿着绷带",
+      "desc": "手里拿着绷带卷，准备包扎",
+      "kw": "手持绷带 / 拿着绷带卷 / 手拿绷带 / 握着绷带 / 持绷带 / 医疗用品 / 物品",
+      "count": 325,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding chainsaw",
+      "zh": "握住电锯",
+      "desc": "手里握着电锯",
+      "kw": "拿着电锯 / 手持电锯 / 举起电锯 / 握电锯 / 拎电锯 / 武器 / 动作",
+      "count": 1337,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding creature",
+      "zh": "抱着生物",
+      "desc": "手里抱着或捧着虚构的小生物。",
+      "kw": "持有生物 / 手捧生物 / 抱着小生物 / 手持生物 / 捧着生物 / 抱小动物 / 拿着生物 / 捧着小生物",
+      "count": 3060,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding crossbow",
+      "zh": "手持十字弩",
+      "desc": "手里拿着十字弩",
+      "kw": "手持十字弓 / 拿十字弩 / 手持弩 / 持弩 / 手握十字弩 / 拿着弩 / 持武器 / 动作",
+      "count": 1323,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding dumbbell",
+      "zh": "手持哑铃",
+      "desc": "手里举着健身用哑铃。",
+      "kw": "举哑铃 / 拿着哑铃 / 握哑铃 / 手持健身哑铃 / 抓哑铃 / 握着哑铃 / 动作 / 健身",
+      "count": 1424,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding envelope",
+      "zh": "握住信封",
+      "desc": "手里拿着装信的封套。",
+      "kw": "拿着信封 / 手持信封 / 握着信封 / 拿信封 / 手拿信封 / 持有物品 / 信件",
+      "count": 3309,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding lollipop",
+      "zh": "拿着棒棒糖",
+      "desc": "手拿棒棒糖的动作或状态。",
+      "kw": "手拿棒棒糖 / 持棒棒糖 / 手握棒棒糖 / 棒棒糖在手 / 拿棒棒糖 / 棒棒糖 / 糖果",
+      "count": 14827,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding magazine",
+      "zh": "拿着杂志",
+      "desc": "手里拿着杂志刊物",
+      "kw": "手持杂志 / 拿杂志 / 持有杂志 / 握杂志 / 手拿杂志 / 持物 / 阅读",
+      "count": 894,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding mushroom",
+      "zh": "拿着蘑菇",
+      "desc": "手里拿着一朵蘑菇。",
+      "kw": "手持蘑菇 / 手握蘑菇 / 举着蘑菇 / 手持物品 / 蘑菇",
+      "count": 722,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding necklace",
+      "zh": "拿着项链",
+      "desc": "手里拿着项链，可能正要佩戴",
+      "kw": "手持项链 / 握住项链 / 捏着项链 / 抓项链 / 正欲佩戴项链 / 手持 / 项链",
+      "count": 1805,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding notebook",
+      "zh": "拿着笔记本",
+      "desc": "手里拿着笔记本。",
+      "kw": "手持笔记本 / 手拿笔记本 / 握着笔记本 / 捧着笔记本 / 笔记本 / 道具",
+      "count": 3497,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding nunchaku",
+      "zh": "手持双节棍",
+      "desc": "手里拿着双节棍。",
+      "kw": "拿双节棍 / 握着双节棍 / 双节棍在手 / 手持双截棍 / 拿双截棍 / 握着双截棍 / 双截棍在手 / 手拿双节棍",
+      "count": 348,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding pendulum",
+      "zh": "手持灵摆",
+      "desc": "手里拿着占卜用的灵摆或悬摆",
+      "kw": "握着灵摆 / 拿灵摆 / 手持摆锤 / 拿摆锤 / 抓灵摆 / 持摆 / 拿着钟摆 / 动作",
+      "count": 1063,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding pinwheel",
+      "zh": "握住风车",
+      "desc": "手里握着风车",
+      "kw": "手持风车 / 拿风车 / 举风车 / 捏风车 / 风车在手 / 拿着风车 / 手持玩具 / 儿童玩具",
+      "count": 292,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding plectrum",
+      "zh": "手持拨片",
+      "desc": "手里捏着吉他等乐器的拨片",
+      "kw": "拿拨片 / 捏拨片 / 手指夹拨片 / 握拨片 / 吉他拨片 / 拿着拨片 / 动作 / 持物 / holding guitar pick",
+      "count": 6284,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding pom poms",
+      "zh": "手持啦啦队绒球",
+      "desc": "手里拿着啦啦队彩球",
+      "kw": "手持彩球 / 手持啦啦球 / 拿着啦啦队球 / 手持啦啦队彩球 / 手拿绒球 / 手握啦啦球 / 拿着绒毛球 / 拿着拉拉队球",
+      "count": 10816,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding popsicle",
+      "zh": "手持冰棍",
+      "desc": "手里拿着冰棍，不含在嘴里。",
+      "kw": "手握冰棍 / 手持冰棒 / 拿着冰棍 / 手持棒冰 / 手拿冰棍 / 拿冰棍 / 持物 / 动作",
+      "count": 11334,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding sandwich",
+      "zh": "手持三明治",
+      "desc": "手里拿着三明治",
+      "kw": "拿三明治 / 拿着三明治 / 端三明治 / 捧着三明治 / 食物 / 西式",
+      "count": 760,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding scissors",
+      "zh": "拿着剪刀",
+      "desc": "手里拿着剪刀。",
+      "kw": "手持剪刀 / 握着剪刀 / 抓剪刀 / 手拿剪刀 / 握剪刀 / 持剪刀 / 工具",
+      "count": 5266,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding seashell",
+      "zh": "手持贝壳",
+      "desc": "手里拿着海贝壳，可贴耳倾听",
+      "kw": "拿着贝壳 / 手拿海螺 / 手握贝壳 / 捧着海螺 / 举着贝壳 / 拿海贝 / 手握海螺壳 / 贝壳",
+      "count": 682,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding shuriken",
+      "zh": "手持手里剑",
+      "desc": "手里拿着手里剑。",
+      "kw": "拿着手里剑 / 手拿手里剑 / 手握手里剑 / 持手里剑 / 握手里剑 / 手执手里剑 / 拿手里剑 / 手里剑",
+      "count": 627,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding snowball",
+      "zh": "拿着雪球",
+      "desc": "手中拿着或团着雪球",
+      "kw": "抱着雪球 / 手拿雪球 / 握着雪球 / 捧着雪球 / 抓雪球 / 手持雪球 / 团雪球 / 动作",
+      "count": 628,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding suitcase",
+      "zh": "提着手提箱",
+      "desc": "手中提着行李箱。",
+      "kw": "拎手提箱 / 拿手提箱 / 握行李箱 / 手提行李箱 / 拿行李箱 / 提行李箱 / 提着行李箱 / 手持物品",
+      "count": 2823,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding swimsuit",
+      "zh": "拿着泳衣",
+      "desc": "手中拿着脱下来的泳衣",
+      "kw": "手持泳衣 / 手拿泳衣 / 拎着泳衣 / 拿着泳装 / 手持泳装 / 手拿泳装 / 持有 / 泳装 / holding bikini / holding bikini top / holding bikini bottom",
+      "count": 1755,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "holding trombone",
+      "zh": "手持长号",
+      "desc": "手中握着长号乐器",
+      "kw": "拿长号 / 握长号 / 手持长号乐器 / 举长号 / 乐器 / 铜管",
+      "count": 160,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding umbrella",
+      "zh": "撑伞",
+      "desc": "手中撑着或拿着伞。",
+      "kw": "打伞 / 举伞 / 持伞 / 拿伞 / 撑着伞 / 带着伞 / 手持伞 / 动作 / holding parasol",
+      "count": 54444,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding beachball",
+      "zh": "握住沙滩球",
+      "desc": "手里拿着沙滩球",
+      "kw": "拿着沙滩球 / 手拿沙滩球 / 抱沙滩球 / 持沙滩球 / 沙滩球 / 海滩玩具",
+      "count": 3560,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding boxcutter",
+      "zh": "手持美工刀",
+      "desc": "手里拿着美工刀",
+      "kw": "拿着美工刀 / 持美工刀 / 手握美工刀 / 拿美工刀 / 握美工刀 / 拿着 / 道具",
+      "count": 637,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding briefcase",
+      "zh": "手持公文包",
+      "desc": "手里拿着公文包",
+      "kw": "拿公文包 / 提公文包 / 拎公文包 / 握着公文包 / 携带公文包 / 公文包在手 / 拿着公文包 / 公文包",
+      "count": 2163,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding chocolate",
+      "zh": "拿着巧克力",
+      "desc": "手中拿着巧克力",
+      "kw": "手持巧克力 / 手拿巧克力 / 拿着巧克力块 / 拎着巧克力 / 手握巧克力 / 动作 / 食物",
+      "count": 3488,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding cigarette",
+      "zh": "手夹香烟",
+      "desc": "手指夹着香烟的姿势",
+      "kw": "拿着香烟 / 夹着香烟 / 拿烟 / 手拿香烟 / 手指夹烟 / 拿着烟 / 夹烟 / 抽烟",
+      "count": 19264,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding clipboard",
+      "zh": "拿着写字板",
+      "desc": "手里拿着写字板（带夹子的硬板）",
+      "kw": "手持写字板 / 手里拿着文件夹板 / 拿着板夹 / 手持夹纸板 / 拿着剪贴板 / 写字板 / 道具",
+      "count": 7466,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding earphones",
+      "zh": "手持入耳式耳机",
+      "desc": "手里拿着入耳式耳机。",
+      "kw": "手持耳机 / 拿着耳塞 / 手握入耳式耳机 / 手拿耳机 / 拿着耳机 / 耳机 / 持有物品 / holding earphone",
+      "count": 713,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding fireworks",
+      "zh": "握烟花",
+      "desc": "手里拿着烟花或仙女棒。",
+      "kw": "拿烟花 / 手持烟花 / 手拿仙女棒 / 握着烟火 / 手持焰火 / 拿着烟花 / 烟花 / 节日 / holding sparkler / holding firecrackers",
+      "count": 4060,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding glowstick",
+      "zh": "手持荧光棒",
+      "desc": "手里拿着荧光棒或应援棒",
+      "kw": "拿着荧光棒 / 手握荧光棒 / 手持应援棒 / 拿着应援棒 / 手握应援棒 / 手持发光棒 / 手拿荧光棒 / 持有荧光棒 / holding penlight glowstick / holding lightstick",
+      "count": 2319,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding golf club",
+      "zh": "手持高尔夫球杆",
+      "desc": "手里拿着高尔夫球杆",
+      "kw": "拿高尔夫球杆 / 握高尔夫球杆 / 持高尔夫球杆 / 手拿高尔夫球杆 / 挥高尔夫球杆 / 拿着高尔夫球杆 / 高尔夫 / 运动",
+      "count": 573,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding hand grip",
+      "zh": "抓吊环拉手",
+      "desc": "握住车厢里的吊环拉手。",
+      "kw": "握吊环 / 抓扶手 / 拉吊环 / 握车厢吊环 / 抓握吊环拉手 / 抓着吊环 / 姿势 / 动作",
+      "count": 917,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding handcuffs",
+      "zh": "拿着手铐",
+      "desc": "手里拿着一副手铐",
+      "kw": "手持手铐 / 手握手铐 / 握着手铐 / 拿手铐 / 持手铐 / 手铐 / 拘束具",
+      "count": 1455,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding ice cream",
+      "zh": "拿着冰淇淋",
+      "desc": "手里拿着冰淇淋",
+      "kw": "手持冰淇淋 / 拿冰淇淋 / 手拿冰淇淋 / 举着冰淇淋 / 冰淇淋在手 / 握着冰淇淋 / 冰淇淋 / 食物",
+      "count": 5974,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding innertube",
+      "zh": "拿着泳圈",
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding juice box",
+      "zh": "手持果汁盒",
+      "desc": "手里拿着盒装果汁。",
+      "kw": "拿着果汁盒 / 手拿果汁盒 / 握果汁盒 / 持果汁盒 / 拿着纸盒饮料 / 持物 / 饮料",
+      "count": 980,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding jump rope",
+      "zh": "手持跳绳",
+      "desc": "双手握着跳绳，多在做跳绳运动",
+      "kw": "拿着跳绳 / 手握跳绳 / 持跳绳 / 握着跳绳 / 手拿跳绳 / 跳绳",
+      "count": 389,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding lead pipe",
+      "zh": "手持铅管",
+      "desc": "手里握着铅管，常被当作钝器使用。",
+      "kw": "拿铅管 / 握着铅管 / 手持铁管 / 手持金属管 / 拿水管 / 手持钢管 / 拿着铅管 / 铅管 / holding industrial pipe",
+      "count": 917,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding megaphone",
+      "zh": "手持扩音器",
+      "desc": "手里拿着扩音器或喇叭。",
+      "kw": "拿着扩音器 / 手持喇叭 / 手拿喇叭 / 拿着喊话器 / 手持喊话器 / 握持扩音器 / 扩音器 / 道具",
+      "count": 3706,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding mistletoe",
+      "zh": "握住槲寄生",
+      "desc": "手里拿着槲寄生枝",
+      "kw": "手持槲寄生 / 拿着槲寄生枝 / 手拿槲寄生 / 拿着槲寄生 / 圣诞 / 植物",
+      "count": 334,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding newspaper",
+      "zh": "拿报纸",
+      "desc": "手中拿着报纸",
+      "kw": "手持报纸 / 拿着报纸 / 握报纸 / 持报 / 道具 / 动作",
+      "count": 1896,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding pitchfork",
+      "zh": "手持干草叉",
+      "desc": "手中握着翻草用的干草叉",
+      "kw": "拿着干草叉 / 持干草叉 / 握干草叉 / 手持三叉草叉 / 拿草叉 / 拿着草叉 / 农具 / 道具",
+      "count": 481,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding poke ball",
+      "zh": "拿着精灵球",
+      "desc": "手里拿着精灵球。",
+      "kw": "握精灵球 / 手拿精灵球 / 持精灵球 / 握有精灵球 / 手持 / 宝可梦 / holding pokeball",
+      "count": 24860,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding saxophone",
+      "zh": "手持萨克斯",
+      "desc": "手里拿着萨克斯。",
+      "kw": "拿着萨克斯 / 手握萨克斯 / 手持萨克斯管 / 拿萨克斯 / 拿着萨克斯风 / 萨克斯 / 乐器",
+      "count": 311,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding slingshot",
+      "zh": "手持弹弓",
+      "desc": "手里握着发射弹丸的弹弓",
+      "kw": "手拿弹弓 / 握着弹弓 / 拿弹弓 / 拿着弹弓 / 手持物品 / 弹弓 / 握持弹弓",
+      "count": 115,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding spray can",
+      "zh": "手持喷罐",
+      "desc": "手中拿着喷雾罐。",
+      "kw": "拿着喷漆罐 / 手持喷雾罐 / 拿喷雾剂 / 握喷罐 / 喷漆 / 涂鸦",
+      "count": 870,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding stopwatch",
+      "zh": "手持秒表",
+      "desc": "手里握着计时用秒表",
+      "kw": "拿着秒表 / 握秒表 / 手持计时器 / 拿着计时器 / 握计时表 / 手持马表 / 手拿秒表 / 秒表",
+      "count": 371,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding surfboard",
+      "zh": "拿着冲浪板",
+      "desc": "手中拿着冲浪板。",
+      "kw": "手持冲浪板 / 抱冲浪板 / 拎冲浪板 / 拿冲浪板 / 冲浪 / 运动",
+      "count": 1360,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding swim ring",
+      "zh": "拿着游泳圈",
+      "desc": "手中拿着或身上套着游泳圈",
+      "kw": "手持游泳圈 / 手持泳圈 / 拿着泳圈 / 抱游泳圈 / 套着游泳圈 / 抓着游泳圈 / 游泳圈 / 动作 / holding innertube / holding lifebuoy",
+      "count": 6561,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding tablet pc",
+      "zh": "手持平板电脑",
+      "desc": "手中拿着平板电脑",
+      "kw": "拿着平板 / 手持平板 / 拿平板电脑 / 持平板电脑 / 电子设备 / 持物",
+      "count": 4071,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding telescope",
+      "zh": "手持望远镜",
+      "desc": "手中拿着望远镜。",
+      "kw": "拿着望远镜 / 握望远镜 / 举望远镜 / 手中拿望远镜 / 手拿望远镜 / 持望远镜 / 望远镜 / 道具",
+      "count": 340,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding test tube",
+      "zh": "手持试管",
+      "desc": "手里捏着实验用试管",
+      "kw": "持试管 / 拿试管 / 握试管 / 捏着试管 / 手拿试管 / 握住试管 / 动作 / 实验器材",
+      "count": 2601,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding underwear",
+      "zh": "手持内衣",
+      "desc": "手中拿着脱下的内衣。",
+      "kw": "手拿内衣 / 拿着内裤 / 手拎内衣 / 用手提内衣 / 手持内裤 / 拿着内衣 / 内裤 / 持有物",
+      "count": 6709,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "holding vegetable",
+      "zh": "拿着蔬菜",
+      "desc": "手里拿着一种蔬菜。",
+      "kw": "手持蔬菜 / 拿蔬菜 / 手拿蔬菜 / 握蔬菜 / 捧着蔬菜 / 举着蔬菜 / 抓蔬菜 / 持蔬菜",
+      "count": 3409,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding water gun",
+      "zh": "手持水枪",
+      "desc": "手里握着玩具水枪",
+      "kw": "握住水枪 / 拿水枪 / 持水枪 / 手握水枪 / 拿着水枪 / 水枪 / 玩具",
+      "count": 4853,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding above head",
+      "zh": "举过头顶",
+      "desc": "把物品举到头顶上方",
+      "kw": "高举过头 / 举在头顶 / 举到头顶上方 / 双手举高 / 托举过头 / 举至头顶 / 姿势 / 动作",
+      "count": 1265,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding binoculars",
+      "zh": "手持双筒望远镜",
+      "desc": "手里拿着双筒望远镜。",
+      "kw": "拿双筒望远镜 / 拿着望远镜 / 持望远镜 / 举双筒望远镜 / 手拿望远镜 / 动作 / 拿着道具",
+      "count": 1300,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding candy cane",
+      "zh": "手持拐杖糖",
+      "desc": "手里拿着拐杖糖",
+      "kw": "拿着拐杖糖 / 手持糖果拐杖 / 拿着糖果拐杖 / 拿拐杖糖 / 手拿拐杖糖 / 握着拐杖糖 / 拿着糖果棒 / 圣诞",
+      "count": 541,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding chopsticks",
+      "zh": "拿着筷子",
+      "desc": "用手指正确握住筷子，而非拳头攥住",
+      "kw": "拿筷子 / 握筷子 / 手拿筷子 / 举筷子 / 筷持 / 持筷 / 用餐",
+      "count": 18433,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding coffee pot",
+      "zh": "手持咖啡壶",
+      "desc": "手里拿着咖啡壶",
+      "kw": "拿着咖啡壶 / 手拿咖啡壶 / 端着咖啡壶 / 握咖啡壶 / 拿咖啡壶 / 持有 / 动作 / 咖啡壶",
+      "count": 292,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding controller",
+      "zh": "持有控制器",
+      "desc": "手里拿着游戏手柄或控制器",
+      "kw": "拿着手柄 / 手持游戏手柄 / 拿手柄 / 握着游戏手柄 / 手持控制器 / 持手柄 / 游戏道具",
+      "count": 11048,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding drumsticks",
+      "zh": "握住鼓槌",
+      "desc": "手里握着打鼓用的鼓槌。",
+      "kw": "手持鼓槌 / 握鼓棒 / 拿鼓棒 / 握住鼓棒 / 手持鼓棒 / 握鼓槌 / 拿着鼓槌 / 持鼓槌",
+      "count": 3248,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding energy gun",
+      "zh": "手持能量枪",
+      "desc": "手里拿着能量枪",
+      "kw": "手持光线枪 / 手持能量武器 / 能量枪在手 / 握着能量枪 / 拿着能量枪 / 手持高科技枪 / 能量武器 / 科幻枪械 / holding ray gun",
+      "count": 651,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding flashlight",
+      "zh": "拿着手电筒",
+      "desc": "手里拿着手电筒",
+      "kw": "握住手电筒 / 手持电筒 / 拿电筒 / 手握手电 / 道具 / 手持 / 照明",
+      "count": 1126,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding flower pot",
+      "zh": "拿着花盆",
+      "desc": "手里端着栽有花的花盆",
+      "kw": "手捧花盆 / 端花盆 / 拿着盆栽 / 抱着花盆 / 提花盆 / 手拿花盆 / 花盆 / 持有物",
+      "count": 1343,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding frying pan",
+      "zh": "拿着平底锅",
+      "desc": "手里拿着平底锅",
+      "kw": "手持煎锅 / 握平底锅 / 拿平底锅 / 举着煎锅 / 手持平底锅 / 手拿煎锅 / 拿着煎锅 / 持物",
+      "count": 2628,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding headphones",
+      "zh": "手持头戴式耳机",
+      "desc": "手里拿着罩住双耳的头戴式耳机",
+      "kw": "拿着头戴耳机 / 手拿耳机 / 握住耳机 / 手持耳机 / 拿着耳机 / 耳机 / 持有物",
+      "count": 754,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding instrument",
+      "zh": "拿着乐器",
+      "desc": "手里拿着乐器，多用于演奏",
+      "kw": "手持乐器 / 演奏乐器 / 弹乐器 / 音频标签 / 手持物品 / holding guitar / holding violin",
+      "count": 31362,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding microphone",
+      "zh": "拿着麦克风",
+      "desc": "手里拿着麦克风",
+      "kw": "持麦克风 / 手握麦克风 / 拿麦 / 手持话筒 / 持话筒 / 道具 / 麦克风",
+      "count": 33220,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding mp3 player",
+      "zh": "手持MP3播放器",
+      "desc": "手里拿着MP3播放器",
+      "kw": "拿着MP3 / 手握MP3播放器 / 手持MP3 / 拿着MP3播放器 / 手持音乐播放器 / 电子设备 / 音乐播放器",
+      "count": 388,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding paintbrush",
+      "zh": "手握画笔",
+      "desc": "手里握着画笔，可正在作画",
+      "kw": "手持画笔 / 握着画笔 / 拿着画笔 / 手拿画笔 / 持笔 / 画笔 / 持物",
+      "count": 8486,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding pastry bag",
+      "zh": "手持裱花袋",
+      "desc": "手里拿着裱花袋",
+      "kw": "拿裱花袋 / 手持奶油袋 / 挤花袋 / 裱花袋 / 拿着裱花袋 / 动作 / 裱花",
+      "count": 1177,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding skateboard",
+      "zh": "拿着滑板",
+      "desc": "手里拿着滑板，非正在滑行时",
+      "kw": "手持滑板 / 拿滑板 / 握着滑板 / 抱滑板 / 提着滑板 / 持物 / 滑板 / 动作",
+      "count": 620,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding sketchbook",
+      "zh": "拿着素描本",
+      "desc": "手里拿着素描本。",
+      "kw": "手持素描本 / 拿素描本 / 捧着素描本 / 手持速写本 / 拿速写本 / 抱着素描本 / 拿着写生簿 / 动作 / holding sketchpad",
+      "count": 1441,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding snow globe",
+      "zh": "手持雪花球",
+      "desc": "手里拿着雪花球",
+      "kw": "拿着雪花球 / 手握雪花球 / 手持雪景球 / 手持玻璃雪球 / 捧雪花球 / 持物姿势 / 装饰玩具",
+      "count": 279,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding toothbrush",
+      "zh": "拿着牙刷",
+      "desc": "手里握着牙刷，可能正在刷牙",
+      "kw": "手持牙刷 / 握牙刷 / 持牙刷 / 手拿牙刷 / 拿牙刷 / 持物 / 牙刷",
+      "count": 1945,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding unworn hat",
+      "zh": "手持未戴的帽子",
+      "desc": "手中拿着或触碰未戴在头上的帽子",
+      "kw": "拿着未戴的帽子 / 手持脱下的帽子 / 拿帽子 / 手拿帽子 / 未戴帽手持 / 头饰 / 帽子 / 手持物品",
+      "count": 13494,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding watermelon",
+      "zh": "手捧西瓜",
+      "desc": "角色用手拿着西瓜的动作",
+      "kw": "拿着西瓜 / 持物 / 水果",
+      "count": 1506,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding behind back",
+      "zh": "背手持物",
+      "desc": "把物品拿到背后",
+      "kw": "背手拿物 / 在身后拿东西 / 背在身后 / 藏在背后 / 双手背后拿物 / 持物于背后 / 藏在身后 / 姿势 / behind back / object behind back",
+      "count": 7667,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding bow (music)",
+      "zh": "持琴弓",
+      "desc": "手里拿着乐器演奏用的琴弓",
+      "kw": "持弓（音乐） / 握琴弓 / 手持琴弓 / 拿琴弓 / 手持乐器弓 / 握弓（音乐） / 持弓 / 音乐工具",
+      "count": 2632,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding candlestand",
+      "zh": "手持烛台",
+      "desc": "手里端着插蜡烛的烛台",
+      "kw": "手持蜡烛台 / 手拿烛台 / 举烛台 / 拿烛台 / 烛台拿在手上 / 手持 / 物品",
+      "count": 588,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding candy apple",
+      "zh": "手持苹果糖",
+      "desc": "手里拿着苹果糖（日式苹果糖）",
+      "kw": "拿苹果糖 / 拿着苹果糖 / 手持糖苹果 / 拿糖苹果 / 手握苹果糖 / 手拿苹果糖 / 手持 / 糖果",
+      "count": 2473,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding chess piece",
+      "zh": "手持国际象棋棋子",
+      "desc": "手里拿着国际象棋棋子",
+      "kw": "握着国际象棋棋子 / 拿着国际象棋棋子 / 手持棋子 / 握住棋子 / 拿棋子 / 拿着棋子 / 棋子 / 棋类",
+      "count": 953,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding cooking pot",
+      "zh": "拿着烹饪锅",
+      "desc": "手里端着烹煮用的锅",
+      "kw": "端锅 / 手拿烹煮锅 / 捧着汤锅 / 拿着炖锅 / 拿着煮锅 / 厨具 / 烹饪 / 动作",
+      "count": 773,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding fishing rod",
+      "zh": "手持鱼竿",
+      "desc": "手里握着钓鱼竿。",
+      "kw": "握着钓鱼竿 / 拿着钓鱼竿 / 握鱼竿 / 拿鱼竿 / 持鱼竿 / 钓鱼 / 动作",
+      "count": 3662,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding milk carton",
+      "zh": "手持牛奶盒",
+      "desc": "手里拿着牛奶盒。",
+      "kw": "拿着牛奶盒 / 拿牛奶盒 / 手握牛奶盒 / 捧牛奶盒 / 手持牛奶包装 / 拿盒装牛奶 / 拿着物品 / 牛奶盒",
+      "count": 1438,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding mini person",
+      "zh": "手持迷你小人",
+      "desc": "手里托着迷你小人",
+      "kw": "手托小人 / 拿着迷你人 / 手掌上的小人 / 托着小矮人 / 手持小人 / 拿着小人 / 巨型差异 / 手持 / holding miniperson",
+      "count": 1811,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding power drill",
+      "zh": "手持电钻",
+      "desc": "双手握着电钻，常用于施工。",
+      "kw": "拿着电钻 / 握住电钻 / 双手持电钻 / 手持冲击钻 / 工具 / 电钻",
+      "count": 185,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding riding crop",
+      "zh": "手持马鞭",
+      "desc": "手里握着骑乘用的短马鞭。",
+      "kw": "握马鞭 / 拿马鞭 / 持马鞭 / 手拿马鞭 / 手持短马鞭 / 拿骑鞭 / 拿着马鞭 / 道具",
+      "count": 2793,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "holding screwdriver",
+      "zh": "手持螺丝刀",
+      "desc": "手里拿着螺丝刀",
+      "kw": "拿着螺丝刀 / 握住螺丝刀 / 手握螺丝刀 / 持螺丝刀 / 握着螺丝刀 / 手拿螺丝刀 / 持物 / 工具",
+      "count": 607,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding shower head",
+      "zh": "拿着淋浴头",
+      "desc": "手里拿着手持淋浴头或花洒",
+      "kw": "握住花洒 / 手持花洒 / 拿着花洒 / 手握淋浴喷头 / 持花洒 / 花洒 / 浴室用品",
+      "count": 1115,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "holding stethoscope",
+      "zh": "手持听诊器",
+      "desc": "手中拿着听诊器",
+      "kw": "拿着听诊器 / 握住听诊器 / 手拿听诊器 / 持听诊器 / 医疗器械 / 道具 / stething",
+      "count": 734,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding stuffed toy",
+      "zh": "抱着毛绒玩具",
+      "desc": "手中或怀里抱着毛绒玩具",
+      "kw": "抱毛绒玩具 / 手持毛绒玩具 / 拿着毛绒玩具 / 抱着玩偶 / 抱玩偶 / 抱毛绒玩偶 / 抱布偶 / 手持玩偶 / holding stuffed animal / holding plush / holding teddy bear",
+      "count": 26176,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding thermometer",
+      "zh": "拿着体温计",
+      "desc": "手中拿着温度计",
+      "kw": "手持体温计 / 拿着温度计 / 手持温度计 / 拿体温计 / 温度计 / 医疗用品",
+      "count": 369,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding unworn cape",
+      "zh": "手持未穿的斗篷",
+      "desc": "手中拿着未穿的披风",
+      "kw": "手持未穿的披风 / 拿着未穿的斗篷 / 手持斗篷 / 拿着未披上的披风 / 手拿未穿斗篷 / 拿着未穿的披风 / 披风 / 动作",
+      "count": 745,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding baseball bat",
+      "zh": "拿着棒球棒",
+      "desc": "手里拿着棒球棒",
+      "kw": "手持棒球棍 / 握棒球棒 / 拿棒球棍 / 持棒球棒 / 持有球棒 / 拿着棒球棍 / 武器 / 运动 / holding bat (baseball)",
+      "count": 8137,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding bow (weapon)",
+      "zh": "拿着弓(武器)",
+      "desc": "手里拿着弓（瞄准时用拉弓标签）",
+      "kw": "手持弓 / 拿着弓 / 握弓 / 武器",
+      "count": 17382,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding cotton candy",
+      "zh": "拿着棉花糖",
+      "desc": "手里拿着棉花糖",
+      "kw": "手持棉花糖 / 手拿棉花糖 / 举着棉花糖 / 握着棉花糖 / 食物 / 零食 / 手持",
+      "count": 2553,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding drink carton",
+      "zh": "手持饮料纸盒",
+      "desc": "手里拿着饮料纸盒。",
+      "kw": "拿饮料纸盒 / 手持利乐包 / 拿纸盒饮料 / 握着饮料盒 / 拿着纸盒饮料 / 饮料 / 纸盒",
+      "count": 3491,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding flamethrower",
+      "zh": "手持喷火器",
+      "desc": "手里拿着火焰喷射器",
+      "kw": "拿着喷火器 / 手持火焰喷射器 / 拿火焰喷射器 / 举着喷火器 / 持武器 / 动作",
+      "count": 541,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding handkerchief",
+      "zh": "拿着手帕",
+      "desc": "手里拿着手帕。",
+      "kw": "握手帕 / 手持手帕 / 手握手帕 / 捏着手帕 / 拿手帕 / 持手帕 / 手帕 / 道具",
+      "count": 1084,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding mahjong tile",
+      "zh": "手持麻将牌",
+      "desc": "手里拿着麻将牌",
+      "kw": "拿着麻将牌 / 手拿麻将牌 / 握麻将牌 / 中国风 / 麻将",
+      "count": 905,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding makeup brush",
+      "zh": "手持化妆刷",
+      "desc": "手里拿着化妆刷",
+      "kw": "拿化妆刷 / 持化妆刷 / 拿着化妆刷 / 手握化妆刷 / 化妆品 / 动作",
+      "count": 459,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding party popper",
+      "zh": "手持拉炮",
+      "desc": "手里拿着拉炮，庆典用的彩带喷射器",
+      "kw": "拿着拉炮 / 手持派对拉炮 / 手拿彩带拉炮 / 握着拉炮 / 手持彩带拉炮 / 拿着礼花筒 / 派对道具 / 动作",
+      "count": 957,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding pocket watch",
+      "zh": "拿着怀表",
+      "desc": "手里拿着怀表，常配表链",
+      "kw": "手持怀表 / 手握怀表 / 拿怀表 / 执怀表 / 怀表 / 道具",
+      "count": 1278,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding smoking pipe",
+      "zh": "手持烟斗",
+      "desc": "手里握着抽烟用的烟斗",
+      "kw": "拿着烟斗 / 握烟斗 / 持烟管 / 拿烟杆 / 烟斗 / 道具 / holding pipe / holding kiseru",
+      "count": 7138,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding spring onion",
+      "zh": "手持大葱",
+      "desc": "手中拿着一根大葱",
+      "kw": "拿着大葱 / 手握大葱 / 举大葱 / 拿葱 / 握大葱 / 拿着葱 / 道具 / 食物 / holding leek",
+      "count": 1511,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding unworn boots",
+      "zh": "手持未穿的靴子",
+      "desc": "手里拿着脱下的成双靴子",
+      "kw": "手持脱下的靴子 / 拿着脱下的靴子 / 手持靴子 / 拎着脱下的靴子 / 手拿靴子 / 手持物品 / 靴子 / 鞋子 / holding boots",
+      "count": 553,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding unworn dress",
+      "zh": "手持未穿的连衣裙",
+      "desc": "手中拿着脱下的连衣裙",
+      "kw": "手持脱下的连衣裙 / 拿着未穿连衣裙 / 提着连衣裙 / 拿着脱下的裙子 / 手持连衣裙未穿 / 拎着连衣裙 / 手拿脱下的裙子 / 手持裙子未穿 / holding dress",
+      "count": 645,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding unworn scarf",
+      "zh": "手持未系的围巾",
+      "desc": "手中拿着脱下的围巾。",
+      "kw": "拿着围巾 / 手拿脱下的围巾 / 手持未系围巾 / 手持解下的围巾 / 拿着未戴的围巾 / 手拿未围的围巾 / 拿着未穿的围巾 / 动作",
+      "count": 508,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding unworn shoes",
+      "zh": "手持未穿的鞋",
+      "desc": "手中拿着脱下的鞋",
+      "kw": "手拿脱下的鞋 / 拎着鞋 / 提着鞋 / 手持鞋 / 拿鞋 / 手中拿鞋 / 脱鞋手持 / 手持物品 / holding shoe / holding shoes / shoes on hands",
+      "count": 4635,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding unworn skirt",
+      "zh": "手持未穿的裙子",
+      "desc": "手中拿着脱下的裙子。",
+      "kw": "手拿脱下的裙子 / 拿着裙子 / 手持脱下的裙子 / 手拿未穿的裙子 / 拿着未穿裙子 / 手持未穿裙装 / 拿着脱下的裙子 / 手持物品 / holding skirt",
+      "count": 515,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding watering can",
+      "zh": "拿着洒水壶",
+      "desc": "手中拿着洒水壶/浇花壶",
+      "kw": "手持洒水壶 / 手拿洒水壶 / 拿着浇水壶 / 拿着喷壶 / 手持浇花壶 / 拿着洒水器 / 园艺 / 工具",
+      "count": 1452,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding butterfly net",
+      "zh": "握着捕虫网",
+      "desc": "手里拿着捕虫网",
+      "kw": "拿蝴蝶网 / 持捕虫网 / 握捕蝶网 / 手拿虫网 / 拿捕虫网 / 持蝴蝶网 / 拿着捕蝶网 / 道具",
+      "count": 973,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding detached head",
+      "zh": "手持断头",
+      "desc": "手里拿着与身体分离的头",
+      "kw": "手提断头 / 拿着断头 / 手持头颅 / 握着断头 / 拿断头 / 手持斩首 / 手拿断头 / 恐怖 / holding severed head / holding head / holding disembodied head",
+      "count": 2254,
+      "rating": "g",
+      "nsfw": false,
+      "gore": true
+    },
+    {
+      "en": "holding heart (organ)",
+      "zh": "手持心脏",
+      "desc": "手里拿着作为器官的心脏",
+      "kw": "拿着心脏 / 抓心脏 / 拿着心脏器官 / 手持心脏器官 / 握着心脏 / 拿着心脏 (器官) / 拿着 / 器官",
+      "count": 537,
+      "rating": "g",
+      "nsfw": false,
+      "gore": true
+    },
+    {
+      "en": "holding lipstick tube",
+      "zh": "手持口红管",
+      "desc": "手里拿着口红管",
+      "kw": "拿着口红管 / 手握口红管 / 持口红管 / 拿着唇膏管 / 握住唇膏 / 化妆品 / 动作",
+      "count": 2439,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding paint palette",
+      "zh": "手持调色盘",
+      "desc": "手里拿着调色盘",
+      "kw": "手持调色板 / 拿调色板 / 捧调色盘 / 举调色盘 / 托调色盘 / 拿着调色板 / 调色盘 / 绘画工具 / holding palette",
+      "count": 1227,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding picture frame",
+      "zh": "手持相框",
+      "desc": "手里拿着相框，可为空框",
+      "kw": "拿着相框 / 手拿相框 / 捧相框 / 举着相框 / 手持相片框 / 手持照片框 / 拿着照片框 / 手拿照片框",
+      "count": 540,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding sewing needle",
+      "zh": "手持缝衣针",
+      "desc": "手里拿着缝纫用的针",
+      "kw": "拿着缝衣针 / 手握缝针 / 手持缝针 / 拿针 / 持缝纫针 / 持有 / 针",
+      "count": 501,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding tennis racket",
+      "zh": "手持网球拍",
+      "desc": "手中拿着网球拍",
+      "kw": "拿着网球拍 / 手握网球拍 / 手拿网球拍 / 持网球拍 / 握着网球拍 / 网球拍 / 运动",
+      "count": 777,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding unworn helmet",
+      "zh": "手持未戴的头盔",
+      "desc": "手中拿着未戴在头上的头盔。",
+      "kw": "拿着头盔 / 手持未戴头盔 / 拎着头盔 / 抱着头盔 / 拿着未戴的头盔 / 手持物品 / 头盔 / holding helmet",
+      "count": 4825,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding unworn jacket",
+      "zh": "拿着脱下的外套",
+      "desc": "手中拿着未穿上的外套",
+      "kw": "手持未穿的外套 / 手持外套 / 拎着外套 / 拿着外套未穿 / 手拿外套 / 拿着脱掉的外套 / 拿着没穿的外套 / 手持物品 / holding jacket",
+      "count": 3531,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding walkie-talkie",
+      "zh": "手持对讲机",
+      "desc": "手中拿着对讲机",
+      "kw": "拿着对讲机 / 持有对讲机 / 握对讲机 / 拿对讲机 / 手拿对讲机 / 持对讲机 / 手持无线电 / 拿手持电台",
+      "count": 642,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding bamboo steamer",
+      "zh": "手持蒸笼",
+      "desc": "手里端着竹制的蒸笼",
+      "kw": "拿着竹蒸笼 / 手持竹制蒸笼 / 端蒸笼 / 拿着蒸笼 / 中国风 / 厨具",
+      "count": 652,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding baton (weapon)",
+      "zh": "手持警棍",
+      "desc": "手里握着警棍一类的短棍",
+      "kw": "握着警棍 / 拿警棍 / 手持短棍 / 握警棍 / 持警棍 / 手持棍棒 / 拿短棍 / 武器",
+      "count": 366,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding cigarette pack",
+      "zh": "拿着香烟盒",
+      "desc": "手里拿着整盒香烟",
+      "kw": "手持烟盒 / 拿烟盒 / 握着香烟盒 / 拿着整包香烟 / 持烟盒 / 拿着烟盒 / 拿着 / 烟盒 / holding cigarette box",
+      "count": 376,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding clothes hanger",
+      "zh": "拿着衣架",
+      "desc": "手里提着晾晒衣物的衣架",
+      "kw": "手持衣架 / 拎着衣架 / 提着衣架 / 拿衣架 / 手拿衣架 / 握衣架 / 动作 / 拿着",
+      "count": 1371,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding computer mouse",
+      "zh": "手持电脑鼠标",
+      "desc": "手里握着电脑鼠标",
+      "kw": "拿着鼠标 / 握着鼠标 / 手持鼠标 / 拿着电脑鼠标 / 持物 / 动作 / 电脑鼠标 / holding mouse (computer)",
+      "count": 334,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding drawing tablet",
+      "zh": "持有绘图平板电脑",
+      "desc": "手里拿着数位板。",
+      "kw": "拿着数位板 / 手持数位板 / 拿绘图板 / 手捧数位板 / 握着数位板 / 手持绘图板 / 手中拿着绘图板 / 拿着手绘板",
+      "count": 297,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding drinking straw",
+      "zh": "手持吸管",
+      "desc": "手里拿着饮料用的吸管",
+      "kw": "拿着吸管 / 拿吸管 / 握着吸管 / 手持 / 饮品",
+      "count": 571,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding ice cream cone",
+      "zh": "手持蛋筒冰淇淋",
+      "desc": "手里拿着蛋筒冰淇淋",
+      "kw": "拿着甜筒 / 手拿冰淇淋蛋筒 / 手持甜筒 / 拿着甜筒冰淇淋 / 冰淇淋 / 甜筒",
+      "count": 4110,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding makeup palette",
+      "zh": "手持化妆盘",
+      "desc": "手里拿着彩妆盘",
+      "kw": "拿着彩妆盘 / 手拿彩妆盘 / 拿着眼影盘 / 手持眼影盘 / 握着彩妆盘 / 托着彩妆盘 / 化妆",
+      "count": 105,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding paper airplane",
+      "zh": "拿着纸飞机",
+      "desc": "手里拿着纸飞机",
+      "kw": "手持纸飞机 / 拿纸飞机 / 手中纸飞机 / 握住纸飞机 / 持纸飞机 / 纸飞机 / 手持物品",
+      "count": 781,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding pregnancy test",
+      "zh": "手持验孕棒",
+      "desc": "手里拿着验孕棒",
+      "kw": "拿着验孕棒 / 手拿验孕棒 / 握验孕棒 / 手持验孕试纸 / 道具 / 医疗",
+      "count": 946,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "holding remote control",
+      "zh": "手持遥控器",
+      "desc": "手里拿着遥控器",
+      "kw": "拿着遥控器 / 握遥控器 / 手持遥控 / 手拿遥控器 / 拿遥控器 / 持有 / 遥控器 / 动作 / holding remote",
+      "count": 2510,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding stuffed animal",
+      "zh": "抱着毛绒玩具",
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding unworn clothes",
+      "zh": "拎着未穿的衣服",
+      "desc": "手中拿着脱下的衣物。",
+      "kw": "手持未穿的服装 / 拿着脱下的衣服 / 拎着衣服 / 拿未穿衣物 / 手持衣物 / 手持未穿戴的服装 / 手持物品 / 服装 / holding clothes / 手持未穿戴的服装",
+      "count": 42380,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding unworn necktie",
+      "zh": "手持未系的领带",
+      "desc": "手中拿着未系的领带",
+      "kw": "拿着领带 / 手持领带 / 握着未系领带 / 拿未打的领带 / 手持未戴领带 / 握领带 / 松散领带 / 未系领带",
+      "count": 240,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding unworn sandals",
+      "zh": "手持未穿的凉鞋",
+      "desc": "手中拿着脱下的凉鞋",
+      "kw": "拿凉鞋 / 拎凉鞋 / 提凉鞋 / 拿着脱下的凉鞋 / 手持物品 / 凉鞋 / 鞋子 / holding sandals",
+      "count": 779,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding barcode scanner",
+      "zh": "手持条码扫描器",
+      "desc": "手里拿着条码扫描器",
+      "kw": "拿条形码扫描器 / 手持扫码枪 / 拿扫码枪 / 手持扫描器 / 拿条码扫描器 / 持条码扫描器 / 拿着条形码扫描枪 / 持物 / holding scanner",
+      "count": 733,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding cocktail shaker",
+      "zh": "手持调酒壶",
+      "desc": "手里拿着调酒壶",
+      "kw": "拿着调酒壶 / 手拿调酒器 / 手持摇酒壶 / 手拿雪克壶 / 手持鸡尾酒调制器 / 持调酒杯 / 手持调酒器 / 拿着调酒器",
+      "count": 509,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding game controller",
+      "zh": "拿着游戏手柄",
+      "desc": "手里拿着游戏手柄",
+      "kw": "手持游戏手柄 / 拿着手柄 / 握着手柄 / 拿着游戏控制器 / 手持游戏控制器 / 游戏手柄 / 玩游戏 / 动作",
+      "count": 7399,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding removed eyewear",
+      "zh": "手持摘下的眼镜",
+      "desc": "眼镜从脸上摘下拿在手中。",
+      "kw": "拿着摘下的眼镜 / 手持眼镜 / 取下眼镜拿在手里 / 摘下眼镜拿着 / 手拿眼镜 / 拎着眼镜 / 眼镜 / 眼饰 / holding glasses / holding sunglasses / holding eyewear",
+      "count": 11949,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding rocket launcher",
+      "zh": "手持火箭筒",
+      "desc": "手里拿着火箭筒",
+      "kw": "拿着火箭筒 / 持火箭筒 / 握火箭筒 / 扛火箭筒 / 武器 / 军事",
+      "count": 833,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding with chopsticks",
+      "zh": "用筷子夹持",
+      "desc": "用筷子夹着食物等物品",
+      "kw": "用筷子夹 / 筷子夹着 / 以筷子夹取 / 筷子持物 / 用筷子夹住 / 筷子 / 亚洲风",
+      "count": 619,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding halloween bucket",
+      "zh": "手持万圣节桶",
+      "desc": "手里拿着万圣节讨糖桶",
+      "kw": "拿着万圣节桶 / 持万圣节桶 / 万圣节讨糖桶 / 手提万圣节桶 / 万圣节 / 道具 / 动作",
+      "count": 1139,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding microphone stand",
+      "zh": "手持麦克风支架",
+      "desc": "手里拿着麦克风支架",
+      "kw": "拿麦克风架 / 手持麦克风架 / 握着麦克风支架 / 举着麦克风架 / 手持话筒架 / 拿话筒支架 / 持麦克风架 / 扶着麦克风架",
+      "count": 2499,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding calligraphy brush",
+      "zh": "手持毛笔",
+      "desc": "手里握着写毛笔字用的毛笔",
+      "kw": "拿毛笔 / 握着毛笔 / 手拿毛笔 / 执毛笔 / 持毛笔 / 拿着毛笔 / 中国风 / 书法",
+      "count": 1666,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding knife behind back",
+      "zh": "背后藏刀",
+      "desc": "把刀藏在背后，常见于病娇。",
+      "kw": "藏刀于身后 / 持刀藏身后 / 刀藏在背后 / 背后持刀 / 身后藏刀 / 动作 / 持刀 / knife behind back",
+      "count": 197,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding magazine (weapon)",
+      "zh": "手持弹匣",
+      "desc": "手里拿着枪械的可拆卸弹匣",
+      "kw": "拿着弹匣 / 手拿弹匣 / 握住弹匣 / 手持弹夹 / 拿着弹夹 / 手拿弹夹 / 手持武器弹匣 / 握着弹匣",
+      "count": 426,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding sword behind back",
+      "zh": "身后持剑",
+      "desc": "双手在背后握持剑",
+      "kw": "背后持剑 / 剑背身后 / 背后握剑 / 反手握剑于身后 / 持剑在背后 / 剑背在身后 / 背手持剑 / 持剑 / sword behind back",
+      "count": 1893,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding weapon behind back",
+      "zh": "背手持武器",
+      "desc": "双手在背后握着武器",
+      "kw": "背后拿武器 / 背后握武器 / 把武器藏在背后 / 背后持械 / 双手背在身后持武器 / 背后藏着武器 / 背后藏武器 / 姿势 / weapon behind back",
+      "count": 5022,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding polearm behind back",
+      "zh": "长柄武器背在身后",
+      "desc": "把长柄武器背在身后",
+      "kw": "长兵器背在背后 / 长柄武器背在背后 / 把长柄武器背在身后 / 持长柄武器于身后 / 在背后拿着长柄武器 / 姿势 / 武器 / polearm behind back",
+      "count": 1012,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding table tennis paddle",
+      "zh": "手持乒乓球拍",
+      "desc": "手中拿着乒乓球拍。",
+      "kw": "拿着乒乓球拍 / 握着乒乓球拍 / 手拿乒乓球拍 / 持乒乓球拍 / 手握乒乓球拍 / 拿乒乓球拍 / 持乒乓拍 / 乒乓球",
+      "count": 858,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding handheld game console",
+      "zh": "持有手持游戏机",
+      "desc": "手中拿着掌上游戏机",
+      "kw": "拿着掌机 / 手持掌上游戏机 / 拿着掌上游戏机 / 手里拿掌机 / 手持游戏机 / 拿掌机 / 游戏设备",
+      "count": 6847,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding over opposite shoulder",
+      "zh": "搭在对侧肩上",
+      "desc": "把物品扛在对侧肩膀上",
+      "kw": "扛在对侧肩 / 对侧肩扛 / 反肩扛 / 搭在反侧肩上 / 搭在对肩 / 反手搭在对侧肩膀 / 姿势 / 手臂",
+      "count": 988,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "writing",
+      "zh": "书写",
+      "desc": "用笔等工具在表面上写字。",
+      "kw": "写作 / 动笔 / 执笔 / 提笔写字 / 写东西 / 动作",
+      "count": 6806,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "painting",
+      "zh": "绘画",
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "painting (action)",
+      "zh": "绘画（动作）",
+      "desc": "角色正在作画的动作。",
+      "kw": "绘画 / 画画 / 正在画画 / 手持画笔作画 / 绘图 / 涂画 / 绘画动作 / 艺术 / painting",
+      "count": 3197,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "drawing bow",
+      "zh": "拉弓",
+      "desc": "拉弓准备射箭的动作",
+      "kw": "张弓 / 挽弓 / 开弓 / 引弓 / 拉满弓 / 射箭准备 / 拉弓射箭 / 射箭",
+      "count": 3944,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "carrying bag",
+      "zh": "提包",
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "carrying overhead",
+      "zh": "举过头顶搬运",
+      "desc": "把人物或物体举过头顶搬运。",
+      "kw": "高举搬运 / 举在头顶搬运 / 头顶搬运 / 举过头顶 / 姿势 / 动作",
+      "count": 656,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "carrying under arm",
+      "zh": "腋下夹持",
+      "desc": "把人或物夹在腋下携带",
+      "kw": "腋下夹带 / 腋下携物 / 夹带 / 胳膊下夹着 / 腋下夹着 / 携带 / 动作 / 腋下携带",
+      "count": 2961,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "drawing sword",
+      "zh": "拔剑",
+      "desc": "把剑从鞘等物中拔出",
+      "kw": "拔刀 / 抽剑 / 抽刀 / 出鞘 / 剑出鞘 / 刀出鞘 / 拔剑出鞘 / 拔刀出鞘 / 抜刀",
+      "count": 2996,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "dual wielding",
+      "zh": "双持",
+      "desc": "左右手各持一把武器。",
+      "kw": "双刀流 / 二刀流 / 双枪 / 双剑 / 双铳 / 双手各持武器 / 左右开弓 / double wield / dual wield / 二丁拳铳 / 二挺拳铳",
+      "count": 42123,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "drawing on air",
+      "zh": "空中画画",
+      "desc": "在半空中凌空画出图形。",
+      "kw": "凌空画图 / 空中书写 / 指空画画 / 凌空画画 / 在半空中画 / 虚空作画 / 比划画图 / 空中绘图",
+      "count": 528,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "painting toenails",
+      "zh": "涂脚趾甲",
+      "desc": "给自己或他人涂脚趾甲油",
+      "kw": "涂脚趾甲油 / 涂趾甲 / 给脚趾甲上色 / 涂脚指甲油 / 脚趾美甲 / 美甲 / 脚部护理",
+      "count": 162,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "drawing on fourth wall",
+      "zh": "在第四面墙上涂画",
+      "desc": "角色在第四面墙上书写或涂画",
+      "kw": "在第四面墙写字 / 第四面墙涂鸦 / 打破第四面墙 / 在第四面墙上画 / 在镜头上涂画 / 在屏幕上涂画 / 第四面墙画画 / 在第四面墙上绘画 / writing on fourth wall / painting on fourth wall",
+      "count": 532,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "drawing on another's face",
+      "zh": "在他人的脸上涂鸦",
+      "desc": "在别人脸上涂画或写字，常作为恶作剧。",
+      "kw": "在别人脸上画画 / 脸上涂鸦 / 画在他人脸上 / 在别人脸上写字 / 脸部恶作剧涂画 / 在他人的脸上画画 / 恶作剧 / 互动 / writing on another's face / face painting",
+      "count": 1084,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "glass writing",
+      "zh": "玻璃上写字",
+      "desc": "用手指在起雾的玻璃或镜面上写字。",
+      "kw": "窗上写字 / 玻璃写字 / 雾气写字 / 镜面写字 / 哈气写字 / 玻璃涂鸦 / 玻璃上画字 / 窗户写字 / window writing",
+      "count": 844,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding bass guitar",
+      "zh": "手持贝斯",
+      "desc": "手里拿着低音吉他贝斯",
+      "kw": "拿着贝斯 / 手持低音吉他 / 拿着低音吉他 / 抱贝斯 / 拿贝斯 / 贝斯 / 乐器",
+      "count": 1513,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding magnifying glass",
+      "zh": "手持放大镜",
+      "desc": "手里拿着放大镜",
+      "kw": "拿着放大镜 / 手握放大镜 / 持放大镜 / 举着放大镜 / 拿着凸透镜 / 动作 / 侦探道具",
+      "count": 2436,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holding sex toy",
+      "zh": "拿着性玩具",
+      "desc": "手里拿着性玩具",
+      "kw": "手持性玩具 / 握住性玩具 / 手拿性玩具 / 拿着自慰器 / 手持按摩棒 / 握着假阳具 / 拿假阳具 / 手握性玩具 / holding dildo",
+      "count": 5281,
+      "rating": "q",
+      "nsfw": true
+    },
+    {
+      "en": "holding an umbrella against the wind",
+      "zh": "顶着风撑着伞",
+      "rating": "g",
+      "nsfw": false,
+      "isPhrase": true
+    },
+    {
+      "en": "holding a warm cup with both hands on a cold day",
+      "zh": "冷天里双手捧着一杯热饮",
+      "rating": "g",
+      "nsfw": false,
+      "isPhrase": true
+    }
+  ]
+}

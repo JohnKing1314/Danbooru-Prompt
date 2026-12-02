@@ -1,0 +1,12 @@
+{
+  "id": "uncategorized",
+  "name": "其他待整理",
+  "icon": "📌",
+  "parentId": "concept_meta_group",
+  "level": 2,
+  "order": 6,
+  "file": "concept_meta_group/concept_meta_group_uncategorized.json",
+  "updatedAt": "2026-12-02T06:01:47.921Z",
+  "children": [],
+  "tags": []
+}

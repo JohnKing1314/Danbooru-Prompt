@@ -1,0 +1,1325 @@
+{
+  "id": "body_markings",
+  "name": "纹身与身体印记",
+  "icon": "🖋️",
+  "parentId": "outfit_group",
+  "level": 2,
+  "order": 17,
+  "file": "outfit_group/outfit_group_body_markings.json",
+  "updatedAt": "2026-12-02T06:01:47.859Z",
+  "children": [],
+  "tags": [
+    {
+      "en": "tattoo",
+      "zh": "纹身",
+      "desc": "在皮肤上永久着色绘成的图案或符号",
+      "kw": "刺青 / 纹身图案 / 纹身花纹 / 刺花 / 纹身彩绘 / 纹绘 / 身体装饰 / 文身 / tattoos / tatoo / タトゥー",
+      "count": 219395,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "no tattoo",
+      "zh": "无纹身",
+      "desc": "通常有纹身的角色被画成无纹身。",
+      "kw": "没有纹身 / 去除纹身 / 抹去纹身 / 无刺青 / 没有刺青 / 纹身缺失 / 无纹身版本 / 无标记",
+      "count": 227,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "arm tattoo",
+      "zh": "手臂纹身",
+      "desc": "纹在手臂上的纹身。",
+      "kw": "胳膊纹身 / 手臂刺青 / 胳膊刺青 / 臂纹 / 臂部纹身 / 花臂 / 纹身",
+      "count": 43559,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "ass tattoo",
+      "zh": "屁股纹身",
+      "desc": "纹在臀部的纹身",
+      "kw": "臀部纹身 / 屁股刺青 / 臀部刺青 / 屁屁纹身 / 尻纹身 / 纹身 / 身体标记",
+      "count": 1454,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "eye tattoo",
+      "zh": "眼睛纹身",
+      "desc": "眼睛图案的纹身",
+      "kw": "眼球纹身 / 眼睛图案纹身 / 眼睛刺青 / 眼部纹身 / 纹身 / 身体标记",
+      "count": 748,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "hip tattoo",
+      "zh": "臀部纹身",
+      "desc": "位于胯侧腰臀部位的纹身。",
+      "kw": "胯部纹身 / 腰臀纹身 / 臀部刺青 / 髋部纹身 / 纹身 / 身体部位",
+      "count": 954,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "leg tattoo",
+      "zh": "腿部纹身",
+      "desc": "位于腿部的纹身",
+      "kw": "腿纹身 / 大腿纹身 / 小腿纹身 / 腿部刺青 / 纹身 / 身体装饰 / thigh tattoo",
+      "count": 15815,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "sun tattoo",
+      "zh": "太阳纹身",
+      "desc": "太阳符号形状的纹身。",
+      "kw": "太阳纹 / 日纹身 / 太阳图腾纹身 / 旭日纹身 / 日光纹身 / 太阳刺青 / 纹身太阳 / 纹身 / sun tattoos",
+      "count": 1997,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "back tattoo",
+      "zh": "背部纹身",
+      "desc": "纹在背部的纹身",
+      "kw": "背纹身 / 后背纹身 / 背部刺青 / 背后纹身 / 背部纹身图案 / 纹身 / 身体标记 / 装饰",
+      "count": 5926,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "hair tattoo",
+      "zh": "头发纹身",
+      "desc": "印在头发上的纹身",
+      "kw": "发纹身 / 发丝纹身 / 头发上的纹身 / 毛发纹身 / 发上纹身 / 纹身 / 发饰",
+      "count": 524,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "hand tattoo",
+      "zh": "手部纹身",
+      "desc": "纹在手部的纹身。",
+      "kw": "手纹身 / 手上纹身 / 手背纹身 / 手心纹身 / 手掌纹身 / 手部刺青 / 手上刺青 / 纹身",
+      "count": 4547,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "head tattoo",
+      "zh": "头部纹身",
+      "desc": "纹在头部皮肤上的纹身",
+      "kw": "头皮纹身 / 头纹 / 头顶纹身 / 头部刺青 / 头发下的纹身 / 纹身 / 身体装饰",
+      "count": 594,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "neck tattoo",
+      "zh": "脖子纹身",
+      "desc": "位于脖子或颈部的纹身",
+      "kw": "颈部纹身 / 脖颈纹身 / 颈纹身 / 脖子刺青 / 颈部刺青 / 纹身",
+      "count": 13473,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "star tattoo",
+      "zh": "星形纹身",
+      "desc": "纹在身上的星形图案",
+      "kw": "星星纹身 / 星形刺青 / 星星刺青 / 五角星纹身 / 星状纹身 / 星形纹身图案 / 纹身 / 星星",
+      "count": 2471,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "wing tattoo",
+      "zh": "翅膀纹身",
+      "desc": "常纹在背后、形似翅膀的纹身",
+      "kw": "翅膀刺青 / 翼形纹身 / 羽翼纹身 / 背翅纹身 / 纹身 / 身体艺术",
+      "count": 216,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "womb tattoo",
+      "zh": "子宫纹身",
+      "rating": "q",
+      "nsfw": true
+    },
+    {
+      "en": "cheek tattoo",
+      "zh": "脸颊纹身",
+      "desc": "脸颊或眼睛下方的纹身图案。",
+      "kw": "眼下纹身 / 脸部纹身 / 面颊纹身 / 颧骨纹身 / 脸颊刺青 / 脸部刺青 / 面部纹身 / 纹身 / tattoo under eye",
+      "count": 1017,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "chest tattoo",
+      "zh": "胸口纹身",
+      "desc": "位于上胸部的纹身，男性可延伸至腹部。",
+      "kw": "胸部纹身 / 前胸纹身 / 胸膛纹身 / 上胸纹身 / 胸口刺青 / 胸部刺青 / 纹身 / 身体装饰",
+      "count": 21148,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "cloud tattoo",
+      "zh": "云纹身",
+      "desc": "云朵图案的纹身",
+      "kw": "云朵纹身 / 云彩纹身 / 云图案纹身 / 云纹刺青 / 祥云纹身 / 云团纹身 / 纹身",
+      "count": 1171,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "cross tattoo",
+      "zh": "十字纹身",
+      "desc": "十字形状的纹身。",
+      "kw": "十字形纹身 / 十字刺青 / 十字架纹身 / 十字图案纹身 / 横竖纹身 / 纹身 / 宗教",
+      "count": 1150,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "heart tattoo",
+      "zh": "心形纹身",
+      "desc": "爱心形状的纹身",
+      "kw": "爱心纹身 / 心型纹身 / 爱心刺青 / 心形刺青 / 爱心标志纹身 / 纹身",
+      "count": 6897,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "pubic tattoo",
+      "zh": "私处纹身",
+      "desc": "位于阴部或耻骨上方的纹身，常称为淫纹。",
+      "kw": "淫纹 / 耻丘纹身 / 下腹纹身 / 子宫纹身 / 小腹纹身 / 纹身 / 身体艺术 / crotch tattoo / womb tattoo / 淫紋",
+      "count": 20333,
+      "rating": "q",
+      "nsfw": true
+    },
+    {
+      "en": "skull tattoo",
+      "zh": "骷髅纹身",
+      "desc": "骷髅图案的纹身",
+      "kw": "骷髅刺青 / 骷髅头纹身 / 骷髅头刺青 / 骷髅图案纹身 / 骷髅图案刺青 / 纹身 / 骷髅",
+      "count": 524,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "snake tattoo",
+      "zh": "蛇纹身",
+      "desc": "蛇形图案的纹身。",
+      "kw": "蛇形纹身 / 蛇刺青 / 蛇图案纹身 / 蛇纹身图案 / 蛇形刺青 / 纹身 / 蛇",
+      "count": 1139,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "spade tattoo",
+      "zh": "黑桃纹身",
+      "desc": "黑桃形状或图案的纹身。",
+      "kw": "黑桃刺青 / 黑桃图案纹身 / 黑桃形状纹身 / 黑桃纹章 / ♠纹身 / 纹身 / 标记",
+      "count": 1184,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "breast tattoo",
+      "zh": "胸部纹身",
+      "desc": "位于乳房上的纹身",
+      "kw": "乳房纹身 / 胸口纹身 / 胸部刺青 / 乳房刺青 / 奶子纹身 / 胸纹 / 胸口刺青 / 纹身 / tattooed breast",
+      "count": 9205,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "dragon tattoo",
+      "zh": "龙纹身",
+      "desc": "龙图案的纹身",
+      "kw": "龙纹 / 龙纹刺青 / 龙形纹身 / 龙图案纹身 / 龙刺青 / 中国龙纹身 / 纹身 / 中国风",
+      "count": 1127,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "facial tattoo",
+      "zh": "面部纹身",
+      "desc": "位于面部的纹身。",
+      "kw": "脸上纹身 / 面部刺青 / 脸部纹身 / 面部图腾 / 面纹 / 脸纹 / 面部刺花 / 纹身 / facial tattoos / face tattoo",
+      "count": 23675,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "finger tattoo",
+      "zh": "手指纹身",
+      "desc": "位于手指上的纹身。",
+      "kw": "手指刺青 / 指上纹身 / 指节纹身 / 手指上的纹身 / 指部纹身 / 指头纹身 / 纹身 / 身体艺术",
+      "count": 1067,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "flower tattoo",
+      "zh": "花纹身",
+      "desc": "花朵形状的纹身图案",
+      "kw": "花朵纹身 / 花形刺青 / 刺花 / 花卉纹身 / 纹身 / 花纹",
+      "count": 4955,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "number tattoo",
+      "zh": "编号纹身",
+      "desc": "以数字为图案的纹身",
+      "kw": "数字刺青 / 号码纹身 / 数字图案纹身 / 数字文身 / 数字纹身图案 / 纹身 / 身体装饰",
+      "count": 15786,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "spider tattoo",
+      "zh": "蜘蛛纹身",
+      "desc": "蜘蛛图案的纹身",
+      "kw": "蜘蛛刺青 / 蜘蛛图案纹身 / 蜘蛛图案刺青 / 蜘蛛纹身图案 / 纹身 / 蜘蛛图案",
+      "count": 525,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "tribal tattoo",
+      "zh": "部落纹身",
+      "desc": "部落风格的纹身。",
+      "kw": "部落图腾纹身 / 原始部落刺青 / 部落风格纹身 / 原住民纹身 / 部落刺青 / 纹身 / 部落风格",
+      "count": 1694,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "barcode tattoo",
+      "zh": "条形码纹身",
+      "desc": "条形码图案的纹身",
+      "kw": "条码纹身 / 条形码刺青 / 条码刺青 / 纹身",
+      "count": 5274,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "glowing tattoo",
+      "zh": "发光纹身",
+      "desc": "发出光芒的纹身",
+      "kw": "发光刺青 / 荧光纹身 / 亮纹身 / 夜光纹身 / 发光刺身 / 荧光刺青 / 纹身 / 魔法效果",
+      "count": 2245,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "stomach tattoo",
+      "zh": "腹部纹身",
+      "desc": "纹在腹部而非耻骨上方的纹身",
+      "kw": "腹纹身 / 肚子纹身 / 腹部刺青 / 小腹纹身 / 肚皮纹身 / 腹上纹身 / 肚脐周围纹身 / 纹身",
+      "count": 10012,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "forehead tattoo",
+      "zh": "额头纹身",
+      "desc": "刺在额头上的纹身",
+      "kw": "额纹身 / 额头刺青 / 额刺青 / 额上纹身 / 前额纹身 / 额部刺青 / 纹身 / 面部装饰",
+      "count": 4140,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "shoulder tattoo",
+      "zh": "肩部纹身",
+      "desc": "位于肩膀或上臂处的纹身",
+      "kw": "肩膀纹身 / 肩上纹身 / 肩头纹身 / 肩部刺青 / 纹身",
+      "count": 26874,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "teardrop tattoo",
+      "zh": "泪珠纹身",
+      "desc": "泪滴形状的纹身，常暗示入狱或杀人记录。",
+      "kw": "泪滴纹身 / 泪痕纹身 / 眼泪纹身 / 泪珠刺青 / 泪滴刺青 / 哭泣纹身 / 泪痕刺青 / 纹身",
+      "count": 2039,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "butterfly tattoo",
+      "zh": "蝴蝶纹身",
+      "desc": "蝴蝶图案的纹身",
+      "kw": "蝴蝶刺青 / 蝴蝶纹绣 / 蝴蝶图腾 / 纹身 / 身体装饰",
+      "count": 1492,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "full-body tattoo",
+      "zh": "全身纹身",
+      "desc": "覆盖身体三分之二以上的纹身",
+      "kw": "全身刺青 / 通体纹身 / 大面积纹身 / 满身纹身 / 全身纹绣 / 纹身 / 身体标记 / full body tattoo",
+      "count": 2758,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "winged heart tattoo",
+      "zh": "带翼心形纹身",
+      "desc": "带翅膀心形图案的纹身",
+      "kw": "翅膀心形纹身 / 带翅膀爱心纹身 / 飞翔心纹身 / 天使心纹身 / 带翅膀的心形纹身 / 纹身 / 图案",
+      "count": 1725,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "red tattoo",
+      "zh": "红色纹身",
+      "desc": "颜色为红色的纹身",
+      "kw": "红色刺青 / 红纹身 / 红刺青 / 红色纹身图案 / 纹身 / 身体装饰",
+      "count": 5866,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "pink tattoo",
+      "zh": "粉色纹身",
+      "desc": "粉色线条的刺青，纹在皮肤上作装饰",
+      "kw": "粉红色纹身 / 粉色刺青 / 粉红色刺青 / 粉色纹身图案 / 粉色刺身 / 纹身",
+      "count": 666,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "tramp stamp",
+      "zh": "腰臀纹身",
+      "desc": "位于后腰或股沟上方的纹身",
+      "kw": "后腰刺青 / 臀部上方纹身 / 腰窝纹身 / 股沟纹身 / 下背纹身 / 腰间纹身 / 腰后纹身 / 纹身",
+      "count": 476,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "tattoo sleeve",
+      "zh": "花臂",
+      "desc": "覆盖手臂或腿部大部分的大面积纹身",
+      "kw": "花臂纹身 / 满臂纹身 / 纹身袖 / 手臂大面积纹身 / 纹身花臂 / 纹身 / 全臂纹身",
+      "count": 512,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "pubic tattoo through clothing",
+      "zh": "透衣阴部纹身",
+      "desc": "通过薄衣隐约透出的阴部纹身图案。",
+      "kw": "透衣淫纹 / 纹身 / 透视",
+      "count": 1074,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "tally",
+      "zh": "正字标记",
+      "desc": "用来计数的记号，西方用四竖加一斜线，东亚用正字",
+      "kw": "正字 / 画正字 / 计分记号 / 计数记号 / 正字计数 / 划记 / 划线计数 / 五划计数 / tallies / tally marks / 正の字",
+      "count": 5988,
+      "rating": "q",
+      "nsfw": true
+    },
+    {
+      "en": "hickey",
+      "zh": "吻痕",
+      "desc": "吸吮皮肤留下的吻痕",
+      "kw": "草莓 / 种草莓 / 吸痕 / 吻印 / 痕迹 / 身体标记 / キスマーク / 키스마크",
+      "count": 6662,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "branded",
+      "zh": "烙印",
+      "desc": "人或动物身上带有烙印标记。",
+      "kw": "火印 / 烙痕 / 烫印 / 被打烙印 / 有烙印 / 烙印标记 / 烙铁印",
+      "count": 626,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "spanked",
+      "zh": "屁股巴掌印",
+      "desc": "臀部因被打而留下的掌印或红痕",
+      "kw": "臀部被打 / 屁股红印 / 被打出掌印 / 打屁股痕迹 / 打屁股 / 惩罚 / red butt / slap mark on ass / 屁股上的巴掌印 / スパンキング",
+      "count": 7154,
+      "rating": "q",
+      "nsfw": true
+    },
+    {
+      "en": "handprint",
+      "zh": "手印",
+      "desc": "手接触表面后留下的痕迹",
+      "kw": "手掌印 / 手痕 / 掌印 / 手印痕迹 / 痕迹 / hand print",
+      "count": 1949,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "rope marks",
+      "zh": "绳缚痕迹",
+      "desc": "被绳索捆绑后皮肤上留下的勒痕",
+      "kw": "绳痕 / 绳子勒痕 / 捆绑痕迹 / 绳印 / 绳索勒痕 / 绳缚印 / 绳子印痕 / 痕迹 / 縄痕",
+      "count": 537,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "whip marks",
+      "zh": "鞭痕",
+      "desc": "被鞭打后留在皮肤上的鞭痕",
+      "kw": "鞭打痕迹 / 鞭伤 / 鞭痕印记 / 抽打伤痕 / 鞭笞痕 / 伤痕 / whipmarks / 鞭迹",
+      "count": 1233,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "shibari marks",
+      "zh": "绳痕",
+      "desc": "绳缚后皮肤上的绳索勒痕",
+      "kw": "捆绑痕迹 / 勒痕 / 绳子勒痕 / 束缚痕迹 / 龟甲缚痕迹",
+      "count": 55,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "body writing",
+      "zh": "身体书写",
+      "desc": "写在人体上的文字或数字",
+      "kw": "身体涂鸦 / 身体文字 / 体写 / 身上写字 / 体表写字 / 身体涂写 / 涂鸦 / writing on body / text on body / 身体に落書き / 体に落書き",
+      "count": 15978,
+      "rating": "q",
+      "nsfw": true
+    },
+    {
+      "en": "bodypaint",
+      "zh": "人体彩绘",
+      "desc": "涂在身体上的颜料图案",
+      "kw": "身体彩绘 / 体绘 / 身体涂鸦 / 身体作画 / 身体绘画 / 彩绘 / 身体艺术 / body paint / ボディペイント",
+      "count": 7444,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "facepaint",
+      "zh": "脸部彩绘",
+      "desc": "画在脸上的颜料图案或标记",
+      "kw": "面部彩绘 / 脸彩 / 脸部涂鸦 / 脸上彩绘 / 脸绘 / 面部涂鸦 / 脸上画彩 / 脸部涂装 / face paint / フェイスペイント / 顔に落書き",
+      "count": 18595,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "war paint",
+      "zh": "战纹",
+      "desc": "为战斗等目的在脸部和身体涂绘的图案。",
+      "kw": "战斗涂装 / 面部战纹 / 面纹 / 战争彩绘 / 战妆 / 战斗脸绘",
+      "count": 82,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "face paint",
+      "zh": "面部彩绘",
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "naked paint",
+      "zh": "裸体彩绘",
+      "desc": "全裸仅以身体彩绘充当衣物。",
+      "kw": "裸体绘画 / 身体彩绘 / 人体彩绘 / 裸身彩绘 / 裸体涂鸦 / 身体艺术 / 裸体",
+      "count": 719,
+      "rating": "q",
+      "nsfw": true
+    },
+    {
+      "en": "whisker marks",
+      "zh": "胡须纹",
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "body markings",
+      "zh": "身体花纹",
+      "desc": "皮肤上非痣非雀斑的特殊纹样",
+      "kw": "身体标记 / 体纹 / 皮肤纹样 / 身上花纹 / 身体纹路 / 纹身 / 标记",
+      "count": 17363,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "painted clothes",
+      "zh": "人体彩绘衣服",
+      "desc": "画在身上看起来像衣服的人体彩绘。",
+      "kw": "身体彩绘衣服 / 彩绘服装 / 画上去的衣服 / 人体彩绘衣物 / 画在身上的衣服 / 人体彩绘 / 体绘服装 / 假衣服 / paint clothes",
+      "count": 904,
+      "rating": "q",
+      "nsfw": true
+    },
+    {
+      "en": "sticker on face",
+      "zh": "面部贴纸",
+      "desc": "贴在脸上的贴纸",
+      "kw": "贴纸在脸上 / 脸颊贴纸 / 脸上装饰贴纸 / 脸部贴纸 / 面颊贴纸 / 贴在脸上的贴纸 / 面部装饰贴 / sticker on cheek / cheek ornament / cheek sticker",
+      "count": 5526,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "lipstick mark",
+      "zh": "唇印",
+      "desc": "接吻后留在表面的唇形口红印",
+      "kw": "口红痕迹 / 唇膏印 / 口印 / 吻痕 / 唇彩印 / 红唇印 / 痕迹 / キスマーク",
+      "count": 9296,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "too many lipstick marks",
+      "zh": "唇印过多",
+      "desc": "被亲得满身口红印的角色",
+      "kw": "满身口红印 / 大量口红印 / 许多口红印 / 唇印 / 痕迹",
+      "count": 174,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "lipstick mark on arm",
+      "zh": "手臂上的唇印",
+      "desc": "手臂被亲吻后留下的口红唇印",
+      "kw": "胳膊上的口红印 / 手臂唇印 / 手臂口红痕迹 / 臂上口红印 / 口红印 / 标记",
+      "count": 199,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "lipstick mark on ass",
+      "zh": "屁股上的唇印",
+      "desc": "臀部上的口红印",
+      "kw": "屁股口红印 / 臀上口红印 / 臀部唇印 / 屁股唇印 / 臀部口唇印 / 臀部吻痕 / 唇印",
+      "count": 390,
+      "rating": "q",
+      "nsfw": true
+    },
+    {
+      "en": "lipstick mark on ear",
+      "zh": "耳上的唇印",
+      "count": 13,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "lipstick mark on leg",
+      "zh": "腿部唇印",
+      "desc": "腿部被亲吻后留下的口红唇印",
+      "kw": "腿部口红印 / 腿上唇印 / 腿上的唇印 / 腿上的口红痕迹 / 口红印 / 痕迹",
+      "count": 493,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "lipstick mark on anus",
+      "zh": "肛门唇印",
+      "desc": "肛门处留下的口红印",
+      "kw": "肛门口红印子 / 肛门上的口红印 / 肛红印 / 菊花口红印 / 后穴口红印",
+      "count": 94,
+      "rating": "q",
+      "nsfw": true
+    },
+    {
+      "en": "lipstick mark on back",
+      "zh": "背部唇印",
+      "count": 40,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "lipstick mark on face",
+      "zh": "脸上的唇印",
+      "desc": "脸被亲吻后留下的口红唇印",
+      "kw": "脸上唇印 / 脸颊口红印 / 脸上口红痕 / 口红唇印在脸上 / 脸部口红印 / 脸上有口红印 / 唇膏印 / lipstick mark on cheek",
+      "count": 2169,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "lipstick mark on foot",
+      "zh": "足部唇印",
+      "count": 20,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "lipstick mark on hair",
+      "zh": "头发上的唇印",
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "lipstick mark on hand",
+      "zh": "手背唇印",
+      "desc": "手上有口红印。",
+      "kw": "手上有口红印 / 口红印在手上 / 唇印在手 / 手部唇印 / 手上有唇印 / 口红印手上 / 唇印在手上",
+      "count": 58,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "lipstick mark on lips",
+      "zh": "双唇上的唇印",
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "lipstick mark on neck",
+      "zh": "脖子上的口红印",
+      "desc": "脖子被亲吻后留下的口红唇印。",
+      "kw": "脖子上的唇印 / 颈部口红印 / 脖子唇印 / 吻痕口红印 / 口红印 / 痕迹",
+      "count": 686,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "lipstick mark on chest",
+      "zh": "胸口唇印",
+      "desc": "留在胸部的口红印",
+      "kw": "胸口口红印 / 胸部唇印 / 胸前口红印 / 胸部口红印 / 胸口的唇印 / 唇印 / 身体标记",
+      "count": 360,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "lipstick mark on mouth",
+      "zh": "嘴部唇印",
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "lipstick mark on penis",
+      "zh": "阴茎唇印",
+      "desc": "口交或亲吻后留在阴茎上的口红印",
+      "kw": "阴茎口红痕 / 鸡巴上的口红印 / 丁丁唇印 / 肉棒口红印 / 龟头唇印 / 口红痕迹 / 性标记",
+      "count": 2166,
+      "rating": "q",
+      "nsfw": true
+    },
+    {
+      "en": "lipstick mark on pussy",
+      "zh": "阴部唇印",
+      "desc": "阴部上的口红印",
+      "kw": "阴户口红印 / 私处口红印 / 阴唇口红印 / 口红印在阴部",
+      "count": 89,
+      "rating": "q",
+      "nsfw": true
+    },
+    {
+      "en": "lipstick mark on armpit",
+      "zh": "腋下唇印",
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "lipstick mark on breast",
+      "zh": "胸口唇印",
+      "desc": "乳房上的口红印",
+      "kw": "乳房上的口红印 / 胸部口红印 / 奶子口红印 / 胸脯口红印 / 胸部的口红印 / 标记 / 身体标记",
+      "count": 652,
+      "rating": "q",
+      "nsfw": true
+    },
+    {
+      "en": "lipstick mark on clothes",
+      "zh": "衣物上的口红印",
+      "count": 40,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "lipstick mark on stomach",
+      "zh": "腹部唇印",
+      "desc": "腹部上的口红印",
+      "kw": "腹部的口红印 / 肚子上的口红印 / 肚皮口红印 / 肚子上唇印 / 腹部口红痕迹 / 肚子上的唇印 / 唇印",
+      "count": 552,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "lipstick mark on forehead",
+      "zh": "额头唇印",
+      "desc": "额头上的口红印。",
+      "kw": "额头有口红印 / 额头沾口红 / 脑门口红印",
+      "count": 94,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "lipstick mark on shoulder",
+      "zh": "肩部唇印",
+      "desc": "肩膀上的口红印",
+      "kw": "肩部口红印 / 肩膀口红印 / 肩上唇印 / 肩膀上有口红印 / 肩头口红印 / 肩膀上的唇印 / 唇印",
+      "count": 223,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "lipstick mark on testicles",
+      "zh": "睾丸上的唇印",
+      "desc": "口交或亲吻睾丸后留下的口红印。",
+      "kw": "蛋蛋上的口红印 / 睾丸口红印 / 阴囊口红痕 / 唇印 / 痕迹",
+      "count": 977,
+      "rating": "q",
+      "nsfw": true
+    },
+    {
+      "en": "lipstick mark on collarbone",
+      "zh": "锁骨唇印",
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "makeup",
+      "zh": "化妆",
+      "desc": "角色脸上的彩妆或化妆效果。",
+      "kw": "彩妆 / 妆容 / 浓妆 / 淡妆 / 化妆品 / 涂脂抹粉 / 美妆 / make up / make-up / 化粧 / メイク",
+      "count": 194979,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "gyaru makeup",
+      "zh": "辣妹妆",
+      "desc": "辣妹风的浓密睫毛与浅色眼妆",
+      "kw": "辣妹妆容 / 涩谷辣妹妆 / GAL妆 / 辣妹风妆容 / 日系辣妹妆 / 日本风格 / 妆容",
+      "count": 223,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "runny makeup",
+      "zh": "晕妆",
+      "desc": "因泪水、雨水等导致妆容晕开流淌。",
+      "kw": "哭花妆 / 妆花了 / 妆容晕开 / 哭花的妆 / 睫毛膏晕开 / 泪痕花妆 / 化妆 / ruined makeup / mascara smear",
+      "count": 3993,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "glitter makeup",
+      "zh": "闪粉妆",
+      "desc": "用亮片点缀的妆容。",
+      "kw": "亮片妆容 / 闪光妆 / 珠光妆 / 亮粉妆 / 闪片妆 / 妆容",
+      "count": 350,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "mascara",
+      "zh": "睫毛膏",
+      "desc": "使用或可见睫毛膏的浓密睫毛",
+      "kw": "睫毛液 / 睫毛膏妆 / 睫毛膏效果 / 刷睫毛膏 / 眼睛 / 化妆 / 美睫 / マスカラ / 마스카라",
+      "count": 5843,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "nail art",
+      "zh": "美甲",
+      "desc": "在指甲上绘制图案或装饰的美甲。",
+      "kw": "指甲彩绘 / 指甲艺术 / 花式美甲 / 指甲装饰 / 美容",
+      "count": 3659,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "eyeliner",
+      "zh": "眼线",
+      "desc": "沿睫毛线描绘的眼部妆容",
+      "kw": "眼线妆 / 眼线妆容 / 猫眼线 / 眼线描绘 / 化妆 / 眼妆 / アイライン / アイライナー / 眼線 / 아이라이너",
+      "count": 47311,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "red eyeliner",
+      "zh": "红色眼线",
+      "desc": "沿睫毛根部描画的红色眼线",
+      "kw": "红眼线 / 红色眼线笔 / 红色眼线液 / 红眼线妆 / 红色眼妆 / 红眼线描画 / 眼线 / 眼妆",
+      "count": 21374,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "blue eyeliner",
+      "zh": "蓝色眼线",
+      "desc": "沿眼缘描画的蓝色眼线",
+      "kw": "蓝眼线 / 蓝色眼线笔 / 蓝色眼线妆容 / 眼线 / 化妆品",
+      "count": 1046,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "pink eyeliner",
+      "zh": "粉色眼线",
+      "desc": "画在眼周的粉色眼线",
+      "kw": "粉红眼线 / 粉红色眼线 / 桃色眼线 / 化妆 / 眼妆",
+      "count": 855,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "black eyeliner",
+      "zh": "黑色眼线",
+      "desc": "描画在眼睑边缘的黑色眼线",
+      "kw": "黑色眼线笔 / 眼线 / 黑眼线 / 上挑眼线 / 黑色眼影线 / 化妆",
+      "count": 2576,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "orange eyeliner",
+      "zh": "橙色眼线",
+      "desc": "橙色眼线化妆品",
+      "kw": "橘色眼线 / 橙眼线 / 橘色眼线笔 / 眼线 / 眼妆 / 化妆品",
+      "count": 780,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "purple eyeliner",
+      "zh": "紫色眼线",
+      "desc": "画在眼周的紫色眼线",
+      "kw": "紫色眼线笔 / 紫眼线 / 紫色眼影线 / 紫色眼线妆 / 紫色眼线液 / 眼线 / 化妆",
+      "count": 505,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "lipgloss",
+      "zh": "唇彩",
+      "desc": "让嘴唇有光泽的唇彩。",
+      "kw": "唇蜜 / 唇釉 / 亮唇彩 / 光泽唇彩 / 润唇彩 / 唇部光泽 / 化妆 / 唇部 / リップグロス / 립글로스",
+      "count": 1716,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "lipstick",
+      "zh": "口红",
+      "desc": "涂在嘴唇上的口红",
+      "kw": "唇膏 / 唇彩 / 唇釉 / 唇蜜 / 口脂 / 化妆 / 唇妆 / 口红（颜色） / カラーリップ / 口紅 / 립스틱",
+      "count": 76888,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "smeared lipstick",
+      "zh": "晕开的口红",
+      "desc": "口红糊开蹭到脸上的状态。",
+      "kw": "口红晕开 / 口红糊了 / 口红蹭花 / 口红晕染 / 嘴唇口红糊开 / 花掉的口红 / 口红弄花 / 化妆品",
+      "count": 1094,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "eyeshadow",
+      "zh": "眼影",
+      "desc": "涂在眼皮上的粉末状眼妆",
+      "kw": "眼影粉 / 眼妆 / 眼影膏 / 彩色眼影 / 眼部化妆 / 化妆品 / eye shadow / アイシャドウ",
+      "count": 75658,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "smokey eyeshadow",
+      "zh": "烟熏眼影",
+      "desc": "用深色晕染出烟熏效果的眼影。",
+      "kw": "烟熏妆眼影 / 烟熏眼妆 / 烟熏色眼影 / 深邃眼影 / smokey eye",
+      "count": 91,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "mismatched eyeshadow",
+      "zh": "不对称眼影",
+      "count": 45,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "red eyeshadow",
+      "zh": "红色眼影",
+      "desc": "涂在上眼皮处的红色眼影",
+      "kw": "红眼影 / 红色眼妆 / 红色眼影妆 / 红色眼部彩妆 / 眼妆 / 化妆",
+      "count": 22171,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "aqua eyeshadow",
+      "zh": "水蓝色眼影",
+      "desc": "水色（蓝绿色）的眼影",
+      "kw": "蓝绿色眼影 / 水蓝眼影 / 浅蓝眼影 / 湖蓝眼影 / 眼影 / 化妆",
+      "count": 588,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "blue eyeshadow",
+      "zh": "蓝色眼影",
+      "desc": "涂在眼皮上的蓝色眼影",
+      "kw": "蓝眼影 / 蓝色眼影妆 / 蓝色彩妆眼影 / 天蓝色眼影 / 深蓝眼影 / 眼影 / 化妆品",
+      "count": 6234,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "grey eyeshadow",
+      "zh": "灰色眼影",
+      "desc": "眼影颜色为灰色",
+      "kw": "灰眼影 / 灰色眼妆 / 灰色眼影色 / 眼影 / 化妆品",
+      "count": 1146,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "pink eyeshadow",
+      "zh": "粉色眼影",
+      "desc": "涂在眼皮上的粉色眼影",
+      "kw": "粉红眼影 / 粉红色眼影 / 粉眼影 / 粉色眼妆 / 粉红色眼妆 / 眼影 / 化妆品",
+      "count": 6814,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "black eyeshadow",
+      "zh": "黑色眼影",
+      "desc": "涂在眼睑上的黑色眼影。",
+      "kw": "黑眼影 / 黑色眼妆 / 黑色眼影妆 / 黑色眼彩 / 黑眼影色 / 黑色眼影粉 / 化妆 / 眼妆",
+      "count": 3083,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "green eyeshadow",
+      "zh": "绿色眼影",
+      "desc": "涂在眼睑上的绿色眼影",
+      "kw": "绿眼影 / 绿色眼影膏 / 绿色眼妆 / 绿眼妆 / 绿色眼部化妆 / 眼影 / 化妆品",
+      "count": 1752,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "white eyeshadow",
+      "zh": "白色眼影",
+      "desc": "涂在眼睑上的白色眼影。",
+      "kw": "白眼影 / 白色眼影膏 / 银白眼影 / 白亮眼影 / 眼影 / 化妆",
+      "count": 207,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "orange eyeshadow",
+      "zh": "橙色眼影",
+      "desc": "涂在眼睑的橙色眼影。",
+      "kw": "橘色眼影 / 橙色眼妆 / 橘子色眼影 / 橙眼影 / 眼影 / 化妆",
+      "count": 873,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "purple eyeshadow",
+      "zh": "紫色眼影",
+      "desc": "涂在眼皮上的紫色眼影",
+      "kw": "紫眼影 / 紫色眼部化妆 / 紫色彩妆眼影 / 眼影 / 化妆品",
+      "count": 6089,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "yellow eyeshadow",
+      "zh": "黄色眼影",
+      "desc": "涂在眼睑上的黄色眼影",
+      "kw": "黄眼影 / 金色眼影 / 鹅黄眼影 / 明黄眼影 / 眼妆 / 化妆品",
+      "count": 680,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "gradient eyeshadow",
+      "zh": "渐变眼影",
+      "count": 14,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "two-tone eyeshadow",
+      "zh": "双色眼影",
+      "count": 36,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "multicolored eyeshadow",
+      "zh": "多色眼影",
+      "desc": "使用两种以上颜色的眼影。",
+      "kw": "多彩眼影 / 彩色眼影 / 多色眼影妆 / 混色眼影 / 渐层眼影 / 多种颜色眼影",
+      "count": 81,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "red nails",
+      "zh": "红色指甲",
+      "desc": "手指甲或脚趾甲为红色",
+      "kw": "红指甲 / 红色美甲 / 红美甲 / 红色手指甲 / 红指甲油 / 红色脚指甲 / 美甲 / red fingernails",
+      "count": 92455,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "aqua nails",
+      "zh": "水色指甲",
+      "desc": "水色（蓝绿色）的指甲。",
+      "kw": "蓝绿色指甲 / 水蓝色指甲 / 浅蓝绿色指甲 / 青绿色指甲 / 美甲 / 指甲油 / aqua fingernails",
+      "count": 23265,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "blue nails",
+      "zh": "蓝色指甲",
+      "desc": "涂成蓝色的手指甲或脚趾甲",
+      "kw": "蓝色美甲 / 蓝指甲 / 蓝色手指甲 / 蓝色脚趾甲 / 蓝甲 / 美甲 / blue fingernails",
+      "count": 78053,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "gold nails",
+      "zh": "金指甲",
+      "desc": "涂有金色指甲油的指甲",
+      "kw": "金色指甲 / 金色美甲 / 黄金指甲油 / 金色指甲油 / 金甲 / 美甲 / 指甲油 / 装饰 / gold fingernails",
+      "count": 719,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "grey nails",
+      "zh": "灰色指甲",
+      "desc": "指甲呈灰色，可为甲油或天生。",
+      "kw": "灰色甲油 / 灰指甲油 / 灰色手指甲 / 灰指甲 / 灰色趾甲 / 灰色美甲 / 美甲 / grey fingernails",
+      "count": 3455,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "pink nails",
+      "zh": "粉色指甲",
+      "desc": "粉色的手指甲或脚趾甲",
+      "kw": "粉指甲 / 粉色美甲 / 粉色手指甲 / 粉色脚趾甲 / 粉红指甲 / 粉红色指甲 / 指甲油 / 美甲 / pink fingernails / ピンクネイル",
+      "count": 77226,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "black nails",
+      "zh": "黑色指甲",
+      "desc": "涂成黑色的指甲。",
+      "kw": "黑指甲 / 黑色指甲油 / 黑美甲 / 黑色甲油 / 黑指甲色 / 指甲 / black fingernails",
+      "count": 126157,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "brown nails",
+      "zh": "棕色指甲",
+      "desc": "指甲涂成棕色，包括手指甲和脚趾甲。",
+      "kw": "棕色美甲 / 棕色指甲油 / 棕指甲 / 咖啡色指甲 / 深棕色指甲 / 棕色趾甲 / 棕色甲油 / 美甲 / brown fingernails",
+      "count": 2413,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "green nails",
+      "zh": "绿色指甲",
+      "desc": "手指甲或脚趾甲涂成绿色。",
+      "kw": "绿指甲 / 绿色美甲 / 绿色甲油 / 绿甲 / 绿色指甲油 / 绿色脚趾甲 / 指甲 / 美甲 / green fingernails",
+      "count": 23939,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "white nails",
+      "zh": "白色指甲",
+      "desc": "白色手指甲或脚趾甲，可能涂白指甲油。",
+      "kw": "白色指甲油 / 白指甲 / 白色甲色 / 白色美甲 / 白色手指甲 / 白色脚趾甲 / 美甲 / 指甲油 / white fingernails",
+      "count": 6613,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "orange nails",
+      "zh": "橙色指甲",
+      "desc": "涂成橙色的手指甲或脚趾甲",
+      "kw": "橙色手指甲 / 橙色脚趾甲 / 橙指甲 / 橘色指甲 / 橘色指甲油 / 指甲 / 美甲 / orange fingernails",
+      "count": 8991,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "purple nails",
+      "zh": "紫色指甲",
+      "desc": "涂成紫色的指甲",
+      "kw": "紫指甲 / 紫色美甲 / 紫指甲油 / 紫色手指甲 / 紫色脚指甲 / 指甲油 / 美甲 / purple fingernails / lavender nails",
+      "count": 44291,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "yellow nails",
+      "zh": "黄色指甲",
+      "desc": "涂成黄色的指甲或趾甲",
+      "kw": "黄指甲 / 黄色美甲 / 黄甲 / 美甲 / 指甲油 / yellow fingernails",
+      "count": 15967,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "gradient nails",
+      "zh": "渐变指甲",
+      "desc": "带渐变色的指甲。",
+      "kw": "渐变色指甲 / 指甲渐变 / 渐变美甲 / 渐变甲 / 渐层指甲 / 指甲渐变色 / 指甲 / 美甲 / gradient fingernails",
+      "count": 1078,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "two-tone nails",
+      "zh": "双色美甲",
+      "desc": "涂成两种颜色的指甲",
+      "kw": "双色指甲 / 两色美甲 / 双色指甲油 / 两色指甲 / 双色甲油 / 美甲 / 指甲",
+      "count": 1045,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "multicolored nails",
+      "zh": "多彩指甲",
+      "desc": "指甲涂成多种颜色",
+      "kw": "多色指甲 / 彩色指甲 / 五颜六色指甲 / 指甲涂多种颜色 / 杂色指甲油 / 彩虹指甲 / 彩色甲油 / 多色美甲 / multicolored nail polish / multicolored fingernails / mismatched nail polish",
+      "count": 14127,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "nail polish",
+      "zh": "指甲油",
+      "desc": "涂在指甲上的彩色漆或美甲。",
+      "kw": "美甲 / 指甲彩绘 / 涂指甲 / 甲油 / 彩甲 / 指甲油彩绘 / 化妆 / nail varnish / painted nails / colored nails / nailpolish",
+      "count": 353930,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "lipstick ring",
+      "zh": "口红圈",
+      "desc": "口交在阴茎上留下的口红环",
+      "kw": "口红环 / 红唇印 / 唇印 / 口交唇印 / 口红印记 / 唇膏圈 / 唇膏戒指 / 首饰 / ルージュリング",
+      "count": 1457,
+      "rating": "q",
+      "nsfw": true
+    },
+    {
+      "en": "fake eyelashes",
+      "zh": "假睫毛",
+      "desc": "贴在真睫毛上以增强外观的化妆品",
+      "kw": "人造睫毛 / 假眼睫毛 / 粘贴睫毛 / 舞台睫毛 / 假睫毛片 / 假睫毛条",
+      "count": 85,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "rouge (makeup)",
+      "zh": "腮红",
+      "desc": "涂在脸颊上的化妆品，区别于自然脸红",
+      "kw": "胭脂 / 腮红化妆品 / 面部腮红 / 涂胭脂 / 颊红 / 腮红粉 / 化妆腮红 / 化妆 / blush (makeup) / 頬红 / 頬紅 / 블러셔",
+      "count": 529,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "toenail polish",
+      "zh": "脚趾甲油",
+      "desc": "涂在脚趾甲上的指甲油。",
+      "kw": "趾甲油 / 脚指甲油 / 脚趾甲彩绘 / 足部美甲 / 美甲 / ペディキュア",
+      "count": 41034,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "lipstick writing",
+      "zh": "口红字",
+      "desc": "用口红写出的文字",
+      "kw": "用口红写字 / 口红涂写 / 口红书写的文字 / 口红字迹 / 口红 / 文字",
+      "count": 104,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "eyeshadow under eye",
+      "zh": "下眼影",
+      "desc": "下眼睑处明显的眼影",
+      "kw": "下眼睑眼影 / 眼下画眼影 / 眼下彩妆 / 下眼角眼影 / 卧蚕眼影 / 眼妆 / 化妆品",
+      "count": 290,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "highlighter (makeup)",
+      "zh": "高光（化妆）",
+      "desc": "打在面颊、鼻梁等高处的白色高光",
+      "kw": "高光粉 / 提亮 / 打亮 / 亮粉 / 修容高光 / 化妆 / 面部高光",
+      "count": 106,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "pubic tattoo visible through clothes",
+      "zh": "透衣阴部纹身",
+      "desc": "透过衣服可见的阴部纹身，常称淫纹",
+      "kw": "透衣淫纹 / 阴部纹身透衣 / 下体纹身透出 / 淫纹透衣 / 淫纹 / 耻骨纹身 / 透明纹身 / 性感纹身 / pubic tattoo through clothing / 淫纹",
+      "count": 1340,
+      "rating": "s",
+      "nsfw": false,
+      "isPhrase": true
+    },
+    {
+      "en": "lipstick mark on another's lips",
+      "zh": "唇印留在他人唇上",
+      "count": 26,
+      "rating": "g",
+      "nsfw": false,
+      "isPhrase": true
+    }
+  ]
+}

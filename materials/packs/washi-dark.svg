@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="base" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#110e0b"/>
+      <stop offset="50%" stop-color="#17120e"/>
+      <stop offset="100%" stop-color="#100e0d"/>
+    </linearGradient>
+    <radialGradient id="c1" cx="18%" cy="16%" r="54%">
+      <stop offset="0%" stop-color="#f59e0b" stop-opacity="0.28"/>
+      <stop offset="46%" stop-color="#b45309" stop-opacity="0.13"/>
+      <stop offset="100%" stop-color="#110e0b" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="c2" cx="85%" cy="22%" r="48%">
+      <stop offset="0%" stop-color="#fb7185" stop-opacity="0.22"/>
+      <stop offset="50%" stop-color="#be123c" stop-opacity="0.09"/>
+      <stop offset="100%" stop-color="#110e0b" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="c3" cx="55%" cy="86%" r="52%">
+      <stop offset="0%" stop-color="#34d399" stop-opacity="0.16"/>
+      <stop offset="52%" stop-color="#0f766e" stop-opacity="0.07"/>
+      <stop offset="100%" stop-color="#110e0b" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="ribbon" x1="0%" y1="20%" x2="100%" y2="80%">
+      <stop offset="0%" stop-color="#fde68a" stop-opacity="0.07"/>
+      <stop offset="55%" stop-color="#fecdd3" stop-opacity="0.04"/>
+      <stop offset="100%" stop-color="#a7f3d0" stop-opacity="0.05"/>
+    </linearGradient>
+  </defs>
+  <rect width="1600" height="1000" fill="url(#base)"/>
+  <rect width="1600" height="1000" fill="url(#c1)"/>
+  <rect width="1600" height="1000" fill="url(#c2)"/>
+  <rect width="1600" height="1000" fill="url(#c3)"/>
+  <path d="M-80 260 C 420 120, 740 460, 1240 240 C 1420 160, 1540 200, 1680 270 L 1680 460 C 1340 350, 940 600, 480 410 C 220 300, 40 380, -80 420 Z" fill="url(#ribbon)"/>
+</svg>

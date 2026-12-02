@@ -3,108 +3,136 @@
   "name": "服饰",
   "icon": "👗",
   "level": 1,
-  "order": 4,
+  "order": 3,
   "file": "outfit_group/outfit_group.json",
   "subDir": "outfit_group",
-  "updatedAt": "2026-11-18T05:36:30.177Z",
+  "updatedAt": "2026-12-02T06:01:47.838Z",
   "children": [
     {
-      "id": "headwear",
-      "name": "头部",
-      "icon": "👑",
+      "id": "occupation_uniform",
+      "name": "职业",
+      "icon": "💼",
       "order": 1,
-      "file": "outfit_group/outfit_group_headwear.json"
+      "file": "outfit_group/outfit_group_occupation_uniform.json"
     },
     {
-      "id": "eyewear",
-      "name": "眼部",
-      "icon": "👓",
-      "order": 2,
-      "file": "outfit_group/outfit_group_eyewear.json"
-    },
-    {
-      "id": "neckwear",
-      "name": "颈部",
-      "icon": "🧣",
-      "order": 3,
-      "file": "outfit_group/outfit_group_neckwear.json"
-    },
-    {
-      "id": "handwear",
-      "name": "手部",
-      "icon": "🧤",
-      "order": 4,
-      "file": "outfit_group/outfit_group_handwear.json"
-    },
-    {
-      "id": "shoulderwear",
-      "name": "肩部",
-      "icon": "🧥",
-      "order": 5,
-      "file": "outfit_group/outfit_group_shoulderwear.json"
-    },
-    {
-      "id": "chestwear",
-      "name": "胸部",
-      "icon": "👙",
-      "order": 6,
-      "file": "outfit_group/outfit_group_chestwear.json"
-    },
-    {
-      "id": "upper_body",
-      "name": "上半身",
+      "id": "tops_outerwear",
+      "name": "上装",
       "icon": "👚",
-      "order": 7,
-      "file": "outfit_group/outfit_group_upper_body.json"
+      "order": 2,
+      "file": "outfit_group/outfit_group_tops_outerwear.json"
+    },
+    {
+      "id": "dresses_fullbody",
+      "name": "连衣裙与连体服",
+      "icon": "👗",
+      "order": 3,
+      "file": "outfit_group/outfit_group_dresses_fullbody.json"
     },
     {
       "id": "lower_body",
-      "name": "下半身",
+      "name": "下装",
       "icon": "👖",
-      "order": 8,
+      "order": 4,
       "file": "outfit_group/outfit_group_lower_body.json"
+    },
+    {
+      "id": "chestwear",
+      "name": "胸衣",
+      "icon": "👙",
+      "order": 5,
+      "file": "outfit_group/outfit_group_chestwear.json"
     },
     {
       "id": "underwear",
       "name": "内衣",
       "icon": "🩲",
-      "order": 9,
+      "order": 6,
       "file": "outfit_group/outfit_group_underwear.json"
     },
     {
-      "id": "hipwear",
-      "name": "臀部",
-      "icon": "🎀",
+      "id": "headwear",
+      "name": "头饰",
+      "icon": "👑",
+      "order": 7,
+      "file": "outfit_group/outfit_group_headwear.json"
+    },
+    {
+      "id": "eyewear",
+      "name": "眼饰",
+      "icon": "👓",
+      "order": 8,
+      "file": "outfit_group/outfit_group_eyewear.json"
+    },
+    {
+      "id": "neckwear",
+      "name": "颈饰",
+      "icon": "🧣",
+      "order": 9,
+      "file": "outfit_group/outfit_group_neckwear.json"
+    },
+    {
+      "id": "shoulderwear",
+      "name": "披肩",
+      "icon": "🧥",
       "order": 10,
+      "file": "outfit_group/outfit_group_shoulderwear.json"
+    },
+    {
+      "id": "handwear",
+      "name": "手部",
+      "icon": "🧤",
+      "order": 11,
+      "file": "outfit_group/outfit_group_handwear.json"
+    },
+    {
+      "id": "hipwear",
+      "name": "腰臀配饰",
+      "icon": "🎀",
+      "order": 12,
       "file": "outfit_group/outfit_group_hipwear.json"
     },
     {
       "id": "legwear",
-      "name": "腿部",
+      "name": "袜类腿饰",
       "icon": "🧦",
-      "order": 11,
+      "order": 13,
       "file": "outfit_group/outfit_group_legwear.json"
     },
     {
-      "id": "pattern",
-      "name": "印花与纹饰",
-      "icon": "🎨",
-      "order": 11,
-      "file": "outfit_group/outfit_group_pattern.json"
-    },
-    {
       "id": "footwear",
-      "name": "脚部",
+      "name": "鞋靴足饰",
       "icon": "👠",
-      "order": 12,
+      "order": 14,
       "file": "outfit_group/outfit_group_footwear.json"
     },
     {
       "id": "accessory",
-      "name": "配饰",
+      "name": "首饰与穿孔",
       "icon": "💍",
-      "order": 13,
+      "order": 15,
       "file": "outfit_group/outfit_group_accessory.json"
+    },
+    {
+      "id": "pattern",
+      "name": "布料花纹与材质",
+      "icon": "🎨",
+      "order": 16,
+      "file": "outfit_group/outfit_group_pattern.json"
+    },
+    {
+      "id": "body_markings",
+      "name": "纹身与身体印记",
+      "icon": "🖋️",
+      "order": 17,
+      "file": "outfit_group/outfit_group_body_markings.json"
+    },
+    {
+      "id": "outfit_state",
+      "name": "穿搭与裸露状态",
+      "icon": "🧷",
+      "order": 18,
+      "file": "outfit_group/outfit_group_outfit_state.json"
     }
   ]
 }

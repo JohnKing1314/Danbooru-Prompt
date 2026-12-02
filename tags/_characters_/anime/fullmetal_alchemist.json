@@ -2,7 +2,7 @@
   "id": "fullmetal_alchemist",
   "name": "钢之炼金术师",
   "parentId": "anime",
-  "order": 12,
+  "order": 14,
   "file": "anime/fullmetal_alchemist.json",
   "characters": [
     {
@@ -11,8 +11,8 @@
       "name": "爱德华·艾尔利克",
       "tag": "edward elric",
       "charZh": "爱德华·艾尔利克（钢之炼金术师）",
-      "auto": "blonde hair|金发;braid|麻花辫;red coat|红色大衣",
-      "subName": ""
+      "isNew": false,
+      "auto": "blonde hair|金发;braid|麻花辫;red coat|红色大衣"
     },
     {
       "game": "钢之炼金术师",
@@ -20,8 +20,8 @@
       "name": "阿尔冯斯·艾尔利克",
       "tag": "alphonse elric",
       "charZh": "阿尔冯斯·艾尔利克（钢之炼金术师）",
-      "auto": "armor|盔甲",
-      "subName": ""
+      "isNew": false,
+      "auto": "armor|盔甲"
     },
     {
       "game": "钢之炼金术师",
@@ -29,8 +29,8 @@
       "name": "温莉·洛克贝尔",
       "tag": "winry rockbell",
       "charZh": "温莉·洛克贝尔（钢之炼金术师）",
-      "auto": "blonde hair|金发;long hair|长发;blue eyes|蓝瞳",
-      "subName": ""
+      "isNew": false,
+      "auto": "blonde hair|金发;long hair|长发;blue eyes|蓝瞳"
     },
     {
       "game": "钢之炼金术师",
@@ -38,8 +38,8 @@
       "name": "罗伊·马斯坦",
       "tag": "roy mustang",
       "charZh": "罗伊·马斯坦（钢之炼金术师）",
-      "auto": "black hair|黑发;short hair|短发;gloves|手套;military uniform|军装",
-      "subName": ""
+      "isNew": false,
+      "auto": "black hair|黑发;short hair|短发;gloves|手套;military uniform|军装"
     },
     {
       "game": "钢之炼金术师",
@@ -47,8 +47,8 @@
       "name": "莉莎·霍克艾",
       "tag": "riza hawkeye",
       "charZh": "莉莎·霍克艾（钢之炼金术师）",
-      "auto": "blonde hair|金发;short hair|短发;military uniform|军装",
-      "subName": ""
+      "isNew": false,
+      "auto": "blonde hair|金发;short hair|短发;military uniform|军装"
     },
     {
       "game": "钢之炼金术师",
@@ -56,8 +56,8 @@
       "name": "拉斯特",
       "tag": "lust (fullmetal alchemist)",
       "charZh": "拉斯特（钢之炼金术师）",
-      "auto": "black hair|黑发;long hair|长发;red dress|红色连衣裙",
-      "subName": ""
+      "isNew": false,
+      "auto": "black hair|黑发;long hair|长发;red dress|红色连衣裙"
     },
     {
       "game": "钢之炼金术师",
@@ -65,8 +65,8 @@
       "name": "恩维",
       "tag": "envy (fullmetal alchemist)",
       "charZh": "恩维（钢之炼金术师）",
-      "auto": "green hair|绿发;short hair|短发",
-      "subName": ""
+      "isNew": false,
+      "auto": "green hair|绿发;short hair|短发"
     },
     {
       "game": "钢之炼金术师",
@@ -74,9 +74,8 @@
       "name": "斯卡",
       "tag": "scar (fullmetal alchemist)",
       "charZh": "斯卡（钢之炼金术师）",
-      "auto": "black hair|黑发;scar|伤疤",
-      "subName": ""
+      "isNew": false,
+      "auto": "black hair|黑发;scar|伤疤"
     }
-  ],
-  "count": 8
+  ]
 }

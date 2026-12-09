@@ -1,0 +1,398 @@
+{
+  "id": "neg_quality",
+  "name": "画质与画面瑕疵",
+  "icon": "📉",
+  "parentId": "negative",
+  "level": 2,
+  "order": 1,
+  "file": "negative/negative_neg_quality.json",
+  "updatedAt": "2026-12-08T12:55:07.586Z",
+  "children": [],
+  "tags": [
+    {
+      "en": "worst quality",
+      "zh": "最差质量",
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "low quality",
+      "zh": "低质量",
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "score_1",
+      "zh": "评分一分(低质)",
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "score_2",
+      "zh": "评分二分(低质)",
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "score_3",
+      "zh": "评分三分(低质)",
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "lowres",
+      "zh": "低分辨率",
+      "desc": "宽或高小于500像素的低分辨率图",
+      "kw": "低清 / 低画质 / 低分辨率图 / 小分辨率",
+      "count": 114330,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "quality",
+      "zh": "作画崩坏",
+      "desc": "讽刺商业动画中明显的作画崩坏或质量缺陷，通常大写QUALITY",
+      "kw": "作画崩壊 / 崩坏作画 / 画质崩坏 / 崩作画 / 劣质作画 / 崩帧 / 作画崩坏梗 / 画质 / yashigani",
+      "count": 248,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "bad aspect ratio",
+      "zh": "错误宽高比",
+      "desc": "宽高比被不当拉伸或压缩的图",
+      "kw": "宽高比错误 / 比例失调 / 画面变形 / 拉伸变形 / 画面压扁 / 画面拉长 / 比例不对",
+      "count": 205,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "sepia",
+      "zh": "深褐色调",
+      "desc": "以棕褐色调呈现、仿旧照片质感的画面",
+      "kw": "深褐色 / 棕色调 / 旧照片色调 / 复古褐色 / 黄褐色 / 深棕色 / 仿旧照片效果 / 褐色调 / セピア / セピア色",
+      "count": 10621,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "grayscale",
+      "zh": "灰阶画面",
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "washed out",
+      "zh": "颜色褪淡",
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "bad shadow",
+      "zh": "阴影错误",
+      "count": 19,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "harsh shadow",
+      "zh": "生硬阴影",
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "overexposed",
+      "zh": "画面过曝",
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "underexposed",
+      "zh": "画面欠曝",
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "color banding",
+      "zh": "色带",
+      "desc": "低色深图片中颜色过渡出现条带的瑕疵",
+      "kw": "色阶断层 / 颜色断层 / 色带现象 / posterization",
+      "count": 184,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "oversaturated",
+      "zh": "过度饱和",
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "harsh lighting",
+      "zh": "刺眼光照",
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "undersaturated",
+      "zh": "色彩黯淡",
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "error",
+      "zh": "错误",
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "artistic error",
+      "zh": "画师失误",
+      "desc": "画师作画失误，如解剖、色彩、透视错误",
+      "kw": "作画失误 / 绘画错误 / 画错 / 绘画失误 / 绘图错误 / 作者画错 / 画师错误 / 绘画瑕疵 / error",
+      "count": 9926,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "grain",
+      "zh": "颗粒",
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "messy",
+      "zh": "凌乱",
+      "desc": "描绘角色被食物或其他非性液体覆盖的凌乱状态，可能带有性暗示但非直接性行为。",
+      "kw": "凌乱的 / 杂乱 / 状态",
+      "count": 2054,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "moire",
+      "zh": "摩尔纹",
+      "desc": "两组网格叠加时产生的干涉条纹图案",
+      "kw": "摩尔条纹 / 莫尔条纹 / 波纹干涉 / 干涉条纹 / 莫列波纹 / 摩尔效应 / 莫尔纹 / 波纹图案 / moiré / モアレ / モワレ",
+      "count": 497,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "noise",
+      "zh": "噪点",
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "blurry",
+      "zh": "画面模糊",
+      "desc": "画面整体或局部模糊，如动态模糊或景深。",
+      "kw": "虚化 / 模糊效果 / 失焦 / 模糊不清 / 构图 / 虚焦 / 朦胧 / blurred / ぼかし / ぼやけた",
+      "count": 316945,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "glitch",
+      "zh": "画面故障",
+      "desc": "模拟设备故障导致的视觉伪影，如块状位移和图像弯曲",
+      "kw": "故障艺术 / 毛刺 / 花屏 / 信号干扰 / 图像错乱 / 数据错乱 / 故障效果 / 特效",
+      "count": 8970,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "static",
+      "zh": "雪花噪点",
+      "desc": "电视无信号时出现的黑白雪花噪点",
+      "kw": "电视雪花 / 噪点 / 雪花屏 / 电视噪点 / 特效 / noise (crt) / 砂岚 / 砂嵐 / スノーノイズ",
+      "count": 1268,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "smudged",
+      "zh": "涂抹痕迹",
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "aliasing",
+      "zh": "锯齿边缘",
+      "desc": "线条呈锯齿或像素块状的画质缺陷",
+      "kw": "像素锯齿 / 图像锯齿 / 锯齿状线条 / 画质缺陷 / resampling artifacts / resizing artifacts",
+      "count": 1256,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "cluttered",
+      "zh": "画面杂乱",
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "duplicate",
+      "zh": "重复元素",
+      "desc": "与站内已有帖子相同或更差的后传重复帖。",
+      "kw": "重复 / 重帖 / 撞车 / 重复内容 / 重复上传 / 后传重复 / repost / dupe",
+      "count": 43012,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "pixelated",
+      "zh": "像素化",
+      "desc": "图像呈现像素块效果，常与常规线稿结合表现数码感",
+      "kw": "像素风 / 点阵化 / 像素效果 / 数码像素 / 有像素 / 像素风格 / 数字化效果 / 虚拟纹理 / 有像素",
+      "count": 2125,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "unfinished",
+      "zh": "未完成",
+      "desc": "草稿、线稿或平涂等未完成作品。",
+      "kw": "草稿 / 半成品 / 线稿 / 平涂 / 未完成作品 / 涂鸦 / 过程图 / work in progress / wip / 途中",
+      "count": 24894,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "rough sketch",
+      "zh": "粗糙草图",
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "gif artifacts",
+      "zh": "GIF瑕疵",
+      "desc": "GIF 256色限制造成的抖动、色带等画质瑕疵",
+      "kw": "GIF伪影 / GIF压缩瑕疵 / GIF图像失真 / GIF画质瑕疵 / GIF色彩失真 / GIF抖动 / GIF色带",
+      "count": 260,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "vhs artifacts",
+      "zh": "录像带伪影",
+      "desc": "模拟VHS录像带转录的画面失真与噪点",
+      "kw": "VHS伪影 / 录像带失真 / VHS失真 / 录像带噪点 / VHS噪点 / 录像带画面瑕疵 / VHS画面瑕疵 / 视频效果",
+      "count": 619,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "jpeg artifacts",
+      "zh": "压缩痕迹",
+      "desc": "JPEG压缩产生的块状或蚊状噪点等失真瑕疵。",
+      "kw": "JPEG压缩伪影 / JPG伪影 / JPG压缩伪影 / JPEG压缩失真 / 块状噪点 / 蚊状噪点 / 压缩噪点 / 压缩瑕疵 / jpeg artefacts / jpg artifacts / jpegartifacts",
+      "count": 27436,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "scan artifacts",
+      "zh": "扫描痕迹",
+      "desc": "因扫描或后期不佳产生的折痕、透印等瑕疵。",
+      "kw": "扫描瑕疵 / 扫描伪影 / 扫图缺陷 / 扫描杂质 / 扫图噪点 / bad scan / scanner artifacts / scanning artifacts / badscan",
+      "count": 4075,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "sharpening artifacts",
+      "zh": "锐化痕迹",
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "compression artifacts",
+      "zh": "压缩伪影",
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "bad composition",
+      "zh": "构图不佳",
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "bad perspective",
+      "zh": "透视错误",
+      "desc": "透视处理失败，消失点或角度错乱",
+      "kw": "错误透视 / 透视画错 / 透视崩坏 / 透视失败 / 透视不准 / 透视有问题 / 透视凌乱 / 透视错乱",
+      "count": 1825,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "rushed",
+      "zh": "赶工痕迹",
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "amateur",
+      "zh": "业余水平",
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "distorted",
+      "zh": "画面扭曲",
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "asymmetrical",
+      "zh": "左右不对称",
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "poorly drawn",
+      "zh": "画工粗糙",
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "double image",
+      "zh": "重影",
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "inconsistent",
+      "zh": "前后不一致",
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "less detailed",
+      "zh": "细节不足",
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "bleed through",
+      "zh": "透印",
+      "desc": "扫描时纸张背面内容透现",
+      "kw": "透背 / 透印现象 / 背面透字 / 背面影像透出 / 扫描透印",
+      "count": 182,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "bad reflection",
+      "zh": "倒影错误",
+      "desc": "镜面等反射与本体不符的作画失误",
+      "kw": "镜像不符 / 反射错误 / 镜中映像错误 / 倒影不一致 / 镜像不一致 / 镜面反射错误 / 糟糕的反光",
+      "count": 246,
+      "rating": "g",
+      "nsfw": false
+    }
+  ]
+}

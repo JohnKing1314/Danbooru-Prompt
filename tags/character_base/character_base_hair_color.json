@@ -4,9 +4,9 @@
   "icon": "🌈",
   "parentId": "character_base",
   "level": 2,
-  "order": 5,
+  "order": 6,
   "file": "character_base/character_base_hair_color.json",
-  "updatedAt": "2026-12-02T06:01:47.825Z",
+  "updatedAt": "2026-12-09T04:35:48.725Z",
   "children": [],
   "tags": [
     {
@@ -446,6 +446,16 @@
       "count": 1102,
       "rating": "g",
       "nsfw": false
+    },
+    {
+      "en": "highlights",
+      "zh": "挑染",
+      "desc": "大部分为一色，少数发丝为其他颜色",
+      "kw": "挑染,挑染头发,发丝挑染,高光发",
+      "count": 455581,
+      "rating": "g",
+      "nsfw": false,
+      "isNew": true
     },
     {
       "en": "roots (hair)",

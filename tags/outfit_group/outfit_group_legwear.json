@@ -4,9 +4,9 @@
   "icon": "🧦",
   "parentId": "outfit_group",
   "level": 2,
-  "order": 13,
+  "order": 17,
   "file": "outfit_group/outfit_group_legwear.json",
-  "updatedAt": "2026-12-02T06:01:47.854Z",
+  "updatedAt": "2026-12-09T04:42:33.150Z",
   "children": [],
   "tags": [
     {
@@ -515,24 +515,6 @@
       "nsfw": false
     },
     {
-      "en": "leg armor",
-      "zh": "腿部装甲",
-      "desc": "保护腿部的甲具",
-      "kw": "腿甲 / 护腿甲 / 腿部护甲 / 腿铠 / 腿部盔甲 / 腿甲片 / 护腿铠甲 / 盔甲",
-      "count": 3934,
-      "rating": "g",
-      "nsfw": false
-    },
-    {
-      "en": "knee armor",
-      "zh": "膝甲",
-      "desc": "覆盖膝盖的护甲部件",
-      "kw": "膝盖护甲 / 护膝甲 / 膝部护甲 / 膝盖甲 / 护膝装甲 / 铠甲护膝 / 护甲 / 盔甲",
-      "count": 634,
-      "rating": "g",
-      "nsfw": false
-    },
-    {
       "en": "ankle bow",
       "zh": "脚踝蝴蝶结",
       "desc": "系在脚踝上的蝴蝶结",
@@ -1017,15 +999,6 @@
       "nsfw": false
     },
     {
-      "en": "armored legwear",
-      "zh": "铠甲护腿",
-      "desc": "带装甲的过膝袜式腿甲",
-      "kw": "装甲过膝袜 / 装甲腿甲 / 装甲袜 / 铠甲腿饰 / 装甲腿部 / 铠甲 / 护腿",
-      "count": 595,
-      "rating": "g",
-      "nsfw": false
-    },
-    {
       "en": "cat ear legwear",
       "zh": "猫耳袜",
       "desc": "上缘带猫耳设计的腿部服饰",
@@ -1033,6 +1006,13 @@
       "count": 2004,
       "rating": "g",
       "nsfw": false
+    },
+    {
+      "en": "fishnet legwear",
+      "zh": "渔网袜",
+      "rating": "s",
+      "nsfw": false,
+      "isNew": true
     },
     {
       "en": "gingham legwear",
@@ -1230,6 +1210,13 @@
       "count": 1347,
       "rating": "g",
       "nsfw": false
+    },
+    {
+      "en": "lace-trimmed legwear",
+      "zh": "蕾丝边裤袜",
+      "rating": "g",
+      "nsfw": false,
+      "isNew": true
     },
     {
       "en": "american flag legwear",
@@ -1674,15 +1661,6 @@
       "kw": "脚环 / 脚踝扣环 / 脚镣环 / 脚踝环 / 脚铐环 / 脚踝饰品环 / 脚镣 / 束缚",
       "count": 4260,
       "rating": "s",
-      "nsfw": false
-    },
-    {
-      "en": "shin guards",
-      "zh": "护胫",
-      "desc": "保护小腿胫骨的运动护具。",
-      "kw": "护腿板 / 护小腿 / 小腿护具 / 护胫甲 / 胫骨护具 / 足球护腿板 / 护腿 / 护腿保护 / leg guards / すね当て",
-      "count": 2838,
-      "rating": "g",
       "nsfw": false
     },
     {

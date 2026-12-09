@@ -6,7 +6,7 @@
   "order": 2,
   "file": "character_base/character_base.json",
   "subDir": "character_base",
-  "updatedAt": "2026-12-02T06:01:47.821Z",
+  "updatedAt": "2026-12-09T04:35:48.717Z",
   "children": [
     {
       "id": "base",
@@ -16,143 +16,157 @@
       "file": "character_base/character_base_base.json"
     },
     {
+      "id": "occupation_uniform",
+      "name": "职业与身份",
+      "icon": "💼",
+      "order": 2,
+      "file": "character_base/character_base_occupation_uniform.json"
+    },
+    {
       "id": "species",
       "name": "亚人",
       "icon": "🧝",
-      "order": 2,
+      "order": 3,
       "file": "character_base/character_base_species.json"
     },
     {
       "id": "body",
       "name": "体型",
       "icon": "📏",
-      "order": 3,
+      "order": 4,
       "file": "character_base/character_base_body.json"
     },
     {
       "id": "skin",
       "name": "肤色",
       "icon": "🎨",
-      "order": 4,
+      "order": 5,
       "file": "character_base/character_base_skin.json"
     },
     {
       "id": "hair_color",
       "name": "发色",
       "icon": "🌈",
-      "order": 5,
+      "order": 6,
       "file": "character_base/character_base_hair_color.json"
     },
     {
       "id": "hair_style",
       "name": "发型",
       "icon": "💇",
-      "order": 6,
+      "order": 7,
       "file": "character_base/character_base_hair_style.json"
     },
     {
       "id": "head",
       "name": "头部与脸型",
       "icon": "🗣️",
-      "order": 7,
+      "order": 8,
       "file": "character_base/character_base_head.json"
     },
     {
       "id": "ears",
       "name": "耳朵和角",
       "icon": "🦊",
-      "order": 8,
+      "order": 9,
       "file": "character_base/character_base_ears.json"
     },
     {
       "id": "eyes",
       "name": "眼睛与瞳色",
       "icon": "👁",
-      "order": 9,
+      "order": 10,
       "file": "character_base/character_base_eyes.json"
     },
     {
       "id": "nose",
       "name": "鼻子",
       "icon": "👃",
-      "order": 10,
+      "order": 11,
       "file": "character_base/character_base_nose.json"
     },
     {
       "id": "mouth",
       "name": "嘴部与牙齿",
       "icon": "👄",
-      "order": 11,
+      "order": 12,
       "file": "character_base/character_base_mouth.json"
+    },
+    {
+      "id": "makeup_nails",
+      "name": "妆容与美甲",
+      "icon": "💄",
+      "order": 13,
+      "file": "character_base/character_base_makeup_nails.json"
     },
     {
       "id": "expression",
       "name": "表情",
       "icon": "😊",
-      "order": 12,
+      "order": 14,
       "file": "character_base/character_base_expression.json"
     },
     {
       "id": "breasts",
       "name": "胸部",
       "icon": "🍒",
-      "order": 13,
+      "order": 15,
       "file": "character_base/character_base_breasts.json"
     },
     {
       "id": "ass",
       "name": "臀部",
       "icon": "🍑",
-      "order": 14,
+      "order": 16,
       "file": "character_base/character_base_ass.json"
     },
     {
       "id": "legs",
       "name": "腿部",
       "icon": "🦵",
-      "order": 15,
+      "order": 17,
       "file": "character_base/character_base_legs.json"
     },
     {
       "id": "feet",
       "name": "脚部",
       "icon": "🦶",
-      "order": 16,
+      "order": 18,
       "file": "character_base/character_base_feet.json"
     },
     {
       "id": "wings",
       "name": "翅膀",
       "icon": "🪽",
-      "order": 17,
+      "order": 19,
       "file": "character_base/character_base_wings.json"
     },
     {
       "id": "tail",
       "name": "尾巴",
       "icon": "🦊",
-      "order": 18,
+      "order": 20,
       "file": "character_base/character_base_tail.json"
     },
     {
       "id": "pussy",
-      "name": "女性私密部位",
+      "name": "雌性私密部位",
       "icon": "🌸",
-      "order": 19,
+      "order": 21,
       "file": "character_base/character_base_pussy.json"
     },
     {
       "id": "penis",
-      "name": "男性私密部位",
+      "name": "雄性私密部位",
       "icon": "🍆",
-      "order": 20,
+      "order": 22,
       "file": "character_base/character_base_penis.json"
     },
     {
       "id": "body_parts",
       "name": "其他身体部位",
       "icon": "🫀",
-      "order": 21,
+      "order": 23,
       "file": "character_base/character_base_body_parts.json"
     }
   ]

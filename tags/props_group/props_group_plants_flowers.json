@@ -1,0 +1,1536 @@
+{
+  "id": "plants_flowers",
+  "name": "植物与花卉",
+  "icon": "🌸",
+  "parentId": "props_group",
+  "level": 2,
+  "order": 12,
+  "file": "props_group/props_group_plants_flowers.json",
+  "updatedAt": "2026-12-08T12:55:07.568Z",
+  "children": [],
+  "tags": [
+    {
+      "en": "bud",
+      "zh": "花蕾",
+      "desc": "花或植物刚长出的花苞嫩芽",
+      "kw": "花苞 / 花骨朵 / 蓓蕾 / 芽 / 嫩芽 / 花芽 / 植物",
+      "count": 3522,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "ivy",
+      "zh": "常春藤",
+      "desc": "攀附墙面或栅栏生长的常春藤植物",
+      "kw": "常青藤 / 洋常春藤 / 英国常春藤 / 长春藤 / 藤蔓 / 植物 / ツタ",
+      "count": 1654,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "log",
+      "zh": "原木",
+      "desc": "倒下的粗大树干或原木",
+      "kw": "圆木 / 枯树干 / 倒下的树干 / 原木段 / 木段 / 木桩 / 木材 / 丸太",
+      "count": 2958,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "bush",
+      "zh": "灌木丛",
+      "desc": "高度通常低于六米的多茎木本灌木。",
+      "kw": "灌木 / 矮树丛 / 灌木林 / 低木 / 灌木群 / 灌木植物 / 植物 / 背景 / bushes / shrubbery",
+      "count": 27725,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "rose bush",
+      "zh": "玫瑰灌木",
+      "desc": "长着玫瑰的灌木",
+      "kw": "玫瑰丛 / 蔷薇灌木 / 玫瑰花丛 / 月季灌木 / 植物 / 花园",
+      "count": 806,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "leaf",
+      "zh": "叶子",
+      "desc": "植物茎上生长的扁平绿色叶片。",
+      "kw": "叶片 / 叶 / 树叶堆 / 落叶 / 绿叶 / 树叶子 / 枝叶 / leaves / 葉 / 葉っぱ / 木の葉",
+      "count": 144061,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "palm leaf",
+      "zh": "棕榈叶",
+      "desc": "棕榈树或类似植物的叶子",
+      "kw": "棕榈树叶 / 棕叶 / 蒲葵叶 / 椰子树叶 / 植物 / 叶子",
+      "count": 4351,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "lotus leaf",
+      "zh": "荷叶",
+      "desc": "圆形无缺口的荷叶，与睡莲叶不同",
+      "kw": "莲花叶 / 荷叶片 / 圆荷叶 / 植物 / 莲叶 / 蓮の葉",
+      "count": 1531,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "maple leaf",
+      "zh": "枫叶",
+      "desc": "枫树的叶子，秋天变红，常见于秋季场景",
+      "kw": "红叶 / 秋叶 / 红枫叶 / 枫树叶 / 鸡爪枫 / 日本枫叶 / 植物 / 叶子 / maple leaves / 紅葉 / 椛",
+      "count": 14921,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "ginkgo leaf",
+      "zh": "银杏叶",
+      "desc": "银杏树扇形、秋天变黄的叶子。",
+      "kw": "银杏树叶 / 白果叶 / 叶子 / 植物 / gingko leaf / 黄叶 / 銀杏の葉",
+      "count": 3189,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "moss",
+      "zh": "苔藓",
+      "desc": "生长在岩石等处、形似地毯的苔藓植物",
+      "kw": "苔 / 青苔 / 绿苔 / 苔衣 / 苔藓植物 / 植物 / 自然",
+      "count": 5448,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "tree",
+      "zh": "树",
+      "desc": "有高大木质树干并分枝长叶的植物",
+      "kw": "树木 / 大树 / 林木 / 木本植物 / 乔木 / 树丛 / 植物 / 自然 / trees / 木本 / 木 / 樹",
+      "count": 238957,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "bare tree",
+      "zh": "光秃秃的树",
+      "desc": "没有叶子或花朵的光秃树木",
+      "kw": "秃树 / 枯树 / 无叶树 / 光秃树 / 裸树 / 光树枝 / 落叶树 / 树木 / dead tree / 枯れ木",
+      "count": 14762,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "palm tree",
+      "zh": "棕榈树",
+      "desc": "热带高大无枝、顶生大叶的树",
+      "kw": "棕榈 / 椰子树 / 椰树 / 棕树 / 蒲葵 / 棕榈科植物 / 植物 / 热带 / palm trees / 椰子 / ヤシの木 / 椰子の木",
+      "count": 33252,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "pine tree",
+      "zh": "松树",
+      "desc": "松科松属的常绿乔木",
+      "kw": "松 / 松木 / 松柏 / 树木 / 植物",
+      "count": 3404,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "fruit tree",
+      "zh": "果树",
+      "desc": "结可食用果实的果树",
+      "kw": "结果实的树 / 水果树 / 果树植物 / 果树类 / 植物 / 树木",
+      "count": 532,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "cherry tree",
+      "zh": "樱花树",
+      "desc": "能开出樱花的树，非结樱桃的果树",
+      "kw": "樱树 / 樱花木 / 日本樱树 / 樱花 / 植物 / 日本风 / 里樱 / サトザクラ / 里桜",
+      "count": 768,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "ginkgo tree",
+      "zh": "银杏树",
+      "desc": "叶子呈扇形的银杏树",
+      "kw": "银杏 / 白果树 / 公孙树 / 鸭脚树 / 银杏木 / 树木 / 植物 / ginkgo / gingko tree / 銀杏 / イチョウ",
+      "count": 793,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "coconut tree",
+      "zh": "椰子树",
+      "desc": "生长椰子的树木。",
+      "kw": "椰子 / 椰树 / 椰子木 / 椰子树干 / 热带椰树 / 椰林 / 植物 / 热带 / 椰子の木 / やしのき / ヤシの木",
+      "count": 1264,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "acorn",
+      "zh": "橡子",
+      "desc": "橡树的果实",
+      "kw": "橡果 / 橡实 / 橡子果 / 栎果 / 坚果 / 种子 / 植物 / acorns / 団栗 / どんぐり / ドングリ",
+      "count": 1726,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "grass",
+      "zh": "草地",
+      "desc": "贴地生长、成片的短草植被",
+      "kw": "草 / 草坪 / 草丛 / 青草 / 绿草 / 户外 / 自然",
+      "count": 120309,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "tall grass",
+      "zh": "高草",
+      "desc": "长势高、成片直立的草丛",
+      "kw": "长草 / 高草丛 / 长草丛 / 高草地 / 杂草丛生 / 草地 / 背景 / long grass",
+      "count": 1169,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "susuki grass",
+      "zh": "芒草",
+      "desc": "与秋天和赏月密切相关的禾本科芒草",
+      "kw": "银芒 / 白茅 / 芒花 / 茅草 / 芒草穗 / 植物 / ススキ",
+      "count": 427,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "hedge",
+      "zh": "树篱",
+      "desc": "修剪整齐的树篱",
+      "kw": "绿篱 / 灌木篱 / 树墙 / 篱笆 / 绿篱墙 / 生垣 / 植物 / 景观 / hedge (plant) / 生垣",
+      "count": 996,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holly",
+      "zh": "冬青",
+      "desc": "叶缘带刺、结红色浆果的常绿植物",
+      "kw": "冬青树 / 冬青叶 / 圣诞冬青 / 圣诞冬青叶 / 欧洲冬青 / 植物 / ヒイラギ / セイヨウヒイラギ",
+      "count": 3731,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "lilac",
+      "zh": "紫丁香",
+      "desc": "开紫色芳香花朵的丁香。",
+      "kw": "丁香 / 丁香花 / 华北紫丁香 / 洋丁香 / 丁香色 / 颜色 / 紫色系",
+      "count": 193,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "lotus",
+      "zh": "莲花",
+      "desc": "莲属水生植物，开粉白大花并结莲蓬",
+      "kw": "荷花 / 莲 / 水莲 / 莲华 / 花朵 / 佛教象征 / 蓮 / ハス / はす / 蓮の花",
+      "count": 6325,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "pansy",
+      "zh": "三色堇",
+      "desc": "一种常见园艺花卉，花瓣色彩丰富",
+      "kw": "三色堇花 / 猫儿脸 / 蝴蝶花 / 鬼脸花 / 人面花 / 花卉 / 花园花 / 紫花 / パンジー",
+      "count": 822,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "plant",
+      "zh": "植物",
+      "desc": "生长在地面、需要阳光和水分的植物总称。",
+      "kw": "草木 / 绿植 / 植株 / 花木 / 花草 / 植被 / 自然 / plants / 植物奸 / 植物姦",
+      "count": 104994,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "tomato plant",
+      "zh": "番茄植株",
+      "desc": "结着番茄果实的植株",
+      "kw": "番茄树 / 西红柿植株 / 番茄植物 / 番茄藤 / 番茄苗 / 西红柿树",
+      "count": 78,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "hanging plant",
+      "zh": "悬挂植物",
+      "desc": "吊盆悬挂的植物",
+      "kw": "吊挂植物 / 悬垂植物 / 吊盆植物 / 垂吊植物 / 盆栽 / 装饰",
+      "count": 2026,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "bell pepper plant",
+      "zh": "甜椒植株",
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "tulip",
+      "zh": "郁金香",
+      "desc": "郁金香花，颜色多样。",
+      "kw": "郁金香花 / 洋荷花 / 草麝香 / 花朵 / 花卉 / tulips / チューリップ",
+      "count": 5820,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "red tulip",
+      "zh": "红色郁金香",
+      "desc": "一朵红色的郁金香",
+      "kw": "红郁金香 / 红色郁金香花 / 红郁金香花 / 郁金香（红） / 花卉 / 植物",
+      "count": 975,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "pink tulip",
+      "zh": "粉色郁金香",
+      "desc": "粉红色的郁金香，成朵出现在画面中",
+      "kw": "粉红色郁金香 / 粉郁金香 / 粉色郁金香花 / 粉红郁金香 / 浅粉郁金香 / 粉色的郁金香 / 郁金香 / 花朵",
+      "count": 1389,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "white tulip",
+      "zh": "白色郁金香",
+      "desc": "花瓣呈白色的郁金香花。",
+      "kw": "白郁金香 / 白色郁金香花 / 白郁金香花 / 郁金香 / 花朵 / 植物",
+      "count": 1093,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "yellow tulip",
+      "zh": "黄色郁金香",
+      "desc": "花瓣呈黄色的郁金香",
+      "kw": "黄郁金香 / 黄色郁金香花 / 黄郁金香花 / 花卉",
+      "count": 1037,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "vines",
+      "zh": "藤蔓",
+      "desc": "攀援生长的藤本植物",
+      "kw": "藤 / 蔓藤 / 爬藤 / 藤本植物 / 藤条 / 蔓生植物 / 攀援藤 / 青藤 / vine / 蔓",
+      "count": 18546,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "wheat",
+      "zh": "小麦",
+      "desc": "世界主要粮食作物小麦，多磨成面粉做面包。",
+      "kw": "麦子 / 麦苗 / 麦穗 / 农作物 / 植物 / 谷物",
+      "count": 2595,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "branch",
+      "zh": "树枝",
+      "desc": "从树上长出的树枝",
+      "kw": "树杈 / 枝干 / 枝桠 / 枝条 / 分叉枝条 / 植物 / 树木 / branches / tree branch / 枝",
+      "count": 33697,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "clover",
+      "zh": "三叶草",
+      "desc": "三叶草，通常有三片小叶",
+      "kw": "苜蓿 / 车轴草 / 植物 / 幸运符 / クローバー",
+      "count": 8727,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "clover (flower)",
+      "zh": "三叶草花",
+      "desc": "三叶草开出的密集小花，常指白三叶草花",
+      "kw": "三叶草的花 / 白三叶草花 / 白诘草 / 白花三叶草 / 苜蓿花 / 三叶花朵 / 三叶草 / 花朵 / シロツメクサ / 白詰草",
+      "count": 610,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "four-leaf clover",
+      "zh": "四叶草",
+      "desc": "象征幸运的四叶草",
+      "kw": "四叶苜蓿 / 幸运草 / 四叶三叶草 / 四叶片幸运草 / 植物 / four leaf clover / 四つ葉のクローバー / 四葉のクローバー",
+      "count": 5849,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "orchid",
+      "zh": "兰花",
+      "desc": "兰科植物，种类繁多。",
+      "kw": "兰草 / 兰 / 兰花植物 / 国兰 / 洋兰 / 兰科花卉 / 幽兰 / 兰花草 / 兰（植物） / 蘭 / 蘭(植物) / ラン(植物)",
+      "count": 1100,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "petals",
+      "zh": "花瓣",
+      "desc": "从花朵上掉落的散落花瓣",
+      "kw": "散落花瓣 / 花雨 / 花瓣飘散 / 落花 / 花瓣飞舞 / 飘散花瓣 / 花 / petal / flower petals / 花弁 / 花びら",
+      "count": 176883,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "rose petals",
+      "zh": "玫瑰花瓣",
+      "desc": "玫瑰的花瓣，画面中必须出现玫瑰",
+      "kw": "蔷薇花瓣 / 散落玫瑰花瓣 / 玫瑰花瓣雨 / 玫瑰花瓣散落 / 玫瑰花朵瓣 / 花瓣 / 玫瑰",
+      "count": 8891,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "falling petals",
+      "zh": "飘落的花瓣",
+      "desc": "随风飘落的花瓣",
+      "kw": "花瓣飘落 / 落花 / 花吹雪 / 樱吹雪 / 飞花 / 花瓣飞舞 / 花瓣雨 / 花瓣 / flying petals / petals in wind",
+      "count": 47166,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "glowing petals",
+      "zh": "发光的花瓣",
+      "desc": "看似发光的花瓣",
+      "kw": "发光花瓣 / 会发光的花瓣 / 荧光花瓣 / 亮光花瓣 / 闪烁花瓣 / 发光花瓣效果 / 花瓣 / 特效",
+      "count": 776,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "red petals",
+      "zh": "红色花瓣",
+      "desc": "红色的花瓣，多指从花上散落的花瓣",
+      "kw": "红花瓣 / 红色花朵片 / 红色花叶 / 红花瓣片 / 红色花瓣散落 / 花瓣 / 植物",
+      "count": 4354,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "blue petals",
+      "zh": "蓝色花瓣",
+      "desc": "蓝色花瓣散落",
+      "kw": "蓝花瓣 / 蓝色花瓣飘散 / 蓝花片 / 花瓣 / 蓝色",
+      "count": 1910,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "pink petals",
+      "zh": "粉色花瓣",
+      "desc": "粉色的花瓣",
+      "kw": "粉红花瓣 / 粉色花片 / 粉花瓣 / 粉红色花瓣 / 花瓣 / 粉色",
+      "count": 10237,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "white petals",
+      "zh": "白色花瓣",
+      "desc": "从花上脱落的白色花瓣。",
+      "kw": "白花瓣 / 白色的花瓣 / 白色花瓣飘落 / 白色花瓣散落 / 花瓣 / 白色 / 植物",
+      "count": 1890,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "purple petals",
+      "zh": "紫色花瓣",
+      "desc": "紫色花瓣，多指从花朵上散落的",
+      "kw": "紫花瓣 / 紫色花瓣散落 / 紫色花瓣雨 / 紫花瓣飘散 / 花瓣 / 紫色 / 植物",
+      "count": 909,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "yellow petals",
+      "zh": "黄色花瓣",
+      "desc": "散落的黄色花瓣",
+      "kw": "黄花花瓣 / 黄色花瓣散落 / 黄花瓣 / 花瓣 / 植物",
+      "count": 1507,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "thorns",
+      "zh": "荆棘",
+      "desc": "植物茎干等处尖锐的木质刺。",
+      "kw": "刺 / 尖刺 / 植物刺 / 木刺 / 荆刺 / 棘刺 / 植物 / 茨",
+      "count": 9212,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "willow",
+      "zh": "柳树",
+      "desc": "枝条细长下垂、常见于东方场景的柳树",
+      "kw": "柳 / 杨柳 / 垂柳 / 柳木 / 薇洛 / 人物 / 植物",
+      "count": 597,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "camellia",
+      "zh": "山茶花",
+      "desc": "原产亚洲的山茶花",
+      "kw": "山茶 / 茶花 / 椿花 / 日本山茶 / 花卉 / 植物 / camellia (flower) / ツバキ / 椿 / 椿の花",
+      "count": 3516,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "daffodil",
+      "zh": "水仙花",
+      "desc": "石蒜科的水仙花",
+      "kw": "水仙 / 黄水仙 / 喇叭水仙 / 洋水仙 / 雪中花 / 花卉 / daffodils / narcissus (flower) / スイセン / ラッパスイセン",
+      "count": 775,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "hibiscus",
+      "zh": "扶桑花",
+      "desc": "热带常见的扶桑花，五片宽花瓣配长花蕊",
+      "kw": "朱槿 / 朱槿花 / 大红花 / 红扶桑 / 佛桑花 / 木槿花 / 芙蓉 / 花朵 / 芙蓉 / ハイビスカス",
+      "count": 16076,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "hyacinth",
+      "zh": "风信子",
+      "desc": "开密集六瓣花球的球根植物",
+      "kw": "风信子花 / 洋水仙 / 西洋水仙 / 五色水仙 / 花朵 / 植物",
+      "count": 182,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "magnolia",
+      "zh": "木兰",
+      "desc": "木兰属的开花树木",
+      "kw": "玉兰 / 木兰花 / 木兰树 / 玉兰花 / 木莲 / 花卉 / 植物 / 木蓮 / モクレン",
+      "count": 478,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "marigold",
+      "zh": "万寿菊",
+      "desc": "万寿菊或金盏花类橙黄色菊科花卉。",
+      "kw": "金盏花 / 万寿菊花 / 金盏菊 / 橙黄菊 / 花卉 / 植物 / マリーゴールド",
+      "count": 343,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "mushroom",
+      "zh": "蘑菇",
+      "desc": "常见真菌，从可食用到剧毒均有",
+      "kw": "菌类 / 菌子 / 蕈 / 香菇 / 毒蘑菇 / 食用菌 / 蘑菇菌 / 植物 / mushrooms / 菌 / きのこ / キノコ",
+      "count": 16140,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "lily pad",
+      "zh": "睡莲叶",
+      "desc": "漂浮水面的圆形睡莲叶片。",
+      "kw": "睡莲叶子 / 睡莲叶片 / 水莲叶 / 睡莲浮叶 / 莲叶 / 荷叶 / 植物 / lilypad / lilypads / water lily pad / water lily",
+      "count": 6705,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "red rose",
+      "zh": "红玫瑰",
+      "desc": "红玫瑰，常象征爱情与浪漫",
+      "kw": "红蔷薇 / 红色玫瑰 / 赤色玫瑰 / 红玫瑰花朵 / 花朵 / 玫瑰 / 赤蔷薇",
+      "count": 46487,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "aqua rose",
+      "zh": "水色玫瑰",
+      "desc": "水色（蓝绿色）的玫瑰",
+      "kw": "蓝绿色玫瑰 / 水蓝玫瑰 / 浅蓝玫瑰 / 玫瑰 / 花朵",
+      "count": 585,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "blue rose",
+      "zh": "蓝玫瑰",
+      "desc": "蓝色的玫瑰，自然界并不存在",
+      "kw": "蓝色玫瑰 / 蓝蔷薇 / 青蔷薇 / 青薔薇 / 蓝色妖姬 / 花朵 / 青い薔薇",
+      "count": 27385,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "grey rose",
+      "zh": "灰色玫瑰",
+      "desc": "颜色为灰色的玫瑰或蔷薇。",
+      "kw": "灰玫瑰 / 银灰玫瑰 / 灰色蔷薇 / 花朵 / 植物 / gray rose",
+      "count": 762,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "pink rose",
+      "zh": "粉玫瑰",
+      "desc": "呈粉色的玫瑰，象征温柔与女性气质。",
+      "kw": "粉色玫瑰 / 粉红玫瑰 / 粉色蔷薇 / 粉色的玫瑰 / 粉红蔷薇 / 玫瑰 / 花朵 / 花卉",
+      "count": 20326,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "black rose",
+      "zh": "黑玫瑰",
+      "desc": "象征死亡与悲剧的黑玫瑰",
+      "kw": "黑色玫瑰 / 黑蔷薇 / 黑色蔷薇 / 墨玫瑰 / 深黑玫瑰 / 玫瑰 / 花朵 / 黑色 / black rose (flower)",
+      "count": 5984,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "green rose",
+      "zh": "绿玫瑰",
+      "desc": "自然界罕见的绿色玫瑰。",
+      "kw": "绿色玫瑰 / 绿蔷薇 / 绿色蔷薇 / 花朵 / 植物",
+      "count": 1364,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "white rose",
+      "zh": "白玫瑰",
+      "desc": "白玫瑰，象征纯洁与天真。",
+      "kw": "白色玫瑰 / 白蔷薇 / 白色蔷薇 / 玫瑰 / 花朵",
+      "count": 22972,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "orange rose",
+      "zh": "橙色玫瑰",
+      "desc": "自然界存在的橙色玫瑰，象征热情",
+      "kw": "橙玫瑰 / 橘色玫瑰 / 橙红色玫瑰 / 橙黄色玫瑰 / 花朵 / 玫瑰",
+      "count": 2734,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "purple rose",
+      "zh": "紫玫瑰",
+      "desc": "紫色的玫瑰",
+      "kw": "紫色玫瑰 / 紫蔷薇 / 紫色蔷薇 / 紫色玫瑰花 / 玫瑰 / 花卉",
+      "count": 10019,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "yellow rose",
+      "zh": "黄玫瑰",
+      "desc": "黄色玫瑰，象征喜悦与友谊",
+      "kw": "黄色玫瑰 / 金玫瑰 / 黄色蔷薇 / 玫瑰 / 花卉 / 黄色のバラ",
+      "count": 8811,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "wisteria",
+      "zh": "紫藤",
+      "desc": "花朵成串下垂的观赏植物",
+      "kw": "紫藤花 / 紫藤萝 / 藤花 / 藤萝 / 紫藤花树 / 花卉 / 植物 / 藤蔓 / 藤 / 藤の花 / ウィスタリア",
+      "count": 3580,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "carnation",
+      "zh": "康乃馨",
+      "desc": "花瓣边缘呈锯齿状的康乃馨",
+      "kw": "香石竹 / 康乃馨花 / 花朵 / 花卉 / カーネーション",
+      "count": 889,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "dandelion",
+      "zh": "蒲公英",
+      "desc": "黄色的蒲公英花或植株",
+      "kw": "婆婆丁 / 黄花地丁 / 蒲公英花 / 植物 / 花卉 / dandelions / タンポポ / たんぽぽ",
+      "count": 2475,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "hollyhock",
+      "zh": "蜀葵",
+      "desc": "茎上开漏斗状五瓣花的植物",
+      "kw": "熟季花 / 一丈红 / 端午锦 / 棋盘花 / 麻杆花 / 大蜀葵 / 蜀葵花 / 大花蜀葵",
+      "count": 139,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "hydrangea",
+      "zh": "绣球花",
+      "desc": "绣球属植物，花成球形",
+      "kw": "紫阳花 / 八仙花 / 绣球 / 粉团花 / 紫陽花 / 花卉 / hydrangeas / hortensia (flower) / アジサイ / ハイドランジア",
+      "count": 8438,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "mistletoe",
+      "zh": "槲寄生",
+      "desc": "圣诞接吻习俗中的植物",
+      "kw": "寄生木 / 宿木 / 槲寄生枝 / 圣诞槲寄生 / 槲寄生装饰 / 节日 / 庆典 / 圣诞植物 / 宿り木 / ヤドリギ",
+      "count": 983,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "sweet pea",
+      "zh": "香豌豆",
+      "desc": "开蝶形花的香豌豆",
+      "kw": "香豌豆花 / 甜豌豆 / 麝香豌豆 / 香豌豆属植物 / 豌豆花 / 花卉 / 植物",
+      "count": 140,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "sunflower",
+      "zh": "向日葵",
+      "desc": "花朵硕大、黄色的向日葵",
+      "kw": "葵花 / 向阳花 / 太阳花 / 日头花 / 花朵 / 植物 / sunflowers / ひまわり / ヒマワリ",
+      "count": 31778,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "flower bed",
+      "zh": "花坛",
+      "desc": "种满鲜花的小花圃。",
+      "kw": "花圃 / 花床 / 花池 / 花台 / 花畦 / 花壇 / 花园 / 植物",
+      "count": 834,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "ice flower",
+      "zh": "冰花",
+      "desc": "冰晶结成的花形",
+      "kw": "霜花 / 冰晶花 / 冰花结 / 窗冰花 / 冰之花 / 冰 / 花朵",
+      "count": 239,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "wilted flower",
+      "zh": "枯萎的花",
+      "desc": "因缺水而枯萎、茎秆无法挺立的花。",
+      "kw": "凋谢的花 / 蔫花 / 枯萎花朵 / 凋零的花 / 萎谢的花 / 干枯的花 / 谢了的花 / 蔫掉的花",
+      "count": 398,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "falling flower",
+      "zh": "飘落的花",
+      "desc": "正在飘落的花朵",
+      "kw": "落花 / 花瓣飘落 / 花飘落 / 花瓣 / 自然",
+      "count": 1272,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "glowing flower",
+      "zh": "发光的花",
+      "desc": "自身发光的花朵，多见于奇幻场景。",
+      "kw": "发光花 / 发光花朵 / 会发光的花 / 荧光花 / 花发光 / 花卉 / 发光",
+      "count": 1411,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "qingxin flower",
+      "zh": "清心花",
+      "desc": "《原神》璃月特产白色花朵。",
+      "kw": "清心 / 原神清心 / 清心 (原神) / 原神 / 植物 / 材料",
+      "count": 942,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "oversized flower",
+      "zh": "超大花朵",
+      "desc": "画得比实际尺寸大很多的花",
+      "kw": "巨大花朵 / 巨花 / 夸张的大花 / 特大花 / 大型花朵 / 超大型花 / 巨型花 / 巨大的花 / oversized flowers",
+      "count": 706,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "water lily flower",
+      "zh": "睡莲",
+      "desc": "睡莲的花朵，叶片漂在水面上。",
+      "kw": "睡莲花 / 子午莲 / 睡莲花朵 / 花朵 / 植物 / 睡蓮",
+      "count": 1363,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "bird of paradise flower",
+      "zh": "鹤望兰",
+      "desc": "花朵形似鸟首的鹤望兰。",
+      "kw": "天堂鸟 / 极乐鸟花 / 天堂鸟花 / 鹤望兰属 / 花卉 / 植物 / strelitzia (flower) / 极楽鸟花 / 極楽鳥花 / ストレリチア",
+      "count": 175,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "red flower",
+      "zh": "红花",
+      "desc": "花瓣为红色的花朵",
+      "kw": "红色花 / 赤花 / 红颜色花 / 花朵 / 植物",
+      "count": 115811,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "aqua flower",
+      "zh": "水色花",
+      "desc": "水色（蓝绿色）的花",
+      "kw": "水蓝色花 / 蓝绿色花 / 水色花朵 / 青绿色花 / 浅蓝绿色花 / 水色花瓣 / 花 / 水蓝色",
+      "count": 1714,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "blue flower",
+      "zh": "蓝色花朵",
+      "desc": "花瓣呈蓝色的花朵。",
+      "kw": "蓝花 / 蓝色花 / 青花 / 蓝色花卉 / 花朵 / 青い花",
+      "count": 69582,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "grey flower",
+      "zh": "灰色花",
+      "desc": "颜色为灰色的花。",
+      "kw": "灰花 / 灰色花朵 / 灰颜色的花 / 花卉 / 植物",
+      "count": 2177,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "pink flower",
+      "zh": "粉色花朵",
+      "desc": "花瓣呈粉色的花朵",
+      "kw": "粉花 / 粉色花 / 粉红色的花 / 粉色的花 / 粉红花 / 淡粉色花 / 浅粉色花 / 粉色系花朵",
+      "count": 97656,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "black flower",
+      "zh": "黑色花朵",
+      "desc": "花朵本身呈黑色的花。",
+      "kw": "黑色花 / 黑色的花 / 黑花 / 墨色花朵 / 黑花瓣 / 花朵 / 植物",
+      "count": 15326,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "brown flower",
+      "zh": "棕色花",
+      "desc": "棕色的花朵",
+      "kw": "棕色的花 / 褐色花 / 褐色花朵 / 咖啡色花 / 棕色花朵 / 花朵 / 植物",
+      "count": 1527,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "green flower",
+      "zh": "绿色花",
+      "desc": "花瓣或整株呈绿色的花。",
+      "kw": "绿花 / 绿色花朵 / 翠绿花 / 花朵 / 植物 / 绿色",
+      "count": 4081,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "white flower",
+      "zh": "白花",
+      "desc": "花瓣白色、常作装饰的花。",
+      "kw": "白色花朵 / 白色花 / 白色花卉 / 白花瓣花 / 白色鲜花 / 花卉",
+      "count": 156522,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "orange flower",
+      "zh": "橙色花朵",
+      "desc": "颜色为橙色的花朵，勿与橙花（orange blossom）混淆。",
+      "kw": "橙色花 / 橘色花朵 / 橘色花 / 橙色的花朵 / 桔色花朵 / 橙花 / 花卉",
+      "count": 15314,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "purple flower",
+      "zh": "紫色花朵",
+      "desc": "紫色的花朵，可为真实或虚构品种。",
+      "kw": "紫色花 / 紫色花卉 / 紫花 / 紫色花瓣 / 花朵",
+      "count": 54917,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "yellow flower",
+      "zh": "黄色花朵",
+      "desc": "黄色的花，真实或虚构均可",
+      "kw": "黄花 / 黄色花 / 黄色的花 / 黄色花卉 / 黄色鲜花 / 花朵",
+      "count": 56365,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "multicolored flower",
+      "zh": "多色花",
+      "desc": "一朵花上有多种颜色",
+      "kw": "彩色花 / 多彩花 / 杂色花 / 多色花朵 / 彩色花朵 / 花朵 / 花卉",
+      "count": 2172,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "lily (flower)",
+      "zh": "百合花",
+      "desc": "百合属的花，常有六枚花瓣。",
+      "kw": "百合 / 百合属 / 百合花卉 / 百合 (花) / 花朵 / 植物 / lillies / 百合の花",
+      "count": 12304,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "calla lily",
+      "zh": "马蹄莲",
+      "desc": "天南星科马蹄莲属的观赏花",
+      "kw": "海芋 / 水芋 / 荷兰海芋 / 花卉 / 植物 / オランダカイウ / カラー(植物)",
+      "count": 455,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "glaze lily",
+      "zh": "琉璃百合",
+      "desc": "《原神》璃月的特产琉璃百合",
+      "kw": "琉璃百合花 / 原神琉璃百合 / 璃月琉璃百合 / 琉璃百合 (原神) / 原神 / 植物 / 瑠璃百合",
+      "count": 413,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "tiger lily",
+      "zh": "虎皮百合",
+      "desc": "六瓣反卷、雄蕊舒展的虎皮百合",
+      "kw": "卷丹 / 鬼百合 / 虎百合 / 虎斑百合 / 花卉 / 植物",
+      "count": 108,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "spider lily",
+      "zh": "彼岸花",
+      "desc": "红色石蒜花，常与死亡、黄泉相关",
+      "kw": "红花石蒜 / 曼珠沙华 / 石蒜 / 曼珠沙華 / 赤花石蒜 / 花朵 / higanbana / red spider lily / ヒガンバナ",
+      "count": 9014,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "kamchatka lily",
+      "zh": "堪察加贝母",
+      "desc": "开钟形花的堪察加贝母，又称黑百合",
+      "kw": "堪察加百合 / 黑百合 / 黑贝母 / 钟花贝母 / 堪察加弗里贝母 / 花卉 / 植物",
+      "count": 164,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "white lily",
+      "zh": "白百合",
+      "desc": "开白色花朵的百合花",
+      "kw": "白色百合 / 白百合花 / 百合 / 花朵",
+      "count": 3806,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "poinsettia",
+      "zh": "一品红",
+      "desc": "圣诞常见的观赏植物一品红",
+      "kw": "圣诞红 / 猩猩木 / 圣诞花 / 一品红叶 / 植物 / 花卉 / 圣诞 / ポインセチア",
+      "count": 562,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "coral reef",
+      "zh": "珊瑚礁",
+      "desc": "由珊瑚等构成的珊瑚礁",
+      "kw": "珊瑚礁群 / 珊瑚礁盘 / 珊瑚海礁 / 海洋 / 海底 / サンゴ礁",
+      "count": 741,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "tree stump",
+      "zh": "树桩",
+      "desc": "树干被砍去后留在地面的残桩。",
+      "kw": "树墩 / 树桩子 / 树头 / 残桩 / 树茬 / 树根桩 / 木桩 / 树木 / 切り株",
+      "count": 3036,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "plant roots",
+      "zh": "植物根须",
+      "desc": "植物或树木的根系。",
+      "kw": "植物根系 / 树根 / 根部 / 根须 / 根系 / 植物根部 / 植物 / 自然 / root / roots / tree root",
+      "count": 1850,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "maple leaves",
+      "zh": "枫叶",
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "autumn leaves",
+      "zh": "红叶",
+      "desc": "秋天飘落的红黄褐色落叶",
+      "kw": "落叶 / 秋天落叶 / 秋季落叶 / 黄叶 / 枯叶 / 秋日落叶 / 秋叶飘落 / fall leaves / 紅葉 / 黄葉 / 紅葉狩り",
+      "count": 20351,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "falling leaves",
+      "zh": "落叶",
+      "desc": "空中飘落的树叶。",
+      "kw": "飘落的叶子 / 落叶飘零 / 飞叶 / 飘叶 / 树叶飘落 / 纷飞落叶 / 秋叶飘落 / 飘落叶子 / blowing leaves / flying leaves / leaves in wind",
+      "count": 13269,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "plum blossoms",
+      "zh": "梅花",
+      "desc": "梅树的花，初春开放，有白、粉、红等色。",
+      "kw": "梅 / 白梅 / 红梅 / 春梅 / 梅朵 / 腊梅 / 花朵 / 中国风 / plum blossom / 梅の花",
+      "count": 4721,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "cherry blossoms",
+      "zh": "樱花",
+      "desc": "象征春天与生命短暂的樱花",
+      "kw": "樱花树 / 樱 / 樱花花瓣 / 樱吹雪 / 樱花季 / 日本风 / 花朵 / sakura blossoms / cherry blossom / cherry trees / cherry tree",
+      "count": 74058,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "rapeseed blossoms",
+      "zh": "油菜花",
+      "desc": "油菜开出的黄色花。",
+      "kw": "油菜花田 / 油菜花海 / 菜花 / 芸苔花 / 油菜花开 / 菜籽花 / 油菜花景 / 花朵 / oilseed rape / 菜の花",
+      "count": 406,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "strawberry blossoms",
+      "zh": "草莓花",
+      "desc": "草莓植株开出的花",
+      "kw": "草莓花朵 / 草莓的花 / 草莓白花 / 草莓植株花 / 草莓花簇 / 花朵 / 植物 / strawberry blossom",
+      "count": 491,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "peach blossom",
+      "zh": "桃花",
+      "desc": "桃树春季开出的粉红色花朵",
+      "kw": "桃树花 / 粉红桃花 / 桃花朵 / 花朵 / 植物 / 中国风",
+      "count": 283,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "orange blossoms",
+      "zh": "橙花",
+      "desc": "橙树开的白色芳香花朵",
+      "kw": "橙树花 / 橙子花 / 甜橙花 / 香橙花 / 橘花 / 橘子花 / 花朵 / 花卉 / orange blossom",
+      "count": 119,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "chrysanthemum",
+      "zh": "菊花",
+      "desc": "菊科的观赏花卉菊花",
+      "kw": "秋菊 / 菊 / 观赏菊 / 菊花朵 / 菊科花 / 黄菊 / 白菊 / 花卉",
+      "count": 1479,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "morning glory",
+      "zh": "牵牛花",
+      "desc": "牵牛花，漏斗状花朵在清晨开放。",
+      "kw": "喇叭花 / 朝颜 / 朝顔 / 牵牛 / 碗公花 / 勤娘子 / 花朵 / 植物 / アサガオ",
+      "count": 2636,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "iris (flower)",
+      "zh": "鸢尾花",
+      "desc": "鸢尾属的开花植物。",
+      "kw": "鸢尾 / 蓝蝴蝶花 / 扁竹花 / 蝴蝶花 / 花卉 / 植物 / 杜若 / 花菖蒲 / 菖蒲 / アイリス",
+      "count": 972,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "daisy (flower)",
+      "zh": "雏菊（花）",
+      "desc": "菊科舌状花瓣的雏菊",
+      "kw": "雏菊 / 雏菊花 / 小雏菊 / 雏菊花朵 / 春菊 / 花朵 / 植物 / daisies / aster (flower)",
+      "count": 5974,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "peony (flower)",
+      "zh": "牡丹",
+      "desc": "花大艳丽的观赏植物牡丹",
+      "kw": "牡丹花 / 富贵花 / 花卉 / 中国风",
+      "count": 1877,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "poppy (flower)",
+      "zh": "罂粟花",
+      "desc": "罂粟属植物花朵，常为红色",
+      "kw": "罂粟 / 虞美人 / 雏罂粟 / 罂粟属花 / 丽春花 / 红花罂粟 / 花朵 / 植物 / 芥子 / 雏芥子 / 雛芥子 / 雛罌粟",
+      "count": 1513,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "dandelion seed",
+      "zh": "蒲公英种子",
+      "desc": "从绒球散开飘飞的蒲公英种子",
+      "kw": "蒲公英绒 / 蒲公英絮 / 蒲公英毛 / 蒲公英飞舞种子 / 蒲公英 / 植物",
+      "count": 644,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "violet (flower)",
+      "zh": "紫罗兰（花）",
+      "desc": "堇菜属的紫罗兰，五瓣深紫色花",
+      "kw": "堇菜花 / 香堇菜 / 紫花地丁 / 堇菜 / 堇菜 (花) / 花卉 / 植物 / 菫 / スミレ / ビオラ",
+      "count": 489,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "azalea (flower)",
+      "zh": "杜鹃花",
+      "desc": "花瓣呈粉紫色的杜鹃花",
+      "kw": "杜鹃 / 映山红 / 山石榴 / 踯躅花 / 春鹃 / 粉紫杜鹃 / 花卉 / 植物",
+      "count": 244,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "cosmos (flower)",
+      "zh": "波斯菊（花）",
+      "desc": "菊科的波斯菊，花瓣宽阔",
+      "kw": "秋樱 / 波斯菊 / 秋英 / 大波斯菊 / 秋樱花 / 花朵 / 植物 / コスモス / アキザクラ / 秋桜",
+      "count": 1005,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "crocus (flower)",
+      "zh": "番红花",
+      "desc": "鸢尾科的番红花。",
+      "kw": "藏红花 / 番红花属 / 春番红花 / 花卉 / 植物",
+      "count": 105,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "mimosa (flower)",
+      "zh": "金合欢",
+      "desc": "花朵呈球形、由许多雄蕊放射状组成的金合欢属植物",
+      "kw": "金合欢花 / 银荆 / 金合欢属花 / 含羞草 / 花卉 / 植物 / ミモザ",
+      "count": 417,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "anemone (flower)",
+      "zh": "银莲花",
+      "desc": "毛茛科银莲花属的观赏花卉，非海葵动物。",
+      "kw": "秋牡丹 / 风花 / 复活节花 / 欧洲银莲花 / 银莲花属 / 花一华 / 花朵 / 植物 / 牡丹一华 / アネモネ / ボタンイチゲ / ハナイチゲ",
+      "count": 1645,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "dogwood (flower)",
+      "zh": "花水木",
+      "desc": "山茱萸科植物开的花，常指花水木/四照花",
+      "kw": "四照花 / 山茱萸花 / 大花四照花 / 花水木花 / 山法師 / 花卉 / ヤマボウシ / ハナミズキ",
+      "count": 154,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "freesia (flower)",
+      "zh": "小苍兰（花）",
+      "desc": "漏斗形、多黄色的小苍兰花。",
+      "kw": "香雪兰 / 小菖兰 / 香雪兰花 / 小菖兰花 / 小苍兰花 / 小苍兰 / 花卉 / フリージア",
+      "count": 335,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "jasmine (flower)",
+      "zh": "茉莉花",
+      "desc": "白色的茉莉花朵，香气浓郁，常用来熏茶",
+      "kw": "茉莉 / 素馨花 / 素馨属 / 茉莉花朵 / 白色茉莉花 / 花卉 / 素馨",
+      "count": 104,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "flower on liquid",
+      "zh": "浮在液体上的花",
+      "desc": "漂浮在液面上的花朵。",
+      "kw": "液体上的花 / 水上花 / 浮在液面的花 / 花浮在水面 / 水面上漂浮的花 / 漂浮的花 / 花 / 液体",
+      "count": 1465,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "petals on liquid",
+      "zh": "水面上漂着花瓣",
+      "desc": "漂浮在水等液体表面上的花瓣",
+      "kw": "花瓣漂浮在水上 / 水面花瓣 / 液体上花瓣 / 漂浮花瓣 / 液体上的花瓣 / 花瓣 / 特效 / petals on water / rose petal bath",
+      "count": 2326,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "clematis (flower)",
+      "zh": "铁线莲（花）",
+      "desc": "毛茛科开花植物铁线莲",
+      "kw": "铁线莲 / 铁线莲花 / 铁线莲属 / 威灵仙 / 铁线莲植物 / 铁线莲花卉 / 花朵 / 植物 / クレマチス / テッセン / カザグルマ",
+      "count": 375,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "gardenia (flower)",
+      "zh": "栀子花",
+      "desc": "茜草科栀子属的花",
+      "kw": "栀子 / 山栀子 / 黄栀子 / 白蟾花 / 花卉 / 白花",
+      "count": 106,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "gentiana (flower)",
+      "zh": "龙胆（花）",
+      "desc": "龙胆属的蓝紫色花卉。",
+      "kw": "龙胆花 / 龙胆草 / 龙胆属花卉 / 蓝紫色龙胆 / 龙胆 / 花卉 / 植物 / 竜胆 / リンドウ",
+      "count": 301,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "lavender (flower)",
+      "zh": "薰衣草（花）",
+      "desc": "唇形科的紫色薰衣草花",
+      "kw": "薰衣草 / 熏衣草 / 薰衣草花朵 / 薰衣草花 / 花卉 / 植物 / 紫色花 / ラベンダー",
+      "count": 869,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "primrose (flower)",
+      "zh": "报春花",
+      "desc": "报春花科报春花属的常见花卉",
+      "kw": "报春 / 西洋报春 / 欧报春 / 樱草花 / 报春花属 / 花朵 / 植物",
+      "count": 146,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "snowdrop (flower)",
+      "zh": "雪滴花",
+      "desc": "早春开白色下垂小花的球根植物",
+      "kw": "待雪草 / 雪花莲 / 雪滴 / 雪铃花 / 雪滴莲 / 花朵 / 植物",
+      "count": 155,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "nemophila (flower)",
+      "zh": "粉蝶花",
+      "desc": "五瓣杯形的蓝色小花，又称粉蝶花、喜林草",
+      "kw": "喜林草 / 瑠璃唐草 / 琉璃唐草 / 蓝粉蝶花 / 粉蝶花属 / 蓝眼花 / 花卉 / ネモフィラ / ルリカラクサ",
+      "count": 1187,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "rafflesia (flower)",
+      "zh": "大王花",
+      "desc": "热带寄生花，花朵巨大且有腐臭味",
+      "kw": "莱佛士花 / 大花草 / 腐尸花 / 霸王花 / 大王花 (花) / 花卉 / 植物",
+      "count": 133,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "alstroemeria (flower)",
+      "zh": "六出花",
+      "desc": "原产南美的六出花属植物",
+      "kw": "六出花（花） / 秘鲁百合 / 秘鲁六出花 / 百合水仙 / 水仙百合 / 阿尔斯通百合 / 南美百合 / 印加百合",
+      "count": 118,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "bougainvillea (flower)",
+      "zh": "三角梅",
+      "desc": "原产南美的三角梅，苞片色彩鲜艳",
+      "kw": "九重葛 / 叶子花 / 簕杜鹃 / 三角花 / 九重葛花 / 花朵 / 植物 / ブーゲンビリア",
+      "count": 207,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "forget-me-not (flower)",
+      "zh": "勿忘我（花）",
+      "desc": "开蓝色小花、花心有黄环的勿忘草",
+      "kw": "勿忘草 / 勿忘我花 / 蓝色勿忘我 / 琉璃草 / 勿忘我花朵 / 勿忘我 (花) / 花卉 / 花朵 / 勿忘我 / ワスレナグサ / 忘れな草",
+      "count": 1040,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "chinese lantern (plant)",
+      "zh": "酸浆",
+      "desc": "果实外壳形似纸灯笼的酸浆属植物。",
+      "kw": "灯笼草 / 中国灯笼（植物） / 鬼灯 / 红姑娘 / 挂金灯 / 酸浆果 / 植物 / physalis (plant) / alkekengi / hozuki (plant) / ホオズキ",
+      "count": 398,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "angel's trumpet (flower)",
+      "zh": "天使喇叭花",
+      "desc": "喇叭形大花的曼陀罗等天使喇叭花",
+      "kw": "木本曼陀罗 / 大花曼陀罗 / 曼陀罗花 / 朝鲜朝颜 / 有毒植物 / 喇叭状花朵",
+      "count": 108,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "rose",
+      "zh": "玫瑰",
+      "desc": "象征爱情、常作礼物的花。",
+      "kw": "玫瑰花 / 蔷薇 / 蔷薇花 / 月季 / 红玫瑰 / 刺玫 / 玫瑰花朵 / 花朵 / roses / 荊棘 / 薔薇 / ばら",
+      "count": 154540,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "golden rose",
+      "zh": "金玫瑰",
+      "desc": "金色的玫瑰，多为金属饰品",
+      "kw": "金色玫瑰 / 黄金玫瑰 / 金蔷薇 / 金色玫瑰花 / 金属玫瑰 / 金玫瑰花 / 金制玫瑰 / 花朵",
+      "count": 503,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "vase",
+      "zh": "花瓶",
+      "desc": "用来插花的瓶状容器。",
+      "kw": "花樽 / 插花瓶 / 装饰花瓶 / 玻璃花瓶 / 陶瓷花瓶 / 装饰品 / 家居",
+      "count": 12013,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "bamboo",
+      "zh": "竹筒",
+      "desc": "高大、茎中空的竹类植物",
+      "kw": "竹 / 竹类 / 毛竹 / 竹竿 / 竹丛 / 绿色竹子 / 竹类植物 / 竹木 / 竹（植物） / 笹 / 竹(植物)",
+      "count": 14174,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "flower basket",
+      "zh": "花篮",
+      "desc": "用来装花的篮子",
+      "kw": "花篮子 / 花筐 / 花篮儿 / 鲜花篮 / 花提篮 / 道具 / 花卉",
+      "count": 1020,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "flower",
+      "zh": "花朵",
+      "desc": "植物的花朵部分",
+      "kw": "花 / 鲜花 / 花卉 / 花枝 / 花型 / 花样 / 植物 / 装饰 / flowers / 以花咏画 / はな / フラワー",
+      "count": 908021,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "wreath",
+      "zh": "花环",
+      "desc": "花叶编成的环状装饰，可挂墙或作头饰",
+      "kw": "花冠 / 枝叶环 / 环形花饰 / 圣诞花环 / 装饰 / 花卉 / 头饰 / 花轮 / 花輪 / はなわ",
+      "count": 3980,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "christmas wreath",
+      "zh": "圣诞花环",
+      "desc": "用松枝和装饰品做成的圣诞花环。",
+      "kw": "圣诞花圈 / 圣诞环饰 / 圣诞装饰环 / 槲寄生环 / 松枝花环 / 圣诞装饰 / 花环 / 节日",
+      "count": 1298,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "bouquet",
+      "zh": "花束",
+      "desc": "精心搭配扎成一束的花",
+      "kw": "捧花 / 花球 / 手捧花 / 花捧 / 花把 / 新娘捧花 / 鲜花 / bouquets / ブーケ",
+      "count": 43824,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "flower pot",
+      "zh": "花盆",
+      "desc": "栽培展示花卉用的花盆",
+      "kw": "花钵 / 花盆儿 / 养花盆 / 花盆子 / 家居用品 / 植物容器 / plant pot / pot (plant) / flowerpot / 植木钵",
+      "count": 7055,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "potted plant",
+      "zh": "盆栽",
+      "desc": "种在花盆等容器中的植物",
+      "kw": "花盆植物 / 盆花 / 室内盆栽 / 观叶植物 / 花盆绿植 / 植物 / 室内绿化 / potted plants / 植木 / 観叶植物 / 鉢植え",
+      "count": 32449,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "christmas tree",
+      "zh": "圣诞树",
+      "desc": "装饰着圣诞饰品的松树圣诞树",
+      "kw": "耶诞树 / 圣诞树装饰 / 圣诞松树 / 装饰圣诞树 / 节日庆典 / 圣诞装饰 / 圣诞树饰",
+      "count": 16190,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "garland (decoration)",
+      "zh": "装饰花环",
+      "desc": "节庆时挂起的绳状花叶装饰。",
+      "kw": "花环 / 花带 / 彩花环 / 节日装饰花环 / 悬挂花环 / 头饰 / 装饰",
+      "count": 867,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "maple tree",
+      "zh": "枫树",
+      "desc": "画面中出现的枫树，常有红叶。",
+      "count": 459,
+      "rating": "g",
+      "nsfw": false
+    }
+  ]
+}

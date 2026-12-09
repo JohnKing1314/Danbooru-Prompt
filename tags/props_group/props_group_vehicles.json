@@ -4,9 +4,9 @@
   "icon": "🚗",
   "parentId": "props_group",
   "level": 2,
-  "order": 5,
+  "order": 8,
   "file": "props_group/props_group_vehicles.json",
-  "updatedAt": "2026-12-02T06:01:47.894Z",
+  "updatedAt": "2026-12-08T12:55:07.564Z",
   "children": [],
   "tags": [
     {
@@ -555,6 +555,14 @@
       "desc": "《Fate/Grand Order》中伊什塔尔的飞船兼巨弓",
       "kw": "天舟曼达 / 天堂船玛安娜 / 天舟玛安娜号 / 伊什塔尔天舟 / 天舟玛安娜飞船 / 天之舟马安娜 / 角色 / 人物 / 天舟マアンナ",
       "count": 775,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "machinery",
+      "zh": "重型机械",
+      "desc": "指画面中强调的重型机械装备，如车辆或机甲，也用于舰娘武装。",
+      "count": 9177,
       "rating": "g",
       "nsfw": false
     }

@@ -1,0 +1,4978 @@
+{
+  "id": "uniforms",
+  "name": "制服与套装",
+  "icon": "👔",
+  "parentId": "outfit_group",
+  "level": 2,
+  "order": 1,
+  "file": "outfit_group/outfit_group_uniforms.json",
+  "updatedAt": "2026-12-09T04:42:33.123Z",
+  "children": [],
+  "tags": [
+    {
+      "en": "lab coat",
+      "zh": "白大褂",
+      "desc": "实验室或医疗场所穿着的及膝白衣。",
+      "kw": "白大衣 / 实验服 / 实验室外套 / 医生服 / 白衣 / 白色工作服 / 制服 / labcoat",
+      "count": 43240,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "deel",
+      "zh": "德勒袍",
+      "desc": "蒙古与突厥民族穿的长袍。",
+      "kw": "蒙古长袍 / 蒙古袍子 / 蒙古传统服饰 / 蒙古服 / 德勒 / 迪尔 / 民族服饰",
+      "count": 256,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "desi",
+      "zh": "南亚风格",
+      "desc": "印度、巴基斯坦等南亚国家的人与服饰",
+      "kw": "南亚风 / 印度风 / 巴基斯坦风 / 印巴风 / 南亚装扮 / 南亚服饰 / 南亚裔 / 印度裔",
+      "count": 2223,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "kesa",
+      "zh": "袈裟",
+      "desc": "佛教僧侣披在左肩的袈裟，又称福田衣",
+      "kw": "福田衣 / 僧伽梨 / 法衣 / 僧袍 / 袈裟衣 / 僧衣 / 佛教",
+      "count": 1997,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "miko",
+      "zh": "巫女服",
+      "desc": "在神社中从事祭祀、巫女舞等工作的神职人员，也常指巫女服。",
+      "kw": "巫女装 / 神社巫女 / 神道巫女 / 白衣绯袴 / 巫女小姐 / 日本巫女 / 巫女装扮 / shrine maiden / ミニスカ巫女",
+      "count": 23199,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "nontraditional miko",
+      "zh": "改良巫女服",
+      "desc": "现代化或改造过的巫女服装，非传统样式。",
+      "kw": "现代化巫女服 / 改造巫女服 / 非传统巫女装 / 现代巫女装 / 魔改巫女服 / 新式巫女服 / 巫女服改造",
+      "count": 36735,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "suit",
+      "zh": "西装",
+      "desc": "由同料外套、衬衫和裤裙组成的西式正装",
+      "kw": "西服 / 套装 / 正装 / 西装套装 / 西服套装 / 商务西装 / 三件套西装 / three-piece suit / dress suit / スーツ / ビジネススーツ",
+      "count": 109388,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "hev suit",
+      "zh": "HEV防护服",
+      "desc": "《半条命》中的危险环境防护服，橙黑配色有λ标志。",
+      "kw": "危险环境防护服 / 半条命HEV防护服 / HEV防护衣 / 危险环境防护衣 / 防护服 / 科幻 / hevsuit",
+      "count": 130,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "gimp suit",
+      "zh": "束缚衣",
+      "desc": "BDSM中紧裹全身的皮革束缚服，常配面具。",
+      "kw": "束缚皮衣 / 全包皮衣 / 紧身束缚皮衣 / BDSM束缚服 / 皮革束缚衣 / 紧身衣 / BDSM",
+      "count": 292,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "pant suit",
+      "zh": "西装裤装",
+      "desc": "女性穿的上衣配长裤的西装套装",
+      "kw": "长裤西装套装 / 女性西装裤装 / 裤套装 / 西装裤套装 / 西裤套装 / 长裤套装 / 西装 / pantsuit / pants suit / パンツスーツ",
+      "count": 4212,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "pilot suit",
+      "zh": "飞行服",
+      "desc": "科幻题材中飞行员穿着的连体服，通常有装饰和结构",
+      "kw": "飞行员服 / 制服 / 飞行员装",
+      "count": 919,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "power suit",
+      "zh": "动力服",
+      "desc": "外骨骼式动力服，能把使用者包在机械结构内",
+      "kw": "动力装甲 / 外骨骼装甲 / 动力战甲 / 机械外骨骼 / 强化服 / 动力套装 / 机甲 / 科幻 / powersuit / パワードスーツ",
+      "count": 1574,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "skirt suit",
+      "zh": "西服裙套装",
+      "desc": "由裙子和相配外套组成的女式套装",
+      "kw": "西装套裙 / 女式西装套裙 / 裙套装 / 套装裙 / 西服裙装 / 裙装西服 / 服装 / 职业装 / skirtsuit / リクルートスーツ",
+      "count": 5813,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "track suit",
+      "zh": "运动套装",
+      "desc": "由运动夹克和运动裤组成的运动套装",
+      "kw": "运动服 / 田径服 / 运动衣裤 / 运动服套装 / 运动衫裤 / 运动装 / 运动套服 / 服装 / tracksuit / ジャージ",
+      "count": 14978,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "varia suit",
+      "zh": "瓦利亚装甲",
+      "desc": "《银河战士》中萨姆斯的强化装甲",
+      "kw": "瓦利亚套装 / 银河战士瓦利亚装甲 / 重型装甲 / 盔甲 / 科幻 / バリアスーツ",
+      "count": 1334,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "vault suit",
+      "zh": "避难所制服",
+      "desc": "辐射系列中避难所居民穿的连体服",
+      "kw": "避难所连体服 / 辐射避难所制服 / 避难所套装 / 避难所服装 / 制服 / 防护服 / 辐射 / vaultスーツ / vaultジャンプスーツ",
+      "count": 577,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "diving suit",
+      "zh": "潜水服",
+      "desc": "在水下保护全身的潜水服",
+      "kw": "潜水装 / 潜水衣 / 潜水装备 / 湿式潜水服 / 干式潜水服 / 服装 / 装备",
+      "count": 3121,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "flight suit",
+      "zh": "飞行服",
+      "desc": "飞行员穿的一体式连体服",
+      "kw": "飞行连体服 / 飞行员服 / 飞行工作服 / 航空服 / 飞行套装 / 制服 / 飞行员",
+      "count": 1032,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "hazmat suit",
+      "zh": "防化服",
+      "desc": "防化防生物危害的全罩防护服",
+      "kw": "化学防护服 / 防护服 / 生化防护服 / 防生化服 / 危险品防护服 / 全封闭防护服 / 防化衣 / 服装 / hazard suit / biohazard suit / 化学防護服 / 防護服",
+      "count": 549,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "racing suit",
+      "zh": "赛车服",
+      "desc": "赛车手与维修人员穿的防火连体服",
+      "kw": "赛车连体服 / 赛车手服 / 车手服 / 赛车防火服 / 连体赛车服 / 赛车套装 / 紧身衣 / 赛车 / レーシングスーツ",
+      "count": 1257,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "bondage suit",
+      "zh": "束缚衣",
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "striped suit",
+      "zh": "条纹西装",
+      "desc": "带条纹图案的西装",
+      "kw": "条纹西服 / 条纹西裝 / 条纹套装 / 条纹礼服 / 斑纹西装 / 线条西装 / 西装 / 条纹",
+      "count": 555,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "business suit",
+      "zh": "商务西装",
+      "desc": "商务人员常穿的上下同色西服套装",
+      "kw": "西服 / 西服套装 / 正装 / 职业西装 / 商务套装 / 服装 / 职业装 / 背広",
+      "count": 8208,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "pinstripe suit",
+      "zh": "细条纹西服",
+      "desc": "带细条纹图案的西服套装",
+      "kw": "细条纹西装 / 细条纹套装 / 细条纹西服套装 / 细纹西装 / 铅笔条纹西装 / 细条纹正装 / 西装 / 正装",
+      "count": 1885,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "mecha pilot suit",
+      "zh": "机甲驾驶服",
+      "desc": "机甲驾驶员穿的紧身连体服，常见于科幻",
+      "kw": "机师服 / 驾驶员服 / 机甲服 / 操纵服 / 科幻驾驶服 / 紧身驾驶服 / 机甲 / 科幻",
+      "count": 27928,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "normal suit (gundam)",
+      "zh": "标准服（高达）",
+      "desc": "高达系列中的机师服，类似宇航服。",
+      "kw": "高达标准服 / 高达机师服 / 高达驾驶服 / 机动战士标准服 / 标准服 / 普通驾驶服 (高达) / 高达 / 驾驶服",
+      "count": 2990,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "power suit (metroid)",
+      "zh": "动力服（银河战士）",
+      "desc": "《银河战士》萨姆斯所穿的动力服",
+      "kw": "能量装甲 / 动力装甲 / 威力服 / 萨姆斯动力服 / 银河战士动力服 / 能量服 / 动力服 (银河战士) / 科幻",
+      "count": 2401,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "normal suit (metroid)",
+      "zh": "标准动力服（银河战士）",
+      "desc": "萨姆斯未经强化的标准动力服。",
+      "kw": "银河战士标准动力服 / 萨姆斯标准动力服 / 普通动力服 / 标准战斗服 / 标准战斗服 (银河战士) / 游戏服 / 科幻 / 战斗服",
+      "count": 572,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "gravity suit (metroid)",
+      "zh": "重力装甲（银河战士）",
+      "desc": "《银河战士》中萨姆斯的强化装甲，可抵抗极端环境",
+      "kw": "重力服 / 重力套装 / 重力铠甲 / 重力盔甲 / 银河战士重力装甲 / 萨姆斯重力服 / 重力服 (银河战士) / 科幻 / gravity suit",
+      "count": 117,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "red suit",
+      "zh": "红色西装",
+      "desc": "上衣与裤子配套的红色西服。",
+      "kw": "红西装 / 红色西服 / 红西服 / 红色套装 / 红色西装套装 / 服装 / 西装",
+      "count": 2164,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "blue suit",
+      "zh": "蓝色西装",
+      "desc": "上衣裤子成套的蓝色西装",
+      "kw": "蓝色西服 / 蓝西装 / 蓝色套装 / 蓝色正装 / 西装 / 正装",
+      "count": 2540,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "grey suit",
+      "zh": "灰色西装",
+      "desc": "颜色为灰色的西装",
+      "kw": "灰色西服 / 灰西装 / 灰色套装 / 灰色正装 / 西装 / 服装",
+      "count": 2508,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "black suit",
+      "zh": "黑色西装",
+      "desc": "上衣与裤子同色的黑色西装",
+      "kw": "黑西装 / 黑色西服 / 黑西服 / 黑色正装 / 黑正装 / 黑色套装 / 黑色西装套装 / 黑色礼服西装",
+      "count": 21432,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "brown suit",
+      "zh": "棕色西装",
+      "desc": "棕色西装，外套与裤子同色的套装",
+      "kw": "棕色西服 / 咖啡色西装 / 褐色西装 / 棕西装 / 深棕套装 / 西装 / 服装 / 正装",
+      "count": 1251,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "green suit",
+      "zh": "绿色西服",
+      "desc": "颜色为绿色的整套西装",
+      "kw": "绿色西装 / 绿西装 / 绿西服 / 绿色套装 / 绿色正装 / 西装 / 服装",
+      "count": 1026,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "white suit",
+      "zh": "白色西装",
+      "desc": "白色西装套装",
+      "kw": "白色套装 / 白色西服 / 白西装 / 白色正装 / 白色西服套装 / 正装 / 西服",
+      "count": 7331,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "purple suit",
+      "zh": "紫色西服",
+      "desc": "紫色西服，成套的上衣与裤子。",
+      "kw": "紫色西装 / 紫西服 / 紫色套装 / 紫色正装 / 西装 / 服装",
+      "count": 903,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "red track suit",
+      "zh": "红色运动服",
+      "desc": "颜色为红色的运动套装",
+      "kw": "红色运动套装 / 红色运动衣 / 红色运动装 / 红运动服 / 红色运动外套 / 运动服 / 服装",
+      "count": 1964,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "blue track suit",
+      "zh": "蓝色运动服",
+      "desc": "成套的蓝色运动服",
+      "kw": "蓝色田径服 / 蓝色运动套装 / 蓝运动服 / 蓝色运动衣裤 / 蓝色运动装 / 蓝色运动外套裤 / 蓝色运动套服 / 服装",
+      "count": 526,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "pink track suit",
+      "zh": "粉色运动服",
+      "desc": "粉色的运动套装。",
+      "kw": "粉红色运动套装 / 粉运动服 / 粉色运动衣 / 粉红运动服 / 粉色运动衫裤 / 粉红运动套装 / 运动装 / 休闲服",
+      "count": 1614,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "acubi",
+      "zh": "阿库比风格",
+      "desc": "源自韩国的宽松舒适时尚风格。",
+      "kw": "阿库比 / 阿酷比 / 阿库比风 / 阿库比穿搭 / 阿库比时尚 / 韩系宽松简约风 / Acubi风格 / 时尚风格",
+      "count": 225,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "aoqun",
+      "zh": "袄裙",
+      "desc": "中国传统汉服袄裙",
+      "kw": "汉服袄裙 / 明制袄裙 / 短袄长裙 / 中国风 / 古装",
+      "count": 558,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "dougi",
+      "zh": "武道服",
+      "desc": "日本武术（空手道、柔道等）穿着的道服",
+      "kw": "道服 / 道着 / 空手道服 / 柔道服 / 武术服 / 练功服 / 训练服 / 日本武术服 / gi / fighting kimono / 弓道着 / 稽古着",
+      "count": 12493,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "kogal",
+      "zh": "小辣妹",
+      "desc": "日本女高中生辣妹风格，妆容浓、有时美黑、染发",
+      "kw": "日本高中辣妹 / 日系辣妹 / 小辣妹风 / 高中小辣妹 / 辣妹风 / 小辣妹系 / 辣妹 / 日本风格 / コギャル / ギャル / 黒ギャル",
+      "count": 11780,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "formal",
+      "zh": "正装",
+      "desc": "穿西装、礼服等正式服装的场面",
+      "kw": "正式服装,正式着装,礼服,西装礼服",
+      "count": 80032,
+      "rating": "g",
+      "nsfw": false,
+      "isNew": true
+    },
+    {
+      "en": "g-suit",
+      "zh": "抗荷服",
+      "desc": "战斗机飞行员穿的充气抗荷加压服。",
+      "kw": "抗荷裤 / 抗荷加压服 / 抗重力服 / 飞行员抗荷服 / 抗G服 / 耐gスーツ",
+      "count": 83,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "jersey",
+      "zh": "球衣",
+      "desc": "带号码或队徽的运动球衣",
+      "kw": "运动球衣 / 运动衫 / 队服 / 球服 / 运动服 / 号码球衣 / 队球衣 / 运动 / sports jersey / official jersey",
+      "count": 4250,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "bike jersey",
+      "zh": "骑行服",
+      "desc": "骑行者穿的骑行服",
+      "kw": "自行车骑行服 / 骑行上衣 / 单车骑行服 / 骑行运动衫 / 自行车运动上衣 / 自行车服 / 运动服 / 服装 / bicycle jersey / 自行车服 / サイクルジャージ",
+      "count": 776,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "baseball jersey",
+      "zh": "棒球球衣",
+      "desc": "棒球选手比赛时穿的球衣。",
+      "kw": "棒球衫 / 棒球服 / 棒球上衣 / 棒球运动衫 / 垒球球衣 / 棒球衣 / 运动 / 球衣",
+      "count": 1144,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "basketball jersey",
+      "zh": "篮球球衣",
+      "desc": "篮球选手穿的球衣。",
+      "kw": "篮球服 / 篮球背心 / 篮球队服 / 篮球运动服 / 篮球球衫 / 篮球上衣 / 运动服 / 球衣",
+      "count": 1461,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "jinbei (clothes)",
+      "zh": "甚平",
+      "desc": "日本夏季家居或睡衣用的甚平",
+      "kw": "甚兵卫 / 日本传统家居服 / 和式居家服 / 甚平衣 / 日本风格 / 夏季服 / 甚兵衛 / ひっぱり",
+      "count": 732,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "tuxedo",
+      "zh": "无尾礼服",
+      "desc": "男士传统全套正式西装礼服",
+      "kw": "男式晚间小礼服 / 男式礼服 / 晚礼服 / 宴会西装 / 无尾晚礼服 / 塔士多礼服 / 燕尾服 / タキシード",
+      "count": 4318,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "clothes",
+      "zh": "未穿着的衣物",
+      "desc": "指未被穿着而是被看见的衣服，例如在衣柜中或散落各处",
+      "kw": "衣服 / 服装 / 衣物",
+      "count": 1267,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "ainu clothes",
+      "zh": "阿伊努服饰",
+      "desc": "阿伊努人的传统民族服饰。",
+      "kw": "阿伊努传统服饰 / 阿伊努民族服装 / 阿伊努传统服装 / 爱努服饰 / 阿伊努人服饰 / 日本风格 / 民族服 / アイヌ",
+      "count": 3652,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "idol clothes",
+      "zh": "偶像服装",
+      "desc": "偶像在演出或活动中穿着的华丽舞台服装",
+      "kw": "偶像衣装 / 偶像打歌服 / 偶像演出服 / 偶像舞台装 / 爱豆服装 / 偶像服 / 服装 / 偶像 / アイドル衣装",
+      "count": 13443,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "miao clothes",
+      "zh": "苗族服装",
+      "desc": "苗族等民族的传统服饰",
+      "kw": "苗族服饰 / 苗族传统服装 / 苗族民族服装 / 苗族衣服 / 苗服 / 苗装 / 苗族盛装 / 赫蒙族服装 / hmong clothes / miao dress",
+      "count": 163,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "taut clothes",
+      "zh": "紧绷的衣物",
+      "desc": "紧绷到布料起波纹的衣物，比普通紧身衣更贴身。",
+      "kw": "绷紧的衣服 / 紧贴衣物 / 勒紧的衣服 / 布料紧绷 / 紧身绷出褶皱 / 紧到起皱的衣服 / 贴身紧绷衣物 / 紧绷的衣服 / taut clothing / 紧身衣（褶皱）",
+      "count": 23816,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "thai clothes",
+      "zh": "泰国服饰",
+      "desc": "泰国人穿的传统服饰",
+      "kw": "泰国传统服饰 / 泰服 / 泰国装 / 泰式服装 / 泰国服装 / 泰国风 / 民族服饰",
+      "count": 167,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "aztec clothes",
+      "zh": "阿兹特克服饰",
+      "desc": "阿兹特克风格的传统服装。",
+      "kw": "阿兹特克服装 / 阿兹特克风服饰 / 阿兹特克传统服装 / 墨西卡服饰 / 阿兹特克风格服装 / 古文明服饰",
+      "count": 576,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "baggy clothes",
+      "zh": "宽松衣服",
+      "desc": "宽松宽大的衣服",
+      "kw": "松垮衣服 / 宽大衣服 / 肥大的衣服 / 宽松服装 / 超宽松衣服 / 廓形衣服 / 宽松衣物 / 松身衣",
+      "count": 2443,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "biker clothes",
+      "zh": "摩托车骑手服装",
+      "desc": "摩托车骑手穿的皮衣等防护服装",
+      "kw": "机车服 / 骑手服 / 摩托服 / 骑行服 / 骑士装 / 机车装 / 服装",
+      "count": 4018,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "burnt clothes",
+      "zh": "烧焦的衣服",
+      "desc": "被火烧焦、边缘焦黑的衣服",
+      "kw": "烧焦衣物 / 焚毁衣物 / 烧毁衣服 / 焦黑衣衫 / 烧坏的衣服 / 衣服 / 损坏 / 烧毁 / burned clothes",
+      "count": 2237,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "czech clothes",
+      "zh": "捷克传统服饰",
+      "count": 22,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "dirty clothes",
+      "zh": "弄脏的衣服",
+      "desc": "被泥土或污渍弄脏的衣服",
+      "kw": "脏衣服 / 污渍衣服 / 脏污衣服 / 弄脏衣物 / 沾污的衣服 / 泥污衣服 / 脏兮兮的衣服 / 污秽服装",
+      "count": 5456,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "loose clothes",
+      "zh": "宽松衣服",
+      "desc": "宽松松垮地披挂在身上的衣服",
+      "kw": "宽松衣物 / 宽大衣服 / 松散衣服 / 松垮衣服 / 超大号服装 / 宽袍 / 宽松穿着 / 宽松服饰",
+      "count": 3986,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "mayan clothes",
+      "zh": "玛雅服装",
+      "desc": "玛雅文化中的人们所穿的服饰",
+      "kw": "玛雅服饰 / 玛雅传统服装 / 玛雅风格 / 古文明",
+      "count": 182,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "plaid clothes",
+      "zh": "格纹衣服",
+      "desc": "带有格纹图案的衣物，如格子上衣、裙子等。",
+      "kw": "格子衣服 / 格子衣 / 格纹衣 / 格纹服装 / 格子衫 / 格子服装 / 花格衣服 / 方格衣服 / plaid clothing",
+      "count": 204877,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "roman clothes",
+      "zh": "罗马服饰",
+      "desc": "古罗马风格或时代的服装",
+      "kw": "古罗马服装 / 罗马服装 / 罗马式衣服 / 托加长袍 / 西方古代服饰",
+      "count": 662,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "soggy clothes",
+      "zh": "湿透的衣服",
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "tight clothes",
+      "zh": "紧身衣物",
+      "desc": "非常贴身但未紧贴皮肤的衣物",
+      "kw": "紧身衣 / 紧身服装 / 贴身衣物 / 紧绷的衣服 / 紧身服饰 / 体操服 / tight / ピチピチ / トップス胸元前面に布のしわ",
+      "count": 26331,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "argyle clothes",
+      "zh": "菱格纹衣物",
+      "desc": "带重复菱形格纹图案的衣物，如菱格毛衣、菱格袜等。",
+      "kw": "菱格纹服装 / 菱格衣物 / 菱形格纹衣物 / 菱纹格衣物 / 菱格花纹衣服 / 阿盖尔格纹衣物 / 菱形格纹服装 / 菱格纹衣服 / argyle clothing / アーガイルチェック / アーガイル",
+      "count": 16971,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "fluffy clothes",
+      "zh": "蓬松衣物",
+      "desc": "摇粒绒等绒面蓬松的衣物。",
+      "kw": "蓬松衣服 / 毛绒衣物 / 绒毛衣物 / 绒面衣物 / 摇粒绒衣服 / 毛茸茸衣服 / 蓬松服装 / 毛绒衣服",
+      "count": 1808,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "folded clothes",
+      "zh": "折叠的衣服",
+      "desc": "叠放整齐的衣物",
+      "kw": "叠好的衣服 / 叠放衣物 / 整理好的衣物 / 折叠衣物 / 叠衣 / 折好的衣服 / 折叠好的衣服 / 服装",
+      "count": 1107,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "formal clothes",
+      "zh": "正装",
+      "desc": "穿西装、礼服等正式服装的场面",
+      "kw": "正式服装 / 正式着装 / 礼服 / 西装礼服 / 正式打扮 / 正装穿着 / 礼服正装 / 西装 / formal",
+      "count": 80032,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "german clothes",
+      "zh": "德国服装",
+      "desc": "德国与奥地利的传统服饰",
+      "kw": "德国传统服装 / 德式服装 / 德国民族服饰 / 德国衣服 / 巴伐利亚服饰 / 德国风格 / 欧洲风",
+      "count": 3598,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "indian clothes",
+      "zh": "印度传统服饰",
+      "desc": "来自南亚国家印度的传统服装。",
+      "kw": "印度服饰 / 印度风格 / 民族服饰",
+      "count": 1050,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "kazakh clothes",
+      "zh": "哈萨克族服饰",
+      "desc": "哈萨克民族传统服装",
+      "kw": "哈萨克传统服装 / 哈萨克民族服饰 / 哈萨克服饰 / 哈族服装 / 哈萨克传统服饰 / 哈萨克传统服 / 中亚民族服 / 游牧服装",
+      "count": 105,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "korean clothes",
+      "zh": "韩式传统服装",
+      "desc": "韩服等韩国传统服装的统称。",
+      "kw": "朝鲜服 / 韩国传统服装 / 韩式服装 / 韩装 / 朝鲜族服饰 / 韩国服饰 / 朝鲜传统服装 / 服装 / 한국옷 / 韓服",
+      "count": 5667,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "liquid clothes",
+      "zh": "液体衣服",
+      "desc": "全部或部分由液体构成的衣服",
+      "kw": "液态衣服 / 液体服装 / 水做的衣服 / 流体衣服 / 液态服装 / 服装 / 奇幻",
+      "count": 1036,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "living clothes",
+      "zh": "活体衣服",
+      "desc": "拥有自我意识或能活动的衣服",
+      "kw": "活体服装 / 生物服装 / 寄生衣 / 智能服装 / 自主衣服 / 有生命的衣服 / 活衣服 / 生物衣 / バイオスーツ",
+      "count": 1990,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "ornate clothes",
+      "zh": "华丽服装",
+      "desc": "以刺绣、蕾丝、宝石等过度装饰的服装",
+      "kw": "华丽衣服 / 华丽衣着 / 华美服装 / 装饰繁复的服装 / 繁复服装 / 精致服装 / 奢华服饰 / 华丽的衣服",
+      "count": 968,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "polish clothes",
+      "zh": "波兰民族服饰",
+      "desc": "波兰的传统民族服饰",
+      "kw": "波兰服饰 / 波兰传统服装 / 波兰民族服 / 波兰民族衣服 / 波兰服装 / 波兰传统衣着 / 波兰民俗服饰",
+      "count": 98,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "prison clothes",
+      "zh": "囚服",
+      "desc": "囚犯穿着的条纹服或橙色连体服。",
+      "kw": "监狱衣服 / 囚犯服 / 囚衣 / 条纹囚服 / 橙色囚服 / 监狱制服 / 囚犯制服 / 制服 / prison uniform / prisoner uniform / 囚人服",
+      "count": 2623,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "shared clothes",
+      "zh": "共用的衣服",
+      "desc": "两人以上共同穿用同一件衣服",
+      "kw": "共用衣服 / 共享衣服 / 共穿衣服 / 合穿 / 同穿一件 / 一起穿 / 共同穿着 / 服装",
+      "count": 4688,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "slavic clothes",
+      "zh": "斯拉夫民族服饰",
+      "desc": "斯拉夫民族的传统服饰或类似风格的服装",
+      "kw": "斯拉夫传统服饰 / 斯拉夫民族服装 / 东欧传统服装 / 斯拉夫风服饰 / 斯拉夫服饰 / 斯拉夫风格 / 民族服饰 / slavic clothing / スラヴ服 / スラヴ風",
+      "count": 484,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "slovak clothes",
+      "zh": "斯洛伐克服饰",
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "sweaty clothes",
+      "zh": "汗湿衣服",
+      "desc": "被汗水浸湿而变深或变透的衣物",
+      "kw": "汗湿的衣服 / 湿透衣物 / 被汗浸湿的衣物 / 汗水浸湿衣服 / 汗湿衣裳 / 湿衣 / 衣服状态",
+      "count": 2986,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "unworn clothes",
+      "zh": "未穿的衣服",
+      "desc": "画面中有但没有任何角色穿着的衣物",
+      "kw": "脱下的衣服 / 脱掉的衣物 / 没穿的衣服 / 丢弃的衣物 / 脱下的衣物 / 褪下的衣服 / 不穿的衣服 / 闲置衣物 / clothes off / undressed / clothes removed / 脱いだ服",
+      "count": 10628,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "winter clothes",
+      "zh": "冬装",
+      "desc": "冬季或寒冷天气穿着的服装。",
+      "kw": "冬季服装 / 冬季衣物 / 冬衣 / 冬服 / 寒冬服装 / 冷天服装 / 御寒衣物 / 保暖服装",
+      "count": 27846,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "african clothes",
+      "zh": "非洲服饰",
+      "desc": "各种非洲传统服装",
+      "kw": "非洲传统服饰 / 非洲民族服装 / 非洲衣着 / 非洲装束 / 非洲服装 / 非洲传统服 / 部落服饰 / 达什基",
+      "count": 119,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "arabian clothes",
+      "zh": "阿拉伯风服饰",
+      "desc": "阿拉伯或中东风格的传统服饰",
+      "kw": "阿拉伯服装 / 中东服饰 / 阿拉伯传统服饰 / 阿拉伯风格服装 / 阿拉伯衣装 / 中东风格 / 民族服装 / アラビアン",
+      "count": 5339,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "chinese clothes",
+      "zh": "中式服装",
+      "desc": "中国传统或中式风格的服装",
+      "kw": "中国风服装 / 中华风 / 中国风 / 中式服饰 / 汉服 / 唐装 / 旗袍 / 中国服装 / 华服 / チャイナ服 / 中華風 / 中国風",
+      "count": 167412,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "food as clothes",
+      "zh": "食物服装",
+      "desc": "用超大的真实食物代替衣物穿着。",
+      "kw": "食物当衣服 / 食物衣物 / 食物制成的衣服 / 食物代替衣物 / 食物装 / 以食物为衣 / 食物",
+      "count": 356,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "gingham clothes",
+      "zh": "格纹服装",
+      "desc": "用方格纹布料做成的衣物",
+      "kw": "格纹衣服 / 方格纹服装 / 格子衣服 / 格纹衣物 / 方格衣服 / 棋盘格服装 / 格仔衫 / 格子布衣服",
+      "count": 2347,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "iranian clothes",
+      "zh": "伊朗传统服装",
+      "desc": "具有伊朗传统样式的服装",
+      "kw": "伊朗传统服饰 / 伊朗民族服装 / 波斯传统服装 / 波斯服饰 / 伊朗服饰 / 伊朗民俗服装 / 民族服饰 / 传统服装",
+      "count": 172,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "layered clothes",
+      "zh": "叠穿",
+      "desc": "多件衣物重叠穿着的搭配",
+      "kw": "多层穿搭 / 层次穿搭 / 多层衣物 / 重叠穿搭 / 叠搭 / 分层穿搭 / 层叠穿搭 / 服装搭配 / layered clothing",
+      "count": 9633,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "mexican clothes",
+      "zh": "墨西哥传统服饰",
+      "desc": "墨西哥传统的民族服饰",
+      "kw": "墨西哥服装 / 墨西哥民族服饰 / 墨西哥民俗服 / 墨西哥衣装 / 墨西哥服饰 / 时尚风格 / 民族服饰 / 拉美风情",
+      "count": 639,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "punjabi clothes",
+      "zh": "旁遮普服饰",
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "quilted clothes",
+      "zh": "绗缝衣物",
+      "desc": "带有绗缝线迹的夹棉衣物。",
+      "kw": "绗缝服饰 / 绗缝衣服 / 间棉衣物 / 夹棉绗缝 / 压线棉服 / 棉衣 / 传统服装",
+      "count": 543,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "russian clothes",
+      "zh": "俄式服装",
+      "desc": "俄罗斯传统民族服装",
+      "kw": "俄罗斯服饰 / 俄罗斯民族服装 / 俄罗斯传统服装 / 俄式传统服饰 / 罗斯服装 / 露西亚服装 / 俄罗斯民族服饰 / ロシア服 / ロシア風",
+      "count": 505,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "serbian clothes",
+      "zh": "塞尔维亚服饰",
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "spanish clothes",
+      "zh": "西班牙服装",
+      "desc": "西班牙传统样式的服装。",
+      "kw": "西班牙传统服装 / 西班牙服饰 / 西班牙风服装 / 西班牙民族服装 / 西班牙风情服装 / 西班牙式服装 / 西班牙传统服饰 / 时尚风格",
+      "count": 123,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "stained clothes",
+      "zh": "弄脏的衣服",
+      "desc": "被液体等弄脏、有污渍的衣服。",
+      "kw": "衣服沾污 / 衣服有污渍 / 弄脏的衣物 / 被弄脏的衣服 / 衣物污渍 / 衣服被弄脏 / 衣服脏了 / 被染色弄脏的衣服",
+      "count": 1422,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "striped clothes",
+      "zh": "条纹衣",
+      "desc": "带条纹图案的衣物，条纹多为等宽异色条带",
+      "kw": "条纹服饰 / 条纹服装 / 条纹装 / 条纹衣服 / 横条纹衣 / 竖条纹衣 / 条纹 / 服装 / striped clothing",
+      "count": 368404,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "tibetan clothes",
+      "zh": "藏族服饰",
+      "desc": "藏族传统服饰。",
+      "kw": "藏服 / 藏族衣服 / 藏装 / 西藏传统服饰 / 藏袍 / 藏式服装 / 时尚风格 / 民族服饰 / 藏族",
+      "count": 187,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "workout clothes",
+      "zh": "运动服",
+      "desc": "锻炼或健身穿的运动服，也常当便服穿",
+      "kw": "健身服 / 运动装 / 锻炼服 / 训练服 / 运动衣 / 体操服 / 健身房服装 / 健身衣",
+      "count": 1011,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "borrowed clothes",
+      "zh": "借来的衣服",
+      "desc": "穿其他角色的衣服，非cosplay",
+      "kw": "借穿的衣服 / 穿别人的衣服 / 男友衬衫 / 男友卫衣 / 借衣 / 服装 / borrowed garments / 彼ジャージ / 彼シャツ",
+      "count": 7131,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "croatian clothes",
+      "zh": "克罗地亚服饰",
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "egyptian clothes",
+      "zh": "埃及风格服饰",
+      "desc": "古埃及风格的服装",
+      "kw": "古埃及服饰,埃及风服装,古埃及风格服装,埃及服装",
+      "count": 6342,
+      "rating": "g",
+      "nsfw": false,
+      "isNew": true
+    },
+    {
+      "en": "floating clothes",
+      "zh": "漂浮的衣物",
+      "desc": "衣物被风吹起或悬空，不受重力束缚的状态。",
+      "kw": "飘动的衣物 / 衣服飘起 / 衣物漂浮 / 飘浮衣物 / 衣服飘浮 / 飘动衣服 / 衣物飘动 / 衣服浮起 / blowing clothes / 飘动的衣服",
+      "count": 16991,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "hawaiian clothes",
+      "zh": "夏威夷服装",
+      "desc": "夏威夷风格的传统服饰。",
+      "kw": "夏威夷服饰 / 夏威夷衫 / 阿罗哈衫 / 夏威夷花衬衫 / 穆穆袍 / 夏威夷传统服装 / 夏威夷装 / 时尚风格",
+      "count": 210,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "japanese clothes",
+      "zh": "日式传统服装",
+      "desc": "日本传统服装统称，包括和服、浴衣、袴等",
+      "kw": "和服 / 和装 / 日式传统服饰 / 日本传统衣物 / 和风服饰 / 和式服装 / 和风服装 / 日本和服 / wafuku / japanese clothing / traditional japanese clothes",
+      "count": 541017,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "ofuda on clothes",
+      "zh": "衣服上贴符纸",
+      "desc": "衣服表面贴有御札或符纸",
+      "kw": "衣物贴符 / 符纸贴在衣服上 / 贴符咒 / 身上贴御札 / 衣服粘符 / 衣服上的符咒 / 日本风 / 符纸",
+      "count": 4934,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "paint on clothes",
+      "zh": "衣服沾上颜料",
+      "desc": "衣服上溅满颜料。",
+      "kw": "衣服上有颜料 / 颜料弄到衣服上 / 衣服溅上颜料 / 衣服染上颜料 / 衣服上的油漆 / 污渍 / 细节",
+      "count": 1874,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "tactical clothes",
+      "zh": "战术服装",
+      "desc": "警察、特警或军人等穿的多口袋、带挂具的服装，伪装少",
+      "kw": "战术衣服 / 战术服饰 / 战术装 / 战术装备 / 战术套装 / 现代个人装具 / 战术服 / 军警服装 / tactical clothing / 現代個人装具",
+      "count": 4647,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "tentacle clothes",
+      "zh": "触手装",
+      "desc": "从衣物中伸出或由触手构成的服装",
+      "kw": "触手衣 / 触手服装 / 触手衣物 / 触手铠甲 / 触手套装 / 触手裙子 / 触手内衣 / 触手スーツ / 触手鎧",
+      "count": 506,
+      "rating": "q",
+      "nsfw": true
+    },
+    {
+      "en": "bulgarian clothes",
+      "zh": "保加利亚民族服饰",
+      "count": 10,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "checkered clothes",
+      "zh": "棋盘格衣物",
+      "desc": "两色方格斜向交替的格纹衣物",
+      "kw": "棋盘格衣服 / 棋盘格服装 / 格纹衣物 / 格子衣服 / 方格衣服 / 棋格衣物 / 格纹衣服 / 图案 / checkered clothing",
+      "count": 28732,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "chocolate clothes",
+      "zh": "巧克力衣",
+      "desc": "用巧克力模拟衣物/覆盖身体的造型。",
+      "kw": "巧克力服装 / 巧克力衣物 / 巧克力装 / 巧克力外衣 / 巧克力覆盖衣物 / 巧克力内衣 / 食物服饰 / 甜点 / chocolate clothing",
+      "count": 136,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "colombian clothes",
+      "zh": "哥伦比亚传统服装",
+      "desc": "哥伦比亚的传统服装，如草帽、披肩等。",
+      "kw": "哥伦比亚民族服装 / 哥伦比亚传统服饰 / 哥伦比亚民俗服装 / 哥伦比亚特色服装 / 哥国传统衣饰 / 哥伦比亚服饰 / 时尚风格 / 民族服饰",
+      "count": 254,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "exploding clothes",
+      "zh": "爆衣",
+      "desc": "衣物突然整体爆散破裂",
+      "kw": "衣服爆裂 / 衣衫爆裂 / 衣物炸裂 / 爆衫 / 爆装 / 衣物爆散 / 爆衣效果 / 衣服破损",
+      "count": 1172,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "mongolian clothes",
+      "zh": "蒙古服饰",
+      "desc": "蒙古族的传统与现代服饰，如德勒袍",
+      "kw": "蒙古衣服 / 蒙古族服装 / 蒙古袍 / 蒙古传统服饰 / 德勒 / 蒙古袍子 / 蒙古长袍",
+      "count": 642,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "object in clothes",
+      "zh": "衣服里藏东西",
+      "desc": "塞在衣服里不合常规的物品",
+      "kw": "藏在衣服里的物体 / 衣服里的异物 / 衣物内物品 / 衣服里的物体 / 隐藏物体",
+      "count": 633,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "oversized clothes",
+      "zh": "宽松大衣服",
+      "desc": "明显大出穿着者体型许多的衣服",
+      "kw": "超大衣服 / 宽松衣服 / 大号衣服 / 宽大衣物 / 衣服太大 / 宽松服饰 / 男友风衣服 / 大码衣物 / oversized clothing / floppy sleeves / clothes too big / ぶかぶか",
+      "count": 19082,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "pakistani clothes",
+      "zh": "巴基斯坦服饰",
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "patchwork clothes",
+      "zh": "拼布衣服",
+      "desc": "用多块碎布拼接缝制的衣服",
+      "kw": "拼布服装 / 拼接衣物 / 补丁衣服 / 碎布拼接衣服 / 拼缝衣服 / 补丁服装 / 衣服 / 服装 / 拼接的衣物 / 缝合的衣物",
+      "count": 2576,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "ukrainian clothes",
+      "zh": "乌克兰传统服饰",
+      "desc": "乌克兰传统民族服饰",
+      "kw": "乌克兰民族服装 / 乌克兰传统服装 / 乌克兰民族服饰 / 乌克兰传统民族服装 / 乌克兰民俗服饰 / 乌克兰风 / 民族服饰",
+      "count": 161,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "belarusian clothes",
+      "zh": "白俄罗斯传统服饰",
+      "count": 15,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "dissolving clothes",
+      "zh": "溶解衣服",
+      "desc": "被酸液等溶解消失的衣服。",
+      "kw": "衣服溶解 / 衣物溶解 / 溶解服装 / 被溶解的衣服 / 酸液溶解衣服 / 衣服溶化 / 溶解衣物 / 服装特效 / dissolving clothing",
+      "count": 1085,
+      "rating": "q",
+      "nsfw": true
+    },
+    {
+      "en": "expressive clothes",
+      "zh": "情绪服装",
+      "desc": "随角色心情或想法改变外观的服装",
+      "kw": "表情服装 / 情绪化服装 / 心情服装 / 会随心情变化的衣服 / 有情绪的衣服 / 情绪外露的服装 / 会做表情的衣服 / 表情化服饰 / キョン乳",
+      "count": 1725,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "impossible clothes",
+      "zh": "不可能的服装",
+      "desc": "紧贴身体、物理上不可能实现的衣物，常表现为乳袋式贴合。",
+      "kw": "乳袋 / 物理不可能服装 / 贴身到不可能的衣物 / 不科学衣物 / 乳袋式服装 / 贴合身体的衣物 / 现实中不存在的衣服 / 幻想服装 / impossible clothing",
+      "count": 39603,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "indonesian clothes",
+      "zh": "印尼传统服饰",
+      "desc": "印尼传统服饰，如可芭雅（Kebaya）等。",
+      "kw": "印度尼西亚服装 / 印尼服装 / 印尼传统服装 / 印尼服饰 / 印度尼西亚传统服饰 / 印尼民族服装 / 印尼风格 / 民族服饰 / indonesian style",
+      "count": 202,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "nippleless clothes",
+      "zh": "乳头开洞服饰",
+      "desc": "服装上有孔洞让乳头突出。",
+      "kw": "露乳头服饰 / 服装",
+      "count": 896,
+      "rating": "q",
+      "nsfw": true,
+      "isNew": true
+    },
+    {
+      "en": "undersized clothes",
+      "zh": "尺寸过小的衣服",
+      "desc": "明显小于穿着者身材的衣服",
+      "kw": "过小的衣服 / 太小衣服 / 小号衣服 / 穿小衣服 / 不合身小衣服 / 小码衣服 / 衣服太小 / 偏小衣服 / too small / undersized clothing / clothes too small / ぱっつんぱっつん",
+      "count": 5481,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "vietnamese clothes",
+      "zh": "越南传统服饰",
+      "desc": "越南传统服装，多源自阮朝",
+      "kw": "越服 / 越南服饰 / 越南传统服装 / 越南民族服饰 / 越南传统衣装 / 越南风 / 民族服装",
+      "count": 733,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "bangladeshi clothes",
+      "zh": "孟加拉服饰",
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "cross-laced clothes",
+      "zh": "交叉绑带",
+      "desc": "带有交叉系带或绑带的衣物",
+      "kw": "交叉系带衣服 / 交叉绑带服饰 / 交叉系带装 / 交叉束带衣物 / X系带服装 / 交错系带衣 / 系带服装 / 绑带服饰 / cross-laced clothing",
+      "count": 33442,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "food-themed clothes",
+      "zh": "食物主题服装",
+      "desc": "以食物为主题的衣服",
+      "kw": "美食主题衣服 / 食物图案衣服 / 以食物为题材的服装 / 食物 / 食物服饰 / 食物装 / food themed clothes",
+      "count": 2330,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "greco-roman clothes",
+      "zh": "古希腊罗马服饰",
+      "desc": "古希腊罗马风格的服装",
+      "kw": "古希腊罗马服装 / 希腊罗马服饰 / 希罗服装 / 古典服装 / 时尚风格 / 古希腊服饰 / 古罗马服饰",
+      "count": 8257,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "renaissance clothes",
+      "zh": "文艺复兴风格服装",
+      "desc": "文艺复兴时期风格的服装。",
+      "kw": "文艺复兴服饰 / 文艺复兴时期服装 / 文艺复兴风衣服 / 欧洲文艺复兴装束 / 历史服饰 / 欧洲风格",
+      "count": 152,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "traditional clothes",
+      "zh": "传统服饰",
+      "desc": "泛指传统服装，如阿伊努服、阿拉伯服、汉服等。",
+      "kw": "民族服装 / 文化服饰",
+      "count": 533,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "aristocratic clothes",
+      "zh": "贵族服装",
+      "desc": "近代欧洲贵族风格或受其启发的服装。",
+      "kw": "贵族服饰 / 贵族衣装 / 欧洲贵族服装 / 宫廷服装 / 贵族风服装 / 贵族风格",
+      "count": 1681,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "asian indian clothes",
+      "zh": "印度服饰",
+      "desc": "印度等南亚地区的传统服装。",
+      "kw": "印度服装 / 南亚服饰 / 印度传统服装 / 印度风服饰 / 印度装 / 时尚风格 / 纱丽 / 南亚传统服装",
+      "count": 1224,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "asymmetrical clothes",
+      "zh": "不对称衣物",
+      "desc": "左右两侧设计或穿法差异明显的服装",
+      "kw": "不对称衣服 / 不对称服装 / 左右不对称装 / 不对称服饰 / 不规则服装 / 偏斜服饰 / 单边设计 / asymmetrical clothing",
+      "count": 15604,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "transforming clothes",
+      "zh": "可变形服装",
+      "desc": "能变形或改变外观的衣服",
+      "kw": "变形服装 / 可变形衣服 / 变形衣 / 变换服装 / 变形衣物 / 可变形服饰 / 变身装 / 魔法少女",
+      "count": 352,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "ancient greek clothes",
+      "zh": "古希腊服装",
+      "desc": "古希腊风格的服装",
+      "kw": "古希腊服饰 / 希腊古典服装 / 古希腊长袍 / 希腊式服装 / 古希腊装束 / 古希腊衣饰 / 希腊风服装 / 古装 / greek clothes / 古代ギリシャ / ギリシャ神話 / イオニア式",
+      "count": 6857,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "ribbon-trimmed clothes",
+      "zh": "丝带装饰服饰",
+      "desc": "边缘装饰有缎带的衣物",
+      "kw": "缎带装饰的衣服 / 服装 / 缎带",
+      "count": 2556,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "native american clothes",
+      "zh": "美洲原住民服饰",
+      "desc": "美洲原住民的传统服饰。",
+      "kw": "印第安服装 / 美国原住民服饰 / 原住民传统服装 / 印第安人衣服 / 土著服饰 / 印第安服饰 / 原住民风格",
+      "count": 625,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "ancient egyptian clothes",
+      "zh": "古埃及服饰",
+      "desc": "古埃及风格的服装",
+      "kw": "埃及风服装 / 古埃及风格服装 / 埃及服装 / 古埃及衣饰 / 古埃及风 / 古装 / egyptian clothes",
+      "count": 6342,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "diagonal-striped clothes",
+      "zh": "斜条纹衣",
+      "desc": "具有斜条纹图案的衣物",
+      "kw": "斜条纹衣物 / 斜纹衣服 / 斜条纹服装 / 斜条纹服饰 / 斜条纹衣衫 / 斜纹衣 / 斜条纹衣服 / 条纹 / diagonal-striped clothing",
+      "count": 21030,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "vertical-striped clothes",
+      "zh": "竖条纹衣",
+      "desc": "带竖条纹图案的服装。",
+      "kw": "竖条纹服装 / 竖条纹服饰 / 竖条衣服 / 竖条纹衣物 / 竖纹衣服 / 竖纹服饰 / 竖条服装 / 竖纹服装 / vertical-striped clothing / 縦缟 / 縦缟模様",
+      "count": 66530,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "contemporary traditional clothes",
+      "zh": "现代化的传统服饰",
+      "desc": "将传统服饰元素现代化或与现代服装混搭",
+      "kw": "现代与传统混搭 / 改良传统服饰 / 现代和服 / 现代汉服 / 传统服饰现代化 / 新式传统服装 / 现代传统服饰 / 服饰",
+      "count": 231,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "red clothes",
+      "zh": "红色衣服",
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "black clothes",
+      "zh": "黑色衣服",
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "white clothes",
+      "zh": "白色衣服",
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "gradient clothes",
+      "zh": "渐变衣服",
+      "desc": "带有明显渐变色的衣物",
+      "kw": "渐变衣物 / 渐变色服装 / 渐变色衣服 / 渐变服饰 / 渐变服装 / 服装 / 渐变",
+      "count": 11020,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "multicolored clothes",
+      "zh": "多色服饰",
+      "desc": "服装上显着包含两种或多种不同颜色，例如红蓝相间的连衣裙。",
+      "kw": "彩色服饰 / 多色服装",
+      "count": 5580,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "cosplay",
+      "zh": "角色扮演",
+      "desc": "装扮成虚构角色的角色扮演。",
+      "kw": "扮装 / 动漫角色扮演 / 考斯普雷 / 变装 / cos / コスプレ",
+      "count": 193593,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "self cosplay",
+      "zh": "自我角色扮演",
+      "desc": "角色扮演自己另一个身份，例如魔法少女的普通人身份穿着魔法少女的衣服。通常表现为：类似于融合和分裂主题，但角色仅仅是换了衣服。如果发型与身体状态不匹配，则可能是自我借用发型。《光之美少女》系列对此有一个非正式术语\"midform\"。",
+      "kw": "自我扮演 / 角色扮演 / 装扮 / 双重身份",
+      "count": 1896,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "costume",
+      "zh": "服装",
+      "desc": "穿着模仿或模仿通常不是的某物或某人外观的服装。",
+      "kw": "戏服 / cosplay / 角色扮演",
+      "count": 2846,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "cat costume",
+      "zh": "猫咪装",
+      "desc": "加猫耳、尾巴、爪套的猫装扮。",
+      "kw": "猫咪服装 / 猫装 / 猫耳装 / 猫娘装 / 猫扮演服 / 猫套装 / 猫咪扮演服 / cosplay / cat suit",
+      "count": 1825,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "cow costume",
+      "zh": "奶牛装",
+      "desc": "全身奶牛造型玩偶服，常为奶牛纹连帽衣；不用于普通奶牛娘或奶牛纹衣物。",
+      "kw": "乳牛装 / 奶牛服 / 奶牛连体衣 / 奶牛人偶装 / 牛牛玩偶服 / 奶牛卡通服 / 动物装",
+      "count": 1029,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "dog costume",
+      "zh": "狗狗兽装",
+      "desc": "把角色扮成狗的全身服装",
+      "kw": "狗服装 / 小狗装 / 狗狗装 / 狗玩偶装 / 狗布偶装 / 狗狗玩偶服 / 动物装 / 服装",
+      "count": 640,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "oni costume",
+      "zh": "鬼服装",
+      "desc": "扮成日本鬼怪的服装",
+      "kw": "鬼怪服装 / 鬼装 / 恶鬼服装 / 日本鬼服装 / 鬼cosplay / 赤鬼服装 / 鬼戏服 / 鬼装束",
+      "count": 507,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "pig costume",
+      "zh": "猪玩偶服",
+      "desc": "模仿猪的全身动物人偶服",
+      "kw": "猪人偶服 / 猪布偶装 / 猪服装 / 猪玩偶装 / 猪形人偶服 / 猪全身装 / 猪动物装 / 猪猪装",
+      "count": 129,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "bear costume",
+      "zh": "熊玩偶服",
+      "desc": "模仿熊的玩偶服装",
+      "kw": "熊服 / 熊布偶装 / 熊人偶服 / 熊外套 / 动物cosplay / 服装",
+      "count": 1797,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "bird costume",
+      "zh": "鸟类服装",
+      "desc": "模仿鸟类的玩偶服装",
+      "kw": "鸟装 / 鸟类玩偶装 / 鸟人偶装 / 鸟类布偶装 / 小鸟服装 / 鸟形服装 / 鸟布偶装 / 鸟类装扮",
+      "count": 628,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "boar costume",
+      "zh": "野猪装",
+      "count": 32,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "seal costume",
+      "zh": "海豹装",
+      "count": 41,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "wolf costume",
+      "zh": "狼人服",
+      "desc": "模仿狼或狼人的动物人偶服",
+      "kw": "狼服 / 狼人装 / 狼装 / 狼人玩偶服 / 狼人服装 / 狼服装 / 模仿狼的服装 / 狼人cos服 / werewolf costume / wolf man costume",
+      "count": 1858,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "demon costume",
+      "zh": "恶魔服装",
+      "desc": "模仿恶魔的服装",
+      "kw": "恶魔装 / 魔鬼服装 / 小恶魔服装 / 恶魔装扮 / 恶魔cos服 / 恶魔衣装 / 恶魔造型服 / 服装",
+      "count": 568,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "ghost costume",
+      "zh": "幽灵装",
+      "desc": "扮成幽灵的装束，如披白布或白色和服。",
+      "kw": "鬼装 / 幽灵装扮 / 扮鬼服装 / 白布幽灵装 / 幽灵cos / 服装 / 万圣节",
+      "count": 4170,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "mouse costume",
+      "zh": "老鼠装",
+      "desc": "老鼠造型的服装",
+      "kw": "鼠装 / 老鼠cos服 / 老鼠造型服装 / 服装 / 动物装",
+      "count": 165,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "mummy costume",
+      "zh": "木乃伊服装",
+      "desc": "模仿木乃伊绷带造型的万圣节服装",
+      "kw": "木乃伊服 / 绷带服装 / 木乃伊装扮 / 绷带木乃伊服 / 木乃伊万圣节服装 / 僵尸木乃伊装 / 木乃伊装 / cosplay",
+      "count": 4980,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "panda costume",
+      "zh": "熊猫装",
+      "desc": "黑白配色的熊猫人偶服装。",
+      "kw": "熊猫人偶服 / 熊猫玩偶服 / 熊猫装扮 / 熊猫布偶装 / 熊猫cos服 / 熊猫服 / 服装 / 动物装",
+      "count": 546,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "santa costume",
+      "zh": "圣诞装",
+      "desc": "以圣诞老人为主题的红白毛边风格服装",
+      "kw": "圣诞衣装 / 圣诞服 / 圣诞老人装 / 圣诞套装 / 圣诞服饰 / 圣诞老人服装 / 圣诞 / 节日服装 / santa outfit / santa suit / santa / サンタ服",
+      "count": 45848,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "shark costume",
+      "zh": "鲨鱼服装",
+      "desc": "模仿鲨鱼的全身式动物人偶服。",
+      "kw": "鲨鱼装 / 鲨鱼人偶服 / 鲨鱼玩偶服 / 鲨鱼cos服 / 鲨鱼布偶装 / 鲨鱼连体服 / 鲨鱼动物装 / 鲨鱼造型服",
+      "count": 2368,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "sheep costume",
+      "zh": "绵羊装",
+      "desc": "模仿绵羊造型的服装",
+      "kw": "绵羊服装 / 绵羊玩偶服 / 绵羊玩偶装 / 绵羊套装 / 小羊装 / 羊装 / cosplay / 动物装",
+      "count": 744,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "tiger costume",
+      "zh": "老虎装",
+      "desc": "外形像老虎的动物玩偶服",
+      "kw": "虎装 / 老虎服装 / 老虎套装 / 虎玩偶服 / 老虎衣 / 动物cosplay / 服装 / tiger suit",
+      "count": 733,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "animal costume",
+      "zh": "动物装",
+      "desc": "整套动物造型的玩偶服，不包括仅戴动物帽或兜帽。",
+      "kw": "动物玩偶服 / 动物布偶装 / 动物服装 / 兽装 / 动物连体衣 / 全套动物装 / 服装",
+      "count": 23105,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "dragon costume",
+      "zh": "龙形服装",
+      "desc": "把角色整体扮成龙的服装或布偶装",
+      "kw": "龙服装 / 龙造型服装 / 龙装 / 龙布偶装 / 龙形布偶装 / 龙形玩偶装 / 龙 / 玩偶装",
+      "count": 524,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "jester costume",
+      "zh": "小丑服",
+      "desc": "小丑或宫廷弄臣的服装，多带尖角帽与铃铛",
+      "kw": "小丑服装 / 弄臣服 / 宫廷小丑服 / 丑角服 / 小丑装 / 小丑戏服 / 服装 / 角色扮演",
+      "count": 1044,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "mascot costume",
+      "zh": "吉祥物服装",
+      "desc": "遮住面部的吉祥物人偶服",
+      "kw": "吉祥物人偶服 / 玩偶服 / 吉祥物装 / 卡通人偶服 / 吉祥物玩偶装 / 布偶装 / 人偶服 / 吉祥物服饰",
+      "count": 1174,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "monkey costume",
+      "zh": "猴子装",
+      "desc": "模仿猴子外观的服装或人偶服。",
+      "kw": "猴装 / 猴子人偶服 / 猴玩偶服 / 猴子布偶装 / 猩猩装 / 动物装 / 服装",
+      "count": 131,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "pirate costume",
+      "zh": "海盗服装",
+      "desc": "典型海盗打扮，常配眼罩和三角帽。",
+      "kw": "海盗装 / 海盗服 / 海盗装扮 / 海盗装束 / 海盗风格服装 / 海盗 / 海盗风格 / 海盗打扮 / pirate / pirates / 海盗 / 海贼",
+      "count": 5042,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "rabbit costume",
+      "zh": "兔子玩偶服",
+      "desc": "整套模仿兔子的动物玩偶服，区别于兔女郎装",
+      "kw": "兔子布偶装 / 兔形玩偶服 / 兔宝宝服 / 兔子装 / 兔装 / 兔子玩偶装 / 兔女郎服 / cosplay / bunny costume",
+      "count": 1522,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "adapted costume",
+      "zh": "改编服装",
+      "desc": "基于角色原有服装改造出的服装，常为同人设计。",
+      "kw": "改编服饰 / 改造服装 / 服装改编 / 改版服装 / 变体服装 / 服装变体 / 服装改造 / 衣装改编 / adapted outfit / 衣装アレンジ",
+      "count": 68211,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "penguin costume",
+      "zh": "企鹅装",
+      "desc": "模仿企鹅造型的服装",
+      "kw": "企鹅服 / 企鹅服装 / 企鹅玩偶装 / 企鹅套装 / 企鹅造型服装 / cosplay / 动物服 / penguin suit",
+      "count": 1781,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "pumpkin costume",
+      "zh": "南瓜服装",
+      "desc": "常作万圣节装扮的巨大南瓜服装",
+      "kw": "南瓜装 / 南瓜衣 / 南瓜套装 / 南瓜造型服 / 万圣节南瓜装 / 南瓜戏服 / 万圣节 / 服装",
+      "count": 501,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "vampire costume",
+      "zh": "吸血鬼服装",
+      "desc": "模仿西方吸血鬼形象的万圣节装扮",
+      "kw": "吸血鬼装 / 吸血鬼装扮 / 吸血鬼套装 / 德古拉服装 / 吸血鬼cos服 / 吸血鬼万圣节服装 / 服装 / 哥特 / dracula costume",
+      "count": 2733,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "dinosaur costume",
+      "zh": "恐龙服装",
+      "desc": "恐龙造型的玩偶服",
+      "kw": "恐龙玩偶服 / 恐龙布偶装 / 恐龙cos服 / 恐龙装扮 / 恐龙套装 / 恐龙装 / 服装 / 角色扮演",
+      "count": 907,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "jiangshi costume",
+      "zh": "僵尸服",
+      "desc": "扮成中国僵尸的服装，通常为清朝官服样式",
+      "kw": "僵尸装 / 清朝僵尸服 / 中国僵尸服 / 跳跳僵尸服 / 僵尸cos服 / 僵尸官服 / 僵尸服装 / 中国风 / 僵尸",
+      "count": 3109,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "reindeer costume",
+      "zh": "驯鹿装",
+      "desc": "模仿驯鹿造型的服装",
+      "kw": "驯鹿服 / 驯鹿造型服装 / 驯鹿衣 / 驯鹿扮演服 / 驯鹿COS服 / 圣诞装 / 节日服饰 / トナカイコス",
+      "count": 2734,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "werewolf costume",
+      "zh": "狼人装",
+      "desc": "穿着狼人主题的cosplay服装或道具。",
+      "kw": "服装 / 幻想 / cosplay",
+      "count": 755,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "alternate costume",
+      "zh": "换装",
+      "desc": "角色穿着非官方设定的服装",
+      "kw": "替代服装 / 非官方服装 / 便装 / 私服 / 艺术表现 / 替换服装 / alternative costume / alternate outfit / 衣装チェンジ / 私服艦娘",
+      "count": 664202,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "halloween costume",
+      "zh": "万圣节服装",
+      "desc": "万圣节装扮的服装",
+      "kw": "万圣节装扮 / 万圣节变装 / 万圣节服饰 / 万圣节戏服 / 万圣节装束 / 万圣节cos服 / 鬼节服装 / 服装 / 仮装",
+      "count": 28118,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "superhero costume",
+      "zh": "超级英雄制服",
+      "desc": "欧美超级英雄常见的紧身衣、披风、面具装束",
+      "kw": "超级英雄服装 / 超级英雄战衣 / 英雄装 / 超人服 / 超英服装 / 紧身英雄服 / 披风面具装 / 超级英雄套装 / superheroes / superhero / supervillain / supervillain costume",
+      "count": 21416,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "embellished costume",
+      "zh": "装饰服装",
+      "desc": "在原有服装上增添装饰的版本",
+      "kw": "缀饰服装 / 装饰性服装 / 华丽服装 / 点缀服装 / 镶饰服装 / 精致服装 / 装饰服饰 / 华丽装扮",
+      "count": 2422,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "kourindou tengu costume",
+      "zh": "香霖堂天狗装束",
+      "desc": "《东方》中香霖堂的天狗风格装束。",
+      "kw": "香霖堂天狗和服 / 东方香霖堂天狗装束 / 天狗装束 / 香霖堂天狗衣装 / 东方Project / 服装",
+      "count": 1956,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "frankenstein's monster costume",
+      "zh": "科学怪人服装",
+      "desc": "《科学怪人》怪物造型的万圣节服装。",
+      "kw": "科学怪人装 / 弗兰肯斯坦怪物服装 / 科学怪人造型服装 / 弗兰肯斯坦的怪物装束 / 弗兰肯斯坦的怪物服装 / 服装 / cosplay / frankenstein monster costume",
+      "count": 760,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "lolita fashion",
+      "zh": "洛丽塔时尚",
+      "desc": "受维多利亚与洛可可影响的日式服饰风格",
+      "kw": "洛丽塔风格 / 洛丽塔 / 洛丽塔风 / 洛丽塔裙 / 洛丽塔装 / 洛可可风 / 萝莉塔时尚 / 服装风格 / lolita / ロリィタファッション / ロリータファッション / ロリィタ",
+      "count": 44117,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "gakuran",
+      "zh": "学兰",
+      "desc": "日本男学生传统立领制服，通常黑色或深蓝。",
+      "kw": "日本男学生校服 / 立领学生服 / 学兰服 / 黑色立领制服 / 学兰制服 / 校服 / 日本风格 / 学蘭 / 学らん / 学ラン / がくらん",
+      "count": 29683,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "pajamas",
+      "zh": "睡衣",
+      "desc": "睡觉时穿的上衣配宽松长裤或短裤。",
+      "kw": "睡衣裤 / 睡衣套装 / 睡裤 / 家居服 / 睡衣睡裤 / pajama / pyjamas / pyjama / パジャマ",
+      "count": 42115,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "print pajamas",
+      "zh": "印花睡衣",
+      "desc": "印有图案的睡衣套装",
+      "kw": "印花睡衣套装 / 印花家居服 / 图案睡衣 / 花睡衣 / 睡衣 / 家居服",
+      "count": 1015,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "hooded pajamas",
+      "zh": "连帽睡衣",
+      "desc": "连兜帽的上下套睡衣",
+      "kw": "连兜帽睡衣 / 带帽睡衣 / 连帽家居服 / 连帽睡衣套装 / 睡衣 / 家居服",
+      "count": 645,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "striped pajamas",
+      "zh": "条纹睡衣",
+      "desc": "带有条纹图案的睡衣",
+      "kw": "条纹睡衣裤 / 条纹睡服 / 睡衣 / 条纹 / 家居服",
+      "count": 1625,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "polka dot pajamas",
+      "zh": "圆点睡衣",
+      "desc": "带圆点图案的睡衣。",
+      "kw": "波点睡衣 / 点点睡衣 / 圆点花纹睡衣 / 波点花纹睡衣 / 圆点图案睡衣 / 睡衣 / 家居服 / 圆点图案",
+      "count": 1708,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "vertical-striped pajamas",
+      "zh": "竖条纹睡衣",
+      "desc": "带竖条纹的睡衣",
+      "kw": "竖条睡衣 / 垂直条纹睡衣 / 竖纹睡衣 / 竖条纹家居服 / 直条睡衣 / 睡衣 / 条纹",
+      "count": 723,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "red pajamas",
+      "zh": "红色睡衣",
+      "desc": "上下分开的红色睡衣套装",
+      "kw": "红色睡衣套装 / 红色家居服 / 红睡衣 / 红色睡袍 / 红色分体睡衣 / 红色长袖睡衣 / 红色短袖睡衣 / 睡衣",
+      "count": 509,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "blue pajamas",
+      "zh": "蓝色睡衣",
+      "desc": "上下两件的蓝色睡衣套装",
+      "kw": "蓝色寝衣 / 蓝色睡衣套装 / 蓝色睡衣裤 / 蓝色睡衣装 / 蓝色家居睡衣 / 睡衣 / 家居服 / 服装",
+      "count": 3765,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "pink pajamas",
+      "zh": "粉色睡衣",
+      "desc": "睡觉时穿的粉色宽松睡衣裤。",
+      "kw": "粉红睡衣 / 粉色睡衣裤 / 粉睡衣 / 粉色居家服 / 粉色寝衣 / 睡衣 / 家居服",
+      "count": 5842,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "black pajamas",
+      "zh": "黑色睡衣",
+      "desc": "成套的黑色睡衣睡裤",
+      "kw": "黑色睡衣裤 / 黑睡衣 / 黑色家居服 / 黑色睡衣套装 / 睡衣 / 服装",
+      "count": 674,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "green pajamas",
+      "zh": "绿色睡衣",
+      "desc": "颜色为绿色的睡衣裤套装",
+      "kw": "绿睡衣 / 绿色睡衣裤 / 绿色家居服 / 绿色睡衣套装 / 睡衣 / 家居服 / 绿色",
+      "count": 1365,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "white pajamas",
+      "zh": "白色睡衣",
+      "desc": "睡觉时穿的白色上下身分体套装",
+      "kw": "白色睡衣套装 / 白色居家服 / 白色家居服 / 白睡衣 / 白色分体睡衣 / 睡衣 / 家居服",
+      "count": 2257,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "purple pajamas",
+      "zh": "紫色睡衣",
+      "desc": "紫色的睡衣套装",
+      "kw": "紫色睡衣裤 / 紫色家居服 / 紫色睡衣套装 / 紫色寝衣 / 家居服 / 睡衣",
+      "count": 847,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "yellow pajamas",
+      "zh": "黄色睡衣",
+      "desc": "黄色上下分体睡衣",
+      "kw": "黄色睡衣套装 / 黄色分体睡衣 / 黄色家居服 / 睡衣 / 家居服",
+      "count": 1194,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "uniform",
+      "zh": "制服",
+      "desc": "团队或组织成员穿着的标准服装，使外观统一。",
+      "kw": "服装",
+      "count": 25634,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "gym uniform",
+      "zh": "体操服",
+      "desc": "体育课穿的上衣加运动短裤。",
+      "kw": "体育服 / 体操衣 / 运动服 / 体育课服装 / 日式体操服 / 学校体操服 / 运动套装 / 服装 / gym clothes / 体操着 / 体育着 / 襟付きジップアップ体操服",
+      "count": 43048,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "band uniform",
+      "zh": "乐队制服",
+      "desc": "乐团成员穿的制服，常配高筒帽。",
+      "kw": "乐团制服 / 乐队队服 / 仪仗队制服 / 军乐队制服 / 行进乐队制服 / 制服 / 校服",
+      "count": 1246,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "chef uniform",
+      "zh": "厨师服",
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "naval uniform",
+      "zh": "海军制服",
+      "desc": "海军军人穿着的制服，区别于水手服校服。",
+      "kw": "海军军服 / 海军服 / 水兵制服 / 水兵服 / 海军军装 / 舰艇制服 / 军服 / 制服",
+      "count": 14374,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "nurse uniform",
+      "zh": "护士服",
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "stile uniform",
+      "zh": "Stile咖啡店制服",
+      "desc": "《调教咖啡厅》中Stile咖啡店女店员穿着的制服",
+      "kw": "Stile制服 / 调教咖啡厅制服 / Blend S制服 / Stile咖啡厅制服 / Stile店员服 / 制服 / 校服 / 服装 / スティーレ",
+      "count": 932,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "track uniform",
+      "zh": "田径服",
+      "desc": "田径比赛穿着的运动服",
+      "kw": "田径运动服 / 田径制服 / 田径队服 / 田径比赛服 / 运动背心短裤 / 赛跑服 / 田径短打 / 陸上ユニフォーム",
+      "count": 1512,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "kobeya uniform",
+      "zh": "神户屋制服",
+      "desc": "神户屋面包餐厅的女服务员制服",
+      "kw": "神户屋店员制服 / 神户屋女服务员制服 / 神户屋餐厅制服 / 神户屋工作服 / 制服 / 服装 / 神戸屋 / 神戸屋制服",
+      "count": 775,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "police uniform",
+      "zh": "警服",
+      "desc": "警察所穿的制服",
+      "kw": "警察制服 / 警官制服 / 警装 / 公安制服 / 制服 / 警察服 / 东方警察 / ミニスカポリス / 東方警察",
+      "count": 16096,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "sailor uniform",
+      "zh": "水手服",
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "school uniform",
+      "zh": "校服",
+      "desc": "学生统一穿着的制服",
+      "kw": "学校制服 / 学生制服 / 学生装 / 制服 / 学生服 / 校服装 / 学校校服 / seifuku / schoolgirl / school uniforms / school girl",
+      "count": 1084795,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "soccer uniform",
+      "zh": "足球服",
+      "desc": "足球运动员穿的队服。",
+      "kw": "足球球衣 / 足球运动服 / 球衣 / 足球队服 / 足球制服 / 足球比赛服 / 运动服 / 制服 / サカユニ",
+      "count": 6713,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "summer uniform",
+      "zh": "夏季校服",
+      "desc": "夏季或炎热月份穿着的校服。",
+      "kw": "夏装校服 / 夏季制服 / 夏服 / 短袖校服 / 夏季学生制服 / 夏季学生装 / 夏装制服 / 制服",
+      "count": 54168,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "tennis uniform",
+      "zh": "网球服",
+      "desc": "打网球穿的轻便服装",
+      "kw": "网球装 / 网球运动服 / 网球制服 / 网球套装 / 运动服 / 制服 / テニスウェア",
+      "count": 3537,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "winter uniform",
+      "zh": "冬季校服",
+      "desc": "冬季穿着的校服。",
+      "kw": "冬服 / 冬季制服 / 冬装校服 / 冬季学生服 / 制服 / 冬装",
+      "count": 72320,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "adapted uniform",
+      "zh": "改装制服",
+      "desc": "经改造、如缩短上衣和裙子的制服",
+      "kw": "修改制服 / 改造制服 / 魔改校服 / 改版制服 / 改良制服 / 制服",
+      "count": 1196,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "cycling uniform",
+      "zh": "骑行服",
+      "desc": "骑自行车或竞速时穿的车衣、车裤与头盔等装束",
+      "kw": "自行车骑行服 / 单车骑行服 / 骑行装 / 骑行套装 / 竞速骑行服 / 骑行衣 / 骑行装备 / 运动装",
+      "count": 732,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "lycoris uniform",
+      "zh": "莉可丽丝制服",
+      "desc": "《莉可丽丝》中Lycoris特工穿的制服",
+      "kw": "Lycoris制服 / 莉可丽丝特工制服 / 石蒜制服 / 莉可丽丝战斗服 / Lycoris特工制服 / 制服 / 学校制服 / Lycoris Recoil",
+      "count": 3907,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "akatsuki uniform",
+      "zh": "晓组织制服",
+      "desc": "火影忍者中晓组织带有红云图案的黑袍。",
+      "kw": "晓袍 / 晓制服 / 晓组织长袍 / 火影晓服装 / 红云袍 / 黑底红云袍 / 晓队服 / 制服 / 暁(naruto)",
+      "count": 1449,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "baseball uniform",
+      "zh": "棒球服",
+      "desc": "棒球选手比赛时穿的全套队服",
+      "kw": "棒球制服 / 棒球运动服 / 棒球衣 / 野球服 / 棒球衫 / 运动 / 棒球装 / 野球少女 / 野球少年",
+      "count": 5322,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "champion uniform",
+      "zh": "冠军制服",
+      "desc": "伽勒尔地区冠军穿着的黑色制服，带有白色竖条纹和剑盾徽章",
+      "kw": "制服 / 运动服",
+      "count": 1455,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "employee uniform",
+      "zh": "员工制服",
+      "desc": "店员穿的公司制服",
+      "kw": "店员制服 / 工作制服 / 公司制服 / 营业员制服 / 员工服 / 工作服 / 制服",
+      "count": 6349,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "military uniform",
+      "zh": "军装",
+      "desc": "现实或虚构军队的正式军服",
+      "kw": "军服 / 军队制服 / 戎装 / 军事制服 / 军衣 / 服装 / 制服 / 戦闘服 / 軍服 / セクシー軍服",
+      "count": 117856,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "u.a. gym uniform",
+      "zh": "雄英高中运动服",
+      "desc": "《我的英雄学院》雄英高中运动服",
+      "kw": "雄英运动服 / UA运动服 / 雄英校运动服 / 雄英体育服 / 雄英体操服 / 我的英雄学院运动服 / 雄英高中体育服 / 制服",
+      "count": 523,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "wagnaria uniform",
+      "zh": "瓦古娜利亚制服",
+      "desc": "《Working!!》家庭餐厅Wagnaria的店员制服",
+      "kw": "瓦古娜利亚店员服 / 迷糊餐厅制服 / 瓦古娜利亚工作服 / 瓦古娜利亚店员装扮 / 工作餐厅 / 制服",
+      "count": 1460,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "waitress uniform",
+      "zh": "服务员制服",
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "akademiya uniform",
+      "zh": "教令院制服",
+      "desc": "原神须弥教令院的制服",
+      "kw": "教令院校服 / 须弥教令院制服 / 教令院学生装 / 教令院服装 / 须弥校服 / 原神 / 制服",
+      "count": 554,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "delmogeny uniform",
+      "zh": "德尔莫格尼制服",
+      "desc": "《海底娇娃蓝华》中德尔莫格尼组织的分级制服",
+      "kw": "德尔摩格尼制服 / 德莫格尼制服 / 海底娇娃蓝华制服 / 德尔莫公司制服 / 蓝华组织制服 / Delmogeny制服 / 制服 / 服装 / デルモ / デルモゲニイ",
+      "count": 676,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "fast food uniform",
+      "zh": "快餐店制服",
+      "desc": "快餐店员工的制服。",
+      "kw": "快餐制服 / 快餐员工服 / 快餐工作服 / 快餐店员工制服 / 制服 / 服务员",
+      "count": 1402,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "ama usa an uniform",
+      "zh": "甘兔庵制服",
+      "desc": "《点兔》中甘兔庵的和风女仆制服",
+      "kw": "甘兔庵店员服 / 甘兔庵工作服 / 甘兔庵女仆装 / 甘兔庵和风女仆装 / 甘兔庵服装 / 甘兔庵衣装 / 制服 / 偶像 / 甘兔庵 / 甘兎庵",
+      "count": 523,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "angel wing uniform",
+      "zh": "天使翅膀制服",
+      "desc": "带天使翅膀的制服",
+      "kw": "天使翼制服 / 带翅膀的制服 / 天使羽翼制服 / 有天使翅膀的制服 / 翅膀制服 / 天使之翼制服 / 制服 / 天使风",
+      "count": 777,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "basketball uniform",
+      "zh": "篮球服",
+      "desc": "由无袖球衣和短裤组成的篮球服。",
+      "kw": "篮球制服 / 篮球球衣 / 篮球队服 / 无袖篮球衣 / 篮球运动服 / 运动 / 球衣 / 运动服 / バスケユニフォーム",
+      "count": 2643,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "team magma uniform",
+      "zh": "熔岩队制服",
+      "desc": "《宝可梦》熔岩队队员的制服。",
+      "kw": "熔岩队队服 / 熔岩队服装 / 岩浆队制服 / 岩浆队队服 / 熔岩团制服 / 宝可梦 / 制服 / 团队",
+      "count": 591,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "volleyball uniform",
+      "zh": "排球服",
+      "desc": "排球运动服，常为无袖上衣与短裤。",
+      "kw": "排球运动服 / 排球衣 / 排球比赛服 / 排球装 / 排球装备",
+      "count": 3677,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "team rocket uniform",
+      "zh": "火箭队制服",
+      "desc": "《宝可梦》火箭队成员的制服",
+      "kw": "火箭队队服 / 火箭队服装 / 宝可梦火箭队制服 / 火箭队成员制服 / 火箭队工作服 / 宝可梦 / 制服",
+      "count": 2977,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "u.a. school uniform",
+      "zh": "雄英高中校服",
+      "desc": "《我的英雄学院》中雄英高中的制服",
+      "kw": "雄英校服 / 雄英高校校服 / 我的英雄学院校服 / 英高校服 / 雄英高校制服 / 制服 / 校服 / 英雄学院",
+      "count": 2761,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "wandenreich uniform",
+      "zh": "无形帝国制服",
+      "desc": "《BLEACH》中无形帝国成员所穿的白色军装。",
+      "kw": "无形帝国军服 / 无形帝国军装 / 灭却师帝国制服 / 星十字骑士团制服 / 无形帝国白色军装 / 无形帝国军衣 / 无形帝国战斗服 / 制服",
+      "count": 515,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "anakt garden uniform",
+      "zh": "阿纳克特花园制服",
+      "desc": "特定虚构组织的制服。",
+      "kw": "阿纳克特花园校服 / 阿纳克特花园服装 / 阿纳克特花园队服 / 安纳克特花园制服 / 阿纳克花园制服 / 阿纳克花园制服（神之塔） / 神之塔 / 阿纳克花园",
+      "count": 1115,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "anzio school uniform",
+      "zh": "安齐奥校服",
+      "desc": "少女与战车安齐奥高中的校服",
+      "kw": "安齐奥高中校服 / 安齐奥制服 / 安齐奥学院校服 / 安齐奥女子高中校服 / 安齐奥高中制服 / 制服 / 校服",
+      "count": 2530,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "aria company uniform",
+      "zh": "亚利亚公司制服",
+      "desc": "《水星领航员》ARIA公司领航员的制服",
+      "kw": "ARIA公司制服 / 水星领航员制服 / 亚利亚领航员制服 / ARIA领航员制服 / 水星领航员ARIA公司制服 / 亚里亚公司制服 / 制服 / ARIA",
+      "count": 1603,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "demon slayer uniform",
+      "zh": "鬼杀队队服",
+      "desc": "《鬼灭之刃》鬼杀队队员的黑色制服。",
+      "kw": "鬼灭队队服 / 鬼杀队制服 / 鬼灭队服 / 鬼杀队黑衣 / 制服 / 日本风格",
+      "count": 9244,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "hakuo school uniform",
+      "zh": "白皇学院校服",
+      "desc": "《旋风管家》白皇学院的校服",
+      "kw": "白皇学园校服 / 白皇学园制服 / 白皇学院制服 / 旋风管家白皇校服 / 白皇校服 / 校服 / 制服",
+      "count": 591,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "jujutsu tech uniform",
+      "zh": "咒术高专制服",
+      "desc": "《咒术回战》中咒术高专的校服",
+      "kw": "咒术高专校服 / 咒术高专衣装 / 咒术高等专门学校制服 / 东京都立咒术高专制服 / 制服 / 校服 / 东京都立咒术高等専门学校 / 咒术高専东京校 / 東京都立呪術高等専門学校 / 呪術高専東京校",
+      "count": 3394,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "kanon school uniform",
+      "zh": "Kanon校服",
+      "desc": "《Kanon》中高中生穿的校服",
+      "kw": "雪之少女校服 / Kanon高中校服 / Kanon学生制服 / Kanon学校制服 / Key社校服 / Kanon冬季服",
+      "count": 729,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "kindergarten uniform",
+      "zh": "幼儿园制服",
+      "desc": "幼儿园统一穿着的园服或罩衣",
+      "kw": "园服 / 幼儿园园服 / 幼稚园制服 / 幼稚园园服 / 幼儿园校服 / 儿童园服 / 保育园制服 / 日式幼儿园罩衣 / 园児服 / 園児服 / スモック / チャイルドスモック",
+      "count": 6206,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "nohrian maid uniform",
+      "zh": "暗夜女仆装（火焰纹章）",
+      "desc": "《火焰纹章if》暗夜王国战斗女仆的制服",
+      "kw": "暗夜王国女仆装 / 暗夜女仆制服 / 暗夜战斗女仆装 / 暗夜女仆 / 诺希尔女仆装 / 女仆装 / 制服 / 火焰纹章if服装",
+      "count": 701,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "nudist beach uniform",
+      "zh": "裸体主义海滩制服",
+      "desc": "《斩服少女》裸体海滩派系的装备式样",
+      "kw": "裸体海滩制服 / 裸体沙滩制服 / 裸体主义沙滩制服 / 裸体海滩装 / 制服 / 泳装 / ヌーディストビーチ(キルラキル) / ヌーディストビーチ / ヌーディスト乃音 / 裸ホルスター",
+      "count": 546,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "rabbit house uniform",
+      "zh": "兔之家制服",
+      "desc": "《请问您今天要来点兔子吗？》兔之家咖啡店的制服",
+      "kw": "点兔兔之家制服 / 兔之家咖啡店制服 / 请问您今天要来点兔子吗制服 / 点兔制服 / 兔之家店员服 / 兔之家工作服 / Rabbit House 制服 / 制服",
+      "count": 2392,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "achiga school uniform",
+      "zh": "阿知贺女子高中校服",
+      "desc": "《咲-Saki-》阿知贺女子高中的校服",
+      "kw": "阿知贺女子校服 / 阿知贺高中校服 / 阿知贺校服 / 阿知贺女子制服 / 阿知贺女子高中制服 / 阿知贺女子学院校服 / 校服 / 制服",
+      "count": 557,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "cafe lycoreco uniform",
+      "zh": "LycoReco咖啡店制服",
+      "desc": "《莉可丽丝》LycoReco咖啡店的制服",
+      "kw": "LycoReco咖啡厅制服 / 莉可丽丝咖啡店制服 / 喫茶LycoReco制服 / LycoReco制服 / Lycoris Recoil制服 / 咖啡厅制服",
+      "count": 626,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "chaldea staff uniform",
+      "zh": "迦勒底职员制服（FGO）",
+      "desc": "《Fate/Grand Order》中迦勒底机构职员的制服。",
+      "kw": "迦勒底员工制服 / FGO迦勒底制服 / 迦勒底工作服 / 迦勒底职员装 / 迦勒底人员制服 / 迦勒底机关制服 / 迦勒底工作人员制服 / FGO制服",
+      "count": 1219,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "mayqueen maid uniform",
+      "zh": "MayQueen女仆装",
+      "desc": "《命运石之门》中MayQueen+Nyan²女仆咖啡厅的女仆装",
+      "kw": "MayQueen女仆服 / 命运石之门女仆装 / MayQueen女仆咖啡制服 / MayQueen+Nyan²女仆装 / MayQueen制服 / Mayqueen 女仆装 / 女仆装 / 制服",
+      "count": 816,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "motosu school uniform",
+      "zh": "本栖高校校服",
+      "desc": "《摇曳露营》本栖高校的水手服校服",
+      "kw": "本栖高中校服 / 本栖高校制服 / 本栖高中制服 / 本栖学校校服 / 本栖学园校服 / 校服 / 制服 / 日本风格",
+      "count": 1001,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "ooarai school uniform",
+      "zh": "大洗学园校服",
+      "desc": "《少女与战车》大洗女子学园的校服",
+      "kw": "大洗校服 / 大洗女子学园校服 / 大洗学园制服 / 大洗女子制服 / 大洗学院校服 / 少战大洗校服 / 校服 / 制服",
+      "count": 10481,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "pravda school uniform",
+      "zh": "真理高中校服",
+      "desc": "《少女与战车》真理高中的校服",
+      "kw": "真理学院校服 / 真理高中制服 / 少女与战车真理校服 / 普拉夫达校服 / 真理高校校服 / 真理校服 / 制服 / 校服",
+      "count": 1447,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "raimon soccer uniform",
+      "zh": "雷门足球队服",
+      "desc": "《闪电十一人》中雷门中学足球队的黄蓝队服。",
+      "kw": "雷门队服 / 雷门足球服 / 雷门中学队服 / 雷门球衣 / 雷门足球队队服 / 雷门中学足球部制服 / 足球服 / 制服 / 雷門イレブン",
+      "count": 1087,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "rhodes island uniform",
+      "zh": "罗德岛制服（明日方舟）",
+      "desc": "明日方舟罗德岛黑白蓝配色的制式制服",
+      "kw": "罗德岛制服 / 明日方舟罗德岛制服 / 罗德岛制式制服 / 罗德岛工作服 / 博士制服 / 罗德岛干员制服 / 制服 / 明日方舟",
+      "count": 519,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "ryouou school uniform",
+      "zh": "陵樱学园制服",
+      "desc": "动画《幸运星》中陵樱学园的校服。",
+      "kw": "陵樱学园校服 / 陵樱校服 / 陵樱学院制服 / 陵樱学园学生服 / 陵樱学园校服裙 / 陵樱学园水手服 / 制服 / 校服 / 陵桜学園制服",
+      "count": 5645,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "sailor senshi uniform",
+      "zh": "美少女战士制服",
+      "desc": "《美少女战士》系列中水手战士穿着的标志性战斗服",
+      "kw": "美少女战士水手服 / 水手战士服 / 水手战士制服 / 美战制服 / 美少女战士服 / 水手服战士装 / 美少女战士战斗服 / 月野兔同款制服",
+      "count": 10217,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "soviet school uniform",
+      "zh": "苏联校服",
+      "desc": "苏联时期的女学生校服，常配白色蝴蝶结",
+      "kw": "苏联学生装 / 苏联学校制服 / 苏联女生校服 / 前苏联校服 / 俄式校服 / 苏式校服 / 制服 / 校服",
+      "count": 799,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "tracen school uniform",
+      "zh": "特雷森学园校服",
+      "desc": "《赛马娘》中特雷森学园的学生制服。",
+      "kw": "特雷森学园制服 / 特雷森校服 / 特雷森制服 / 赛马娘校服 / 赛马娘制服 / 特雷森学园学生服 / 校服 / 制服 / トレセン学園制服 / トレセン冬服",
+      "count": 43748,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "anzio military uniform",
+      "zh": "安齐奥军服",
+      "desc": "《少女与战车》中安齐奥高中的军服款式。",
+      "kw": "安齐奥高中军服 / 安齐奥制服 / 少女与战车安齐奥军服 / 安齐奥校服 / 安齐奥军装 / 安齐奥高校军服 / 安齐奥高校制服 / 军服",
+      "count": 1182,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "chaldea master uniform",
+      "zh": "迦勒底御主制服",
+      "desc": "FGO中迦勒底御主所穿的制服",
+      "kw": "迦勒底御主服装 / FGO御主制服 / 迦勒底制服 / 御主制服 / FGO御主装 / FGO御主服 / 藤丸立香制服 / カルデア制服",
+      "count": 7415,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "fleur de lapin uniform",
+      "zh": "Fleur de Lapin制服（点兔）",
+      "desc": "《请问您今天要来点兔子吗？》中咖啡店的制服。",
+      "kw": "点兔咖啡店制服 / 花香兔制服 / 兔之花制服 / Fleur de Lapin咖啡店服 / 点兔制服 / 拉潘制服 / 制服 / 兔子 / フルール・ド・ラパン",
+      "count": 1260,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "haneoka school uniform",
+      "zh": "羽丘女子学园校服",
+      "desc": "BanG Dream!羽丘女子学园的校服",
+      "kw": "羽丘校服 / 羽丘女子学园制服 / 羽丘制服 / 羽丘女子校服 / 制服 / 校服 / 羽丘女子学園",
+      "count": 6248,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "himeya company uniform",
+      "zh": "姬屋制服",
+      "desc": "《水星领航员》姬屋公司的制服",
+      "kw": "姬屋公司制服 / 水星领航员姬屋制服 / 姬屋领航员制服 / 姬屋公司领航员制服 / 制服 / 日本风格",
+      "count": 622,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "keizoku school uniform",
+      "zh": "继续高中校服",
+      "desc": "《少女与战车》继续高中的校服。",
+      "kw": "继续高校校服 / 少女与战车继续高中校服 / 继续学校制服 / 继续高中制服 / 继续学园校服 / 校服 / 制服",
+      "count": 915,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "military dress uniform",
+      "zh": "军礼服",
+      "desc": "用于阅兵和仪式的正式军礼服",
+      "kw": "军常礼服 / 军装礼服 / 礼兵服 / 仪仗队服 / 军礼服制服 / 军事礼服 / 阅兵礼服 / 军装",
+      "count": 1775,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "nijisanji idol uniform",
+      "zh": "彩虹社偶像制服",
+      "desc": "彩虹社(Nijisanji)虚拟主播的偶像主题制服。",
+      "kw": "制服 / 偶像服",
+      "count": 760,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "hogwarts school uniform",
+      "zh": "霍格沃茨校服",
+      "desc": "《哈利·波特》中霍格沃茨魔法学校的学生校服。",
+      "kw": "霍格沃兹校服 / 霍格华兹校服 / 霍格沃茨制服 / 霍格沃茨学院服 / 霍格沃茨校袍 / 霍格沃茨学生服 / 霍格沃茨魔法学校校服 / 校服",
+      "count": 5581,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "kiyosumi school uniform",
+      "zh": "清澄高中校服",
+      "desc": "《咲-Saki-》清澄高中的校服",
+      "kw": "清澄校服 / 清澄高中制服 / 清澄高校校服 / 清澄高校制服 / 校服 / 制服",
+      "count": 1526,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "military combat uniform",
+      "zh": "军用作战服",
+      "desc": "配备弹袋、护甲等装备的军用作战服",
+      "kw": "军服 / 作战服 / 战斗服 / 军装 / 迷彩作战服 / 军用战斗服 / 制服 / battle dress uniform",
+      "count": 2726,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "nanamori school uniform",
+      "zh": "七森中学校服",
+      "desc": "摇曳百合中七森中学的水手服校服",
+      "kw": "七森中学制服 / 七森中水手服 / 七森学校校服 / 校服 / 制服",
+      "count": 4665,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "ooarai military uniform",
+      "zh": "大洗学园军装",
+      "desc": "《少女与战车》大洗女子学园的军装制服",
+      "kw": "大洗女子学园军装 / 大洗学园制服 / 大洗学园军服 / 少女与战车大洗校服 / 大洗军装 / 大洗女子学园制服 / 校服 / 军服",
+      "count": 2933,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "pravda military uniform",
+      "zh": "真理高中军装",
+      "desc": "《少女与战车》真理高中的军装",
+      "kw": "真理学院军装 / 真理高校军装 / 真理高中军服 / 真理高校军服 / 真理军装 / 制服 / 军服",
+      "count": 1006,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "sakugawa school uniform",
+      "zh": "栅川中学校服",
+      "desc": "魔法禁书目录中栅川中学的水手服式校服",
+      "kw": "栅川中学制服 / 栅川校服 / 栅川中学水手服 / 魔禁栅川校服 / 栅川中学学生服 / 校服 / 制服",
+      "count": 2066,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "saunders school uniform",
+      "zh": "桑德斯附高校服",
+      "desc": "《少女与战车》桑德斯大学附属高中的校服",
+      "kw": "桑德斯校服 / 桑德斯附中校服 / 少女与战车桑德斯校服 / 桑德斯学园制服 / 制服 / 校服",
+      "count": 949,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "shuujin academy uniform",
+      "zh": "秀尽学院制服",
+      "desc": "《女神异闻录5》秀尽学园的校服",
+      "kw": "秀尽学园制服,秀尽学院校服,秀尽学院制服,秀尽高中校服",
+      "count": 2319,
+      "rating": "g",
+      "nsfw": false,
+      "isNew": true
+    },
+    {
+      "en": "tactical school uniform",
+      "zh": "战术校服",
+      "desc": "校服与现代战术或军事装备元素结合的服装",
+      "kw": "战术学校制服 / 军事风校服 / 战术风校服 / 军武校服 / 制服 / 军装",
+      "count": 2545,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "tracen training uniform",
+      "zh": "特雷森训练服",
+      "desc": "赛马娘中特雷森学园的训练运动服。",
+      "kw": "赛马娘训练服 / 特雷森运动服 / 特雷森训练制服 / 赛马娘训练制服 / 制服 / 赛马娘",
+      "count": 9373,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "yasogami school uniform",
+      "zh": "八十神高中校服",
+      "desc": "《女神异闻录4》八十神高中的校服",
+      "kw": "八十神校服 / P4校服 / Persona4校服 / 八十神高校制服 / 八十神高中制服 / 制服 / 校服",
+      "count": 4051,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "yuigaoka school uniform",
+      "zh": "结丘女子高中校服",
+      "desc": "《LoveLive!Superstar!!》结丘女子高中校服",
+      "kw": "结丘校服 / 结丘女子高校校服 / 结丘制服 / 结丘女子学园制服 / 校服 / 制服",
+      "count": 3044,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "flight attendant uniform",
+      "zh": "空姐制服",
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "kami high school uniform",
+      "zh": "神高中校服",
+      "desc": "神高中的学校制服",
+      "kw": "神高中制服 / 神高中学生装 / 神高校校服 / 神高中校服套装 / 神山高中制服 / 制服 / 校服",
+      "count": 790,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "keizoku military uniform",
+      "zh": "继续高中军服",
+      "desc": "《少女与战车》继续高中战车道军服",
+      "kw": "继续高中军装 / 继续高校军服 / 继续高中制服 / 继续高校军装 / 军服 / 制服",
+      "count": 1562,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "kita high school uniform",
+      "zh": "北高制服",
+      "desc": "《凉宫春日的忧郁》县立北高的校服",
+      "kw": "县立北高制服 / 北高校服 / 凉宫春日北高制服 / 北高学校制服 / 校服 / 制服 / 県立北高校制服 / 県立北高校(涼宮ハルヒの憂鬱)",
+      "count": 13558,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "luna nova school uniform",
+      "zh": "露娜诺瓦魔法学校校服",
+      "desc": "《小魔女学园》中露娜诺瓦魔法学校的校服。",
+      "kw": "露娜诺瓦校服 / 露娜诺瓦魔法学校制服 / 小魔女学园校服 / 新月学园校服 / 制服 / 校服",
+      "count": 1277,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "meiji schoolgirl uniform",
+      "zh": "明治时期女子校服",
+      "desc": "明治时期女学生和服加袴裙配系带靴的装束。",
+      "kw": "明治女学生装 / 明治女生校服 / 明治时期女学生装 / 明治和服袴裙 / 明治学生装 / 校服 / 制服",
+      "count": 3757,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "paradis military uniform",
+      "zh": "帕拉迪岛军装",
+      "desc": "《进击的巨人》帕拉迪岛王国的军装",
+      "kw": "帕拉迪岛军服 / 帕拉迪军装 / 帕拉迪岛制服 / 进击的巨人帕拉迪岛军装 / 帕岛军装 / 军服 / 制服",
+      "count": 4289,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "sobu high school uniform",
+      "zh": "总武高中制服",
+      "desc": "《我的青春恋爱物语果然有问题》中总武高中的校服。",
+      "kw": "总武高校制服 / 总武高中校服 / 总武高校校服 / 春物总武高中制服 / 总武高制服 / 制服 / 校服",
+      "count": 1941,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "tokiwadai school uniform",
+      "zh": "常盘台中学校服",
+      "desc": "《魔法禁书目录》/《某科学的超电磁炮》常盘台中学制服",
+      "kw": "常盘台校服 / 常盘台制服 / 常盘台中学制服 / 常盘台学生装 / 常盘台中学女生制服 / 校服 / 制服 / 常盤台制服",
+      "count": 8893,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "amestris military uniform",
+      "zh": "亚美斯特里斯军装",
+      "desc": "《钢之炼金术师》中亚美斯特里斯国的军服。",
+      "kw": "亚美斯特里斯军服 / 亚美斯多利斯军服 / 钢炼军装 / 钢之炼金术师军服 / 亚美斯特利斯军服 / 军服 / 制服",
+      "count": 1080,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "asticassia school uniform",
+      "zh": "阿斯提卡西亚学园校服",
+      "desc": "《机动战士高达 水星的魔女》中阿斯提卡西亚学园的校服。",
+      "kw": "阿斯提卡西亚学院校服 / 阿斯提卡西亚制服 / 阿斯提卡西亚学园制服 / 水星的魔女学园校服 / 阿斯提卡西亚高中校服 / 阿斯提卡西亚校服 / 制服 / 校服",
+      "count": 4750,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "bc freedom school uniform",
+      "zh": "BC自由学园制服",
+      "desc": "《少女与战车》中BC自由学园的校服。",
+      "kw": "BC自由学校制服 / BC自由学园的校服 / 少女与战车BC自由学园制服 / BC自由学园校服 / 校服 / 制服",
+      "count": 809,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "mitakihara school uniform",
+      "zh": "见泷原中学校服",
+      "desc": "《魔法少女小圆》见泷原中学的校服，黄毛衣配红领结",
+      "kw": "见泷原校服 / 见泷原中学制服 / 见滝原中学校服 / 小圆校服 / 魔法少女小圆校服 / 见泷原制服 / 见泷原学生服 / 见泷原中学装 / 见滝原中学校制服 / 見滝原中学校制服",
+      "count": 14127,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "moegi high school uniform",
+      "zh": "萌黄高校校服",
+      "desc": "《黄金拼图》萌黄高校的校服，各角色穿法不同",
+      "kw": "萌黄高中校服 / 萌黄学园校服 / 黄金拼图校服 / 萌黄高校制服 / 萌黄高中制服 / 制服 / 校服 / kin-iro mosaic high school uniform",
+      "count": 794,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "nijigasaki school uniform",
+      "zh": "虹咲学园校服",
+      "desc": "《Love Live! 虹咲学园》的校服，分冬夏两版",
+      "kw": "虹咲学院校服 / 虹咲学园制服 / 虹咲学院制服 / 虹咲校服 / 虹咲学園制服 / 校服 / 制服 / ラブライブ / nijigasaki academy uniform / nijigasaki academy school uniform",
+      "count": 5819,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "saunders military uniform",
+      "zh": "桑德斯军装",
+      "desc": "《少女与战车》桑德斯大学附属高中军装",
+      "kw": "桑德斯军服 / 桑德斯制服 / 桑德斯大学附属高中制服 / 桑德斯高校制服 / 制服 / 校服",
+      "count": 1337,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "shuka high school uniform",
+      "zh": "秀华高校校服",
+      "desc": "《孤独摇滚！》中秀华高校的校服，喜多郁代常穿。",
+      "kw": "秀华高中校服 / 秀华高校制服 / 孤独摇滚秀华校服 / 喜多郁代校服 / 秀华高中制服 / 校服 / 制服 / 秀華高校",
+      "count": 2672,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "shuuchiin academy uniform",
+      "zh": "秀知院学园制服",
+      "desc": "《辉夜大小姐想让我告白》秀知院学园的校服",
+      "kw": "秀知院学园制服,秀知院校服,秀知院学园学生服,辉夜大小姐想让我告白校服",
+      "count": 2968,
+      "rating": "g",
+      "nsfw": false,
+      "isNew": true
+    },
+    {
+      "en": "souya high school uniform",
+      "zh": "宗谷高中校服",
+      "desc": "《月姬》重制版中宗谷高中的校服",
+      "kw": "宗谷高中制服 / 宗谷高校校服 / 月姬宗谷校服 / 校服 / 制服",
+      "count": 743,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "starlight academy uniform",
+      "zh": "星光学园制服",
+      "desc": "偶像活动中星光学院的校服。",
+      "kw": "星光学院校服,星光学园制服,星光学院制服,偶像活动星光学园校服",
+      "count": 1227,
+      "rating": "g",
+      "nsfw": false,
+      "isNew": true
+    },
+    {
+      "en": "tokisadame school uniform",
+      "zh": "时定高校校服",
+      "desc": "《日常》中时定高中的学生校服。",
+      "kw": "时定高中校服 / 时定高校制服 / 日常校服 / 校服 / 制服",
+      "count": 1280,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "tsab air military uniform",
+      "zh": "时空管理局空军制服",
+      "desc": "魔法少女奈叶中时空管理局空军制服",
+      "kw": "时空管理局空军服装 / TSAB空军制服 / 奈叶空军制服 / 时空管理局军服 / 制服 / 军装 / 科幻",
+      "count": 602,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "uranohoshi school uniform",
+      "zh": "浦之星女学院校服",
+      "desc": "Love Live! Sunshine!!中浦之星女学院的校服。",
+      "kw": "浦之星校服 / 浦女校服 / 浦之星学院校服 / 浦之星女学院制服 / 浦女制服 / 校服 / 制服 / 浦の星女学院制服",
+      "count": 5211,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "yumenosaki school uniform",
+      "zh": "梦之咲学园制服",
+      "desc": "《偶像梦幻祭》中梦之咲学园的校服。",
+      "kw": "梦之咲校服 / 梦之咲学园校服 / 偶像梦幻祭校服 / 梦之咲学院校服 / 校服 / 制服 / 夢ノ咲",
+      "count": 1282,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "champion uniform (pokemon)",
+      "zh": "宝可梦冠军制服",
+      "desc": "《宝可梦 剑/盾》伽勒尔冠军制服",
+      "kw": "宝可梦冠军服 / 伽勒尔冠军制服 / 冠军运动服（宝可梦） / 剑盾冠军服 / 伽勒尔地区服装 / champion uniform",
+      "count": 1484,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "chi-hatan military uniform",
+      "zh": "知波单学园军服",
+      "desc": "《少女与战车》知波单学园的军服",
+      "kw": "知波单学园制服 / 知波単学园军服 / 知波单军服 / 知波单学院制服 / 知波单高校军服 / 制服 / 军装 / 校服",
+      "count": 994,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "homurahara academy uniform",
+      "zh": "穗群原学园制服",
+      "desc": "《Fate》系列穗群原学园高中部校服",
+      "kw": "穗群原学院校服,穗群原学园制服,穗群原学院制服,穗群原校服",
+      "count": 2038,
+      "rating": "g",
+      "nsfw": false,
+      "isNew": true
+    },
+    {
+      "en": "kibina high school uniform",
+      "zh": "基比娜高中制服",
+      "desc": "基比娜高中的学校制服",
+      "kw": "基比娜高中校服 / 基比娜高校制服 / 基比娜校服 / 基比娜学校制服 / 吉备奈高中校服 / 校服 / 制服",
+      "count": 608,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "kibito high school uniform",
+      "zh": "辉日东高中制服",
+      "desc": "《圣诞之吻》等作品中基比托高中的校服",
+      "kw": "辉日东高校制服 / 辉日东高中校服 / 辉日东校服 / 基比托高中制服 / 骥人高校制服 / 制服 / 校服 / 辉日东高校",
+      "count": 2501,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "misaki high school uniform",
+      "zh": "御崎高中校服",
+      "desc": "《灼眼的夏娜》御崎高中的学生制服",
+      "kw": "御崎高校制服 / 御崎高中制服 / 御崎校服 / 御崎高校校服 / 制服 / 校服 / 御崎高校",
+      "count": 995,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "otonokizaka school uniform",
+      "zh": "音乃木坂学院校服",
+      "desc": "《Love Live!》中音乃木坂学院的校服",
+      "kw": "音乃木坂校服 / 国立音乃木坂学院制服 / 音乃木坂学院制服 / 音乃木坂女子校服 / 音乃木坂制服 / 制服 / 校服 / 日本风格 / 国立音ノ木坂学院制服 / 国立音ノ木坂学院女子制服 / 音ノ木坂学院制服 / 音ノ木坂学院女子制服",
+      "count": 8643,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "sainan high school uniform",
+      "zh": "彩南高中校服",
+      "desc": "《出包王女》中彩南高中的校服。",
+      "kw": "彩南高中制服 / 彩南高校校服 / 出包王女彩南校服 / 彩南校服 / 制服 / 校服",
+      "count": 1085,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "salt middle school uniform",
+      "zh": "盐中学校服",
+      "desc": "《灵能百分百》中盐中学学生所穿的校服",
+      "kw": "盐中学制服 / 盐中校服 / 盐中学高中校服 / 灵能百分百盐中校服 / 调味中学制服 / 制服 / 校服",
+      "count": 504,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "towano high school uniform",
+      "zh": "十羽野高中校服",
+      "desc": "Love Plus中十羽野高中学生穿的校服。",
+      "kw": "十羽野高校制服 / 十羽野高中制服 / Love Plus十羽野高中校服 / 十羽野校服 / Love Plus制服 / 水手服",
+      "count": 708,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "tsukinomori school uniform",
+      "zh": "月之森女子学园校服",
+      "desc": "BanG Dream! 月之森女子学园的校服。",
+      "kw": "月之森学园校服 / 月之森校服 / 月之森女子学园制服 / 月之森学园制服 / 月之森女子校服 / 月之森女子学院校服 / 校服 / 制服 / 月ノ森女子学園",
+      "count": 4795,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "uva academy school uniform",
+      "zh": "葡萄学园校服",
+      "desc": "《宝可梦 紫》中葡萄学院的校服。",
+      "kw": "葡萄学院校服 / 宝可梦紫校服 / 葡萄学院制服 / 校服 / 制服 / uva academy uniform / グレープアカデミー制服 / グレープアカデミー(パルデア)",
+      "count": 2138,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "yamaku high school uniform",
+      "zh": "山久高中校服",
+      "desc": "《片轮少女》中主角就读的山久学园的校服",
+      "kw": "山久学园校服 / 山久高中制服 / 山久学园制服 / 山久校服 / 片轮少女山久高中校服 / 山久学院校服 / 山久高校校服 / 校服",
+      "count": 572,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "youtou high school uniform",
+      "zh": "阳东学园校服",
+      "desc": "《我推的孩子》阳东高中的校服",
+      "kw": "阳东高中校服 / 阳东高校校服 / 阳东学园制服 / 阳东高中制服 / 阳东校服 / 妖藤高中制服 / 制服 / 校服",
+      "count": 1198,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "yuyushiki's school uniform",
+      "zh": "悠悠式校服",
+      "desc": "《悠悠式》中无名女子高中的水手服",
+      "kw": "悠悠式制服 / 悠悠式水手服 / 悠悠式学校制服 / 悠悠式学校水手服 / 悠悠式高中制服 / 制服 / 校服",
+      "count": 644,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "bc freedom military uniform",
+      "zh": "BC自由学园军服",
+      "desc": "《少女与战车》BC自由学园的军装式制服",
+      "kw": "BC自由学园制服 / BC自由学园军装 / BC自由学园军事制服 / 少女与战车BC自由学园军服 / BC自由学园军服式制服 / BC自由学园军衣 / 制服 / 军服",
+      "count": 1353,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "eden academy school uniform",
+      "zh": "伊甸学园校服",
+      "desc": "《间谍过家家》伊甸学园的校服",
+      "kw": "伊甸学院校服 / 伊甸学园制服 / 伊甸学院制服 / 伊甸学园的校服 / 校服 / 制服 / eden academy uniform",
+      "count": 2034,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "hanasakigawa school uniform",
+      "zh": "花咲川女子学园校服",
+      "desc": "BanG Dream!花咲川女子学园的校服",
+      "kw": "花咲川校服 / 花咲川女子学园制服 / 花咲川女校校服 / 花咲川学园校服 / 邦邦花咲川校服 / 校服 / 制服 / 日本风 / 花咲川女子学園",
+      "count": 4313,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "hoto cocoa's school uniform",
+      "zh": "保登心爱的校服（请问您今天要来点兔子吗）",
+      "desc": "《点兔》保登心爱所穿的学校制服",
+      "kw": "心爱校服 / 保登心爱制服 / 点兔心爱校服 / 心爱学校制服 / 点兔校服 / 保登心爱的校服 / 校服 / 制服",
+      "count": 706,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "kitauji high school uniform",
+      "zh": "北宇治高中校服",
+      "desc": "《吹响！悠风号》中北宇治高中的校服。",
+      "kw": "北宇治高校制服 / 北宇治高中制服 / 吹响悠风号校服 / 京吹校服 / 北宇治高校校服 / 校服 / 制服",
+      "count": 4142,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "kuoh academy school uniform",
+      "zh": "驹王学园校服",
+      "desc": "《恶魔高校DxD》驹王学园校服",
+      "kw": "驹王学园制服 / 驹王学院校服 / 恶魔高校校服 / DXD校服 / 制服 / 校服",
+      "count": 519,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "kuromorimine school uniform",
+      "zh": "黑森峰女子学园校服",
+      "desc": "《少女与战车》黑森峰女子学园的校服",
+      "kw": "黑森峰制服 / 黑森峰校服 / 黑森峰学园校服 / 黑森峰女子学园制服 / 黑森峰女学园校服 / 校服 / 制服",
+      "count": 2347,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "naoetsu high school uniform",
+      "zh": "私立直江津高中校服",
+      "desc": "物语系列中私立直江津高校的校服。",
+      "kw": "私立直江津高校制服 / 直江津高中制服 / 直江津高校校服 / 物语系列校服 / 校服 / 制服",
+      "count": 4154,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "ooarai naval school uniform",
+      "zh": "大洗海军风校服",
+      "desc": "《少女与战车》中大洗女子学园的海军风格校服",
+      "kw": "大洗学园制服 / 大洗女子学园校服 / 大洗水手服 / 少女与战车大洗制服 / 大洗海军学校制服 / 大洗校服 / 大洗女子学园制服 / 制服",
+      "count": 534,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "oohashi high school uniform",
+      "zh": "大桥高中校服",
+      "desc": "《龙与虎》中大桥高中的校服",
+      "kw": "大桥高校制服 / 大桥高中制服 / 龙与虎大桥高中校服 / 大桥高校校服 / 校服 / 制服",
+      "count": 1812,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "pseudo-tokyo school uniform",
+      "zh": "仿东京校服",
+      "desc": "Fate/Grand Order中异闻带东京的学校制服。",
+      "kw": "伪东京校服 / 仿东高校服 / 异闻带东京校服 / 校服 / 制服 / 日本风",
+      "count": 674,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "satogahama baseball uniform",
+      "zh": "里滨高中棒球服",
+      "desc": "《八月的灰姑娘Nine》里滨高中棒球队的队服",
+      "kw": "里滨高中棒球队队服 / 里滨棒球制服 / 里滨高中棒球衣 / 制服 / 校服 / 棒球",
+      "count": 645,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "shinda sekai sensen uniform",
+      "zh": "死后世界战线制服",
+      "desc": "《Angel Beats!》死后世界战线的制服。",
+      "kw": "死后战线制服 / 死世界战线制服 / 天使的心跳制服 / 制服 / 服装 / 死んだ世界戦線制服",
+      "count": 2147,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "st. hermelin school uniform",
+      "zh": "圣海尔梅林学园校服（女神异闻录）",
+      "desc": "《女神异闻录1》圣海尔梅林高中校服",
+      "kw": "圣海尔梅林校服 / 圣白梅林学园校服 / 圣赫尔梅林校服 / 圣海尔梅林高中校服 / P1校服 / 女神异闻录1校服 / 圣海尔梅林学院校服 / 圣赫梅林学园校服",
+      "count": 517,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "ashigaya high school uniform",
+      "zh": "芦谷高中校服",
+      "desc": "芦谷高中的校服",
+      "kw": "芦谷高校校服 / 芦谷高中制服 / 芦谷高校制服 / 苇谷高校校服 / 校服 / 制服",
+      "count": 1292,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "fuuka academy school uniform",
+      "zh": "风华学园校服",
+      "desc": "《舞-HiME》风华学园的校服",
+      "kw": "风华学园制服 / 舞-HiME校服 / 舞姬校服 / 风华学园学生制服 / 制服 / 校服 / fuuka academy uniform",
+      "count": 595,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "juuban middle school uniform",
+      "zh": "十番中学校服",
+      "desc": "《美少女战士》十番中学的校服",
+      "kw": "十番中学制服 / 十番初中校服 / 校服 / 制服 / 日本风格",
+      "count": 587,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "kafuu chino's school uniform",
+      "zh": "香风智乃的校服",
+      "desc": "香风智乃所穿学校的校服。",
+      "kw": "智乃校服 / 香风智乃校服 / 请问您今天要来点兔子吗校服 / 点兔智乃校服 / 智乃学校制服 / 校服 / 制服",
+      "count": 710,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "kamiyama high school uniform",
+      "zh": "神山高中校服",
+      "desc": "《冰菓》神山高中的校服",
+      "kw": "神山高中校服,冰菓校服,神山高校制服,神山高中制服",
+      "count": 1464,
+      "rating": "g",
+      "nsfw": false,
+      "isNew": true
+    },
+    {
+      "en": "karakura high school uniform",
+      "zh": "空座高中校服",
+      "desc": "《死神》空座高中的校服",
+      "kw": "空座高制服 / 空座高中制服 / 空座校服 / 空座第一高中校服 / 校服 / 制服 / 日本风格",
+      "count": 662,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "konohagakure shinobi uniform",
+      "zh": "木叶忍者服",
+      "desc": "《火影忍者》木叶忍者标准制服",
+      "kw": "木叶村忍者制服 / 火影忍者木叶制服 / 木叶护额装 / 木叶忍者装 / 木叶制服 / 木叶忍者制服 / 忍者服 / 动漫制服",
+      "count": 1482,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "roswaal mansion maid uniform",
+      "zh": "罗兹瓦尔宅邸女仆制服",
+      "desc": "Re:Zero中罗兹瓦尔宅邸的黑色女仆制服",
+      "kw": "罗兹瓦尔宅邸女仆装 / 罗兹瓦尔宅邸女仆服 / 罗兹瓦尔宅邸女仆装束 / 罗兹瓦尔宅邸女仆裙 / 罗斯瓦尔宅邸女仆制服 / 罗兹瓦尔女仆制服 / 罗兹瓦尔宅邸女仆 / 拉姆雷姆女仆装",
+      "count": 6178,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "tokiwadai school gym uniform",
+      "zh": "常盘台中学体操服",
+      "desc": "《魔法禁书目录》系列中常盘台中学的体操服",
+      "kw": "常盘台体操服 / 常盘台体育服 / 常盘台运动服 / 常盘台校体操服 / 制服 / 校服 / 体操服",
+      "count": 628,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "tsab ground military uniform",
+      "zh": "时空管理局地面部队制服",
+      "desc": "魔法少女奈叶中时空管理局地面部队制服",
+      "kw": "时空管理局军服 / 时空管理局地面军服 / TSAB地面部队制服 / 时空管理局地面部队军服 / 时空管理局地面制服 / 制服 / 军装",
+      "count": 866,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "yamabuki high school uniform",
+      "zh": "山吹高中制服",
+      "desc": "《向阳素描》中山吹高中的校服。",
+      "kw": "山吹高校制服 / 向阳素描校服 / 山吹高中校服 / 山吹学校制服 / 山吹高校校服 / 山吹高中学生装 / 校服 / 制服 / yamabuki school uniform",
+      "count": 1046,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "asahiyama high school uniform",
+      "zh": "旭山高中校服",
+      "desc": "《五等分的新娘》旭山高中的校服",
+      "kw": "旭山高校校服 / 旭山高等学校校服 / 旭山高中制服 / 旭山高校制服 / 旭山学校校服 / 校服 / 制服 / 旭山高等学校",
+      "count": 2289,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "fuurinkan high school uniform",
+      "zh": "风林馆高中校服",
+      "desc": "《乱马1/2》风林馆高中的校服。",
+      "kw": "风林馆高校制服 / 风林馆校服 / 乱马风林馆校服 / 风林馆高中制服 / 校服 / 制服 / furinkan high school uniform / 風林館高校制服",
+      "count": 1439,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "garreg mach monastery uniform",
+      "zh": "加尔格·马可修道院制服",
+      "desc": "《火焰纹章：风花雪月》士官学校校服",
+      "kw": "加尔格马可制服 / 修道院制服 / 加尔格马可大修道院制服 / 火纹风花雪月校服 / 士官学校制服 / 赛罗司修道院制服 / 加尔古·玛库修道院制服 / 制服",
+      "count": 8095,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "gekkoukan high school uniform",
+      "zh": "月光馆学园校服",
+      "desc": "《女神异闻录3》中月光馆学园的校服。",
+      "kw": "月光馆高中校服 / 月光馆学园制服 / P3校服 / 女神异闻录3校服 / 月光馆制服 / 校服 / 制服",
+      "count": 6805,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "hebijo academy school uniform",
+      "zh": "秘立蛇女子学园校服",
+      "desc": "秘立蛇女子学园的校服。",
+      "kw": "秘立蛇女子学园制服 / 蛇女子学园校服 / 秘立蛇女子学园学生服 / 秘立蛇女子学园服装 / 蛇女子学园制服 / 制服 / 校服 / 日本风格 / hebijo academy uniform",
+      "count": 544,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "hekiho academy school uniform",
+      "zh": "碧朋学园校服",
+      "desc": "《Chaos;Child》碧朋学园校服",
+      "kw": "碧峰学园校服 / 碧朋学园制服 / 碧峰学园制服 / 碧阳学园校服 / 校服 / 制服 / hekiho academy uniform",
+      "count": 1367,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "kuromorimine military uniform",
+      "zh": "黑森峰女子学园军服",
+      "desc": "《少女与战车》黑森峰女子学园的军服",
+      "kw": "黑森峰军服 / 黑森峰制服 / 黑森峰校服 / 军服 / 制服 / 日本风格",
+      "count": 3964,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "liu association south uniform",
+      "zh": "刘氏协会南方制服",
+      "desc": "《边狱公司》刘氏协会南支部的制服",
+      "kw": "刘氏协会南支部制服 / 刘氏协会制服 / 刘氏南方制服 / 边狱公司刘氏协会制服 / 刘氏协会南部分部制服 / 六协会南部制服 / Project Moon制服 / 中国风制服 / liu association (identity) (project moon)",
+      "count": 677,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "lydian academy school uniform",
+      "zh": "莉迪安音乐学院校服",
+      "desc": "战姬绝唱莉迪安私立音乐学院的校服",
+      "kw": "莉迪安学园校服 / 战姬绝唱校服 / 莉迪安制服 / 私立莉迪安音乐学院校服 / 莉迪安学园制服 / 莉迪安音乐学院制服 / 莉迪安学院校服 / 制服 / lydian academy uniform",
+      "count": 574,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "mizuka academy school uniform",
+      "zh": "水香学园校服",
+      "desc": "《天使创想☆REBOOT!》中高中生所穿的校服。",
+      "kw": "水香学园制服 / 水香学园学生服 / 水香学园学校制服 / 水香学园校服裙 / 水香学园校服套装 / 校服 / 制服 / 学生服",
+      "count": 519,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "seiren academy school uniform",
+      "zh": "征岭学园校服",
+      "desc": "《不时轻声以俄语遮羞的邻座艾莉同学》征岭学园的校服",
+      "kw": "征岭学园制服 / 征岭校服 / 征岭学园学生服 / 私立征嶺学园校服 / 校服 / 制服 / 服装",
+      "count": 892,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "seishou music academy uniform",
+      "zh": "圣翔音乐学院校服",
+      "desc": "《少女歌剧 Revue Starlight》中圣翔音乐学院学生穿的校服，包括白衬衫、红领结、灰外套、百褶灰裙和棕色乐福鞋。",
+      "kw": "制服 / 校服",
+      "count": 906,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "shibahama high school uniform",
+      "zh": "芝滨高中校服",
+      "desc": "芝滨高中的学生校服",
+      "kw": "芝滨高中制服 / 芝滨校服 / 芝滨高中学生服 / 芝滨高校校服 / 芝滨高校制服 / 制服 / 校服",
+      "count": 504,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "st. gloriana's school uniform",
+      "zh": "圣葛罗莉安娜女学园校服",
+      "desc": "《少女与战车》中圣葛罗莉安娜女学园的校服。",
+      "kw": "圣葛罗莉安娜校服 / 圣葛罗莉安娜女学园制服 / 圣葛罗莉安娜女子学院校服 / 圣葛罗莉安娜制服 / 圣葛罗莉安娜女子学校校服 / 校服 / 制服 / 学院风",
+      "count": 3186,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "suimei academy school uniform",
+      "zh": "翠明学园校服",
+      "desc": "《混沌之脑》角色所穿的翠明学园校服",
+      "kw": "翠明学园制服 / 翠明校服 / 翠明学园服装 / 混沌之脑校服 / 水明艺术大学附属高中校服 / 制服 / 校服",
+      "count": 1772,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "summer pockets school uniform",
+      "zh": "夏日口袋校服",
+      "desc": "《夏日口袋》中的高中校服，通常是水手服。",
+      "kw": "夏日口袋水手服 / 夏日口袋高中校服 / 夏日口袋学校制服 / 夏日口袋学院制服 / 鸟白岛校服 / Summer Pockets校服 / 校服 / 制服",
+      "count": 1268,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "tokyo-3 middle school uniform",
+      "zh": "第三新东京市立第一中学校服",
+      "desc": "《新世纪福音战士》中第三新东京市立第一中学的校服。",
+      "kw": "第三新东京市校服 / EVA校服 / 新世纪福音战士校服 / 第三新东京市立第壹中学校服 / 第三新东京市中学制服 / 东京3中学校服 / 制服 / 校服 / tokyo-3 middle school uniform (evangelion) / 第3新东京市立第壱中学校 / 第三新东京市立第壱中学校",
+      "count": 5915,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "tsuwabuki high school uniform",
+      "zh": "石蕗高中校服",
+      "desc": "石蕗高中的学生制服。",
+      "kw": "石蕗高中制服 / 石蕗高校校服 / 制服 / 校服 / 败犬女主太多了",
+      "count": 1285,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "ashford academy school uniform",
+      "zh": "阿什弗德学园校服",
+      "desc": "《叛逆的鲁鲁修》阿什弗德学园的校服",
+      "kw": "阿什福德学园制服 / 阿什弗德校服 / 阿什福德校服 / 阿什弗德学园制服 / 鲁鲁修阿什弗德校服 / 制服 / 校服 / ashford academy uniform",
+      "count": 1167,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "aurelia academy school uniform",
+      "zh": "奥蕾莉亚学园校服",
+      "desc": "《绝区零》奥蕾莉亚学园的校服",
+      "kw": "奥蕾莉亚学院校服 / 奥蕾莉亚学院制服 / 奥蕾莉亚学园制服 / 绝区零奥蕾莉亚学园校服 / ZZZ奥蕾莉亚校服 / 绝区零校服 / 学院制服",
+      "count": 649,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "hololive idol uniform (bright)",
+      "zh": "hololive偶像服（Bright）",
+      "desc": "hololive 2023年4th fes Our Bright Parade官方偶像服",
+      "kw": "hololive Bright偶像服 / hololive明亮偶像服 / hololive新偶像服 / hololive 4th fes偶像服 / hololive Our Bright Parade服装 / Hololive 偶像制服 (Bright) / 制服 / 偶像装 / hololive bright outfit / ひろがるホロライブ / ホロライブjp新アイドル衣装 / ホロライブ新アイドル衣装",
+      "count": 981,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "hololive idol uniform (origin)",
+      "zh": "hololive偶像服（初代）",
+      "desc": "hololive 2020至2023年使用的初代官方偶像服",
+      "kw": "hololive初代偶像服 / hololive偶像服初代 / holo偶像服旧版 / hololive原始偶像服 / hololive旧偶像服 / Hololive偶像制服 (Origin) / 制服 / VTuber / hololive idol uniform / hololive origin outfit",
+      "count": 1248,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "little busters! school uniform",
+      "zh": "Little Busters! 校服",
+      "desc": "游戏《Little Busters!》中的校服",
+      "kw": "LB校服 / Little Busters! 制服 / LB学园制服 / 小小破坏神校服 / 校服 / 制服",
+      "count": 3446,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "naranja academy school uniform",
+      "zh": "橘子学院校服",
+      "desc": "宝可梦朱/紫中橘子学院的校服",
+      "kw": "橘子学园校服 / 橘子学院制服 / 橘子学园制服 / 帕底亚橘子学院校服 / 朱版校服 / Naranja校服 / 校服 / 制服 / naranja academy uniform / オレンジアカデミー制服 / オレンジアカデミー(パルデア)",
+      "count": 2634,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "shuujin academy school uniform",
+      "zh": "秀尽学园校服",
+      "desc": "《女神异闻录5》秀尽学园的校服",
+      "kw": "秀尽学园制服 / 秀尽学院校服 / 秀尽学院制服 / 秀尽高中校服 / P5校服 / 制服 / 校服 / shuujin academy uniform / 秀尽学園高校",
+      "count": 2319,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "azumanga daioh's school uniform",
+      "zh": "阿滋漫画大王校服",
+      "desc": "《阿滋漫画大王》中无名高中的校服",
+      "kw": "阿滋校服 / 大阪校服 / 阿滋漫画大王制服 / 阿兹漫画大王校服 / 校服 / 制服",
+      "count": 1176,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "hololive dance practice uniform",
+      "zh": "hololive舞蹈练习服",
+      "desc": "hololive官方舞蹈练习服，白色短上衣配运动裤",
+      "kw": "hololive练舞服 / hololive练习服 / Hololive舞蹈练习服 / hololive舞蹈服 / hololive运动服 / Hololive 舞蹈练习服 / Hololive / 制服 / ホロライブダンス練習着",
+      "count": 736,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "hyakkaou academy school uniform",
+      "zh": "百花王学园校服",
+      "desc": "《狂赌之渊》百花王学园的学校制服",
+      "kw": "百花王学园制服 / 百花王学院校服 / 百花王学园学生服 / 百花王学园学校制服 / 狂赌之渊百花王学园校服 / 校服 / 制服 / hyakkaou academy uniform",
+      "count": 656,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "kousaka kirino's school uniform",
+      "zh": "高坂桐乃的校服",
+      "desc": "《我的妹妹哪有这么可爱》中高坂桐乃的校服。",
+      "kw": "高坂桐乃校服 / 桐乃的校服 / 桐乃校服 / 俺妹桐乃校服 / 我的妹妹哪有这么可爱高坂桐乃校服 / 校服 / 制服",
+      "count": 1056,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "kouyouen academy school uniform",
+      "zh": "光阳园学园校服",
+      "desc": "《凉宫春日》系列光阳园学园校服",
+      "kw": "光阳园校服 / 光陽園学园校服 / 光阳园学院校服 / 光阳园学园制服 / 凉宫光阳园校服 / 光阳园学院制服 / 校服 / 制服 / kouyouen academy uniform / 光陽園ハルヒ",
+      "count": 524,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "megurigaoka high school uniform",
+      "zh": "巡丘高中制服",
+      "desc": "《学园孤岛》中巡丘高中的校服",
+      "kw": "巡丘高校制服 / 巡丘校服 / 学园孤岛校服 / 巡丘高中校服 / 巡之丘学园高中制服 / 校服 / 制服 / 日本风",
+      "count": 660,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "sakuragaoka high school uniform",
+      "zh": "樱丘女子高等学校校服",
+      "desc": "《轻音少女》中樱丘女子高中的学生校服",
+      "kw": "樱丘女子高中校服 / 樱丘高中校服 / 樱丘女子学校校服 / 樱丘制服 / 轻音少女校服 / 校服 / 制服 / 桜が丘女子高等学校制服",
+      "count": 10965,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "st. gloriana's military uniform",
+      "zh": "圣葛罗莉安娜军装",
+      "desc": "《少女与战车》圣葛罗莉安娜的军装",
+      "kw": "圣葛罗莉安娜女子学院军装 / 圣葛罗莉安娜军服 / 圣葛罗莉安娜制服 / 圣葛罗莉安娜校服 / 圣葛罗莉安娜战斗服 / 制服 / 军装",
+      "count": 2751,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "blueberry academy school uniform",
+      "zh": "蓝莓学园校服",
+      "desc": "宝可梦蓝莓学园的白蓝配色校服",
+      "kw": "蓝莓学园制服 / 蓝莓学院校服 / 蓝莓学院制服 / 校服 / 制服",
+      "count": 878,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "hatsuboshi gakuen school uniform",
+      "zh": "初星学园校服",
+      "desc": "学园偶像大师初星学园的校服",
+      "kw": "初星学园制服 / 初星学院校服 / 初星学园学生服 / 学园制服 / 学生服",
+      "count": 4746,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "himematsu academy school uniform",
+      "zh": "姬松学园校服",
+      "desc": "《千恋＊万花》中姬松学园的校服",
+      "kw": "姬松学院校服 / 姬松高中校服 / 姬松学园制服 / 学校制服 / 姬松学院",
+      "count": 661,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "ohananomitsu high school uniform",
+      "zh": "花蜜高中校服",
+      "desc": "《100个女朋友》中花蜜高中的校服",
+      "kw": "花蜜高校校服 / 花蜜学校制服 / 花蜜高中制服 / 华之蜜高中制服 / 校服 / 制服",
+      "count": 612,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "shuuchiin academy school uniform",
+      "zh": "秀知院学园校服",
+      "desc": "《辉夜大小姐想让我告白》秀知院学园的校服",
+      "kw": "秀知院学园制服 / 秀知院校服 / 秀知院学园学生服 / 辉夜大小姐想让我告白校服 / 秀知院学园学生装 / 校服 / shuuchiin academy uniform / 秀知院学园 / 秀知院学園",
+      "count": 2968,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "starlight academy school uniform",
+      "zh": "星光学园校服",
+      "desc": "偶像活动中星光学院的校服。",
+      "kw": "星光学院校服 / 星光学园制服 / 星光学院制服 / 偶像活动星光学园校服 / 校服 / 制服 / starlight academy uniform / スターライト学園生服 / スターライト学園",
+      "count": 1227,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "angel's 24 uniform (blue archive)",
+      "zh": "天使24制服（蔚蓝档案）",
+      "desc": "游戏《蔚蓝档案》中便利商店 Angel 24 的店员制服",
+      "kw": "天使24店员服 / 蔚蓝档案天使24制服 / 碧蓝档案天使24制服 / 天使24便利店制服 (碧蓝档案) / 碧蓝档案 / 制服 / 便利店 / エンジェル24(ブルーアーカイブ)",
+      "count": 763,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "homurabara academy school uniform",
+      "zh": "穗群原学园校服",
+      "desc": "《Fate》系列穗群原学园高中部校服",
+      "kw": "穗群原学院校服 / 穗群原学园制服 / 穗群原学院制服 / 穗群原校服 / 制服 / 校服 / homurahara academy uniform / homurahara academy school uniform",
+      "count": 2038,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "hoshinoumi academy school uniform",
+      "zh": "星之海学园校服",
+      "desc": "《Charlotte》星之海学园的学校制服",
+      "kw": "星之海学园制服 / 星之海校服 / 星之海学园学生服 / 星之海学院制服 / 校服 / 制服 / hoshinoumi academy uniform / 星ノ海学園制服",
+      "count": 605,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "original race uniform (umamusume)",
+      "zh": "原版比赛服（赛马娘）",
+      "desc": "《赛马娘》中通用的体操服式比赛服。",
+      "kw": "初始比赛服 / 通用比赛制服 / 赛马娘体操服 / 赛马娘比赛服 / 原版胜负服 / 赛马娘运动服 / 初始决胜服（赛马娘） / 赛马娘",
+      "count": 1027,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "seishou elementary school uniform",
+      "zh": "圣祥大学附属小学校服",
+      "desc": "《魔法少女奈叶》中圣祥大学附属小学校的校服。",
+      "kw": "圣祥小学校服 / 圣祥小学制服 / 圣祥大学附属小学制服 / 奈叶圣祥校服 / 圣祥校服 / 校服 / 制服",
+      "count": 750,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "shimokitazawa high school uniform",
+      "zh": "下北泽高校校服",
+      "desc": "《孤独摇滚!》中下北泽高校的校服。",
+      "kw": "下北泽高校制服 / 下北泽高中校服 / 下北泽高中制服 / 下北泽校服 / 下北泽高校学生服 / 孤独摇滚下北泽校服 / 校服 / 日本风格 / 下北沢高校",
+      "count": 1686,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "tomoeda elementary school uniform",
+      "zh": "友枝小学校服",
+      "desc": "《魔卡少女樱》中友枝小学的校服",
+      "kw": "友枝小学制服 / 友枝小学的校服 / 友枝小学学生服 / 魔卡少女樱友枝小学制服 / 校服 / 制服 / 魔卡少女樱",
+      "count": 2311,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "toyogasaki academy school uniform",
+      "zh": "丰崎学园校服",
+      "desc": "《不起眼女主角培育法》中丰崎学园的校服。",
+      "kw": "丰崎学园制服 / 丰崎学院校服 / 丰崎学校校服 / 丰崎学园学生服 / 丰崎学园校服款式 / 丰崎学园校服装 / 丰之崎学园校服 / 制服",
+      "count": 915,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "nanairogaoka middle school uniform",
+      "zh": "七色丘中学校服",
+      "desc": "Smile光之美少女中七色丘中学的校服",
+      "kw": "七色丘中学制服 / 七色丘校服 / Smile光之美少女校服 / 七色丘初中校服 / 七色之丘中学校制服 / 制服 / 校服 / 七色ヶ丘中学校制服",
+      "count": 1457,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "qifrey's atelier apprentice uniform",
+      "zh": "奇弗利工坊见习制服",
+      "desc": "《尖帽子的魔法工坊》中奇弗利工坊的见习制服",
+      "kw": "奇弗利工坊学徒制服 / 奇弗利工坊见习服 / 奇弗利工坊学徒服 / 尖帽子魔法工坊奇弗利见习制服 / 奇弗利的工作室学徒制服 / 制服 / 学徒服",
+      "count": 560,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "selection university military uniform",
+      "zh": "大学选拔队军服",
+      "desc": "《少女与战车》大学选拔队全明星队的军服",
+      "kw": "大学选拔队制服 / 大学选拔队全明星队军服 / 少女与战车大学选拔队军服 / 选拔大学军服 / 制服 / 军服",
+      "count": 708,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "kamiyama high school uniform (project sekai)",
+      "zh": "神山高校校服（世界计划）",
+      "desc": "《世界计划》神山高中的校服。",
+      "kw": "神山高中校服 / 世界计划神山校服 / 神山高校制服 / 世界计划神山高中校服 / 制服 / 校服 / kamiyama high school uniform (sekai) / 神山高校",
+      "count": 2980,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "black order uniform",
+      "zh": "黑色教团制服",
+      "desc": "《驱魔少年》中黑色教团成员的制服",
+      "kw": "黑色教团服 / 驱魔少年团服 / 黑色教团军服 / 制服 / d.gray-man",
+      "count": 758,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "orange planet uniform",
+      "zh": "橙色行星制服",
+      "desc": "水星领航员中橙色行星公司的制服",
+      "kw": "橙色行星公司制服 / 橙色行星领航员制服 / 橙星制服 / 橙色行星工作服 / 水星领航员橙色行星制服 / Orange Planet 制服 / 制服 / 乐队服",
+      "count": 629,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "jirai kei",
+      "zh": "地雷系",
+      "desc": "日本地雷系时尚风格，包括量产型和暗黑系",
+      "kw": "地雷系风格 / 地雷女 / 量产型 / 地雷系女子 / 时尚 / 亚文化 / jiraikei / 量産型 / 量産型女子",
+      "count": 8460,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "serafuku",
+      "zh": "水手服",
+      "desc": "日本女中学生穿的水手领校服，常配百褶裙",
+      "kw": "水手校服 / 日本水手服 / 水手服校服 / 水手服制服 / 校服水手服 / JK水手服 / 日式制服 / 日式校服 / sailor fuku / セーラー服",
+      "count": 400743,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "red serafuku",
+      "zh": "红色水手服",
+      "desc": "上衣和裙子都为红色的水手服",
+      "kw": "红水手服 / 红色水手服上衣 / 红色水手服套装 / 大红色水手服 / 红色校服水手服 / 红色学生装水手服 / 制服 / 校服",
+      "count": 669,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "blue serafuku",
+      "zh": "蓝色水手服",
+      "desc": "上衣和裙子都为蓝色的水手服",
+      "kw": "蓝水手服 / 水色水手服 / 深蓝水手服 / 蓝色校服 / 蓝领水手服 / 蓝色水手校服 / 水手服 / 制服",
+      "count": 8176,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "grey serafuku",
+      "zh": "灰色水手服",
+      "desc": "上衣和裙子均为灰色的水手服",
+      "kw": "灰色水手校服 / 灰色水手服套装 / 灰色水手服校服 / 水手服 / 制服 / 校服",
+      "count": 2789,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "pink serafuku",
+      "zh": "粉色水手服",
+      "desc": "衬衫和裙子均为粉色的水手服。",
+      "kw": "粉红水手服 / 粉水手服 / 粉色校服 / 粉色海军领校服 / 水手服 / 制服 / 校服",
+      "count": 964,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "black serafuku",
+      "zh": "黑色水手服",
+      "desc": "上衣和裙子皆为黑色的水手服。",
+      "kw": "黑水手服 / 黑色水手领制服 / 黑色水手校服 / 黑色校服 / 水手服 / 制服 / 校服 / 黒セーラー",
+      "count": 42345,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "brown serafuku",
+      "zh": "棕色水手服",
+      "desc": "上衣和裙子都为棕色的水手服",
+      "kw": "褐色水手服 / 茶色水手服 / 棕色制服 / 制服 / 校服 / 日本风格",
+      "count": 1272,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "green serafuku",
+      "zh": "绿色水手服",
+      "desc": "上衣与裙子都是绿色的水手服",
+      "kw": "绿水手服 / 绿色水手服套装 / 绿色校服 / 绿色水手领制服 / 绿色水手服上衣 / 制服 / 校服 / 日本风格",
+      "count": 1105,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "white serafuku",
+      "zh": "白色水手服",
+      "desc": "上衣和裙子均为白色的水手服",
+      "kw": "白色水手服校服 / 白色日本校服 / 全白水手服 / 白色水手装 / 白色学生服 / 水手服 / 制服 / 校服",
+      "count": 5095,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "purple serafuku",
+      "zh": "紫色水手服",
+      "desc": "紫色水手服，上衣与裙子都是紫色",
+      "kw": "紫水手服 / 紫色的水手服 / 水手服（紫色） / 制服 / 校服 / 日本风格",
+      "count": 7657,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "clothes down",
+      "zh": "上衣半脱",
+      "desc": "上衣被拉下至肘部或几乎完全脱下。",
+      "kw": "衣服拉下 / 衣物滑落 / 上衣滑落 / 衣服褪下 / 衣物半脱 / 上衣脱到肘部 / 衣服脱下一半 / 脱衣 / clothing down / 衣服下落",
+      "count": 4535,
+      "rating": "q",
+      "nsfw": true
+    },
+    {
+      "en": "karate gi",
+      "zh": "空手道服",
+      "desc": "空手道练习与比赛用的道服",
+      "kw": "空手道衣 / 空手服 / 空手着 / 空手衣 / 空手道道服 / 空手道袍 / 武术服 / 日本风格",
+      "count": 1375,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "military goth",
+      "zh": "军事哥特",
+      "desc": "融入军装元素的哥特亚文化风格",
+      "kw": "军装哥特 / 军队哥特 / 军风哥特 / 军哥特 / 哥特军装 / militarygoth",
+      "count": 210,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "qi lolita",
+      "zh": "旗袍洛丽塔",
+      "desc": "融入旗袍等中式元素的洛丽塔风格",
+      "kw": "中华洛丽塔 / 中国风洛丽塔 / 华萝莉塔 / 中华萝莉塔 / 国风洛丽塔 / 中式洛丽塔 / 旗袍萝莉塔 / 中国风 / 華ロリ / 中華ロリ / 華ロリータ / 中華ロリータ",
+      "count": 611,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "wa lolita",
+      "zh": "和风洛丽塔",
+      "desc": "日本传统服饰与洛丽塔风格结合的穿着",
+      "kw": "和风萝莉 / 和服洛丽塔 / 日式洛丽塔 / 和洛丽塔 / 和风萝莉塔 / 萝莉塔 / 和风 / 日本风格 / 和ロリ / 和風ロリ / 和ロリータ / 和風ロリータ",
+      "count": 2025,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "hime lolita",
+      "zh": "姬系洛丽塔",
+      "desc": "源自姬系辣妹的公主风洛丽塔，大量蕾丝和卷发。",
+      "kw": "姬洛丽塔 / 公主风洛丽塔 / 公主洛丽塔 / 姬萝莉塔 / 姬系萝莉塔 / 姬娘 / 洛丽塔 / 服装",
+      "count": 415,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "punk lolita",
+      "zh": "朋克洛丽塔",
+      "desc": "融合哥特朋克元素的洛丽塔风格，常见格纹链条",
+      "kw": "朋克洛丽塔风格 / 庞克洛丽塔 / 朋克萝莉塔 / 朋克洛莉塔 / 洛丽塔 / 朋克 / 服装风格",
+      "count": 111,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "sweet lolita",
+      "zh": "甜美洛丽塔",
+      "desc": "洛丽塔时尚分支，偏儿童梦幻感、用色较浅。",
+      "kw": "甜洛丽塔 / 甜系洛丽塔 / 甜Lo / 甜系Lolita / 甜萝莉塔 / 甜系萝莉塔 / 甜洛 / 甜萝莉 / sweetlolita / アマーロリ / 甘ロリ",
+      "count": 2818,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "gothic lolita",
+      "zh": "哥特萝莉",
+      "desc": "融合哥特与洛丽塔的服装风格。",
+      "kw": "哥特萝莉塔 / 哥特洛丽塔装 / 哥特式洛丽塔 / 哥特萝莉装 / 哥特洛丽塔风格 / 暗黑洛丽塔 / 哥特萝莉塔风格 / gothloli / gosurori / ゴシックロリィタ / ゴシックロリータ",
+      "count": 23948,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "classic lolita",
+      "zh": "经典洛丽塔",
+      "desc": "偏维多利亚复古优雅风格的洛丽塔。",
+      "kw": "古典洛丽塔 / 经典萝莉塔 / 古典萝莉塔 / 复古洛丽塔 / 维多利亚风洛丽塔 / 优雅洛丽塔 / 洛丽塔 / 服装风格 / classiclolita / クラロリ / クラシカルロリータ",
+      "count": 1331,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "country lolita",
+      "zh": "田园洛丽塔",
+      "desc": "田园/乡村风格的洛丽塔时尚，常见格纹、花朵、水果图案。",
+      "kw": "乡村洛丽塔 / 田园风洛丽塔 / 田园系洛丽塔 / 乡村风洛丽塔 / 田园洛丽塔风 / 田园萝莉塔 / 萝莉塔 / 服装",
+      "count": 401,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "military lolita",
+      "zh": "军事洛丽塔",
+      "desc": "融入军装元素的洛丽塔服饰风格",
+      "kw": "军装洛丽塔 / 军洛 / 军装萝莉塔 / 军事萝莉塔 / 军风洛丽塔 / 军服洛丽塔 / 军武洛丽塔 / 时尚风格",
+      "count": 155,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "sleepwear",
+      "zh": "睡衣",
+      "desc": "睡衣裤、睡裙等睡觉时穿的休闲衣物",
+      "kw": "睡衣裤 / 睡服 / 寝间着 / 睡觉衣物 / 家居服 / 睡袍 / 夜间便服 / sleep wear / nightwear / 寝間着",
+      "count": 7141,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "sportswear",
+      "zh": "运动装",
+      "desc": "进行体育运动时穿的服装。",
+      "kw": "运动服装 / 运动衣 / 体育服 / 运动套装 / 运动服着装 / 服装 / sports uniform / スポーツウェア / トレーニングウェア",
+      "count": 34375,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "agejo gyaru",
+      "zh": "姐系辣妹",
+      "desc": "受夜店风影响、成熟艳丽的姐系辣妹风格",
+      "kw": "姐系GAL / 夜店辣妹 / 妖艳辣妹 / 大姐头辣妹 / 成熟辣妹 / 性感辣妹 / Agejo辣妹 / 年龄女辣妹",
+      "count": 504,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "manba gyaru",
+      "zh": "曼巴辣妹",
+      "desc": "深色皮肤配亮色浓妆的辣妹风格",
+      "kw": "山姥辣妹 / 曼巴系辣妹 / 黑辣妹 / 黑脸辣妹 / 浓妆辣妹 / 辣妹 / ギャル / 日本风格 / manba / manbagyaru / yamanba",
+      "count": 196,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "rokku gyaru",
+      "zh": "摇滚辣妹",
+      "desc": "受朋克与视觉系影响的摇滚辣妹风格",
+      "kw": "摇滚系辣妹 / 洛克辣妹 / 摇滚辣妹风格 / 摇滚辣妹系 / 辣妹 / 摇滚",
+      "count": 259,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "amekaji gyaru",
+      "zh": "美式休闲辣妹",
+      "desc": "受美式休闲服饰影响的辣妹子风格。",
+      "kw": "美国休闲辣妹 / 美式辣妹 / 美式休闲风辣妹 / 美式休闲系辣妹 / 美国风辣妹 / 辣妹 / 时尚 / amekaji / amekajigyaru",
+      "count": 311,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "amesuku gyaru",
+      "zh": "甘系辣妹",
+      "desc": "衬衫大敞、超短裙的甜美系辣妹",
+      "kw": "美式校园辣妹 / 美国学校辣妹 / 美校辣妹 / 美式校服辣妹 / 雨宿辣妹 / 辣妹 / 日本风格 / アメスク / アメリカンスクール",
+      "count": 1838,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "jersey maid",
+      "zh": "运动衫女仆装",
+      "desc": "以运动服为基础的女仆装，通常搭配围裙或发饰。",
+      "kw": "运动服女仆装 / 运动衫女仆 / 运动外套女仆 / 体操服女仆 / 运动服女仆装束 / 女仆装 / 服装 / tracksuit maid / ジャージメイド",
+      "count": 4282,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "camo outfit",
+      "zh": "迷彩服",
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "maid outfit",
+      "zh": "女仆装",
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "harem outfit",
+      "zh": "舞娘装",
+      "desc": "阿拉伯风舞娘式露脐套装。",
+      "kw": "肚皮舞装 / 阿拉伯舞娘装 / 西域舞娘服 / 舞者服装 / 后宫装 / 肚皮舞服装 / 异域舞娘服 / 阿拉伯风 / harem clothes / 西域舞者 / 踊り子の服",
+      "count": 6833,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "ninja outfit",
+      "zh": "忍者装",
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "nurse outfit",
+      "zh": "护士装",
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "witch outfit",
+      "zh": "魔女装",
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "bondage outfit",
+      "zh": "束缚装",
+      "desc": "用于BDSM的束缚型服装",
+      "kw": "拘束服 / 绑缚装 / BDSM服装 / 服装 / BDSM / 束缚",
+      "count": 3756,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "reverse outfit",
+      "zh": "反穿装",
+      "desc": "只在原本裸露部位使用布料的服装，常让熟悉服装变得暴露",
+      "kw": "逆向服装 / 反转服装 / 反布料服装 / 逆穿服装 / 反穿服装 / 逆向布料 / 服装 / 逆衣装",
+      "count": 10244,
+      "rating": "q",
+      "nsfw": true
+    },
+    {
+      "en": "backless outfit",
+      "zh": "露背装",
+      "desc": "部分或完全露出背部的服装。",
+      "kw": "露背服装 / 露背衣 / 开背装 / 露背上衣 / 露背连衣裙 / 露背裙 / 背部开衩 / 大露背 / open back / backless / ぱっくり背中 / オープンバック",
+      "count": 36348,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "sideless outfit",
+      "zh": "侧露装",
+      "desc": "侧面大面积露出皮肤的服装",
+      "kw": "侧镂空服装 / 侧面开口服装 / 侧空装 / 两边侧露 / 侧露服装 / 露侧装 / 侧边镂空 / 无侧服装 / サイドオープン / サイドオープンチャイナドレス / サイドカットチャイナドレス",
+      "count": 7403,
+      "rating": "q",
+      "nsfw": true
+    },
+    {
+      "en": "frontless outfit",
+      "zh": "无前襟服装",
+      "desc": "正面露出胸腹与裆部的服装。",
+      "kw": "前开服装 / 正面镂空装 / 前空装 / 前暴露装 / 正面全裸服装 / 前开衩服装 / 前部镂空衣 / 露胸装",
+      "count": 1695,
+      "rating": "q",
+      "nsfw": true
+    },
+    {
+      "en": "wrestling outfit",
+      "zh": "摔角服",
+      "desc": "专为摔跤或摔角设计的服装，如连体服",
+      "kw": "摔跤服 / 职业摔角服装 / 摔角衣 / 摔跤服装 / 角力服 / 搏击服 / 运动服 / 制服",
+      "count": 4226,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "cheerleader outfit",
+      "zh": "啦啦队服",
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "virgin killer outfit",
+      "zh": "处男杀手装",
+      "desc": "在推特走红的背部大开的服装风格。",
+      "kw": "童贞杀手装 / 童贞杀手服 / 杀处男装 / 处男杀手服 / 童贞杀手毛衣 / 露背毛衣 / 杀童贞服 / 服装 / 童贞杀手服装 / 童貞を殺す服",
+      "count": 1086,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "nijisanji matching outfit",
+      "zh": "彩虹社统一演出服",
+      "desc": "彩虹社演唱会用的统一偶像演出服",
+      "kw": "彩虹社共通衣装 / 彩虹社偶像服 / 彩虹社打歌服 / 彩虹社统一服装 / 彩虹社演出服 / 彩虹社统一制服 / 偶像制服 / 演唱会服装 / matching outfit (nijisanji) / nijisanji idol uniform / 共通衣装",
+      "count": 892,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "matching outfit (nijisanji)",
+      "zh": "相同服装 (彩虹社)",
+      "desc": "指多个角色穿着相同的服装，常见于彩虹社粉丝创作。",
+      "kw": "情侣装 / 制服组",
+      "count": 779,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "gaze on me! outfit (umamusume)",
+      "zh": "注视我！服装（赛马娘）",
+      "desc": "《赛马娘》中「Please Gaze on Me!」官方服装",
+      "kw": "注视我服装 / 请注视我服装 / 赛马娘注视我服装 / 注视我套装 / Gaze on Me! 服装 / Gaze on Me! 服装 (赛马娘) / 赛马娘 / 服装 / gaze on me! / gazeonme!",
+      "count": 571,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "millennium cheerleader outfit (blue archive)",
+      "zh": "蔚蓝档案千禧年啦啦队服",
+      "desc": "蔚蓝档案千年科学学园的啦啦队服",
+      "kw": "千年啦啦队服 / 千禧啦啦队服 / BA千年啦啦队服 / 蔚蓝档案千年啦啦队服 / 千年啦啦队服 (蔚蓝档案) / 啦啦队服 / 制服",
+      "count": 4016,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "cute & girly (idolmaster)",
+      "zh": "可爱少女风（偶像大师）",
+      "desc": "《偶像大师》中缀满荷叶边与毛皮的Cute & Girly服装系列。",
+      "kw": "可爱女孩风（偶像大师） / 可爱少女系列 / 可爱女孩风格 / 可爱少女服饰 / 偶像大师可爱少女风 / Cute & Girly (偶像大师) / 偶像大师 / 服装风格 / cute and girly (idolmaster) / cute & girly(idolmaster)",
+      "count": 1128,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "subcul jirai",
+      "zh": "亚文化地雷系",
+      "desc": "地雷系下偏向暗黑亚文化元素的时尚风格",
+      "kw": "暗黑地雷系 / 地雷系暗黑风 / 地雷系亚文化 / 暗黑亚文化地雷 / 地雷系黑暗风 / 时尚风格 / 暗黑系 / 地雷男风格",
+      "count": 586,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "self-cosplay",
+      "zh": "自我角色扮演",
+      "desc": "角色扮演自己另一重身份或形态的装扮",
+      "kw": "自我扮演 / 自己扮演自己 / 自我变装 / 自我扮装 / 自身角色扮演 / 自我cos / 变身互扮 / self cosplay",
+      "count": 2097,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "costume switch",
+      "zh": "服装互换",
+      "desc": "多个角色互换彼此默认服装",
+      "kw": "服饰互换 / 服装交换 / 换装 / 互换服装 / 交换衣服 / 换衣 / 对换服装 / 装扮互换 / exchanging clothes / costume swap / outfit switch / 东方装束换",
+      "count": 10786,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "lum (cosplay)",
+      "zh": "拉姆（角色扮演）",
+      "desc": "福星小子中拉姆的角色扮演",
+      "kw": "拉姆cos / 拉姆cosplay / 福星小子拉姆cos / 拉姆扮装 / 拉姆角色扮演 / 拉姆 (福星小子) (角色扮演) / 动漫cosplay",
+      "count": 618,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "mario (cosplay)",
+      "zh": "马里奥角色扮演",
+      "desc": "扮演《超级马力欧》马力欧的角色扮演",
+      "kw": "马力欧角色扮演 / 马里奥扮演 / 超级马力欧角色扮演 / 马里奥扮装 / 马力欧扮装 / 马里奥 (角色扮演) / 马里奥 / cosplay",
+      "count": 540,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "traditional nun",
+      "zh": "传统修女装",
+      "desc": "传统基督教式修女服，非动漫化设计",
+      "kw": "正统修女 / 传统修女服 / 基督教修女服 / 天主教修女 / 保守修女服 / 修女装 / 修女服 / 宗教服",
+      "count": 3832,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "dotera (clothes)",
+      "zh": "褞袍",
+      "desc": "冬季穿的日式长棉袍，类似加长版半缠",
+      "kw": "丹前 / 日式棉袍 / 和式棉袍 / 长棉袍 / 冬季和服外套 / 褞袍 (和服棉袍) / 日本风格 / 传统服饰 / どてら / たんぜん",
+      "count": 250,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "clothes on floor",
+      "zh": "地板上的衣服",
+      "desc": "散落在地板上的衣物",
+      "kw": "地上衣物 / 散落衣服 / 衣服散落在地 / 地板衣物 / 脱在地上的衣服 / 地上的衣服 / 脱衣 / 散落衣物",
+      "count": 1192,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "chun-li (cosplay)",
+      "zh": "春丽（角色扮演）",
+      "desc": "角色扮演《街头霸王》的春丽",
+      "kw": "春丽扮装 / 扮演春丽 / 春丽装扮 / 春丽造型 / 春丽角色扮演者 / 春丽cos / 春丽 (角色扮演) / 街头霸王",
+      "count": 673,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "military fatigues",
+      "zh": "军用作训服",
+      "desc": "军人执行作战或野外任务时穿的成套作训服",
+      "kw": "作训服 / 军用作训装 / 迷彩服 / 军服 / 野战服 / 军用迷彩服 / 迷彩",
+      "count": 872,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "pikachu (cosplay)",
+      "zh": "皮卡丘（角色扮演）",
+      "desc": "对宝可梦皮卡丘的角色扮演",
+      "kw": "皮卡丘cosplay / 皮卡丘扮演 / 皮卡丘装 / 皮卡丘角色扮演 / 皮卡丘cos / 皮卡丘cosplay服装 / 皮卡丘模仿 / 皮卡丘装扮",
+      "count": 694,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "chanchanko (clothes)",
+      "zh": "日式棉袄背心",
+      "desc": "日本冬季穿在外的系带棉背心，无袖",
+      "kw": "日式无袖棉背心 / 日本棉背心 / 无袖棉袄 / 和式背心 / 日本风格 / 背心 / ちゃんちゃんこ",
+      "count": 567,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "uniform collar slightly unbuttoned",
+      "zh": "制服领口微微解开一颗扣子",
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "accurate lolita coord",
+      "zh": "标准洛丽塔搭配",
+      "desc": "符合真实洛丽塔时尚规范的搭配。",
+      "kw": "正统洛丽塔搭配 / 洛丽塔正确搭配 / 洛丽塔规范搭配 / 标准洛丽塔着装 / 洛丽塔标准穿法 / 洛丽塔正确穿法 / 正统洛丽塔穿着 / 洛丽塔标准搭配",
+      "count": 3028,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "sailor moon (cosplay)",
+      "zh": "水兵月（角色扮演）",
+      "desc": "扮演美少女战士中的水手月亮",
+      "kw": "水手月亮（角色扮演） / 水兵月cos / 水手月亮cos / 水手月亮扮演 / 水兵月扮演 / 美少女战士水手月亮cos / 月野兔cos / 水手战士cos",
+      "count": 648,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "ayanami rei (cosplay)",
+      "zh": "绫波丽（角色扮演）",
+      "desc": "《新世纪福音战士》绫波丽的角色扮演",
+      "kw": "绫波丽cos / 绫波丽COS / 绫波丽扮装 / 绫波丽cosplay / 绫波丽 (角色扮演) / EVA / cosplay",
+      "count": 588,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "saber (fate) (cosplay)",
+      "zh": "阿尔托莉雅·潘德拉贡（Fate）角色扮演",
+      "desc": "扮演Fate系列中的Saber阿尔托莉雅",
+      "kw": "阿尔托莉雅·潘德拉贡（Fate）COS / 阿尔托莉雅（Fate）角色扮演 / Saber（Fate）角色扮演 / Saber cosplay / 阿尔托莉雅 cos / 呆毛王角色扮演 / 吾王角色扮演 / 剑阶阿尔托莉雅角色扮演",
+      "count": 648,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "florence nightingale (fate) (cosplay)",
+      "zh": "南丁格尔（Fate）cos",
+      "desc": "Fate/Grand Order中南丁格尔的角色扮演",
+      "kw": "Fate南丁格尔cos / 南丁格尔cosplay / FGO南丁格尔cos / 南丁格尔（Fate/GO）cos / Fate南丁格尔角色扮演 / 弗洛伦斯·南丁格尔 (Fate) (角色扮演) / Fate / cosplay",
+      "count": 530,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "akemi homura (cosplay)",
+      "zh": "晓美焰（角色扮演）",
+      "desc": "扮演《魔法少女小圆》中晓美焰的角色扮演",
+      "kw": "晓美焰cos / 晓美焰COSPLAY / 吼姆拉cos / 小焰cos / 晓美焰 (角色扮演) / 魔法少女 / 焰",
+      "count": 630,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "shiranui mai (cosplay)",
+      "zh": "不知火舞角色扮演",
+      "desc": "《拳皇》系列角色不知火舞的角色扮演，以其红色扇子和服装为特征",
+      "kw": "不知火舞COS / 不知火舞cosplay / 拳皇不知火舞角色扮演 / 不知火舞COSPLAY / 舞姐COS / 不知火舞同人COS / 不知火舞 (角色扮演) / 不知火舞",
+      "count": 585,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "hatsune miku (cosplay)",
+      "zh": "初音未来（角色扮演）",
+      "desc": "扮演Vocaloid歌手初音未来的cosplay",
+      "kw": "初音未来角色扮演 / 初音未来扮装 / 初音未来出装 / 初音未来装扮 / 初音未来模仿 / 初音未来 (Cosplay) / cosplay / 虚拟歌手",
+      "count": 2758,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "matoi ryuuko (cosplay)",
+      "zh": "缠流子（角色扮演）",
+      "desc": "《斩服少女》中缠流子的角色扮演",
+      "kw": "缠流子角色扮演 / 缠流子cosplay / 缠流子cos / 缠流子扮演 / 缠流子cos服 / 缠流子装扮 / 缠流子cos装 / 缠流子 (角色扮演)",
+      "count": 532,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "clothes between breasts",
+      "zh": "衣服陷在乳沟里",
+      "desc": "衣物被夹在双乳之间",
+      "kw": "衣服夹在乳沟 / 衣物夹在双乳间 / 衣服夹胸 / 乳沟夹衣 / 衣服夹在奶子中间 / 衣服夹在胸部之间 / 服装 / clothing between breasts / 谷間に布寄せ",
+      "count": 19141,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "clothes between exposed breasts",
+      "zh": "衣物夹在露出的双乳间",
+      "desc": "乳房从两侧露出，衣物被夹在中间。",
+      "kw": "衣服夹在乳房之间 / 衣物夹在乳间 / 露乳夹衣 / 衣服夹在双乳间 / 乳间夹衣 / 露乳挤衣 / 侧露胸部 / 衣服陷乳",
+      "count": 931,
+      "rating": "q",
+      "nsfw": true
+    },
+    {
+      "en": "kaname madoka (cosplay)",
+      "zh": "鹿目圆（角色扮演）",
+      "desc": "角色鹿目圆的角色扮演。",
+      "kw": "小圆cos / 鹿目圆cos / 圆神cos / 馒头卡cos / 魔法少女小圆cos / 鹿目圆 (角色扮演) / 角色 / 魔法少女",
+      "count": 965,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "hakurei reimu (cosplay)",
+      "zh": "博丽灵梦（角色扮演）",
+      "desc": "扮演东方Project的博丽灵梦。",
+      "kw": "灵梦cos / 博丽灵梦cos / 博丽灵梦角色扮演 / 博丽灵梦 (角色扮演) / 东方Project / 角色扮演",
+      "count": 2118,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "kirisame marisa (cosplay)",
+      "zh": "雾雨魔理沙（角色扮演）",
+      "desc": "雾雨魔理沙的角色扮演",
+      "kw": "雾雨魔理沙COS / 雾雨魔理沙cos / 魔理沙COS / 魔理沙cos / 魔理沙角色扮演 / 雾雨魔理沙的COS / 雾雨魔理沙装扮 / 雾雨魔理沙 (角色扮演)",
+      "count": 877,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "kinomoto sakura (cosplay)",
+      "zh": "木之本樱（角色扮演）",
+      "desc": "木之本樱的角色扮演",
+      "kw": "木之本樱cos / 小樱cos / 魔卡少女樱cos / 库洛魔法使樱cos / 木之本樱cosplay / 小樱角色扮演 / 木之本樱 (cosplay) / cosplay",
+      "count": 503,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "hestia (danmachi) (cosplay)",
+      "zh": "赫斯提亚（地错）角色扮演",
+      "desc": "《在地下城寻求邂逅是否搞错了什么》中赫斯提亚的角色扮演，常见蓝丝带造型",
+      "kw": "赫斯提亚COS / 赫斯提亚cosplay / 地错赫斯提亚角色扮演 / 地下城邂逅赫斯提亚COS / 赫斯提亚（在地下城寻求邂逅是否搞错了什么）COS / 赫斯提亚角色扮演 / 赫斯缇雅 (地错) (角色扮演) / cosplay / hestia (dungeon) (cosplay)",
+      "count": 571,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "morrigan aensland (cosplay)",
+      "zh": "莫莉卡·安斯兰（角色扮演）",
+      "desc": "《恶魔战士》莫莉卡·安斯兰的角色扮演",
+      "kw": "莫莉卡COS / 莫莉卡·安斯兰COS / 莫莉卡cosplay / 恶魔战士莫莉卡COS / 莫莉卡扮演 / 莫莉卡·安斯兰特 (角色扮演) / 角色扮演 / 游戏cos",
+      "count": 1033,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "2b (nier:automata) (cosplay)",
+      "zh": "2B（尼尔：机械纪元）角色扮演",
+      "desc": "扮演《尼尔：机械纪元》中2B的角色扮演。",
+      "kw": "2B COS / 2B角色扮演 / 2B尼尔 / 尼尔机械纪元2B / 寄叶二号B型角色扮演 / 尤尔哈二号B型角色扮演 / 2B (尼尔:机械纪元) (Cosplay) / 2B",
+      "count": 1295,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "snow strawberry (idolmaster)",
+      "zh": "雪草莓（偶像大师）",
+      "desc": "偶像大师系列中白粉配色的官方服装",
+      "kw": "雪草莓 / 雪草莓服装 / 偶像大师雪草莓 / 白粉配色服装 / 雪草莓套装 / 雪草莓 (偶像大师) / 角色 / 偶像大师",
+      "count": 726,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "pink diamond 765 (idolmaster)",
+      "zh": "粉钻765（偶像大师）",
+      "desc": "偶像大师系列Luxury套装中的官方替换服装",
+      "kw": "粉钻765 / 粉红钻石765 / 粉钻765服装 / 偶像大师粉钻765 / 粉红钻765 / Pink Diamond 765 (偶像大师) / 偶像角色 / pink diamond 765 / ピンクダイヤモンド765",
+      "count": 647,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "shimakaze (kancolle) (cosplay)",
+      "zh": "岛风Cosplay（舰队Collection）",
+      "desc": "《舰队Collection》中岛风的角色扮演。",
+      "kw": "岛风cos / 岛风角色扮演 / 舰队Collection岛风cos / 岛风cosplay / 岛风（舰队Collection）cosplay / 岛风 (舰队收藏) (Cosplay) / 舰娘 / 角色扮演 / 鹿岛风",
+      "count": 4493,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "souryuu asuka langley (cosplay)",
+      "zh": "惣流·明日香·兰格雷（角色扮演）",
+      "desc": "《新世纪福音战士》明日香的角色扮演",
+      "kw": "惣流·明日香·兰格雷COS / 明日香兰格雷角色扮演 / 惣流明日香兰格雷cos / 明日香cosplay / 明日香 / cosplay / EVA / soryu asuka langley (cosplay)",
+      "count": 894,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "open clothes",
+      "zh": "敞开的衣物",
+      "desc": "衣服未扣或未拉拉链呈敞开状态",
+      "kw": "敞开衣襟 / 解开衣服 / 衣衫不整 / 敞开的衣服 / 开放衣物 / 暴露 / open clothing / はだけ",
+      "count": 777810,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "see-through clothes",
+      "zh": "透明服装",
+      "desc": "衣物部分或全部透明，可见身体轮廓",
+      "kw": "透明衣服 / 透视服装 / 半透明衣服 / 薄透衣服 / 若隐若现 / 透视 / 透明装 / seethrough / transparent clothing / sheer clothing / sheer clothes",
+      "count": 225555,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "open pajamas",
+      "zh": "敞开的睡衣",
+      "desc": "未扣合、敞开的睡衣",
+      "kw": "敞开睡衣 / 开襟睡衣 / 睡衣敞开 / 未扣睡衣 / 睡衣 / 内衣",
+      "count": 806,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "hasu no sora school uniform",
+      "zh": "莲之空女学院校服",
+      "desc": "莲之空女学院的校服。",
+      "kw": "莲之空女子高中校服 / 莲之空校服 / 莲之空学园校服 / 莲空校服 / 莲之空女学院制服 / 校服 / 制服 / 日本风格 / hasunosora school uniform",
+      "count": 16785,
+      "rating": "g",
+      "nsfw": false,
+      "isPhrase": true
+    },
+    {
+      "en": "a certain high school uniform",
+      "zh": "某高中校服",
+      "desc": "《魔法禁书目录》上条当麻所在高中的校服",
+      "kw": "某高校校服 / 上条当麻校服 / 魔法禁书目录校服 / 某高中制服 / 某高校制服 / 制服 / 校服",
+      "count": 1897,
+      "rating": "g",
+      "nsfw": false,
+      "isPhrase": true
+    },
+    {
+      "en": "gem uniform (houseki no kuni)",
+      "zh": "宝石之国制服",
+      "desc": "《宝石之国》中宝石们穿的制服",
+      "kw": "宝石人制服 / 宝石制服 / 宝石国制服 / 宝石之国服装 / 宝石人战斗服 / 宝石服 (宝石之国) / 制服 / 宝石之国",
+      "count": 3947,
+      "rating": "g",
+      "nsfw": false,
+      "isPhrase": true
+    },
+    {
+      "en": "fourth east high school uniform",
+      "zh": "第四东高中校服",
+      "desc": "《电锯人》中第四东高中的校服",
+      "kw": "第四东高中制服 / 第四东高校校服 / 第四东高中学生服 / 电锯人第四东高中校服 / 第四东高等学校校服 / 第四东部高中校服 / 制服 / 校服",
+      "count": 3276,
+      "rating": "g",
+      "nsfw": false,
+      "isPhrase": true
+    },
+    {
+      "en": "kanba girls high school uniform",
+      "zh": "神庭女子高中制服",
+      "desc": "《Assault Lily》中神庭女子高中的校服。",
+      "kw": "神庭女子高校制服 / 神庭女子艺术高中校服 / 神庭女子藝術高校制服 / 寒河江女子高中校服 / 校服 / 制服 / 日本校服 / 神庭女子藝術高校",
+      "count": 1300,
+      "rating": "g",
+      "nsfw": false,
+      "isPhrase": true
+    },
+    {
+      "en": "nami junior high school uniform",
+      "zh": "波路中学校服",
+      "desc": "来自风平浪静的明天中波路中学的校服",
+      "kw": "波路中学制服 / 波路校服 / 来自风平浪静的明天校服 / 波路中学学生服 / 波路中学水手服 / 奈实中学初中校服 / 校服 / 制服",
+      "count": 559,
+      "rating": "g",
+      "nsfw": false,
+      "isPhrase": true
+    },
+    {
+      "en": "galaxy team survey corps uniform",
+      "zh": "银河队调查组制服",
+      "desc": "《宝可梦传说 阿尔宙斯》中银河队调查组的制服",
+      "kw": "银河队制服 / 银河调查队制服 / 银河团调查组制服 / 洗翠银河队制服 / 宝可梦传说阿尔宙斯银河队制服 / 宝可梦制服 / 阿尔宙斯服装 / 银河远征队服 / galaxy expedition team survey corps uniform",
+      "count": 1811,
+      "rating": "g",
+      "nsfw": false,
+      "isPhrase": true
+    },
+    {
+      "en": "icho private high school uniform",
+      "zh": "ICHO私立高中校服",
+      "desc": "《中二病也要谈恋爱！》中私立高中校服。",
+      "kw": "中二病私立高中校服 / 中二病也要谈恋爱校服 / ICHO校服 / 中二病高校制服 / 中二病高中校服 / 私立高中校服（中二病） / 私立银杏学园校服 / 制服",
+      "count": 1761,
+      "rating": "g",
+      "nsfw": false,
+      "isPhrase": true
+    },
+    {
+      "en": "itan private high school uniform",
+      "zh": "伊旦高中校服",
+      "desc": "《古见同学有交流障碍症》中伊旦高中的校服。",
+      "kw": "伊旦高校校服 / 私立伊旦高中校服 / 伊旦私立高中校服 / 制服 / 校服",
+      "count": 891,
+      "rating": "g",
+      "nsfw": false,
+      "isPhrase": true
+    },
+    {
+      "en": "odaiba girls high school uniform",
+      "zh": "御台场女子高中校服",
+      "desc": "《数码宝贝》中御台场女子高中的校服",
+      "kw": "御台场女学校校服 / 台场女子高中校服 / 御台场女子学校制服 / 台场女高校服 / 数码宝贝御台场女子高中校服 / 台场女子学园制服 / 制服 / 校服 / 御台场女学校 / 御台場女学校",
+      "count": 1366,
+      "rating": "g",
+      "nsfw": false,
+      "isPhrase": true
+    },
+    {
+      "en": "tohmi higashi high school uniform",
+      "zh": "远见东高中校服",
+      "desc": "《终将成为你》远见东高中的女生校服。",
+      "kw": "远见东高校校服 / 终将成为你远见东校服 / 透巳东高校制服 / 制服 / 校服",
+      "count": 667,
+      "rating": "g",
+      "nsfw": false,
+      "isPhrase": true
+    },
+    {
+      "en": "griffin & kryuger military uniform",
+      "zh": "格里芬与克鲁格军装",
+      "desc": "《少女前线》格里芬与克鲁格公司军服",
+      "kw": "格里芬克鲁格军服 / 格里芬军事制服 / 格里芬军服 / 少女前线格里芬军装 / 军服 / 制服 / griffin and kryuger military uniform",
+      "count": 1567,
+      "rating": "g",
+      "nsfw": false,
+      "isPhrase": true
+    },
+    {
+      "en": "hololive idol uniform (color rise)",
+      "zh": "hololive偶像服（Color Rise）",
+      "desc": "hololive 2025年6th fes Color Rise Harmony的官方偶像服",
+      "kw": "Hololive Color Rise偶像服 / hololive演唱会服装 / hololive偶像服装 / hololive 6th fes服装 / hololive偶像服 / Hololive偶像制服 (Color Rise) / 制服 / VTuber",
+      "count": 734,
+      "rating": "g",
+      "nsfw": false,
+      "isPhrase": true
+    },
+    {
+      "en": "hope's peak academy school uniform",
+      "zh": "希望之峰学园校服",
+      "desc": "《弹丸论破》中希望之峰学园的校服",
+      "kw": "希望之峰校服 / 希望峰学园制服 / 弹丸论破校服 / 希望之峰学院校服 / 希望之峰学园制服 / 制服 / 校服 / kibougamine gakuen school uniform",
+      "count": 1034,
+      "rating": "g",
+      "nsfw": false,
+      "isPhrase": true
+    },
+    {
+      "en": "night raven college school uniform",
+      "zh": "夜鸦学院校服",
+      "desc": "《扭曲仙境》夜鸦学院学生标准校服",
+      "kw": "夜鸦学院制服 / 夜鸦校服 / 扭曲仙境夜鸦学院校服 / 夜鸦学院学生服 / 夜鸦学院标准校服 / 暗夜渡鸦学园制服 / 校服 / 制服 / night raven college uniform",
+      "count": 2303,
+      "rating": "g",
+      "nsfw": false,
+      "isPhrase": true
+    },
+    {
+      "en": "duel academy uniform (yu-gi-oh! gx)",
+      "zh": "决斗学院制服（游戏王GX）",
+      "desc": "游戏王GX中决斗学院的校服",
+      "kw": "决斗学园制服 / 游戏王GX校服 / 决斗学院校服 / 决斗学院制服 (游戏王 GX) / 制服 / 校服 / 动漫风格",
+      "count": 1802,
+      "rating": "g",
+      "nsfw": false,
+      "isPhrase": true
+    },
+    {
+      "en": "last defense academy school uniform",
+      "zh": "最终防卫学园校服",
+      "desc": "《百日战纪》最终防卫学园的战斗服",
+      "kw": "最终防卫学园制服 / 百日战纪校服 / 最终防卫学园战斗服 / 百日战纪制服 / 制服 / 校服 / class armor (hundred line)",
+      "count": 1494,
+      "rating": "g",
+      "nsfw": false,
+      "isPhrase": true
+    },
+    {
+      "en": "reien girl's academy school uniform",
+      "zh": "礼园女子学院校服",
+      "desc": "《空之境界》礼园女子学院的深蓝长裙校服",
+      "kw": "礼园女子学园校服 / 礼园女学院校服 / 礼园校服 / 空之境界礼园校服 / 礼园女子学校制服 / 礼园女子学园制服 / 怜恩女子学院制服 / 校服 / reien girl's academy uniform",
+      "count": 528,
+      "rating": "g",
+      "nsfw": false,
+      "isPhrase": true
+    },
+    {
+      "en": "seisho music academy school uniform",
+      "zh": "圣翔音乐学园校服",
+      "desc": "《少女☆歌剧 Revue Starlight》中圣翔音乐学园的校服。",
+      "kw": "圣翔音乐学园制服 / 圣翔校服 / 少女歌剧圣翔校服 / 圣翔音乐学院校服 / 星翔音乐学园 / 校服 / 宝冢音乐学校风格 / seishou music academy uniform",
+      "count": 1088,
+      "rating": "g",
+      "nsfw": false,
+      "isPhrase": true
+    },
+    {
+      "en": "st. chronica academy school uniform",
+      "zh": "圣克罗尼卡学园校服",
+      "desc": "《我的朋友很少》圣克罗尼卡学园校服",
+      "kw": "圣克罗尼卡学园制服 / 圣克罗尼卡学院校服 / 圣克罗尼卡校服 / 制服 / 校服 / st. chronica academy uniform",
+      "count": 951,
+      "rating": "g",
+      "nsfw": false,
+      "isPhrase": true
+    },
+    {
+      "en": "chuo tanegashima high school uniform",
+      "zh": "种子岛中央高中校服",
+      "desc": "《机器人笔记》中种子岛中央高中的校服",
+      "kw": "种子岛高中校服 / 中央种子岛高中校服 / 种子岛中央高中制服 / 种子岛中央校服 / 种子岛高中制服 / 种子岛中央高校校服 / 中央种子岛高校制服 / 制服",
+      "count": 575,
+      "rating": "g",
+      "nsfw": false,
+      "isPhrase": true
+    },
+    {
+      "en": "national shin ooshima school uniform",
+      "zh": "新大岛学园校服",
+      "desc": "Vividred Operation中新大岛学园的校服",
+      "kw": "新大岛学园制服 / 新大岛校服 / 新大岛学园校服装 / 新大岛学园学生服 / 国立新大岛学园制服 / 制服 / 校服",
+      "count": 521,
+      "rating": "g",
+      "nsfw": false,
+      "isPhrase": true
+    },
+    {
+      "en": "pegasus knight uniform (fire emblem)",
+      "zh": "天马骑士制服（火焰之纹章）",
+      "desc": "《火焰之纹章》系列中骑乘天马作战的角色类别。",
+      "kw": "天马骑士制服 (火焰之纹章) / 制服 / 游戏服装",
+      "count": 654,
+      "rating": "g",
+      "nsfw": false,
+      "isPhrase": true
+    },
+    {
+      "en": "kamiyama high school uniform (hyouka)",
+      "zh": "神山高校校服",
+      "desc": "《冰菓》神山高中的校服",
+      "kw": "神山高中校服 / 冰菓校服 / 神山高校制服 / 神山高中制服 / 神山高校学生服 / 制服 / 校服 / kamiyama high school uniform / 神山高校",
+      "count": 1464,
+      "rating": "g",
+      "nsfw": false,
+      "isPhrase": true
+    },
+    {
+      "en": "lillian girls' academy school uniform",
+      "zh": "莉莉安女子学园校服",
+      "desc": "《圣母在上》中莉莉安女子学园的校服",
+      "kw": "莉莉安女子学园制服 / 莉莉安校服 / 莉莉安女学园校服 / 圣母在上莉莉安校服 / 莉莉安女子学院校服 / 制服 / 校服 / lillian girls' academy uniform",
+      "count": 931,
+      "rating": "g",
+      "nsfw": false,
+      "isPhrase": true
+    },
+    {
+      "en": "tootsuki saryou ryouri gakuen uniform",
+      "zh": "远月茶寮料理学园制服",
+      "desc": "《食戟之灵》远月茶寮料理学园的校服",
+      "kw": "远月学园制服 / 远月茶寮制服 / 远月学园校服 / 食戟之灵远月校服 / 远月料理学园制服 / 制服 / 校服",
+      "count": 544,
+      "rating": "g",
+      "nsfw": false,
+      "isPhrase": true
+    },
+    {
+      "en": "advanced nurturing high school uniform",
+      "zh": "高度育成高中校服",
+      "desc": "《实力至上主义教室》中高度育成高中的校服。",
+      "kw": "实力至上主义教室校服 / 高度育成高校制服 / 育成高中校服 / 高级培养高中校服 / 校服 / 制服",
+      "count": 850,
+      "rating": "g",
+      "nsfw": false,
+      "isPhrase": true
+    },
+    {
+      "en": "herensuge girls academy school uniform",
+      "zh": "赫伦苏格女子学院校服",
+      "desc": "赫伦苏格女子学院的校服",
+      "kw": "赫伦苏格女子学院制服 / 赫伦苏格女学园校服 / 赫伦苏格女子学校校服 / 赫伦苏格女学院校服 / 海伦斯各女子学院校服 / 校服 / 制服 / エレンスゲ女学園",
+      "count": 925,
+      "rating": "g",
+      "nsfw": false,
+      "isPhrase": true
+    },
+    {
+      "en": "hikarizaka private high school uniform",
+      "zh": "私立光坂高等学校校服",
+      "desc": "《CLANNAD》私立光坂高等学校的校服",
+      "kw": "光坂高校校服 / 光坂高中校服 / 私立光坂高中校服 / 光坂高校制服 / 光坂高中制服 / CLANNAD校服 / 光坂校服 / 光坂私立高中制服",
+      "count": 2933,
+      "rating": "g",
+      "nsfw": false,
+      "isPhrase": true
+    },
+    {
+      "en": "paprika private academy school uniform",
+      "zh": "帕普里卡私立学院制服",
+      "desc": "《美妙天堂》帕普里卡私立学院的制服",
+      "kw": "帕普里卡私人学院校服 / 帕普里卡学园制服 / 帕普里卡学园校服 / 帕普里卡学院制服 / 帕普里卡私学制服 / 帕普里卡学园服装 / 私立帕普莉卡学园制服 / 制服 / 私立パプリカ学園 / パプリカ学園",
+      "count": 521,
+      "rating": "g",
+      "nsfw": false,
+      "isPhrase": true
+    },
+    {
+      "en": "yurigaoka girls academy school uniform",
+      "zh": "百合丘女子学院校服",
+      "desc": "《突击莉莉》中百合丘女子学院的校服",
+      "kw": "百合丘女子学院制服 / 百合丘女学院校服 / 百合丘女子学校校服 / 突击莉莉百合丘校服 / 百合丘女校校服 / 百合丘女子学院学生服 / 百合丘女学院制服 / 校服 / 百合ヶ丘女学院",
+      "count": 3194,
+      "rating": "g",
+      "nsfw": false,
+      "isPhrase": true
+    },
+    {
+      "en": "infinite stratos academy school uniform",
+      "zh": "IS学园校服",
+      "desc": "《IS》中IS学园的学校制服",
+      "kw": "IS学园制服 / 无限斯特拉托斯学园校服 / IS学园学生服 / 制服 / 校服 / infinite stratos academy uniform",
+      "count": 898,
+      "rating": "g",
+      "nsfw": false,
+      "isPhrase": true
+    },
+    {
+      "en": "doki doki literature club school uniform",
+      "zh": "心跳文学部校服",
+      "desc": "视觉小说《心跳文学部》中的校服。",
+      "kw": "心跳文学部制服 / 心跳文学社校服 / 心跳文学部学生服 / 文学部校服 / 心跳文学部学生制服 / 校服 / 文学部",
+      "count": 2913,
+      "rating": "g",
+      "nsfw": false,
+      "isPhrase": true
+    },
+    {
+      "en": "kazamatsuri institute high school uniform",
+      "zh": "风祭高中校服",
+      "desc": "《Rewrite》风祭学院高中的校服",
+      "kw": "风祭学院高中校服 / 风祭学园校服 / Rewrite风祭校服 / 风祭高校制服 / 风祭学院高中制服 / 制服 / 校服",
+      "count": 742,
+      "rating": "g",
+      "nsfw": false,
+      "isPhrase": true
+    },
+    {
+      "en": "yokosuka girls marine high school uniform",
+      "zh": "横须贺女子海洋高中校服",
+      "desc": "《高校舰队》中横须贺女子海洋高中的校服。",
+      "kw": "横须贺女子海洋高中制服 / 横须贺女子海洋学校校服 / 高校舰队校服 / 横须贺女子海洋学校制服 / 制服 / 校服",
+      "count": 675,
+      "rating": "g",
+      "nsfw": false,
+      "isPhrase": true
+    },
+    {
+      "en": "miyamasuzaka girls' academy school uniform",
+      "zh": "宫益坂女子学园校服",
+      "desc": "《世界计划》宫益坂女子学园的灰色水手服校服",
+      "kw": "宫益坂女子学园制服 / 宫益坂女子学园水手服 / 宫益坂女子学园灰色水手服 / 宫益坂女子学园学生制服 / 校服 / 制服 / miyamasuzaka girls' academy uniform / 宮益坂女子学園",
+      "count": 3128,
+      "rating": "g",
+      "nsfw": false,
+      "isPhrase": true
+    },
+    {
+      "en": "st. theresa's girls academy school uniform",
+      "zh": "圣特蕾莎女子学院校服",
+      "desc": "《公主连结》圣特蕾莎女子学院校服",
+      "kw": "圣特蕾莎女子学园校服 / 圣特蕾莎女子学院制服 / 圣特蕾莎校服 / 圣特蕾莎学园校服 / 校服 / 制服 / 学院服",
+      "count": 952,
+      "rating": "g",
+      "nsfw": false,
+      "isPhrase": true
+    },
+    {
+      "en": "galaxy expedition team survey corps uniform",
+      "zh": "银河队调查组制服",
+      "desc": "黑色紧身衣搭配蓝色和服式外套，系有腰带和调查组挎包。",
+      "kw": "制服 / 科幻",
+      "count": 1690,
+      "rating": "g",
+      "nsfw": false,
+      "isPhrase": true
+    },
+    {
+      "en": "kita high school uniform (subarashiki hibi)",
+      "zh": "北高校服（美好的每一天）",
+      "desc": "《美好的每一天》中北高校的校服。",
+      "kw": "北高校服（素晴日） / 北高校服 / 美好的每一天北高校服 / 素晴日北高校服 / 北高制服（美好的每一天） / 喜多高校制服 (美好的每一天) / 喜多高中校服 / 美好的每一天校服",
+      "count": 864,
+      "rating": "g",
+      "nsfw": false,
+      "isPhrase": true
+    },
+    {
+      "en": "homurabara academy elementary school uniform",
+      "zh": "穗群原学园小学校服",
+      "desc": "《Fate/kaleid liner》穗群原学园小学部校服",
+      "kw": "穗群原小学制服 / 穗群原学园小学部校服 / 穗群原小学部制服 / 制服 / 校服",
+      "count": 837,
+      "rating": "g",
+      "nsfw": false,
+      "isPhrase": true
+    },
+    {
+      "en": "tsukumihara academy uniform (fate/extra ccc)",
+      "zh": "月海原学园制服（Fate/Extra CCC）",
+      "desc": "Fate/Extra CCC中月海原学园的制服",
+      "kw": "月海原学园校服 / 月海原学院制服 / 月海原校服 / Fate/Extra CCC校服 / 月海原学生制服 / 月海原学园学生服 / 月海原学园校服（Fate / Extra CCC） / tsukimihara academy uniform (fate/extra ccc)",
+      "count": 827,
+      "rating": "g",
+      "nsfw": false,
+      "isPhrase": true
+    },
+    {
+      "en": "kamihama university affiliated school uniform",
+      "zh": "神滨大学附属学校校服（魔法纪录）",
+      "desc": "《魔法纪录》中神滨大学附属学校的校服。",
+      "kw": "神浜市立大附属学校制服 / 神滨大学附属学校校服 / 神浜市立大附属学校校服 / 神滨大学附属学校制服 / 神滨市立大学附属学校校服 / 校服 / 制服 / 神浜市立大附属学校",
+      "count": 892,
+      "rating": "g",
+      "nsfw": false,
+      "isPhrase": true
+    },
+    {
+      "en": "ludvico private girls' academy school uniform",
+      "zh": "卢德维科私立女子学院校服",
+      "desc": "卢德维科私立女子学院的校服",
+      "kw": "卢德维科私立女学院校服 / 卢德维科女学院校服 / 私立卢德维科女子学院校服 / 卢德女校服 / 卢德维科校服 / 私立圣路德维科女子学院校服 / 校服 / 制服 / 私立ルドビコ女学院 / ルド女",
+      "count": 609,
+      "rating": "g",
+      "nsfw": false,
+      "isPhrase": true
+    },
+    {
+      "en": "yotsuba university affiliated junior high school uniform",
+      "zh": "四叶大学附属中学校服",
+      "desc": "四叶大学附属中学的校服",
+      "kw": "四叶大学附中校服 / 四叶大附属中学校服 / 四叶大学附属初中校服 / 校服 / 制服",
+      "count": 772,
+      "rating": "g",
+      "nsfw": false,
+      "isPhrase": true
+    },
+    {
+      "en": "parasite suit (darling in the franxx)",
+      "zh": "寄生服（DARLING in the FRANXX）",
+      "desc": "《DARLING in the FRANXX》驾驶员穿的寄生服。",
+      "kw": "寄生服（国家队） / 国家队寄生服 / FRANXX寄生服 / DARLING in the FRANXX寄生服 / 寄生虫服装 (DARLING in the FRANXX) / 科幻服装 / 战斗服",
+      "count": 829,
+      "rating": "s",
+      "nsfw": false,
+      "isPhrase": true
+    },
+    {
+      "en": "alice (alice in wonderland) (cosplay)",
+      "zh": "爱丽丝（爱丽丝梦游仙境）角色扮演",
+      "desc": "扮演《爱丽丝梦游仙境》中的爱丽丝。",
+      "kw": "爱丽丝梦游仙境爱丽丝cos / 爱丽丝cos / 爱丽丝梦游仙境cos / 爱丽丝角色扮演 / 爱丽丝 (角色扮演) / 爱丽丝梦游仙境 / cosplay / 童话角色",
+      "count": 1857,
+      "rating": "g",
+      "nsfw": false,
+      "isPhrase": true
+    },
+    {
+      "en": "crisis management form (machikado mazoku)",
+      "zh": "危机管理形态（街角魔族）",
+      "desc": "《街角魔族》中夏美子的比基尼铠甲变身形态",
+      "kw": "危机管理形态 / 街角魔族危机管理形态 / 危机管理模式 / 比基尼铠甲形态（街角魔族） / 危机管理形态 (街角魔族) / 变身 / 战斗形态 / 服装 / crisis management form (machimazo)",
+      "count": 994,
+      "rating": "s",
+      "nsfw": false,
+      "isPhrase": true
+    },
+    {
+      "en": "mash kyrielight (dangerous beast) (cosplay)",
+      "zh": "玛修·基列莱特(危险野兽)Cosplay",
+      "desc": "扮演《FGO》玛修危险野兽造型的角色扮演",
+      "kw": "玛修危险野兽cosplay / 玛修·基列莱特危险野兽cos / 马修·基列莱特危险野兽cosplay / 玛修危险野兽cos / 玛修·基列莱特危险野兽服装cos / 玛修·基列莱特 (危险野兽) (cosplay) / FGO / cosplay",
+      "count": 2001,
+      "rating": "s",
+      "nsfw": false,
+      "isPhrase": true
+    },
+    {
+      "en": "little red riding hood (fairy tale character) (cosplay)",
+      "zh": "小红帽（角色扮演）",
+      "desc": "童话角色小红帽的cosplay。",
+      "kw": "小红帽cos / 小红帽cosplay / 小红帽角色扮演 / 小红帽扮演 / 小红帽装束 / 小红帽装扮 / 小红帽服饰 / 小红帽服装",
+      "count": 1475,
+      "rating": "g",
+      "nsfw": false,
+      "isPhrase": true
+    },
+    {
+      "en": "florence nightingale (trick or treatment) (fate) (cosplay)",
+      "zh": "南丁格尔（万圣诊疗）（Fate）（角色扮演）",
+      "desc": "FGO万圣节诊疗服装扮的南丁格尔角色扮演",
+      "kw": "弗洛伦斯·南丁格尔（万圣诊疗） / FGO南丁格尔万圣节 / 南丁格尔万圣节 / 南丁格尔（万圣节）(Fate)cosplay / 南丁格尔 (护士装) (Fate) (Cosplay) / 角色 / 护士服 / Fate",
+      "count": 524,
+      "rating": "s",
+      "nsfw": false,
+      "isPhrase": true
+    }
+  ]
+}

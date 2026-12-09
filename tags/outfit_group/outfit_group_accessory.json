@@ -4,9 +4,9 @@
   "icon": "💍",
   "parentId": "outfit_group",
   "level": 2,
-  "order": 15,
+  "order": 19,
   "file": "outfit_group/outfit_group_accessory.json",
-  "updatedAt": "2026-12-02T06:01:47.856Z",
+  "updatedAt": "2026-12-09T04:42:33.155Z",
   "children": [],
   "tags": [
     {
@@ -779,6 +779,16 @@
       "count": 58600,
       "rating": "g",
       "nsfw": false
+    },
+    {
+      "en": "full-length zipper",
+      "zh": "有整件衣物长的拉链",
+      "desc": "从领口延伸到衣物底部的整条拉链。",
+      "kw": "通体拉链,整条拉链,长拉链,全开拉链",
+      "count": 2910,
+      "rating": "g",
+      "nsfw": false,
+      "isNew": true
     },
     {
       "en": "armband",

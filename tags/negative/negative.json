@@ -6,14 +6,28 @@
   "order": 9,
   "file": "negative/negative.json",
   "subDir": "negative",
-  "updatedAt": "2026-12-02T06:01:47.923Z",
+  "updatedAt": "2026-12-08T12:55:07.585Z",
   "children": [
     {
-      "id": "negative",
-      "name": "负面提示词",
-      "icon": "⛔",
+      "id": "neg_quality",
+      "name": "画质与画面瑕疵",
+      "icon": "📉",
       "order": 1,
-      "file": "negative/negative_negative.json"
+      "file": "negative/negative_neg_quality.json"
+    },
+    {
+      "id": "neg_anatomy",
+      "name": "人体与手部畸形",
+      "icon": "🖐️",
+      "order": 2,
+      "file": "negative/negative_neg_anatomy.json"
+    },
+    {
+      "id": "neg_text_meta",
+      "name": "水印文字与版式打码",
+      "icon": "🚫",
+      "order": 3,
+      "file": "negative/negative_neg_text_meta.json"
     }
   ]
 }

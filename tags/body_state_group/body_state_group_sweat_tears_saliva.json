@@ -6,7 +6,7 @@
   "level": 2,
   "order": 1,
   "file": "body_state_group/body_state_group_sweat_tears_saliva.json",
-  "updatedAt": "2026-12-02T06:01:47.877Z",
+  "updatedAt": "2026-12-08T12:55:07.552Z",
   "children": [],
   "tags": [
     {
@@ -320,6 +320,24 @@
       "desc": "只有一只眼睛流泪，常用于表现隐忍的悲伤",
       "kw": "单眼哭泣 / 一只眼流泪 / 只淌一只眼 / 单眼落泪 / 一眼流泪 / 独眼流泪 / 泪眼 / 表情 / crying with one eye",
       "count": 514,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "sweating profusely",
+      "zh": "大汗淋漓",
+      "desc": "因极度紧张、羞耻或恐惧而大量出汗",
+      "kw": "冷汗,焦虑出汗,紧张冒汗,冷汗直流",
+      "count": 26703,
+      "rating": "g",
+      "nsfw": false,
+      "isNew": true
+    },
+    {
+      "en": "snot",
+      "zh": "鼻涕",
+      "desc": "从鼻子流出的多余黏液，通常由哭泣、寒冷、疾病或过敏引起。",
+      "count": 5958,
       "rating": "g",
       "nsfw": false
     }

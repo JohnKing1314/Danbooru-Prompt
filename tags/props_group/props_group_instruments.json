@@ -1,0 +1,694 @@
+{
+  "id": "instruments",
+  "name": "乐器与音频",
+  "icon": "🎸",
+  "parentId": "props_group",
+  "level": 2,
+  "order": 5,
+  "file": "props_group/props_group_instruments.json",
+  "updatedAt": "2026-12-08T12:55:07.561Z",
+  "children": [],
+  "tags": [
+    {
+      "en": "drum",
+      "zh": "鼓",
+      "desc": "打击乐器，通常由鼓槌或手敲击发声",
+      "kw": "鼓类乐器 / 鼓具 / 鼓乐器 / 打鼓 / 乐器 / 打击乐 / drums / ドラム",
+      "count": 7392,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "snare drum",
+      "zh": "小军鼓",
+      "desc": "底面绷有响弦、声音清脆短促的军鼓",
+      "kw": "军鼓 / 小鼓 / 响弦鼓 / 边鼓 / 弹簧鼓 / 鼓 / 乐器 / 打击乐",
+      "count": 147,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "taiko drum",
+      "zh": "太鼓",
+      "desc": "日本传统打击乐器，鼓身宽大、用鼓槌敲击",
+      "kw": "和太鼓 / 日本太鼓 / 日式太鼓 / 和鼓 / 乐器 / 日本风格",
+      "count": 799,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "rattle drum",
+      "zh": "拨浪鼓",
+      "desc": "转动时珠子敲击鼓面发声的拨浪鼓",
+      "kw": "波浪鼓 / 拨楞鼓 / 咚咚鼓 / 手摇鼓 / 摇鼓 / 小摇鼓 / 中国风 / 玩具 / denden daiko",
+      "count": 131,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "erhu",
+      "zh": "二胡",
+      "desc": "两弦六角形琴筒的中国拉弦乐器",
+      "kw": "胡琴 / 南胡 / 两弦胡琴 / 乐器 / 中国风 / 弦乐",
+      "count": 461,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "harp",
+      "zh": "竖琴",
+      "desc": "三角形框架的拨弦竖琴",
+      "kw": "拨弦竖琴 / 大竖琴 / 古典竖琴 / 三角竖琴 / 竖琴乐器 / 乐器 / 弦乐器",
+      "count": 1639,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "lyre",
+      "zh": "里拉琴",
+      "desc": "古希腊风格手持弹拨乐器",
+      "kw": "七弦琴 / 古希腊七弦琴 / 莱雅琴 / 小竖琴 / 抱琴 / 弦琴 / 弦乐器 / 古乐器 / 竪琴(古代ギリシア) / リラ(竪琴) / ライアー(竪琴)",
+      "count": 2105,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "oboe",
+      "zh": "双簧管",
+      "desc": "双簧木管乐器",
+      "kw": "欧伯管 / 欧波 / 奥博 / 音频标签 / 管乐器 / オーボエ",
+      "count": 188,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "tuba",
+      "zh": "大号",
+      "desc": "体型最大、音域最低的铜管乐器。",
+      "kw": "低音大号 / 低音号 / 土巴号 / 土巴大号 / 铜管乐器 / 音乐仪器",
+      "count": 245,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "banjo",
+      "zh": "班卓琴",
+      "desc": "圆身长颈、三到六根弦的拨弦乐器班卓琴",
+      "kw": "班卓 / 五弦琴 / 班久琴 / 斑鸠琴 / banjo / 拨弦乐器 / 蓝草音乐",
+      "count": 148,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "bugle",
+      "zh": "军号",
+      "desc": "无活塞铜管乐器，靠唇振发声",
+      "kw": "号角 / 喇叭 / 铜号 / 无活塞军号 / 信号号 / 步号 / 行军号 / 乐器",
+      "count": 155,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "cello",
+      "zh": "大提琴",
+      "desc": "需坐着演奏的大型弓弦乐器",
+      "kw": "大提琴乐器 / 大提琴演奏 / 提琴 / 大提琴手 / 乐器 / 弦乐器 / 音乐 / violoncello / チェロ / ヴィオロンチェロ",
+      "count": 1172,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "flute",
+      "zh": "长笛",
+      "desc": "西方横吹管乐器，带吹孔和按键。",
+      "kw": "横笛 / 西洋长笛 / 笛子 / 长笛乐器 / 银笛 / 音频标签 / 乐器 / 吹管乐器 / フルート",
+      "count": 6813,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "chenqing flute",
+      "zh": "陈情笛",
+      "desc": "《魔道祖师》魏无羡所持的笛子陈情",
+      "kw": "陈情 / 陈情笛子 / 魏无羡的笛子 / 鬼笛陈情",
+      "count": 756,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "transverse flute",
+      "zh": "横笛",
+      "desc": "横持吹奏的笛类乐器，如长笛",
+      "kw": "长笛 / 横吹笛 / 侧吹笛 / 西式长笛 / 笛子 / 横吹乐器 / 管乐器 / side-blown flute",
+      "count": 1464,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "keytar",
+      "zh": "肩背式键盘",
+      "desc": "可肩背弹奏的键盘乐器。",
+      "kw": "肩背键盘 / 键盘吉他 / 便携键盘 / 肩背电子琴 / 肩背式合成器 / 乐器 / 键盘",
+      "count": 689,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "mallet (instrument)",
+      "zh": "乐器槌",
+      "desc": "演奏马林巴、木琴等敲击乐器用的槌",
+      "kw": "琴槌 / 木琴槌 / 马林巴槌 / 演奏槌 / 打击乐器槌 / 鼓槌",
+      "count": 101,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "guzheng",
+      "zh": "古筝",
+      "desc": "中国传统弹拨乐器，通常有十六至二十一弦。",
+      "kw": "汉筝 / 中国古筝 / 传统古筝 / 二十一弦古筝 / 古筝乐器 / 中国风 / 古风 / 乐器",
+      "count": 147,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "maracas",
+      "zh": "沙锤",
+      "desc": "拉丁美洲成对摇奏的葫芦制沙锤",
+      "kw": "马拉卡斯 / 沙铃 / 沙球 / 摇响器 / 葫芦沙锤 / 手摇沙锤 / 马拉卡 / 乐器 / maraca",
+      "count": 1120,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "ocarina",
+      "zh": "陶笛",
+      "desc": "蛋形木管乐器，常见于《塞尔达传说》",
+      "kw": "奥卡利那笛 / 洋埙 / 陶土笛 / 塞尔达陶笛 / 蛋形陶笛 / 音频标签 / 奥卡丽娜 / 吹奏乐器 / オカリナ",
+      "count": 809,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "trumpet",
+      "zh": "小号",
+      "desc": "带三个活塞阀的铜管乐器",
+      "kw": "喇叭 / 小喇叭 / 铜管小号 / 西洋小号 / 乐器 / 铜管",
+      "count": 3903,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "ukulele",
+      "zh": "尤克里里",
+      "desc": "类似吉他的四弦小型拨弦乐器，风行于夏威夷",
+      "kw": "乌克丽丽 / 尤克里里琴 / 夏威夷四弦琴 / 夏威夷小吉他 / 乐器 / 弦乐器 / ukelele / ウクレレ",
+      "count": 485,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "bagpipes",
+      "zh": "风笛",
+      "desc": "源自苏格兰的簧管吹奏乐器。",
+      "kw": "苏格兰风笛 / 爱尔兰风笛 / 风笛管 / 风笛乐器 / 乐器 / 苏格兰风",
+      "count": 124,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "clarinet",
+      "zh": "单簧管",
+      "desc": "用单簧片发声的木管乐器。",
+      "kw": "黑管 / 克拉管 / 单簧管乐器 / 乐器 / 木管 / クラリネット",
+      "count": 369,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "melodica",
+      "zh": "口风琴",
+      "desc": "键盘在上、从侧面吹气并按键演奏的乐器",
+      "kw": "键盘口琴 / 吹奏键盘 / 美乐迪卡 / 口吹风琴 / 乐器 / 风琴",
+      "count": 191,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "recorder",
+      "zh": "竖笛",
+      "desc": "竖吹的木管乐器，学校常见塑料高音竖笛",
+      "kw": "直笛 / 木笛 / 高音竖笛 / 巴洛克竖笛 / 学校竖笛 / 塑料竖笛 / 音频标签 / 乐器 / リコーダー",
+      "count": 1790,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "drum set",
+      "zh": "架子鼓",
+      "desc": "由多个鼓和镲组合的套鼓，一人演奏",
+      "kw": "爵士鼓 / 鼓组 / 套鼓 / 鼓套件 / 爵士鼓套装 / 架子鼓组 / 乐器 / 鼓 / drum kit / ドラム",
+      "count": 3103,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "shamisen",
+      "zh": "三味线",
+      "desc": "日本传统三弦乐器，用拨子演奏",
+      "kw": "三弦 / 日本三弦 / 三味线琴 / 三味线乐器 / 日本乐器 / 和风 / 弦乐 / shamisen (instrument) / 三味線",
+      "count": 694,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "music stand",
+      "zh": "谱架",
+      "desc": "用于放置乐谱的谱架",
+      "kw": "乐谱架 / 谱台 / 乐谱摆放架 / 音乐器材 / 支架 / 谱面台",
+      "count": 440,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "microphone stand",
+      "zh": "麦克风支架",
+      "desc": "支撑麦克风、解放双手的可调支架",
+      "kw": "麦克风杆 / 话筒架 / 话筒支架 / 麦克风撑杆 / 麦克风立柱 / 麦克风架 / 音乐道具 / 舞台设备 / マイクスタンド",
+      "count": 10082,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "trombone",
+      "zh": "长号",
+      "desc": "靠U形拉管改变音高的铜管乐器",
+      "kw": "伸缩长号 / 拉管长号 / 拉管 / 乐器 / 铜管 / トロンボーン",
+      "count": 522,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "accordion",
+      "zh": "手风琴",
+      "desc": "靠推拉矩形风箱发声、一侧带琴键的乐器",
+      "kw": "手拉风琴 / 键盘式手风琴 / 风琴 / 手风琴演奏 / 手风琴乐器 / 乐器 / アコーディオン",
+      "count": 394,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "castanets",
+      "zh": "响板",
+      "desc": "两片凹形木壳相击发声的响板",
+      "kw": "西班牙响板 / 木响板 / 手响板 / 响板乐器 / 乐器 / 打击乐 / castanet",
+      "count": 206,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "harmonica",
+      "zh": "口琴",
+      "desc": "吹奏式自由簧管乐器",
+      "kw": "布鲁斯口琴 / 蓝调口琴 / 十孔口琴 / 半音阶口琴 / 复音口琴 / 吹琴 / 乐器 / 吹奏乐器 / ハーモニカ",
+      "count": 347,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "lute (instrument)",
+      "zh": "鲁特琴",
+      "desc": "琴颈带弦、背面圆鼓的鲁特琴",
+      "kw": "鲁特 / 琉特琴 / 古鲁特琴 / 圆背鲁特琴 / 乐器 / 弦乐器",
+      "count": 2292,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "biwa lute",
+      "zh": "日本琵琶",
+      "desc": "日本传统短颈拨弦乐器，多用于说唱叙事",
+      "kw": "琵琶 / 日式琵琶 / 日本四弦琵琶 / 短颈琵琶 / 乐器 / 日本传统 / 和风",
+      "count": 1001,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "saxophone",
+      "zh": "萨克斯管",
+      "desc": "常用于爵士与古典乐的管乐器，有四种常见音域",
+      "kw": "萨克斯 / 萨克斯风 / 萨克斯管乐器 / 萨克管 / 乐器 / 管乐 / サクソフォン / サクソフォーン / サキソフォン",
+      "count": 843,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "xylophone",
+      "zh": "木琴",
+      "desc": "用两根小槌敲击木条或金属条的打击乐器",
+      "kw": "木琴乐器 / 敲击木琴 / 打击木琴 / 木制木琴 / 小木琴 / 木片琴 / 儿童木琴 / 乐器",
+      "count": 124,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "drumsticks",
+      "zh": "鼓槌",
+      "desc": "敲鼓用的一对鼓槌，不是鸡腿。",
+      "kw": "鼓棒 / 鼓棍 / 鼓锤 / 敲鼓棒 / 乐器 / 配件 / drumstick",
+      "count": 5833,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "instrument",
+      "zh": "乐器",
+      "desc": "演奏音乐用的乐器。",
+      "kw": "民族乐器 / 器乐 / 乐器类 / 音频标签 / 音乐器材 / 演奏工具 / instruments / 楽器 / 民族楽器",
+      "count": 83570,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "piano keys",
+      "zh": "琴键",
+      "desc": "画面突出显示、不依附具体乐器的琴键",
+      "kw": "钢琴键 / 黑白键 / 键盘琴键 / 琴键特写 / 乐器键 / 钢琴 / 乐器",
+      "count": 1207,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "microphone",
+      "zh": "麦克风",
+      "desc": "用于录音或扩音的麦克风",
+      "kw": "话筒 / 麦克 / 扩音器 / 咪高峰 / 麦 / 无线麦克风 / 道具 / mic / マイク",
+      "count": 74412,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "boom microphone",
+      "zh": "吊杆麦克风",
+      "desc": "装在长杆上、常用于影视收音的麦克风",
+      "kw": "吊杆话筒 / 长杆麦克风 / 挑杆麦克风 / 挑杆话筒 / 话筒吊杆 / 录音杆麦克风 / 吊杆式麦克风 / 长柄麦克风",
+      "count": 180,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "studio microphone",
+      "zh": "录音棚麦克风",
+      "desc": "录音棚中使用的专业麦克风，常带防喷罩。",
+      "kw": "录音室麦克风 / 录音麦克风 / 广播麦克风 / 专业麦克风 / 麦克风 / 录音设备",
+      "count": 660,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "throat microphone",
+      "zh": "喉咙麦克风",
+      "desc": "贴喉接触拾音的颈挂式麦克风",
+      "kw": "喉麦 / 喉部麦克风 / 颈挂式麦克风 / 贴喉麦克风 / 项圈麦克风 / 麦克风 / 通讯设备",
+      "count": 1256,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "vintage microphone",
+      "zh": "复古麦克风",
+      "desc": "上世纪70年代及以前的老式麦克风。",
+      "kw": "老式麦克风 / 古董麦克风 / 经典麦克风 / 怀旧麦克风 / 道具 / 麦克风",
+      "count": 683,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "organ (instrument)",
+      "zh": "管风琴",
+      "desc": "键盘演奏的管风琴类乐器。",
+      "kw": "风琴 / 管风琴类乐器 / 教堂风琴 / 大型管风琴 / 风琴乐器 / 管风琴演奏 / 乐器 / 键盘乐器",
+      "count": 247,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "pipe organ",
+      "zh": "管风琴",
+      "desc": "大型键盘乐器，由音管发声",
+      "kw": "风琴 / 教堂管风琴 / 音频标签 / 乐器 / 教堂乐器",
+      "count": 105,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "tambourine",
+      "zh": "铃鼓",
+      "desc": "带成对小钹的框形打击乐器。",
+      "kw": "手鼓 / 小手鼓 / 铃框鼓 / 铃圈 / 摇铃鼓 / 乐器 / 打击乐 / タンバリン",
+      "count": 1276,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "double bass",
+      "zh": "低音提琴",
+      "desc": "体积最大的低音弦乐器。",
+      "kw": "倍大提琴 / 大贝斯 / 低音大提琴 / 弦贝斯 / 乐器 / 弦乐器 / contrabass / コントラバス",
+      "count": 397,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "horn (instrument)",
+      "zh": "号角",
+      "desc": "用作乐器或警报的喇叭形中空器具",
+      "kw": "角笛 / 喇叭 / 号角乐器 / 吹角 / 牛角号 / 兽角号 / 角制号角 / 羊角号",
+      "count": 648,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "french horn",
+      "zh": "圆号",
+      "desc": "盘绕成圈、末端喇叭口的圆号。",
+      "kw": "法国号 / 法国圆号 / 法兰西号 / 乐器 / 铜管乐器 / フレンチホルン",
+      "count": 403,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "grand piano",
+      "zh": "三角钢琴",
+      "desc": "琴弦与音板水平放置的大型钢琴。",
+      "kw": "平台钢琴 / 大钢琴 / 卧式钢琴 / 演奏会钢琴 / 音乐会钢琴 / 三角琴 / 平台琴 / 乐器 / グランドピアノ",
+      "count": 3588,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "upright piano",
+      "zh": "立式钢琴",
+      "desc": "琴弦竖直排列的钢琴",
+      "kw": "直立式钢琴 / 竖式钢琴 / 立式琴 / 乐器 / 家具 / アップライトピアノ",
+      "count": 382,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "synthesizer",
+      "zh": "合成器",
+      "desc": "可编辑参数或自制音色的电子键盘乐器",
+      "kw": "电子合成器 / 音乐合成器 / 合成器乐器 / 电子乐器 / 键盘 / 音乐设备 / シンセサイザー",
+      "count": 335,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "guitar strap",
+      "zh": "吉他背带",
+      "desc": "演奏时挂在肩上的吉他背带",
+      "kw": "吉他肩带 / 吉他带 / 吉他挂带 / 背带 / 乐器配件",
+      "count": 934,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "acoustic guitar",
+      "zh": "原声吉他",
+      "desc": "靠共鸣箱发声的原声吉他",
+      "kw": "木吉他 / 民谣吉他 / 古典吉他 / 空心吉他 / 不插电吉他 / 乐器 / アコギ",
+      "count": 3045,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "electric guitar",
+      "zh": "电吉他",
+      "desc": "靠拾音器把弦振动转为电信号的吉他。",
+      "kw": "电吉它 / 电子吉他 / 电吉他琴 / 电声吉他 / 乐器 / 吉他 / 摇滚 / エレキギター",
+      "count": 16688,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "keyboard (instrument)",
+      "zh": "电子键盘",
+      "desc": "非钢琴类的电子键盘乐器，如电子琴、合成器",
+      "kw": "键盘乐器 / 电子琴 / 合成器 / 电钢琴 / 便携键盘 / 键盘 / 键盘 (乐器) / 乐器 / electric keyboard / 键盘楽器 / 鍵盤 / 鍵盤楽器",
+      "count": 4272,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "koto (instrument)",
+      "zh": "日本筝",
+      "desc": "日本传统十三弦拨弦乐器",
+      "kw": "十三弦筝 / 日本古筝 / 和筝 / 日本琴 / 筝 / 日本乐器 / 弦乐器 / 古风",
+      "count": 260,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "pipa (instrument)",
+      "zh": "琵琶",
+      "desc": "中国梨形音箱四弦弹拨乐器",
+      "kw": "中国琵琶 / 琵琶乐器 / 四弦琵琶 / 中国风 / 古风 / 乐器",
+      "count": 528,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "ruan (instrument)",
+      "zh": "阮",
+      "desc": "阮是中国传统弹拨弦乐器，形似琵琶，有品柱琴颈、圆形琴身和四根弦，但底座为圆形而非梨形。汉至唐时期「琵琶」泛指各类弹拨乐器，相传阮可能源自秦代修筑长城劳工用弦绷在拨浪鼓上制成的「弦鼗」。武则天时期（约684–704年）在四川古墓中发现形似秦琵琶的铜制乐器，因阮咸擅长演奏此类乐器，遂",
+      "kw": "音频标签 / 弹拨乐器 / 阮咸 / 民族乐器",
+      "count": 168,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "triangle (instrument)",
+      "zh": "三角铁",
+      "desc": "三角形金属打击乐器。",
+      "kw": "三角铃 / 三角铁乐器 / 三角打击乐器 / 三角器 / 乐器 / 打击乐器",
+      "count": 338,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "drums",
+      "zh": "架子鼓",
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "piano",
+      "zh": "钢琴",
+      "desc": "靠琴槌敲击琴弦发声的键盘乐器",
+      "kw": "乐器 / 键盘乐器 / electric piano / acoustic piano / analog piano / manual piano",
+      "count": 6362,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "guitar",
+      "zh": "吉他",
+      "desc": "六弦的拨弦乐器，分电吉他与木吉他",
+      "kw": "结他 / 六弦琴 / 电吉他 / 木吉他 / 音频标签 / 弦乐器 / ギター",
+      "count": 30175,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "bass guitar",
+      "zh": "贝斯",
+      "desc": "通常四弦、用于低音声部的吉他。",
+      "kw": "低音吉他 / 电贝斯 / 贝司 / 贝斯吉他 / 低音电吉他 / 乐器 / bass / electric bass guitar / ベース / ベースギター",
+      "count": 6733,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "violin",
+      "zh": "小提琴",
+      "desc": "四弦的弓弦乐器",
+      "kw": "梵婀玲 / 乐器 / 弦乐 / ヴァイオリン / バイオリン",
+      "count": 7525,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "guitar case",
+      "zh": "吉他盒",
+      "desc": "用于收纳保护吉他的盒子或套子",
+      "kw": "吉他箱 / 吉他套 / 吉他包 / 琴盒 / 琴包 / 乐器盒 / 容器 / 乐器 / ギターケース",
+      "count": 4192,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "instrument case",
+      "zh": "乐器盒",
+      "desc": "收纳保护乐器的盒子或箱子。",
+      "kw": "乐器箱 / 乐器收纳盒 / 琴盒 / 琴箱 / 乐器包 / 容器 / 箱子",
+      "count": 5617,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "cowbell",
+      "zh": "牛铃",
+      "desc": "挂在牛脖子上或用作乐器的牛铃",
+      "kw": "牛铃铛 / 牛颈铃 / 牧牛铃 / 铜铃 / 挂饰 / 铃铛 / 配饰 / cow bell / 铃铛（牛铃）",
+      "count": 18234,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "whistle",
+      "zh": "哨子",
+      "desc": "可吹响的小型发声器具",
+      "kw": "口哨 / 哨笛 / 警哨 / 体育哨 / 哨子道具 / 乐器 / 道具 / 鸣笛 / ホイッスル",
+      "count": 13264,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "handbell",
+      "zh": "手铃",
+      "desc": "用手摇响的铃铛",
+      "kw": "手摇铃 / 摇铃 / 小铃铛 / 手持铃 / 铃铛 / 手摇铃铛 / 手摇钟 / 手铃乐器",
+      "count": 246,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "wind chime",
+      "zh": "风铃",
+      "desc": "悬挂空中、被风吹动时发声的风铃",
+      "kw": "挂铃 / 风铃子 / 风铎 / 风铃挂饰 / 风动铃 / 挂饰 / 日本风 / windchime / 風鈴",
+      "count": 3712,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "sheet music",
+      "zh": "乐谱",
+      "desc": "印有音符的乐谱纸",
+      "kw": "五线谱 / 曲谱 / 琴谱 / 乐谱纸 / 五线纸 / 歌谱 / 音乐谱 / 音乐 / music sheets / musical sheets / musical sheet / music sheet",
+      "count": 2961,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "flute tassel",
+      "zh": "笛穗",
+      "desc": "装饰在长笛上的穗子。",
+      "kw": "笛子穗 / 长笛穗 / 笛坠 / 笛饰 / 乐器穗 / 笛子挂饰 / 笛子流苏 / 流苏",
+      "count": 621,
+      "rating": "g",
+      "nsfw": false
+    }
+  ]
+}

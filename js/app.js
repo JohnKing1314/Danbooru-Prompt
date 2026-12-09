@@ -186,8 +186,16 @@
   }
 
   let _tagCat = null;
+  let _catsTreeVersion = 0;
+  let _catsDedupCacheVer = -1;
+  let _catsDedupCacheSet = null;
+  let _customDedupLastTreeVer = -1;
+  let _customDedupLastSig = '';
 
   function rebuildCatsFromTree() {
+    _catsTreeVersion++;
+    _catsDedupCacheVer = -1;
+    _catsDedupCacheSet = null;
     CATS.length = 0;
     MAJORS.length = 0;
     SEEN.clear();
@@ -543,12 +551,19 @@
      Negative Baseline:
        worst quality, low quality, score_1, score_2, score_3, artist name, blurry, jpeg artifacts, chromatic aberration
      ===================================================================== */
+  const isNegSubId = sid => {
+    const s = String(sid || '');
+    return s === 'negative' || /^neg_/i.test(s);
+  };
+
   const GEN_SUB_RANK_MAP = {
+    quality: 40,
     base: 68,
     occupation_uniform: 105,
     occupation: 105,
     species: 106,
     animals_creatures: 153,
+    plants_flowers: 153,
     animals: 108,
     hair_color: 108,
     hair_style: 110,
@@ -559,6 +574,7 @@
     nose: 115,
     face: 115,
     mouth: 116,
+    makeup_nails: 117,
     expression: 118,
     body: 120,
     skin: 121,
@@ -575,16 +591,21 @@
     feet: 127,
     body_parts: 128,
     nsfwbody: 124,
+    hats: 129,
     headwear: 129,
     eyewear: 130,
     neckwear: 130,
     handwear: 131,
     shoulderwear: 131,
+    uniforms: 131,
     chestwear: 132,
     tops_outerwear: 132,
+    outerwear: 132,
+    armor: 132,
     dresses_fullbody: 132,
     upper_body: 132,
     lower_body: 133,
+    swimwear: 134,
     underwear: 134,
     hipwear: 134,
     legwear: 135,
@@ -607,7 +628,10 @@
     interaction: 146,
     nsfwact: 146,
     food: 148,
+    tableware: 149,
     items: 149,
+    digital_devices: 150,
+    instruments: 150,
     tools: 150,
     weapons: 150,
     vehicles: 150,
@@ -619,6 +643,7 @@
     background: 156,
     camera: 158,
     indoor: 162,
+    furniture: 163,
     nature: 164,
     urban: 165,
     fantasy_scifi: 166,
@@ -635,7 +660,10 @@
     text: 185,
     moss: 188,
     uncategorized: 190,
-    negative: 25
+    negative: 25,
+    neg_quality: 24,
+    neg_anatomy: 25,
+    neg_text_meta: 26
   };
 
   const NEG_BASELINE_ORDER_MAP = {
@@ -658,11 +686,13 @@
 
   /* V1.2.3 Req 2: 精准小分类标签徽章映射表（彻底修复物品标成动作、表情标成外貌、服饰标成外貌等错乱问题） */
   const SUB_BADGE_LABEL_MAP = {
+    quality: '画质·评分',
     base: '人物基础',
     occupation_uniform: '身份·职业',
     occupation: '身份·职业',
     species: '种族',
     animals_creatures: '动物·生物',
+    plants_flowers: '植物·花卉',
     animals: '动物·生物',
     hair_color: '发色',
     hair_style: '发型',
@@ -673,6 +703,7 @@
     nose: '鼻子',
     face: '五官',
     mouth: '嘴部',
+    makeup_nails: '妆容·美甲',
     expression: '表情',
     body: '体型',
     skin: '肤色',
@@ -689,20 +720,25 @@
     feet: '脚部',
     body_parts: '身体部位',
     nsfwbody: '身体部位',
+    hats: '服饰·帽子',
     headwear: '服饰·头饰',
     eyewear: '服饰·眼饰',
     neckwear: '服饰·颈饰',
     handwear: '服饰·手饰',
     shoulderwear: '服饰·披肩',
+    uniforms: '服饰·制服',
     chestwear: '服饰·胸衣',
-    tops_outerwear: '服饰·上装',
+    tops_outerwear: '服饰·上衣',
+    outerwear: '服饰·外套',
+    armor: '服饰·盔甲',
     dresses_fullbody: '服饰·连身',
     upper_body: '服饰·上装',
     lower_body: '服饰·下装',
+    swimwear: '服饰·泳装',
     underwear: '服饰·内衣',
     hipwear: '服饰·腰胯',
     legwear: '服饰·腿袜',
-    pattern: '服饰·花纹',
+    pattern: '服饰·材质',
     body_markings: '服饰·纹印',
     outfit_state: '服饰·状态',
     footwear: '服饰·鞋靴',
@@ -721,7 +757,10 @@
     interaction: '动作·互动',
     nsfwact: '动作·互动',
     food: '道具·食品',
+    tableware: '道具·餐具',
     items: '道具·物品',
+    digital_devices: '道具·数码',
+    instruments: '道具·乐器',
     tools: '道具·工具',
     weapons: '道具·武器',
     vehicles: '道具·载具',
@@ -733,6 +772,7 @@
     background: '构图·背景',
     camera: '镜头·视角',
     indoor: '场景·室内',
+    furniture: '场景·家居',
     nature: '场景·自然',
     urban: '场景·人文',
     fantasy_scifi: '场景·奇幻',
@@ -750,7 +790,10 @@
     text: '自然语句',
     moss: '自然语句',
     uncategorized: '未分类',
-    negative: '负面词'
+    negative: '负面词',
+    neg_quality: '负面·画质',
+    neg_anatomy: '负面·人体',
+    neg_text_meta: '负面·版式'
   };
 
   function isInTagLibrary(str) {
@@ -826,7 +869,13 @@
 
   function resolveSubIdForTag(rawEn, explicitSubId) {
     if (explicitSubId === 'char' || explicitSubId === 'series') return explicitSubId;
-    if (explicitSubId === 'negative' && typeof state !== 'undefined' && state && state.mode === 'neg') return 'negative';
+    if (isNegSubId(explicitSubId) && typeof state !== 'undefined' && state && state.mode === 'neg') {
+      const cleanN = String(rawEn || '').trim().replace(/^@+/, '').replace(/\\([()[\]])/g, '$1');
+      const kn = norm(cleanN);
+      const hitN = TAG_SUB_LOOKUP.get(kn) || TAG_SUB_LOOKUP.get(kn.replace(/_/g, ' ')) || TAG_SUB_LOOKUP.get(kn.replace(/\s+/g, '_'));
+      if (hitN && isNegSubId(hitN)) return hitN;
+      return explicitSubId === 'negative' ? 'neg_quality' : explicitSubId;
+    }
     const clean = String(rawEn || '').trim().replace(/^@+/, '').replace(/\\([()[\]])/g, '$1');
     const k = norm(clean);
     const kSp = k.replace(/_/g, ' ');
@@ -870,14 +919,16 @@
     // 负面模式或负面分类词条
     if (NEG_BASELINE_ORDER_MAP[k] || NEG_BASELINE_ORDER_MAP[kSpace]) {
       const nRank = NEG_BASELINE_ORDER_MAP[k] || NEG_BASELINE_ORDER_MAP[kSpace];
-      if ((typeof state !== 'undefined' && state && state.mode === 'neg') || rawSubId === 'negative') {
+      if ((typeof state !== 'undefined' && state && state.mode === 'neg') || isNegSubId(rawSubId)) {
         return { seg: 0, label: '负面·基线', rank: nRank };
       }
     }
-    if ((typeof state !== 'undefined' && state && state.mode === 'neg') || rawSubId === 'negative') {
+    if ((typeof state !== 'undefined' && state && state.mode === 'neg') || isNegSubId(rawSubId)) {
       const cidNeg = resolveSubIdForTag(raw, rawSubId);
-      if (cidNeg === 'negative' || (typeof state !== 'undefined' && state && state.mode === 'neg')) {
-        return { seg: 0, label: '负面词', rank: 25 };
+      if (isNegSubId(cidNeg) || (typeof state !== 'undefined' && state && state.mode === 'neg')) {
+        const negLabel = (cidNeg && SUB_BADGE_LABEL_MAP[cidNeg]) ? SUB_BADGE_LABEL_MAP[cidNeg] : '负面词';
+        const negRank = (cidNeg && GEN_SUB_RANK_MAP[cidNeg]) ? GEN_SUB_RANK_MAP[cidNeg] : 25;
+        return { seg: 0, label: negLabel, rank: negRank };
       }
     }
 
@@ -1069,7 +1120,7 @@
     cat: 'all',
     q: '',
     showZh: true,
-    showNsfw: true,
+    showNsfw: false,
     ratingOverrides: {},
     escape: true,
     syntax: 'sd',
@@ -1094,8 +1145,6 @@
     customNavOpen: false,
     nsfwNavOpen: false,
     theme: 'dark',
-    glassPack: 'glacial',
-    glassStrength: 'balanced',
     logoStyle: 'chibi',
     customChars: [],
     customCharCats: [],
@@ -1162,8 +1211,30 @@
       const raw = localStorage.getItem(LS_KEY);
       if (!raw) return;
       const d = JSON.parse(raw);
-      if (Array.isArray(d.sel)) state.sel = d.sel.filter(x => x && x.en).map(fixItem);
-      if (Array.isArray(d.neg)) state.neg = d.neg.filter(x => x && x.en).map(fixItem);
+      const s0 = (d && d.settings && typeof d.settings === 'object') ? d.settings : null;
+      const shouldRestoreWorkspace = !!(s0 && typeof s0.autosave === 'boolean' && Number(s0.settingsVersion || 0) >= 2.9 && s0.autosave);
+      state.autosave = shouldRestoreWorkspace;
+      if (shouldRestoreWorkspace) {
+        if (Array.isArray(d.sel)) state.sel = d.sel.filter(x => x && x.en).map(fixItem);
+        if (Array.isArray(d.neg)) state.neg = d.neg.filter(x => x && x.en).map(fixItem);
+      } else {
+        state.sel = [];
+        state.neg = [];
+        state.chars = [];
+        const hasStaleWs = (Array.isArray(d.sel) && d.sel.length > 0) ||
+          (Array.isArray(d.neg) && d.neg.length > 0) ||
+          (Array.isArray(d.chars) && d.chars.length > 0) ||
+          !!(d.char && d.char.key);
+        if (hasStaleWs) {
+          try {
+            d.sel = [];
+            d.neg = [];
+            d.chars = [];
+            delete d.char;
+            localStorage.setItem(LS_KEY, JSON.stringify(d));
+          } catch (e) {}
+        }
+      }
       if (Array.isArray(d.custom)) state.custom = d.custom.filter(x => x && x.en).map(x => ({ en: x.en, zh: x.zh || '', desc: x.desc || '' }));
       if (Array.isArray(d.customCharCats)) state.customCharCats = d.customCharCats;
       if (Array.isArray(d.customChars)) state.customChars = d.customChars;
@@ -1185,7 +1256,7 @@
       if (d.settings) {
         const s = d.settings;
         if (typeof s.showZh === 'boolean') state.showZh = s.showZh;
-        if (typeof s.showNsfw === 'boolean') state.showNsfw = s.showNsfw;
+        if (typeof s.showNsfw === 'boolean' && Number(s.settingsVersion || 0) >= 3.6) state.showNsfw = s.showNsfw; else state.showNsfw = false;
         if (typeof s.stickySubHead === 'boolean') state.stickySubHead = s.stickySubHead;
         if (s.ratingOverrides && typeof s.ratingOverrides === 'object') state.ratingOverrides = Object.assign({}, state.ratingOverrides || {}, s.ratingOverrides);
         if (typeof s.escape === 'boolean') state.escape = s.escape;
@@ -1193,8 +1264,6 @@
         if (typeof s.randomN === 'number') state.randomN = clamp(s.randomN, 2, 20);
         if (typeof s.randomNsfw === 'boolean') state.randomNsfw = s.randomNsfw;
         if (s.theme === 'light' || s.theme === 'dark') { applyTheme(s.theme, true); }
-        if (s.glassPack === 'glacial' || s.glassPack === 'washi' || s.glassPack === 'prism') { state.glassPack = s.glassPack; if (typeof window.applyGlassPack === 'function') window.applyGlassPack(s.glassPack, true); }
-        if (s.glassStrength === 'balanced' || s.glassStrength === 'solid') { state.glassStrength = s.glassStrength; if (typeof window.applyGlassStrength === 'function') window.applyGlassStrength(s.glassStrength, true); }
         if (s.logoStyle === 'dp' || s.logoStyle === 'chibi') { state.logoStyle = s.logoStyle; try { localStorage.setItem('pg_logo_style', s.logoStyle); } catch (e) {} if (typeof window.applyLogoIconStyle === 'function') window.applyLogoIconStyle(s.logoStyle); }
         if (typeof s.autosave === 'boolean' && Number(s.settingsVersion || 0) >= 2.9) state.autosave = s.autosave; else state.autosave = false;
         if (typeof s.autoOrder === 'boolean') state.autoOrder = s.autoOrder;
@@ -1243,9 +1312,13 @@
         } catch (e) {}
         if (typeof s.outLock === 'boolean') state.outLock = s.outLock;
       }
-      /* 老存档是单角色 char，新存档是多角色 chars；两种都读 */
-      if (Array.isArray(d.chars)) state.chars = d.chars.filter(c => c && c.key);
-      else if (d.char && d.char.key) state.chars = [d.char];
+      /* 老存档是单角色 char，新存档是多角色 chars；仅自动保存开启时恢复临时工作台角色 */
+      if (shouldRestoreWorkspace) {
+        if (Array.isArray(d.chars)) state.chars = d.chars.filter(c => c && c.key);
+        else if (d.char && d.char.key) state.chars = [d.char];
+      } else {
+        state.chars = [];
+      }
     } catch (e) { /* ignore */ }
   }
 
@@ -1261,6 +1334,7 @@
   }
 
   let saveTimer = null;
+  let _pendingForceWorkspace = false;
   function persistStateAndSettingsNow(includeWorkspace) {
     if (IS_HTML_EPHEMERAL) {
       persistHistoryOnly();
@@ -1275,22 +1349,9 @@
       state.theme = curTheme;
       localStorage.setItem('pg_theme', curTheme);
 
-      let prevSel = [], prevNeg = [], prevChars = [];
-      if (!saveWorkspace) {
-        try {
-          const rawPrev = localStorage.getItem(LS_KEY);
-          if (rawPrev) {
-            const p = JSON.parse(rawPrev);
-            if (p && Array.isArray(p.sel)) prevSel = p.sel;
-            if (p && Array.isArray(p.neg)) prevNeg = p.neg;
-            if (p && Array.isArray(p.chars)) prevChars = p.chars;
-          }
-        } catch (e) {}
-      }
-
-      const selToSave = saveWorkspace ? state.sel : prevSel;
-      const negToSave = saveWorkspace ? state.neg : prevNeg;
-      const charsToSave = saveWorkspace ? state.chars : prevChars;
+      const selToSave = saveWorkspace ? state.sel : [];
+      const negToSave = saveWorkspace ? state.neg : [];
+      const charsToSave = saveWorkspace ? state.chars : [];
 
       localStorage.setItem(LS_KEY, JSON.stringify({
         sel: selToSave, neg: negToSave, custom: state.custom,
@@ -1302,11 +1363,9 @@
         charCustomSubs: state.charCustomSubs, charDeletedSubs: state.charDeletedSubs || [], _custTagCatsInited: !!state._custTagCatsInited, charDescMap: state.charDescMap,
         chars: charsToSave,
         settings: {
-          settingsVersion: 3.5,
+          settingsVersion: 3.6,
           updatedAt: new Date().toISOString(),
           theme: curTheme,
-          glassPack: (typeof window.getCurrentGlassPack === 'function') ? window.getCurrentGlassPack() : (state.glassPack || 'glacial'),
-          glassStrength: (typeof window.getCurrentGlassStrength === 'function') ? window.getCurrentGlassStrength() : (state.glassStrength || 'balanced'),
           logoStyle: state.logoStyle || (localStorage.getItem('pg_logo_style') === 'dp' ? 'dp' : 'chibi'),
           showZh: state.showZh, showNsfw: state.showNsfw, stickySubHead: state.stickySubHead !== false, ratingOverrides: state.ratingOverrides || {},
           randCfg: state.randCfg,
@@ -1329,13 +1388,35 @@
   }
   window.persistStateAndSettingsNow = persistStateAndSettingsNow;
 
+  function flushPendingSave() {
+    if (!saveTimer) return;
+    clearTimeout(saveTimer);
+    saveTimer = null;
+    const forceWs = _pendingForceWorkspace;
+    _pendingForceWorkspace = false;
+    persistStateAndSettingsNow(state.autosave || forceWs);
+  }
+
+  function saveNow(forceWorkspace) {
+    clearTimeout(saveTimer);
+    saveTimer = null;
+    _pendingForceWorkspace = false;
+    persistStateAndSettingsNow(state.autosave || !!forceWorkspace);
+  }
+
   function save(forceWorkspace) {
     // (2.9 Req 2) 自动保存默认关闭仅控制右侧临时已选工作台，绝不阻断大分类、小分类、Tag、角色库、收藏与设置的持久化写入
+    if (forceWorkspace) _pendingForceWorkspace = true;
     clearTimeout(saveTimer);
     saveTimer = setTimeout(() => {
-      persistStateAndSettingsNow(state.autosave || !!forceWorkspace);
+      saveTimer = null;
+      const forceWs = _pendingForceWorkspace;
+      _pendingForceWorkspace = false;
+      persistStateAndSettingsNow(state.autosave || forceWs);
     }, 80);
   }
+  window.addEventListener('pagehide', flushPendingSave);
+  window.addEventListener('beforeunload', flushPendingSave);
 
   /* =====================================================================
      3. 提示词索引 / 中英词典
@@ -1391,6 +1472,36 @@
     return adb[k1] || adb[k2] || null;
   }
 
+  function formatArtistTopTagsList(rawTop, maxN) {
+    if (!Array.isArray(rawTop) || !rawTop.length) return [];
+    const allowNsfw = !!state.showNsfw;
+    const limit = maxN || 6;
+    const out = [];
+    for (let i = 0; i < rawTop.length; i++) {
+      if (out.length >= limit) break;
+      const x = rawTop[i];
+      let enStr = '';
+      let zhStr = '';
+      let isNsfw = false;
+      if (Array.isArray(x)) {
+        enStr = String(x[0] || '').replace(/_/g, ' ').trim();
+        zhStr = String(x[1] || '').trim();
+        isNsfw = Number(x[2] || 0) === 1;
+      } else if (x && typeof x === 'object') {
+        enStr = String(x.en || '').replace(/_/g, ' ').trim();
+        zhStr = String(x.zh || '').trim();
+        isNsfw = !!x.nsfw;
+      } else if (x) {
+        enStr = String(x).replace(/_/g, ' ').trim();
+      }
+      if (!enStr) continue;
+      if (!allowNsfw && (isNsfw || isNsfwTag(enStr, tagCatOf(enStr) || ''))) continue;
+      if (!zhStr) zhStr = zhLookup(enStr) || '';
+      out.push(zhStr ? `${enStr}(${zhStr})` : enStr);
+    }
+    return out;
+  }
+
   function getTagHoverTip(t, subId) {
     let en = '';
     let baseTip = '';
@@ -1434,13 +1545,10 @@
     const extraParts = [];
     if (cnt > 0) extraParts.push(`🔥 热度: ${cnt.toLocaleString()}`);
     if (Array.isArray(topTags) && topTags.length) {
-      extraParts.push(`🎨 代表特征: ${topTags.slice(0, 6).map(x => {
-        if (x && typeof x === 'object') {
-          const enStr = String(x.en || '').replace(/_/g, ' ');
-          return x.zh ? `${enStr}(${x.zh})` : enStr;
-        }
-        return String(x).replace(/_/g, ' ');
-      }).join(', ')}`);
+      const formattedTop = formatArtistTopTagsList(topTags, 6);
+      if (formattedTop.length) {
+        extraParts.push(`🎨 代表特征: ${formattedTop.join(', ')}`);
+      }
     }
     if (!extraParts.length) return baseTip;
     return baseTip ? `${baseTip} ｜ ${extraParts.join(' ｜ ')}` : extraParts.join(' ｜ ');
@@ -1455,7 +1563,42 @@
     return String(c.charZh || c.name || c.tag || '').replace(/\s+/g, ' ').trim();
   }
 
-  function ensureCustomCategoriesStructure() {
+  function getMainCatsDedupSet() {
+    if (_catsDedupCacheSet && _catsDedupCacheVer === _catsTreeVersion) {
+      return _catsDedupCacheSet;
+    }
+    const set = new Set();
+    for (let i = 0; i < CATS.length; i++) {
+      const tags = CATS[i] && CATS[i].tags;
+      if (!tags) continue;
+      for (let j = 0; j < tags.length; j++) {
+        const dk = normDedupKey(tags[j].en);
+        if (dk) set.add(dk);
+      }
+    }
+    _catsDedupCacheSet = set;
+    _catsDedupCacheVer = _catsTreeVersion;
+    return set;
+  }
+
+  function getCustomCatsFingerprint() {
+    const cats = state && Array.isArray(state.customTagCats) ? state.customTagCats : null;
+    if (!cats || !cats.length) return '0';
+    let total = 0;
+    let sig = `${cats.length}|${Array.isArray(state.custom) ? state.custom.length : -1}`;
+    for (let i = 0; i < cats.length; i++) {
+      const c = cats[i];
+      const tags = c && Array.isArray(c.tags) ? c.tags : null;
+      const len = tags ? tags.length : 0;
+      total += len;
+      const firstEn = len > 0 && tags[0] ? String(tags[0].en || '') : '';
+      const lastEn = len > 0 && tags[len - 1] ? String(tags[len - 1].en || '') : '';
+      sig += `|${c ? c.id : ''}:${len}:${firstEn}:${lastEn}`;
+    }
+    return `${total}#${sig}`;
+  }
+
+  function ensureCustomCategoriesStructure(forceDedup) {
     if (!Array.isArray(state.customChars)) state.customChars = [];
     if (!state.charDescMap || typeof state.charDescMap !== 'object') state.charDescMap = {};
     if (!Array.isArray(state.charCustomSubs)) state.charCustomSubs = [];
@@ -1485,6 +1628,7 @@
 
     if (!Array.isArray(state.customTagCats)) state.customTagCats = [];
     if (!Array.isArray(state.charDeletedSubs)) state.charDeletedSubs = [];
+    let needSyncFlat = false;
     if (!state._custTagCatsInited) {
       state._custTagCatsInited = true;
       if (!state.customTagCats.length) {
@@ -1495,32 +1639,46 @@
           tags: Array.isArray(state.custom) ? state.custom.map(t => ({ en: t.en, zh: t.zh || '', desc: t.desc || '', nsfw: t.nsfw })) : []
         });
       }
+      needSyncFlat = true;
     } else {
       // Rename legacy default name '默认自定义标签' to '新增分类1' per Req 5 ("名称默认为新增分类xx")
-      state.customTagCats.forEach((tc, idx) => {
-        if (tc.name === '默认自定义标签') tc.name = '新增分类' + (idx + 1);
-      });
-      // (V1.2.9 Req 4) 自动清理自定义分类中与主词库重复的标签（下划线_与空格统一识别）
-      const seenDedup = new Set();
-      CATS.forEach(cat => (cat.tags || []).forEach(t => seenDedup.add(normDedupKey(t.en))));
-      state.customTagCats.forEach(c => {
-        const subSeen = new Set();
-        c.tags = (c.tags || []).filter(t => {
-          if (!t || !t.en) return false;
-          t.en = formatAnimaTagEn(t.en);
-          const dk = normDedupKey(t.en);
-          if (!dk || seenDedup.has(dk) || subSeen.has(dk)) return false;
-          subSeen.add(dk);
-          seenDedup.add(dk);
-          return true;
-        });
-      });
-      state.custom = [];
-      state.customTagCats.forEach(c => {
-        (c.tags || []).forEach(t => state.custom.push({ en: t.en, zh: t.zh || '', desc: t.desc || '' }));
-      });
+      let customTagTotal = 0;
+      for (let i = 0; i < state.customTagCats.length; i++) {
+        const tc = state.customTagCats[i];
+        if (tc.name === '默认自定义标签') tc.name = '新增分类' + (i + 1);
+        if (Array.isArray(tc.tags)) customTagTotal += tc.tags.length;
+      }
+      if (customTagTotal === 0) {
+        if (!Array.isArray(state.custom) || state.custom.length !== 0) state.custom = [];
+        _customDedupLastTreeVer = _catsTreeVersion;
+        _customDedupLastSig = getCustomCatsFingerprint();
+      } else {
+        const curSig = getCustomCatsFingerprint();
+        if (forceDedup || _customDedupLastTreeVer !== _catsTreeVersion || _customDedupLastSig !== curSig) {
+          // (V1.2.9 Req 4) 自动清理自定义分类中与主词库重复的标签（下划线_与空格统一识别）
+          const mainDedupSet = getMainCatsDedupSet();
+          const custSeen = new Set();
+          state.customTagCats.forEach(c => {
+            const subSeen = new Set();
+            c.tags = (c.tags || []).filter(t => {
+              if (!t || !t.en) return false;
+              t.en = formatAnimaTagEn(t.en);
+              const dk = normDedupKey(t.en);
+              if (!dk || mainDedupSet.has(dk) || custSeen.has(dk) || subSeen.has(dk)) return false;
+              subSeen.add(dk);
+              custSeen.add(dk);
+              return true;
+            });
+          });
+          needSyncFlat = true;
+        }
+      }
     }
-    syncFlatCustomFromTagCats();
+    if (needSyncFlat) {
+      syncFlatCustomFromTagCats();
+      _customDedupLastTreeVer = _catsTreeVersion;
+      _customDedupLastSig = getCustomCatsFingerprint();
+    }
     if (!Array.isArray(state.expandedSubs)) state.expandedSubs = [];
     if (!state._custExpInited) {
       if (state.expandedSubs.indexOf('cust_char_sec') < 0) state.expandedSubs.push('cust_char_sec');
@@ -2140,7 +2298,7 @@ DESC_MAP.clear();
     const sel = state.sel.map(x => x.en);
     const visual = sel.filter(t => {
       const c = tagCatOf(t);
-      return c && c !== 'style' && c !== 'text' && c !== 'negative'
+      return c && c !== 'style' && c !== 'quality' && c !== 'text' && !isNegSubId(c)
         && !/^(masterpiece|best quality|score_|safe|nsfw|explicit|highres|absurdres)/i.test(t);
     });
     const style = sel.filter(t => tagCatOf(t) === 'style');
@@ -2719,7 +2877,7 @@ DESC_MAP.clear();
       syncModeSeg();
       renderAll();
       renderOutput();
-      save();
+      saveNow();
       toast('已清空正向和负面提示词（可按 Ctrl+Z 撤销）');
     });
   }
@@ -3189,7 +3347,7 @@ DESC_MAP.clear();
     (MAJORS || []).forEach(m => {
       if (m.id === 'negative') return;
       (m.children || []).forEach(s => {
-        if (s.id === 'negative') return;
+        if (isNegSubId(s.id)) return;
         const nsfwTags = (s.tags || []).filter(t => isNsfwTag(t.en, s.id, t));
         if (nsfwTags.length > 0) {
           subs.push({
@@ -3214,7 +3372,7 @@ DESC_MAP.clear();
       const mSubs = [];
       let totalTags = 0;
       (m.children || []).forEach(s => {
-        if (s.id === 'negative') return;
+        if (isNegSubId(s.id)) return;
         const nsfwTags = (s.tags || []).filter(t => isNsfwTag(t.en, s.id, t));
         if (nsfwTags.length > 0) {
           mSubs.push({
@@ -3379,7 +3537,16 @@ DESC_MAP.clear();
     return getCharSubSections('games');
   }
 
+  function isNsfwMappedCat(cat) {
+    const s = String(cat || '');
+    return s === 'nsfw_all' || s.indexOf('nsfw_major:') === 0 || s.indexOf('nsfw_sub:') === 0;
+  }
+
   function renderNav() {
+    if (!state.showNsfw) {
+      state.nsfwNavOpen = false;
+      if (isNsfwMappedCat(state.cat)) state.cat = 'all';
+    }
     ensureCustomCategoriesStructure();
     const cs = selectedSet();
     const vCats = visibleCats();
@@ -3475,31 +3642,33 @@ DESC_MAP.clear();
       <span class="ct" data-major-ct="${esc(negM.id)}">${negOnCount ? negOnCount + '/' : ''}${negTotalCount}</span>
     </button>`;
 
-    // (V1.1.1) NSFW 映射大分类：默认收起，展开后仅显示一级大分类（点击某一大分类后在中间展示该大分类下属的 NSFW 小分类）
-    const nsfwMappedMajors = getMappedNsfwMajors();
-    const nsfwTotalCount = nsfwMappedMajors.reduce((sum, m) => sum + m.totalTags, 0);
-    const nsfwOnCount = nsfwMappedMajors.reduce((sum, m) => sum + m.subs.reduce((sn, s) => sn + s.tags.filter(t => cs.has(norm(t.en))).length, 0), 0);
-    const isNsfwRootActive = state.cat === 'nsfw_all' || String(state.cat).indexOf('nsfw_major:') === 0 || String(state.cat).indexOf('nsfw_sub:') === 0;
-    const isNsfwOpen = !!state.nsfwNavOpen;
+    // (V1.1.1) NSFW 映射大分类：仅在开启 NSFW 开关时显示，关闭时自动隐藏左侧 NSFW 栏目
+    if (state.showNsfw) {
+      const nsfwMappedMajors = getMappedNsfwMajors();
+      const nsfwTotalCount = nsfwMappedMajors.reduce((sum, m) => sum + m.totalTags, 0);
+      const nsfwOnCount = nsfwMappedMajors.reduce((sum, m) => sum + m.subs.reduce((sn, s) => sn + s.tags.filter(t => cs.has(norm(t.en))).length, 0), 0);
+      const isNsfwRootActive = isNsfwMappedCat(state.cat);
+      const isNsfwOpen = !!state.nsfwNavOpen;
 
-    html += `<button type="button" id="btnNsfwNav" class="cat-item char-root-btn ${isNsfwOpen ? 'open' : ''} ${(state.cat === 'nsfw_all' || isNsfwRootActive) ? 'active' : ''}" data-toggle-nsfw-nav="1" title="NSFW 映射分区（展开仅显示所属一级大分类，默认不展开）">
-      <span class="ico">🔞</span>
-      <span class="nm">NSFW</span>
-      <span class="char-caret">▾</span>
-      <span class="ct">${nsfwOnCount ? nsfwOnCount + '/' : ''}${nsfwTotalCount}</span>
-    </button>`;
-
-    html += `<div class="char-subnav nsfw-subnav" ${isNsfwOpen ? '' : 'hidden'}>`;
-    nsfwMappedMajors.forEach(m => {
-      const nMajorKey = 'nsfw_major:' + m.id;
-      const mOn = m.subs.reduce((sn, s) => sn + s.tags.filter(t => cs.has(norm(t.en))).length, 0);
-      html += `<button type="button" class="cat-item char-sub-item ${state.cat === nMajorKey ? 'active' : ''}" data-nsfw-major="${esc(m.id)}" title="NSFW › ${esc(m.name)}（${m.subs.length} 个小分类 · ${m.totalTags} 个标签）">
-        <span class="ico">${esc(m.icon)}</span>
-        <span class="nm">${esc(m.name)}</span>
-        <span class="ct">${mOn ? mOn + '/' : ''}${m.totalTags}</span>
+      html += `<button type="button" id="btnNsfwNav" class="cat-item char-root-btn ${isNsfwOpen ? 'open' : ''} ${(state.cat === 'nsfw_all' || isNsfwRootActive) ? 'active' : ''}" data-toggle-nsfw-nav="1" title="NSFW 映射分区（展开仅显示所属一级大分类，默认不展开）">
+        <span class="ico">🔞</span>
+        <span class="nm">NSFW</span>
+        <span class="char-caret">▾</span>
+        <span class="ct">${nsfwOnCount ? nsfwOnCount + '/' : ''}${nsfwTotalCount}</span>
       </button>`;
-    });
-    html += `</div>`;
+
+      html += `<div class="char-subnav nsfw-subnav" ${isNsfwOpen ? '' : 'hidden'}>`;
+      nsfwMappedMajors.forEach(m => {
+        const nMajorKey = 'nsfw_major:' + m.id;
+        const mOn = m.subs.reduce((sn, s) => sn + s.tags.filter(t => cs.has(norm(t.en))).length, 0);
+        html += `<button type="button" class="cat-item char-sub-item ${state.cat === nMajorKey ? 'active' : ''}" data-nsfw-major="${esc(m.id)}" title="NSFW › ${esc(m.name)}（${m.subs.length} 个小分类 · ${m.totalTags} 个标签）">
+          <span class="ico">${esc(m.icon)}</span>
+          <span class="nm">${esc(m.name)}</span>
+          <span class="ct">${mOn ? mOn + '/' : ''}${m.totalTags}</span>
+        </button>`;
+      });
+      html += `</div>`;
+    }
 
     html += '<div class="cat-sep"></div>';
 
@@ -3688,9 +3857,10 @@ DESC_MAP.clear();
     const k = norm(cleanArtistEn(enStr || (tagObj && tagObj.en) || ''));
     if (k) {
       if (state.seenNewTagsSet instanceof Set) {
-        state.seenNewTagsSet.delete(k);
-        state.seenNewTags = Array.from(state.seenNewTagsSet);
-      } else if (Array.isArray(state.seenNewTags)) {
+        if (state.seenNewTagsSet.delete(k)) {
+          state.seenNewTags = Array.from(state.seenNewTagsSet);
+        }
+      } else if (Array.isArray(state.seenNewTags) && state.seenNewTags.indexOf(k) >= 0) {
         state.seenNewTags = state.seenNewTags.filter(x => x !== k);
       }
     }
@@ -3822,7 +3992,7 @@ DESC_MAP.clear();
     const filtered = [];
     for (let i = 0; i < sorted.length; i++) {
       const t = sorted[i];
-      if (state.showNsfw === false && isNsfwTag(t.en, subId, t)) continue;
+      if (!state.showNsfw && isNsfwTag(t.en, subId, t)) continue;
       filtered.push(t);
     }
     let out = '';
@@ -3838,192 +4008,155 @@ DESC_MAP.clear();
     return out;
   }
 
-  function buildArtistRecBarHTML() {
-    const adb = window.__EXT_ARTIST_DB__;
-    if (!adb || !adb.tagToArtists) return '';
-    const profiles = adb.profiles || adb.artists || {};
-    const t2a = adb.tagToArtists;
+  const _REC_NOISE_RE = /^(1girl|1boy|solo|masterpiece|best quality|best_quality|high quality|high_quality|highres|absurdres|incredibly absurdres|incredibly_absurdres|very aesthetic|very_aesthetic|aesthetic|safe|nsfw|sensitive|questionable|explicit|general)$/;
 
-    // Collect candidate tags from both state.sel and selected characters (state.chars)
-    const rawSeeds = [];
-    const seenSeed = new Set();
-    const pushSeed = (enRaw, weight) => {
-      if (!enRaw) return;
-      const clean = norm(String(enRaw).replace(/^@+/, ''));
-      if (!clean || String(enRaw).trim().startsWith('@')) return;
-      if (/^(1girl|1boy|solo|masterpiece|best quality|best_quality|high quality|highres|absurdres|incredibly absurdres|very aesthetic|aesthetic|safe|nsfw|sensitive|questionable|explicit|general)$/.test(clean)) return;
-      if (!seenSeed.has(clean)) {
-        seenSeed.add(clean);
-        rawSeeds.push({ spaceKey: clean, underKey: clean.replace(/\s+/g, '_'), weight: weight || 1.0 });
-      }
-    };
+  const _recState = {
+    coocTab: 'General',
+    coocPage: 1,
+    coocPageSize: 20,
+    coocData: null,
+    coocKey: '',
+    coocReqSeq: 0,
+    coocTimer: null,
+    coocOpenGroups: new Set(),
+    coocGroupsInitKey: '',
+    artistMinCooc: 3,
+    artistPage: 1,
+    artistPageSize: 20,
+    artistData: null,
+    artistKey: '',
+    artistReqSeq: 0,
+    artistTimer: null,
+    serverDown: false,
+    coocFallbackLoading: false,
+  };
 
-    (state.sel || []).forEach(it => {
-      if (it && it.en && !String(it.en).trim().startsWith('@')) pushSeed(it.en, 1.0);
-    });
-    (state.chars || []).forEach(ch => {
-      if (ch && ch.tag) pushSeed(ch.tag, 1.15);
-      (ch && ch.tags || []).forEach(ct => pushSeed(ct, 0.85));
-    });
-
-    if (!rawSeeds.length) {
-      return `<div class="artist-rec-bar">
-        <div class="artist-rec-top">
-          <span class="artist-rec-title">✨ 按画面推荐画师 <span class="muted small">（先在其它分类勾选几个角色外观/服饰/光影标签，这里会自动计算最契合的画师！）</span></span>
-        </div>
-      </div>`;
-    }
-
-    const artistMap = new Map();
-    const addCandList = (candList, labelTag, weight) => {
-      if (!Array.isArray(candList)) return false;
-      candList.forEach(entry => {
-        const artName = entry[0];
-        const score = Number(entry[1]) || 0;
-        if (!artName) return;
-        const cleanArt = String(artName).replace(/_/g, ' ');
-        let rec = artistMap.get(cleanArt);
-        if (!rec) {
-          rec = { name: cleanArt, rawScore: 0, hits: 0, matchedTags: [] };
-          artistMap.set(cleanArt, rec);
-        }
-        rec.rawScore += score * weight;
-        if (rec.matchedTags.indexOf(labelTag) < 0) {
-          rec.hits += 1;
-          rec.matchedTags.push(labelTag);
-        }
-      });
-      return candList.length > 0;
-    };
-
-    rawSeeds.forEach(sd => {
-      let matched = addCandList(t2a[sd.spaceKey] || t2a[sd.underKey], sd.spaceKey, sd.weight);
-      if (!matched) {
-        const aliasKey = resolveOfficialAliasKey(sd.spaceKey);
-        if (aliasKey) {
-          const alSpace = norm(aliasKey);
-          const alUnder = alSpace.replace(/\s+/g, '_');
-          matched = addCandList(t2a[alSpace] || t2a[alUnder], sd.spaceKey, sd.weight * 0.95);
-        }
-      }
-      if (!matched && sd.spaceKey.indexOf(' ') > 0) {
-        // Fallback to head word / sub-tokens of compound tags (e.g., 'blue bikini' -> 'bikini')
-        const parts = sd.spaceKey.split(/\s+/);
-        for (let i = parts.length - 1; i >= 0; i--) {
-          const p = parts[i];
-          if (p && p.length >= 3 && t2a[p]) {
-            addCandList(t2a[p], `${sd.spaceKey}→${p}`, sd.weight * 0.65);
-            break;
-          }
-        }
-      }
-    });
-
-    if (!artistMap.size) {
-      return `<div class="artist-rec-bar">
-        <div class="artist-rec-top">
-          <span class="artist-rec-title">✨ 按画面推荐画师 <span class="muted small">（当前已选标签暂无特定画师共现偏好，试试加入画风、光影或服饰细节词）</span></span>
-        </div>
-      </div>`;
-    }
-
-    const ranked = Array.from(artistMap.values()).map(r => {
-      const bonus = 1.0 + 0.3 * Math.max(0, r.hits - 1);
-      return { ...r, finalScore: r.rawScore * bonus };
-    }).sort((a, b) => b.finalScore - a.finalScore).slice(0, 12);
-
-    const chipsHtml = ranked.map(r => {
-      const enTag = '@' + r.name.replace(/_/g, ' ');
-      const k = norm(enTag);
-      const on = currentSelectedSetHas(k);
-      const prof = profiles[r.name] || profiles[r.name.replace(/\s+/g, '_')] || {};
-      const zh = (prof.zh || zhLookup(enTag) || '').trim();
-      const rawTop = Array.isArray(prof.topTags) ? prof.topTags : (Array.isArray(prof.top) ? prof.top : []);
-      const topStr = rawTop.length ? rawTop.slice(0, 6).map(x => {
-        if (x && typeof x === 'object') {
-          const enS = String(x.en || '').replace(/_/g, ' ');
-          return x.zh ? `${enS}(${x.zh})` : enS;
-        }
-        return String(x).replace(/_/g, ' ');
-      }).join(', ') : '';
-      const postCnt = prof.count || prof.posts || 0;
-      const tip = `命中画面词: [${r.matchedTags.join(', ')}] (综合契合度 ${r.finalScore.toFixed(2)})${postCnt ? ' ｜ 作品数: ' + postCnt : ''}${topStr ? ' ｜ 代表特征: ' + topStr : ''}`;
-      return `<button type="button" class="artist-rec-chip${on ? ' on' : ''}" data-en="${esc(enTag)}" data-sub="artist" title="${esc(tip)}">
-        <span>🎨 ${esc(enTag)}</span>
-        ${zh ? `<span class="muted small">(${esc(zh)})</span>` : ''}
-        <span class="artist-rec-badge">${r.hits}词共鸣</span>
-      </button>`;
-    }).join('');
-
-    return `<div class="artist-rec-bar">
-      <div class="artist-rec-top">
-        <span class="artist-rec-title">✨ 按当前已选画面智能推荐画师 <span class="muted small">（基于离线 tag_artist_cooc 多词共鸣加权：命中 ${artistMap.size} 位候选画师，展示 Top ${ranked.length}）</span></span>
-      </div>
-      <div class="artist-rec-list">${chipsHtml}</div>
-    </div>`;
+  function getOfflineRecApiBase() {
+    if (_recState.serverDown) return '';
+    const fs = window.PG_TAG_FS;
+    if (IS_HTML_EPHEMERAL && !(fs && fs.serverBase)) return '';
+    const base = (fs && fs.serverBase)
+      || window.__ACTIVE_SERVER_BASE__
+      || (typeof location !== 'undefined' && /^https?:$/.test(location.protocol) ? location.origin : '');
+    return base ? String(base).replace(/\/+$/, '') : '';
   }
 
-  function renderSidebarArtistRecommendations() {
-    const box = document.getElementById('artistRecBox');
-    const body = document.getElementById('artistRecBody');
-    const stat = document.getElementById('artistRecStat');
-    if (!box || !body) return;
-    const adb = window.__EXT_ARTIST_DB__;
-    if (!adb || !adb.tagToArtists || state.mode !== 'pos') {
-      box.hidden = true;
+  function ensureFallbackCoocScriptLoaded(cb) {
+    if (window.__EXT_COOC_TOP25__) {
+      if (typeof cb === 'function') cb();
       return;
     }
-    const profiles = adb.profiles || adb.artists || {};
-    const t2a = adb.tagToArtists;
+    if (_recState.coocFallbackLoading || typeof document === 'undefined') return;
+    _recState.coocFallbackLoading = true;
+    const sc = document.createElement('script');
+    sc.src = 'tags/_offline_db_/cooc-loader.js';
+    sc.async = true;
+    sc.onload = () => {
+      _recState.coocFallbackLoading = false;
+      if (typeof cb === 'function') cb();
+    };
+    sc.onerror = () => { _recState.coocFallbackLoading = false; };
+    document.head.appendChild(sc);
+  }
 
-    const rawSeeds = [];
-    const seenSeed = new Set();
+  function collectArtistSeeds() {
+    const seeds = [];
+    const seen = new Set();
     const pushSeed = (enRaw, weight) => {
       if (!enRaw) return;
-      const clean = norm(String(enRaw).replace(/^@+/, ''));
-      if (!clean || String(enRaw).trim().startsWith('@')) return;
-      if (/^(1girl|1boy|solo|masterpiece|best quality|best_quality|high quality|highres|absurdres|incredibly absurdres|very aesthetic|aesthetic|safe|nsfw|sensitive|questionable|explicit|general)$/.test(clean)) return;
-      if (!seenSeed.has(clean)) {
-        seenSeed.add(clean);
-        rawSeeds.push({ spaceKey: clean, underKey: clean.replace(/\s+/g, '_'), weight: weight || 1.0 });
+      const trimmed = String(enRaw).trim();
+      if (!trimmed || trimmed.startsWith('@')) return;
+      const clean = norm(trimmed.replace(/^@+/, ''));
+      if (!clean || _REC_NOISE_RE.test(clean) || seen.has(clean)) return;
+      seen.add(clean);
+      seeds.push({ tag: clean, spaceKey: clean, underKey: clean.replace(/\s+/g, '_'), weight: weight || 1.0 });
+    };
+    const activeSel = (state.sel || []).filter(it => it && it.en && !it.disabled);
+    const disabledKeys = new Set(
+      (state.sel || []).filter(it => it && it.en && it.disabled).map(it => norm(cleanArtistEn(it.en)))
+    );
+    // 1. 优先写入角色本体标签 (权重 1.15)，避免被 state.sel 里的默认 1.0 覆盖
+    (state.chars || []).forEach(ch => {
+      if (ch && ch.tag && !disabledKeys.has(norm(ch.tag))) pushSeed(ch.tag, 1.15);
+    });
+    // 2. 写入用户独立勾选的画面标签 (权重 1.0)
+    activeSel.forEach(it => {
+      if (!it.fromCharKey) pushSeed(it.en, 1.0);
+    });
+    // 3. 写入角色自带外观标签 (权重 0.85)
+    (state.chars || []).forEach(ch => {
+      (ch && ch.tags || []).forEach(ct => {
+        if (ct && !disabledKeys.has(norm(ct))) pushSeed(ct, 0.85);
+      });
+    });
+    activeSel.forEach(it => {
+      if (it.fromCharKey) pushSeed(it.en, 0.85);
+    });
+    return seeds;
+  }
+
+  function collectCoocSeeds() {
+    const seeds = [];
+    const seen = new Set();
+    const exclude = new Set();
+    const activeSel = (state.sel || []).filter(it => it && it.en && !it.disabled);
+    const disabledKeys = new Set(
+      (state.sel || []).filter(it => it && it.en && it.disabled).map(it => norm(cleanArtistEn(it.en)))
+    );
+    const push = (enRaw) => {
+      if (!enRaw) return;
+      const trimmed = String(enRaw).trim();
+      if (!trimmed || trimmed.startsWith('@')) return;
+      const clean = norm(trimmed);
+      if (!clean) return;
+      exclude.add(clean);
+      exclude.add(clean.replace(/\s+/g, '_'));
+      if (!seen.has(clean)) {
+        seen.add(clean);
+        seeds.push(clean);
       }
     };
-    (state.sel || []).forEach(it => {
-      if (it && it.en && !String(it.en).trim().startsWith('@')) pushSeed(it.en, 1.0);
-    });
     (state.chars || []).forEach(ch => {
-      if (ch && ch.tag) pushSeed(ch.tag, 1.15);
-      (ch && ch.tags || []).forEach(ct => pushSeed(ct, 0.85));
+      if (ch && ch.tag && !disabledKeys.has(norm(ch.tag))) push(ch.tag);
     });
+    activeSel.forEach(it => push(it.en));
+    return { seeds, exclude };
+  }
 
-    if (!rawSeeds.length) {
-      box.hidden = true;
-      return;
-    }
-
+  function computeLocalArtistFallback(artistSeeds, minCooc, showNsfw) {
+    const adb = window.__EXT_ARTIST_DB__;
+    if (!adb || !adb.tagToArtists || !artistSeeds.length) return null;
+    const profiles = adb.profiles || adb.artists || {};
+    const t2a = adb.tagToArtists;
     const artistMap = new Map();
+
     const addCandList = (candList, labelTag, weight) => {
       if (!Array.isArray(candList)) return false;
+      let hitAny = false;
       candList.forEach(entry => {
         const artName = entry[0];
         const score = Number(entry[1]) || 0;
+        const coocCnt = Number(entry[2]) || 0;
         if (!artName) return;
+        if (coocCnt > 0 && coocCnt < minCooc) return;
+        hitAny = true;
         const cleanArt = String(artName).replace(/_/g, ' ');
         let rec = artistMap.get(cleanArt);
         if (!rec) {
-          rec = { name: cleanArt, rawScore: 0, hits: 0, matchedTags: [] };
+          rec = { name: cleanArt, rawKey: String(artName), rawScore: 0, coocCount: 0, hits: 0, matchedTags: [] };
           artistMap.set(cleanArt, rec);
         }
         rec.rawScore += score * weight;
+        rec.coocCount += coocCnt;
         if (rec.matchedTags.indexOf(labelTag) < 0) {
           rec.hits += 1;
           rec.matchedTags.push(labelTag);
         }
       });
-      return candList.length > 0;
+      return hitAny;
     };
 
-    rawSeeds.forEach(sd => {
+    artistSeeds.forEach(sd => {
       let matched = addCandList(t2a[sd.spaceKey] || t2a[sd.underKey], sd.spaceKey, sd.weight);
       if (!matched) {
         const aliasKey = resolveOfficialAliasKey(sd.spaceKey);
@@ -4037,7 +4170,7 @@ DESC_MAP.clear();
         const parts = sd.spaceKey.split(/\s+/);
         for (let i = parts.length - 1; i >= 0; i--) {
           const p = parts[i];
-          if (p && p.length >= 3 && t2a[p]) {
+          if (p && p.length >= 3 && !_REC_NOISE_RE.test(p) && t2a[p]) {
             addCandList(t2a[p], `${sd.spaceKey}→${p}`, sd.weight * 0.65);
             break;
           }
@@ -4045,120 +4178,546 @@ DESC_MAP.clear();
       }
     });
 
-    if (!artistMap.size) {
-      box.hidden = true;
-      return;
-    }
+    const ranked = Array.from(artistMap.values())
+      .map(r => {
+        const bonus = 1.0 + 0.3 * Math.max(0, r.hits - 1);
+        return { ...r, finalScore: r.rawScore * bonus };
+      })
+      .sort((a, b) => b.finalScore - a.finalScore);
 
-    const ranked = Array.from(artistMap.values()).map(r => {
-      const bonus = 1.0 + 0.3 * Math.max(0, r.hits - 1);
-      return { ...r, finalScore: r.rawScore * bonus };
-    }).sort((a, b) => b.finalScore - a.finalScore).slice(0, 25);
-
-    box.hidden = false;
-    if (typeof state._recOpenPanel === 'undefined') state._recOpenPanel = '';
-    box.classList.toggle('collapsed', state._recOpenPanel !== 'artist');
-    if (stat) stat.textContent = `（Top ${ranked.length}）`;
-
-    body.innerHTML = ranked.map(r => {
-      const enTag = '@' + r.name.replace(/_/g, ' ');
-      const k = norm(enTag);
-      const on = currentSelectedSetHas(k);
-      const prof = profiles[r.name] || profiles[r.name.replace(/\s+/g, '_')] || {};
-      const zh = (prof.zh || zhLookup(enTag) || '').trim();
-      const matchedReadable = r.matchedTags.map(mt => {
-        const mz = zhLookup(mt.split('→')[0]);
-        return mz ? `${mt}(${mz})` : mt;
-      }).join('、');
+    const maxArtistSc = ranked.length ? Math.max(ranked[0].finalScore || 0, 0.45) : 0.45;
+    const artists = ranked.slice(0, 60).map(r => {
+      const prof = profiles[r.rawKey] || profiles[r.name] || profiles[r.name.replace(/\s+/g, '_')] || {};
       const rawTop = Array.isArray(prof.topTags) ? prof.topTags : (Array.isArray(prof.top) ? prof.top : []);
-      const topStr = rawTop.length ? rawTop.slice(0, 5).map(x => {
-        if (x && typeof x === 'object') {
-          const enS = String(x.en || '').replace(/_/g, ' ');
-          return x.zh ? `${enS}(${x.zh})` : enS;
+      const topTags = [];
+      for (let i = 0; i < rawTop.length; i++) {
+        const x = rawTop[i];
+        let enS = '';
+        let zhS = '';
+        let nsfwF = false;
+        if (Array.isArray(x)) {
+          enS = String(x[0] || '').replace(/_/g, ' ').trim();
+          zhS = String(x[1] || '').trim();
+          nsfwF = Number(x[2] || 0) === 1;
+        } else if (x && typeof x === 'object') {
+          enS = String(x.en || '').replace(/_/g, ' ').trim();
+          zhS = String(x.zh || '').trim();
+          nsfwF = !!x.nsfw;
+        } else if (x) {
+          enS = String(x).replace(/_/g, ' ').trim();
         }
-        return String(x).replace(/_/g, ' ');
-      }).join(', ') : '';
-      const tip = `对应画面词 (${r.hits}个): ${matchedReadable} ｜ 契合度: ${r.finalScore.toFixed(2)}${topStr ? ' ｜ 代表特征: ' + topStr : ''}`;
-      return `<button type="button" class="artist-rec-chip${on ? ' on' : ''}" data-side-artist="${esc(enTag)}" data-hover-tip="${esc(tip)}" title="${esc(tip)}">
-        <span>🎨 ${esc(enTag)}</span>
-        ${state.showZh && zh ? `<span class="muted small">(${esc(zh)})</span>` : ''}
-        <span class="artist-rec-badge">${r.hits}词</span>
-      </button>`;
-    }).join('');
+        if (!enS) continue;
+        if (!showNsfw && (nsfwF || isNsfwTag(enS, tagCatOf(enS) || ''))) continue;
+        topTags.push({ en: enS, zh: zhS });
+        if (topTags.length >= 8) break;
+      }
+      return {
+        artist: '@' + r.name.replace(/_/g, ' '),
+        zh: (prof.zh || '').trim(),
+        posts: prof.count || prof.posts || 0,
+        coocCount: r.coocCount,
+        score: Number(r.finalScore.toFixed(4)),
+        pct: Number(Math.min(1.0, r.finalScore / maxArtistSc).toFixed(4)),
+        hits: r.hits,
+        matchedTags: r.matchedTags,
+        topTags,
+      };
+    });
+    return { engine: 'js-fallback', totalArtists: ranked.length, artists };
   }
 
-  function renderCoocRecommendations() {
-    renderSidebarArtistRecommendations();
-    const box = document.getElementById('coocRecBox');
-    const body = document.getElementById('coocRecBody');
-    const stat = document.getElementById('coocRecStat');
-    if (!box || !body) return;
+  function computeLocalCoocFallback(seeds, excludeSet, showNsfw) {
     const coocDb = window.__EXT_COOC_TOP25__;
-    if (!coocDb || state.mode !== 'pos') {
-      box.hidden = true;
-      return;
-    }
-    const selList = state.sel || [];
-    if (!selList.length) {
-      box.hidden = true;
-      return;
-    }
-    const selKeysUnder = new Set();
-    const selKeysSpace = new Set();
-    selList.forEach(it => {
-      const k = norm(cleanArtistEn(it.en));
-      if (k) {
-        selKeysSpace.add(k);
-        selKeysUnder.add(k.replace(/\s+/g, '_'));
-      }
-    });
-
+    if (!coocDb || !seeds.length) return null;
     const candScores = new Map();
-    selList.forEach(it => {
-      const seedSpace = norm(cleanArtistEn(it.en));
+    seeds.forEach(seedSpace => {
       const seedUnder = seedSpace.replace(/\s+/g, '_');
-      const neighbors = coocDb[seedUnder] || coocDb[seedSpace];
+      let neighbors = coocDb[seedSpace] || coocDb[seedUnder];
+      if (!Array.isArray(neighbors)) {
+        const aliasKey = resolveOfficialAliasKey(seedSpace);
+        if (aliasKey) {
+          const alSp = norm(aliasKey);
+          neighbors = coocDb[alSp] || coocDb[alSp.replace(/\s+/g, '_')];
+        }
+      }
       if (!Array.isArray(neighbors)) return;
-      neighbors.forEach(([nbTag, npmi]) => {
+      neighbors.forEach(pair => {
+        if (!Array.isArray(pair) || pair.length < 2) return;
+        const nbTag = pair[0];
+        const npmi = Number(pair[1]) || 0;
+        const cntRaw = Number(pair[2]) || 0;
         const nbSpace = norm(String(nbTag).replace(/_/g, ' '));
-        if (!nbSpace || selKeysSpace.has(nbSpace) || selKeysUnder.has(nbTag)) return;
+        if (!nbSpace || excludeSet.has(nbSpace) || excludeSet.has(nbTag)) return;
         const sid = tagCatOf(nbSpace) || '';
-        if (state.showNsfw === false && isNsfwTag(nbSpace, sid)) return;
+        if (!showNsfw && isNsfwTag(nbSpace, sid)) return;
         let entry = candScores.get(nbSpace);
         if (!entry) {
-          entry = { en: nbSpace, rawScore: 0, hits: 0, sources: [] };
+          entry = { tag: nbSpace, rawScore: 0, coocCount: 0, hits: 0, sources: [] };
           candScores.set(nbSpace, entry);
         }
-        entry.rawScore += Number(npmi) || 0;
+        entry.rawScore += npmi;
+        entry.coocCount += cntRaw;
         entry.hits += 1;
-        if (entry.sources.length < 4) entry.sources.push(seedSpace);
+        if (entry.sources.length < 4 && entry.sources.indexOf(seedSpace) < 0) entry.sources.push(seedSpace);
       });
     });
 
-    if (!candScores.size) {
-      box.hidden = true;
+    const ranked = Array.from(candScores.values())
+      .map(e => ({ ...e, finalScore: e.rawScore * (1 + 0.25 * (e.hits - 1)) }))
+      .sort((a, b) => b.finalScore - a.finalScore);
+    const maxSc = ranked.length ? Math.max(ranked[0].finalScore || 0, 0.45) : 0.45;
+    const recommendations = ranked.slice(0, 100).map(e => ({
+      tag: e.tag,
+      cn: zhLookup(e.tag) || '',
+      category: 'General',
+      nsfw: false,
+      score: Number(e.finalScore.toFixed(4)),
+      normScore: Number(Math.min(1.0, e.finalScore / maxSc).toFixed(4)),
+      coocCount: e.coocCount,
+      postCount: 0,
+      hits: e.hits,
+      sources: e.sources,
+      wiki: '',
+    }));
+    return {
+      engine: 'js-fallback',
+      totalCandidates: ranked.length,
+      categoryCounts: { General: ranked.length, Character: 0, Copyright: 0 },
+      recommendations,
+      groups: [],
+    };
+  }
+
+  function formatRecSourceInline(list) {
+    if (!Array.isArray(list) || !list.length) return '';
+    return list.map(raw => {
+      const base = String(raw || '').split('→')[0].trim();
+      if (!base) return '';
+      if (state.showZh) {
+        const z = (zhLookup(base) || '').trim();
+        if (z) return z;
+      }
+      return base;
+    }).filter(Boolean).join('、');
+  }
+
+  function formatRecSourceDetailed(list) {
+    if (!Array.isArray(list) || !list.length) return '';
+    return list.map(raw => {
+      const s = String(raw || '').trim();
+      const base = s.split('→')[0].trim();
+      const z = (zhLookup(base) || '').trim();
+      return z ? `${s}(${z})` : s;
+    }).join('、');
+  }
+
+  function formatCompactCount(cnt) {
+    const n = Number(cnt || 0);
+    if (!n) return '';
+    if (n >= 10000) return `${Math.round(n / 1000)}k`;
+    if (n >= 1000) return `${(n / 1000).toFixed(1)}k`;
+    return String(n);
+  }
+
+  function syncRecDrawerUI() {
+    const layoutEl = document.querySelector('.layout');
+    const barEl = document.getElementById('recTriggerBar');
+    const drawerEl = document.getElementById('recFlyoutDrawer');
+    const titleEl = document.getElementById('recFlyoutTitle');
+    const coocBtn = document.getElementById('coocRecToggle');
+    const artBtn = document.getElementById('artistRecToggle');
+
+    const { seeds: coocSeeds } = collectCoocSeeds();
+    const artistSeeds = collectArtistSeeds();
+    const hasAnySeeds = state.mode === 'pos' && (coocSeeds.length > 0 || artistSeeds.length > 0);
+
+    if (barEl) barEl.hidden = !hasAnySeeds;
+
+    if (!state.rightSidebarOpen || !hasAnySeeds) {
+      state._recOpenPanel = '';
+    }
+    const mode = (state._recOpenPanel === 'cooc' || state._recOpenPanel === 'artist') ? state._recOpenPanel : '';
+    const isOpen = !!state.rightSidebarOpen && hasAnySeeds && !!mode;
+
+    if (layoutEl) {
+      layoutEl.classList.toggle('rec-drawer-open', isOpen);
+    }
+    if (drawerEl) {
+      drawerEl.setAttribute('data-mode', mode);
+      drawerEl.setAttribute('aria-hidden', isOpen ? 'false' : 'true');
+      try { drawerEl.inert = !isOpen; } catch (e) {}
+    }
+    if (titleEl && mode) {
+      titleEl.textContent = mode === 'artist' ? '🎨 画师风格推荐' : '🔗 智能关联推荐';
+    }
+    if (coocBtn) coocBtn.classList.toggle('active', isOpen && mode === 'cooc');
+    if (artBtn) artBtn.classList.toggle('active', isOpen && mode === 'artist');
+  }
+
+  function paintActiveRecFlyout() {
+    syncRecDrawerUI();
+    const mode = state._recOpenPanel;
+    if (!state.rightSidebarOpen || (mode !== 'cooc' && mode !== 'artist')) return;
+    if (mode === 'artist') {
+      paintArtistFlyout(_recState.artistData);
+    } else {
+      paintCoocFlyout(_recState.coocData);
+    }
+  }
+
+  function paintArtistFlyout(data) {
+    const toolbar = document.getElementById('recFlyoutToolbar');
+    const body = document.getElementById('recFlyoutBody');
+    const foot = document.getElementById('recFlyoutFoot');
+    if (!toolbar || !body || !foot) return;
+
+    toolbar.innerHTML = `<div class="rec-pill-group">
+      ${[3, 5, 10].map(v => `<button type="button" class="rec-pill${_recState.artistMinCooc === v ? ' on' : ''}" data-art-min-cooc="${v}" title="单个标签与画师的最小共现作品数">共现≥${v}</button>`).join('')}
+    </div><span class="rec-sort-hint">按契合度降序</span>`;
+
+    const artistSeeds = collectArtistSeeds();
+    if (!artistSeeds.length) {
+      body.innerHTML = '<div class="rec-empty-hint">当前已选多为通用基础词，勾选角色、服饰、画风或场景词即可匹配契合画师。</div>';
+      foot.hidden = true;
+      foot.innerHTML = '';
       return;
     }
 
-    const topRecs = Array.from(candScores.values())
-      .map(e => ({ ...e, finalScore: e.rawScore * (1 + 0.25 * (e.hits - 1)) }))
-      .sort((a, b) => b.finalScore - a.finalScore)
-      .slice(0, 25);
+    if (!data) {
+      body.innerHTML = '<div class="rec-empty-hint">正在计算契合画师…</div>';
+      foot.hidden = true;
+      foot.innerHTML = '';
+      return;
+    }
 
-    box.hidden = false;
-    if (typeof state._recOpenPanel === 'undefined') state._recOpenPanel = '';
-    box.classList.toggle('collapsed', state._recOpenPanel !== 'cooc');
-    if (stat) stat.textContent = `（Top ${topRecs.length}）`;
+    const list = Array.isArray(data.artists) ? data.artists.slice() : [];
+    if (!list.length) {
+      body.innerHTML = '<div class="rec-empty-hint">当前共现门槛下暂无匹配画师，可尝试调低到「共现≥3」或补充更多画面细节词。</div>';
+      foot.hidden = true;
+      foot.innerHTML = '';
+      return;
+    }
 
-    body.innerHTML = topRecs.map(r => {
-      const zh = zhLookup(r.en) || '';
-      const tip = `与已选 [${r.sources.join(', ')}] 高频共现 (NPMI 关联度 ${r.finalScore.toFixed(2)}) · 点击直接加入正向提示词`;
-      return `<button type="button" class="cooc-chip" data-cooc-add="${esc(r.en)}" title="${esc(tip)}">
-        <span class="cooc-plus">＋</span>
-        <span class="cooc-en">${esc(r.en)}</span>
-        ${state.showZh && zh ? `<span class="cooc-zh">(${esc(zh)})</span>` : ''}
+    // 严格按契合度降序排列，保证展示分值与排序完全一致
+    list.sort((a, b) => (Number(b.score) || 0) - (Number(a.score) || 0));
+    const maxSc = Math.max(Number(list[0].score) || 0, 0.45);
+
+    const totalPages = Math.max(1, Math.ceil(list.length / _recState.artistPageSize));
+    if (_recState.artistPage > totalPages) _recState.artistPage = totalPages;
+    if (_recState.artistPage < 1) _recState.artistPage = 1;
+    const start = (_recState.artistPage - 1) * _recState.artistPageSize;
+    const pageList = list.slice(start, start + _recState.artistPageSize);
+
+    body.innerHTML = pageList.map(r => {
+      const enTag = String(r.artist || '').startsWith('@') ? String(r.artist) : ('@' + String(r.artist || ''));
+      const k = norm(enTag);
+      const on = currentSelectedSetHas(k);
+      const zh = (r.zh || zhLookup(enTag) || '').trim();
+      const matchedInline = formatRecSourceInline(r.matchedTags || []);
+      const matchedDetailed = formatRecSourceDetailed(r.matchedTags || []);
+      const topFormatted = formatArtistTopTagsList(r.topTags || [], 6);
+      const topStr = topFormatted.join(', ');
+      const pctVal = Math.max(1, Math.min(100, Math.round((Number(r.score || 0) / maxSc) * 100)));
+      const scoreCls = pctVal >= 75 ? 'hi' : (pctVal >= 45 ? 'mid' : '');
+      const postCnt = Number(r.posts || 0);
+      const tip = `契合词 (${r.hits || 1}个): ${matchedDetailed} ｜ 契合度: ${pctVal}% (综合分 ${Number(r.score || 0).toFixed(2)})${postCnt ? ' ｜ 作品数: ' + postCnt.toLocaleString() : ''}${topStr ? ' ｜ 代表特征: ' + topStr : ''}`;
+      return `<button type="button" class="rec-row artist-row${on ? ' on' : ''}" data-side-artist="${esc(enTag)}" data-hover-tip="${esc(tip)}" title="${esc(tip)}">
+        <span class="rec-row-main">
+          <span class="rec-row-top">
+            <span class="rec-row-plus">${on ? '✓' : '🎨'}</span>
+            <span class="rec-row-en">${esc(enTag)}</span>
+            ${state.showZh && zh ? `<span class="rec-row-zh">${esc(zh)}</span>` : ''}
+          </span>
+          <span class="rec-row-sub"><span class="rec-row-sub-lbl">契合：</span>${esc(matchedInline || '当前画面')}</span>
+        </span>
+        <span class="rec-row-right">
+          ${(r.hits || 0) >= 2 ? `<span class="rec-hit-dot">${r.hits}词</span>` : ''}
+          <span class="rec-score-pill ${scoreCls}">${pctVal}%</span>
+        </span>
       </button>`;
     }).join('');
+
+    if (totalPages > 1) {
+      foot.hidden = false;
+      foot.innerHTML = `<button type="button" class="rec-pager-btn" data-art-page="${_recState.artistPage - 1}"${_recState.artistPage <= 1 ? ' disabled' : ''}>‹ 上一页</button>
+        <span class="rec-pager-info">${_recState.artistPage} / ${totalPages}</span>
+        <button type="button" class="rec-pager-btn" data-art-page="${_recState.artistPage + 1}"${_recState.artistPage >= totalPages ? ' disabled' : ''}>下一页 ›</button>`;
+    } else {
+      foot.hidden = true;
+      foot.innerHTML = '';
+    }
+  }
+
+  function paintCoocFlyout(data) {
+    const toolbar = document.getElementById('recFlyoutToolbar');
+    const body = document.getElementById('recFlyoutBody');
+    const foot = document.getElementById('recFlyoutFoot');
+    if (!toolbar || !body || !foot) return;
+
+    if (!data) {
+      toolbar.innerHTML = '';
+      body.innerHTML = '<div class="rec-empty-hint">正在计算关联推荐…</div>';
+      foot.hidden = true;
+      foot.innerHTML = '';
+      return;
+    }
+
+    const isFull = data.engine === 'sqlite-full';
+    const recs = Array.isArray(data.recommendations) ? data.recommendations.slice() : [];
+    const groups = Array.isArray(data.groups) ? data.groups : [];
+    const catCounts = data.categoryCounts || {};
+
+    if (!isFull && _recState.coocTab !== 'General') {
+      _recState.coocTab = 'General';
+    }
+    if (_recState.coocTab === 'groups' && !groups.length) {
+      _recState.coocTab = 'General';
+    }
+
+    if (isFull) {
+      const tabs = [
+        ['General', '通用', catCounts.General || 0],
+        ['Character', '角色', catCounts.Character || 0],
+        ['Copyright', '作品', catCounts.Copyright || 0],
+      ];
+      if (groups.length) tabs.push(['groups', '分组', groups.length]);
+      toolbar.innerHTML = `<div class="rec-pill-group">
+        ${tabs.map(([k, lbl, ct]) => `<button type="button" class="rec-pill${_recState.coocTab === k ? ' on' : ''}" data-cooc-tab="${k}">${lbl}${ct > 0 ? `<span class="rec-pill-ct">${ct}</span>` : ''}</button>`).join('')}
+      </div>`;
+    } else {
+      toolbar.innerHTML = '<span class="rec-sort-hint">按关联度降序</span>';
+    }
+
+    if (_recState.coocTab === 'groups' && groups.length) {
+      const initKey = (_recState.coocKey || '').split('::')[0];
+      if (_recState.coocGroupsInitKey !== initKey) {
+        _recState.coocGroupsInitKey = initKey;
+        _recState.coocOpenGroups = new Set([groups[0].group]);
+      }
+      body.innerHTML = `<div class="rec-groups-list">${groups.map(g => {
+        const opened = _recState.coocOpenGroups.has(g.group);
+        const srcInline = formatRecSourceInline(g.sources || []);
+        const srcDetailed = formatRecSourceDetailed(g.sources || []);
+        const tagsHtml = opened ? `<div class="rec-group-tags">${(g.tags || []).map(t => {
+          const zh = (zhLookup(t.tag) || t.cn || '').trim();
+          const catCls = t.category === 'Character' ? ' cat-char' : (t.category === 'Copyright' ? ' cat-copy' : '');
+          const pcShort = formatCompactCount(t.postCount);
+          const pcStr = t.postCount ? ` ｜ 热度: ${Number(t.postCount).toLocaleString()}` : '';
+          const wikiStr = t.wiki ? ` ｜ ${t.wiki}` : '';
+          const tip = `同类分组「${g.cn}」· 关联词: ${srcDetailed}${pcStr}${wikiStr}`;
+          return `<button type="button" class="rec-row${catCls}" data-cooc-add="${esc(t.tag)}" data-hover-tip="${esc(tip)}" title="${esc(tip)}">
+            <span class="rec-row-main">
+              <span class="rec-row-top">
+                <span class="rec-row-plus">＋</span>
+                <span class="rec-row-en">${esc(t.tag)}</span>
+                ${state.showZh && zh ? `<span class="rec-row-zh">${esc(zh)}</span>` : ''}
+              </span>
+              <span class="rec-row-sub"><span class="rec-row-sub-lbl">关联：</span>${esc(srcInline || g.cn || '')}</span>
+            </span>
+            ${pcShort ? `<span class="rec-row-right"><span class="rec-score-pill">${esc(pcShort)}</span></span>` : ''}
+          </button>`;
+        }).join('')}</div>` : '';
+        return `<div class="rec-group-card">
+          <button type="button" class="rec-group-head" data-rec-group-toggle="${esc(g.group)}">
+            <span class="rec-group-head-name">${opened ? '▾' : '▸'} ${esc(g.cn || g.group)}</span>
+            <span class="rec-group-meta">${(g.tags || []).length} 词 · 关联 ${g.hitCount || 1}</span>
+          </button>
+          ${tagsHtml}
+        </div>`;
+      }).join('')}</div>`;
+      foot.hidden = true;
+      foot.innerHTML = '';
+      return;
+    }
+
+    if (!recs.length) {
+      body.innerHTML = '<div class="rec-empty-hint">当前分类下暂无关联推荐词，可点击上方其他分类标签切换。</div>';
+      foot.hidden = true;
+      foot.innerHTML = '';
+      return;
+    }
+
+    recs.sort((a, b) => (Number(b.score) || 0) - (Number(a.score) || 0));
+    const maxSc = Math.max(Number(recs[0].score) || 0, 0.45);
+
+    const totalPages = Math.max(1, Math.ceil(recs.length / _recState.coocPageSize));
+    if (_recState.coocPage > totalPages) _recState.coocPage = totalPages;
+    if (_recState.coocPage < 1) _recState.coocPage = 1;
+    const start = (_recState.coocPage - 1) * _recState.coocPageSize;
+    const pageList = recs.slice(start, start + _recState.coocPageSize);
+
+    body.innerHTML = pageList.map(r => {
+      const zh = (zhLookup(r.tag) || r.cn || '').trim();
+      const catCls = r.category === 'Character' ? ' cat-char' : (r.category === 'Copyright' ? ' cat-copy' : '');
+      const pctVal = Math.max(1, Math.min(100, Math.round((Number(r.score || 0) / maxSc) * 100)));
+      const scoreCls = pctVal >= 75 ? 'hi' : (pctVal >= 45 ? 'mid' : '');
+      const srcInline = formatRecSourceInline(r.sources || []);
+      const srcDetailed = formatRecSourceDetailed(r.sources || []);
+      const coocStr = r.coocCount ? ` ｜ 共现: ${Number(r.coocCount).toLocaleString()}` : '';
+      const wikiStr = r.wiki ? ` ｜ ${r.wiki}` : '';
+      const tip = `关联已选词: ${srcDetailed} ｜ 关联度: ${pctVal}% (NPMI ${Number(r.score || 0).toFixed(2)})${coocStr}${wikiStr} · 点击直接加入正向提示词`;
+      return `<button type="button" class="rec-row${catCls}" data-cooc-add="${esc(r.tag)}" data-hover-tip="${esc(tip)}" title="${esc(tip)}">
+        <span class="rec-row-main">
+          <span class="rec-row-top">
+            <span class="rec-row-plus">＋</span>
+            <span class="rec-row-en">${esc(r.tag)}</span>
+            ${state.showZh && zh ? `<span class="rec-row-zh">${esc(zh)}</span>` : ''}
+          </span>
+          <span class="rec-row-sub"><span class="rec-row-sub-lbl">关联：</span>${esc(srcInline)}</span>
+        </span>
+        <span class="rec-row-right">
+          ${(r.hits || 0) >= 2 ? `<span class="rec-hit-dot">${r.hits}词</span>` : ''}
+          <span class="rec-score-pill ${scoreCls}">${pctVal}%</span>
+        </span>
+      </button>`;
+    }).join('');
+
+    if (totalPages > 1) {
+      foot.hidden = false;
+      foot.innerHTML = `<button type="button" class="rec-pager-btn" data-cooc-page="${_recState.coocPage - 1}"${_recState.coocPage <= 1 ? ' disabled' : ''}>‹ 上一页</button>
+        <span class="rec-pager-info">${_recState.coocPage} / ${totalPages}</span>
+        <button type="button" class="rec-pager-btn" data-cooc-page="${_recState.coocPage + 1}"${_recState.coocPage >= totalPages ? ' disabled' : ''}>下一页 ›</button>`;
+    } else {
+      foot.hidden = true;
+      foot.innerHTML = '';
+    }
+  }
+
+  function renderSidebarArtistRecommendations(forceRefresh) {
+    syncRecDrawerUI();
+    if (state.mode !== 'pos') return;
+    const artistSeeds = collectArtistSeeds();
+    if (!artistSeeds.length) {
+      _recState.artistKey = '';
+      _recState.artistData = null;
+      if (state._recOpenPanel === 'artist') paintArtistFlyout(null);
+      return;
+    }
+    const showNsfw = !!state.showNsfw;
+    const key = artistSeeds.map(s => `${s.tag}:${s.weight}`).join('|') + `::${_recState.artistMinCooc}::${showNsfw ? 1 : 0}`;
+    if (!forceRefresh && _recState.artistKey === key && _recState.artistData) {
+      if (state._recOpenPanel === 'artist') paintArtistFlyout(_recState.artistData);
+      return;
+    }
+    if (_recState.artistKey !== key) {
+      _recState.artistPage = 1;
+    }
+    _recState.artistKey = key;
+
+    const apiBase = getOfflineRecApiBase();
+    if (!apiBase) {
+      const localData = computeLocalArtistFallback(artistSeeds, _recState.artistMinCooc, showNsfw);
+      _recState.artistData = localData;
+      if (state._recOpenPanel === 'artist') paintArtistFlyout(localData);
+      return;
+    }
+
+    if (_recState.artistTimer) clearTimeout(_recState.artistTimer);
+    const seq = ++_recState.artistReqSeq;
+    _recState.artistTimer = setTimeout(async () => {
+      try {
+        const resp = await fetch(apiBase + '/api/offline/recommend-artists', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({
+            tags: artistSeeds.map(s => ({ tag: s.tag, weight: s.weight })),
+            topK: 60,
+            minCooc: _recState.artistMinCooc,
+            showNsfw,
+          }),
+        });
+        if (!resp || !resp.ok) throw new Error('HTTP ' + (resp ? resp.status : 0));
+        const data = await resp.json();
+        if (seq !== _recState.artistReqSeq) return;
+        if (data && data.ok) {
+          _recState.artistData = data;
+          if (state._recOpenPanel === 'artist') paintArtistFlyout(data);
+          return;
+        }
+        throw new Error('bad payload');
+      } catch (e) {
+        if (seq !== _recState.artistReqSeq) return;
+        const localData = computeLocalArtistFallback(artistSeeds, _recState.artistMinCooc, showNsfw);
+        _recState.artistData = localData;
+        if (state._recOpenPanel === 'artist') paintArtistFlyout(localData);
+      }
+    }, forceRefresh ? 10 : 75);
+  }
+
+  function renderCoocRecommendations(forceRefresh) {
+    renderSidebarArtistRecommendations(forceRefresh);
+    syncRecDrawerUI();
+    if (state.mode !== 'pos') return;
+    const { seeds, exclude } = collectCoocSeeds();
+    if (!seeds.length) {
+      _recState.coocKey = '';
+      _recState.coocData = null;
+      if (state._recOpenPanel === 'cooc') paintCoocFlyout(null);
+      return;
+    }
+    const showNsfw = !!state.showNsfw;
+    const queryCat = (_recState.coocTab === 'Character' || _recState.coocTab === 'Copyright') ? _recState.coocTab : 'General';
+    const key = seeds.join('|') + `::${queryCat}::${showNsfw ? 1 : 0}`;
+    if (!forceRefresh && _recState.coocKey === key && _recState.coocData) {
+      if (state._recOpenPanel === 'cooc') paintCoocFlyout(_recState.coocData);
+      return;
+    }
+    if (_recState.coocKey !== key) {
+      _recState.coocPage = 1;
+    }
+    _recState.coocKey = key;
+
+    const apiBase = getOfflineRecApiBase();
+    if (!apiBase) {
+      if (!window.__EXT_COOC_TOP25__) {
+        ensureFallbackCoocScriptLoaded(() => renderCoocRecommendations(true));
+        return;
+      }
+      const localData = computeLocalCoocFallback(seeds, exclude, showNsfw);
+      _recState.coocData = localData;
+      if (state._recOpenPanel === 'cooc') paintCoocFlyout(localData);
+      return;
+    }
+
+    if (_recState.coocTimer) clearTimeout(_recState.coocTimer);
+    const seq = ++_recState.coocReqSeq;
+    _recState.coocTimer = setTimeout(async () => {
+      try {
+        const resp = await fetch(apiBase + '/api/offline/recommend', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({
+            tags: seeds,
+            topK: 100,
+            showNsfw,
+            categories: [queryCat],
+            includeGroups: true,
+          }),
+        });
+        if (!resp || !resp.ok) throw new Error('HTTP ' + (resp ? resp.status : 0));
+        const data = await resp.json();
+        if (seq !== _recState.coocReqSeq) return;
+        if (data && data.ok) {
+          _recState.coocData = data;
+          if (state._recOpenPanel === 'cooc') paintCoocFlyout(data);
+          return;
+        }
+        throw new Error('bad payload');
+      } catch (e) {
+        if (seq !== _recState.coocReqSeq) return;
+        if (!window.__EXT_COOC_TOP25__) {
+          ensureFallbackCoocScriptLoaded(() => {
+            const fb = computeLocalCoocFallback(seeds, exclude, showNsfw);
+            _recState.coocData = fb;
+            if (state._recOpenPanel === 'cooc') paintCoocFlyout(fb);
+          });
+          return;
+        }
+        const localData = computeLocalCoocFallback(seeds, exclude, showNsfw);
+        _recState.coocData = localData;
+        if (state._recOpenPanel === 'cooc') paintCoocFlyout(localData);
+      }
+    }, forceRefresh ? 10 : 75);
   }
 
   function renderGrid() {
@@ -4167,8 +4726,12 @@ DESC_MAP.clear();
     const qLow = q.toLowerCase();
     const lower = norm(q);
     const lowerClean = norm(cleanArtistEn(q));
+    if (!state.showNsfw && isNsfwMappedCat(state.cat)) {
+      state.cat = 'all';
+      state.nsfwNavOpen = false;
+    }
     const qTokens = lowerClean ? lowerClean.split(/\s+/).filter(Boolean) : [];
-    const allowNsfwSearch = (state.showNsfw !== false);
+    const allowNsfwSearch = !!state.showNsfw;
     let html = '';
     let count = 0;
 
@@ -4374,7 +4937,7 @@ DESC_MAP.clear();
         </div>`;
       if (isTagExp) {
         html += `<div class="sub-sec-body">`;
-        const visibleHits = state.showNsfw !== false ? hits : hits.filter(h => !isNsfwTag(h.t.en, h.subId, h.t));
+        const visibleHits = state.showNsfw ? hits : hits.filter(h => !isNsfwTag(h.t.en, h.subId, h.t));
         if (!visibleHits.length) {
           html += `<div class="muted" style="padding:10px 4px">${hits.length ? '已隐藏 NSFW (橙/红) 标签' : '没有匹配的提示词'}</div>`;
         } else {
@@ -4485,7 +5048,7 @@ DESC_MAP.clear();
         </div>`;
       if (isTagExp) {
         html += `<div class="sub-sec-body">`;
-        const visibleFavTags = state.showNsfw !== false ? favTagItems : favTagItems.filter(t => !isNsfwTag(t.en, tagCatOf(t.en), t));
+        const visibleFavTags = state.showNsfw ? favTagItems : favTagItems.filter(t => !isNsfwTag(t.en, tagCatOf(t.en), t));
         if (!visibleFavTags.length) {
           html += `<div class="muted" style="padding:10px 4px">${favTagItems.length ? '已隐藏 NSFW (橙/红) 标签' : '还没有收藏的常规标签（在任意标签上点击右键可收藏 ★）'}</div>`;
         } else {
@@ -4534,7 +5097,7 @@ DESC_MAP.clear();
         </div>`;
       if (isTagExp) {
         html += `<div class="sub-sec-body">`;
-        const visibleRecTags = state.showNsfw !== false ? regTagItems : regTagItems.filter(t => !isNsfwTag(t.en, tagCatOf(t.en), t));
+        const visibleRecTags = state.showNsfw ? regTagItems : regTagItems.filter(t => !isNsfwTag(t.en, tagCatOf(t.en), t));
         if (!visibleRecTags.length) {
           html += `<div class="muted" style="padding:10px 4px">${regTagItems.length ? '已隐藏 NSFW (橙/红) 标签' : '还没有最近使用的常规标签'}</div>`;
         } else {
@@ -4610,7 +5173,7 @@ DESC_MAP.clear();
         if (isExp) {
           html += `<div class="sub-sec-body">`;
           (tc.tags || []).forEach(t => {
-            if (state.showNsfw === false && isNsfwTag(t.en, tc.id, t)) return;
+            if (!state.showNsfw && isNsfwTag(t.en, tc.id, t)) return;
             html += chipHTML(t, { custom: true, subId: tc.id });
           });
           html += `<button type="button" class="chip chip-add" data-sub-add-tag="${esc(tc.id)}" title="在此小分类末尾新增提示词">＋ 新增</button>`;
@@ -4970,7 +5533,7 @@ DESC_MAP.clear();
           ${it.w && Math.abs(it.w - 1) > 0.001 ? `<span class="sel-w">×${fmtW(it.w)}</span>` : ''}
           <button type="button" data-act="dec" title="权重 -0.05">−</button>
           <button type="button" data-act="inc" title="权重 +0.05">＋</button>
-          <button type="button" class="lock ${it.locked ? 'lock-on' : ''}" data-act="lock" title="${it.locked ? '已固定：随机抽取时自动扣减所属分类抽取名额；点击取消固定' : '固定该标签：随机抽取时自动扣减所属分类抽取名额，避免重复抽取同分类'}">${it.locked ? lockSvgOn : lockSvgOff}</button>
+          <button type="button" class="lock ${it.locked ? 'lock-on' : ''}" data-act="lock" title="${it.locked ? '已锁定：清空列表或随机抽取时保留该标签并扣减同分类名额；点击取消锁定' : '锁定该标签：清空列表或随机抽取时保留该标签，并自动扣减所属分类抽取名额'}">${it.locked ? lockSvgOn : lockSvgOff}</button>
           <button type="button" class="del" data-act="del" title="移除">×</button>
         </div>`;
       };
@@ -5033,17 +5596,6 @@ DESC_MAP.clear();
       el.charChip.hidden = true;
       el.charChip.innerHTML = '';
     }
-    return;
-    el.charChip.hidden = false;
-    const chips = state.chars.map(c => {
-      const hit = CHARS.find(x => x.key === c.key);
-      const nm = hit ? hit.name : (c.name || c.key);
-      return '<span class="char-chip" data-cchar="' + esc(c.key) + '" title="点一下移除「' + esc(nm) + '」">🧝 ' + esc(nm) + ' ⨯</span>';
-    });
-    if (state.chars.length > 1) {
-      chips.push('<span class="char-chip chip-all" data-cchar="__all" title="解除全部角色联动">全部解除</span>');
-    }
-    el.charChip.innerHTML = chips.join('');
   }
 
   /* =====================================================================
@@ -5176,14 +5728,27 @@ DESC_MAP.clear();
     if (i < 0) return;
     recordHistorySnapshot('移除已套用角色');
     const c = state.chars[i];
-    const gone = new Set(c.tags || []);
+    const gone = new Set((c.tags || []).map(t => norm(cleanArtistEn(t))).filter(Boolean));
     state.chars.splice(i, 1);
     const keep = new Set();
-    state.chars.forEach(x => (x.tags || []).forEach(t => keep.add(t)));
-    gone.forEach(t => {
-      if (keep.has(t)) return;
-      state.sel = state.sel.filter(it => it.key !== t);
-      state.neg = state.neg.filter(it => it.key !== t);
+    state.chars.forEach(x => (x.tags || []).forEach(t => {
+      const tk = norm(cleanArtistEn(t));
+      if (tk) keep.add(tk);
+    }));
+    state.sel = state.sel.filter(it => {
+      const itK = norm(cleanArtistEn(it.en));
+      const belongs = it.fromCharKey === key || gone.has(it.key) || gone.has(itK);
+      if (!belongs) return true;
+      if (keep.has(it.key) || keep.has(itK)) {
+        if (it.fromCharKey === key) delete it.fromCharKey;
+        return true;
+      }
+      return false;
+    });
+    state.neg = state.neg.filter(it => {
+      const itK = norm(cleanArtistEn(it.en));
+      const belongs = gone.has(it.key) || gone.has(itK);
+      return !belongs || keep.has(it.key) || keep.has(itK);
     });
     syncCharTags();
     renderSelected();
@@ -5553,7 +6118,6 @@ DESC_MAP.clear();
       return;
     }
     const includeWs = (typeof saveWorkspace === 'boolean') ? saveWorkspace : !!state.autosave;
-    const prevUd = (window.PG_TAG_FS && window.PG_TAG_FS.userData) || {};
     const delHist = getDeletedHistoryState();
     window.PG_TAG_FS.persistUserData({
       nsfwCustomOn: Array.from(state.nsfwCustomOn || []),
@@ -5575,9 +6139,9 @@ DESC_MAP.clear();
       deletedTplIds: state.deletedTplIds || [],
       seenNewTags: Array.from(state.seenNewTagsSet || state.seenNewTags || []),
       seenNewChars: Array.from(state.seenNewCharsSet || state.seenNewChars || []),
-      sel: includeWs ? (state.sel || []) : (prevUd.sel || []),
-      neg: includeWs ? (state.neg || []) : (prevUd.neg || []),
-      chars: includeWs ? (state.chars || []) : (prevUd.chars || []),
+      sel: includeWs ? (state.sel || []) : [],
+      neg: includeWs ? (state.neg || []) : [],
+      chars: includeWs ? (state.chars || []) : [],
       randCfg: state.randCfg || {},
       ratingOverrides: state.ratingOverrides || {},
       customChars: state.customChars || [],
@@ -5585,12 +6149,10 @@ DESC_MAP.clear();
       charDeletedSubs: state.charDeletedSubs || [],
       _custTagCatsInited: !!state._custTagCatsInited,
       charDescMap: state.charDescMap || {},
-      impStage: (typeof _impStage !== 'undefined' && _impStage) ? _impStage : { groups: [] },
+      impStage: (typeof getCleanImpStageForPersist === 'function') ? getCleanImpStageForPersist() : ((typeof _impStage !== 'undefined' && _impStage) ? _impStage : { groups: [] }),
       settings: {
-        settingsVersion: 3.5,
+        settingsVersion: 3.6,
         theme: document.documentElement.getAttribute('data-theme') === 'light' ? 'light' : (state.theme || 'dark'),
-        glassPack: (typeof window.getCurrentGlassPack === 'function') ? window.getCurrentGlassPack() : (state.glassPack || 'glacial'),
-        glassStrength: (typeof window.getCurrentGlassStrength === 'function') ? window.getCurrentGlassStrength() : (state.glassStrength || 'balanced'),
         logoStyle: state.logoStyle || (localStorage.getItem('pg_logo_style') === 'dp' ? 'dp' : 'chibi'),
         syntax: state.syntax,
         escape: state.escape,
@@ -5663,6 +6225,12 @@ DESC_MAP.clear();
         pushTagKey(it.en);
       }
     });
+    const matchingSel = (selList || []).filter(it =>
+      it && (it.fromCharKey === c.key || tagSet.has(it.key) || tagSet.has(norm(cleanArtistEn(it.en))))
+    );
+    const resolvedLocked = (typeof c.locked === 'boolean')
+      ? c.locked
+      : (matchingSel.length > 0 && matchingSel.every(it => !!it.locked));
     return {
       key: c.key,
       name: c.name || (hit && hit.name) || c.key,
@@ -5671,7 +6239,7 @@ DESC_MAP.clear();
       charZh: c.charZh || (hit && hit.charZh) || '',
       tags: Array.from(tagSet),
       expanded: false,
-      locked: !!c.locked
+      locked: resolvedLocked
     };
   }
 
@@ -6102,24 +6670,25 @@ DESC_MAP.clear();
     return `${names.slice(0, 2).join(' + ')} (${names.length})`;
   }
 
-  /* V1.2.4: 含角色开关默认禁止的 33 个人物基础与服饰区间（保留表情 expression、体型 body、女性生殖器 pussy、男性生殖器 penis） */
+  /* V1.3.6: 含角色开关默认禁止的 41 个人物基础与服饰区间（保留表情 expression、体型 body、女性生殖器 pussy、男性生殖器 penis） */
   const CHAR_FORBIDDEN_SUB_LIST = [
-    'base', 'occupation_uniform', 'species', 'hair_color', 'hair_style', 'ears', 'head', 'eyes', 'nose', 'mouth',
+    'base', 'occupation_uniform', 'species', 'hair_color', 'hair_style', 'ears', 'head', 'eyes', 'nose', 'mouth', 'makeup_nails',
     'skin', 'breasts', 'ass', 'wings', 'tail', 'legs', 'feet', 'body_parts',
-    'headwear', 'eyewear', 'neckwear', 'handwear', 'shoulderwear', 'chestwear',
-    'tops_outerwear', 'dresses_fullbody', 'lower_body', 'underwear', 'hipwear', 'legwear', 'footwear', 'accessory', 'pattern', 'body_markings', 'outfit_state'
+    'uniforms', 'tops_outerwear', 'outerwear', 'dresses_fullbody', 'lower_body', 'armor', 'swimwear',
+    'chestwear', 'underwear', 'hats', 'headwear', 'eyewear', 'neckwear', 'handwear', 'shoulderwear',
+    'hipwear', 'legwear', 'footwear', 'accessory', 'pattern', 'body_markings', 'outfit_state'
   ];
   const CHAR_EXCLUDED_SUB_IDS = new Set(CHAR_FORBIDDEN_SUB_LIST);
-  /* 开启「含角色 + 含nsfw」时默认剥离的角色常规外装子分类（保留角色头饰/眼镜/项圈/发瞳/耳尾等高辨识度特征，杜绝冬装/盔甲与NSFW衣饰穿模） */
+  /* 开启「含角色 + 含nsfw」时默认剥离的角色常规外装子分类（保留角色头饰/帽子/妆容/眼镜/项圈/发瞳/耳尾等高辨识度特征，杜绝冬装/盔甲与NSFW衣饰穿模） */
   const CHAR_NSFW_STRIP_OUTFIT_SUBS = new Set([
-    'tops_outerwear', 'dresses_fullbody', 'upper_body', 'lower_body', 'shoulderwear', 'chestwear', 'underwear', 'hipwear', 'legwear', 'footwear', 'pattern', 'occupation_uniform'
+    'uniforms', 'tops_outerwear', 'outerwear', 'armor', 'swimwear', 'dresses_fullbody', 'upper_body', 'lower_body', 'shoulderwear', 'chestwear', 'underwear', 'hipwear', 'legwear', 'footwear', 'pattern', 'occupation_uniform'
   ]);
   /* 连身裙/连体衣/浴袍/睡裙统一防穿模正则（覆盖 sundress/microdress/nightgown/bathrobe/onesie/kigurumi/monokini，排除 undressed/wardrobe） */
   const ONE_PIECE_OUTFIT_RE = /(?<!un|ward)(?:dress|gown|robe|kimono|yukata|bodysuit|cheongsam|one-piece|bitchsuit|swimsuit|jumpsuit|leotard|overalls|catsuit|playsuit|romper|plugsuit|unitard|monokini|onesie|kigurumi|cassock)\b/i;
   function isSubExcludedByCharRule(subId) {
     if (!subId) return false;
     if (subId === 'expression' || subId === 'body' || subId === 'pussy' || subId === 'penis') return false;
-    if (subId === 'props' || subId === 'food' || subId === 'items' || subId === 'tools' || subId === 'weapons' || subId === 'vehicles' || subId === 'animals_creatures') return false;
+    if (subId === 'props' || subId === 'food' || subId === 'tableware' || subId === 'items' || subId === 'digital_devices' || subId === 'instruments' || subId === 'tools' || subId === 'weapons' || subId === 'vehicles' || subId === 'animals_creatures' || subId === 'plants_flowers') return false;
     if (CHAR_EXCLUDED_SUB_IDS.has(subId)) return true;
     return false;
   }
@@ -6206,7 +6775,7 @@ DESC_MAP.clear();
       const m = MAJORS.find(x => x.id === mid);
       if (!m || !Array.isArray(m.children) || !m.children.length) return null;
       const validSubs = m.children.filter(s => {
-        if (s.id === 'negative' || !s.tags || !s.tags.length) return false;
+        if (isNegSubId(s.id) || !s.tags || !s.tags.length) return false;
         if (charEnabled && isSubExcludedByCharRule(s.id)) return false;
         return true;
       });
@@ -6240,18 +6809,23 @@ DESC_MAP.clear();
      ===================================================================== */
   const MAJOR_DEFAULT_SUBWEIGHTS = {
     'major:scene_group': [
-      { subId: 'nature', weight: 0.35 },
-      { subId: 'urban', weight: 0.30 },
-      { subId: 'indoor', weight: 0.20 },
+      { subId: 'nature', weight: 0.30 },
+      { subId: 'urban', weight: 0.28 },
+      { subId: 'indoor', weight: 0.18 },
+      { subId: 'furniture', weight: 0.09 },
       { subId: 'weather_time', weight: 0.10 },
       { subId: 'fantasy_scifi', weight: 0.05 }
     ],
     'major:props_group': [
-      { subId: 'items', weight: 0.45 },
-      { subId: 'food', weight: 0.20 },
-      { subId: 'tools', weight: 0.18 },
-      { subId: 'weapons', weight: 0.12 },
-      { subId: 'vehicles', weight: 0.05 }
+      { subId: 'items', weight: 0.30 },
+      { subId: 'food', weight: 0.16 },
+      { subId: 'tableware', weight: 0.08 },
+      { subId: 'tools', weight: 0.12 },
+      { subId: 'digital_devices', weight: 0.08 },
+      { subId: 'instruments', weight: 0.06 },
+      { subId: 'plants_flowers', weight: 0.08 },
+      { subId: 'weapons', weight: 0.08 },
+      { subId: 'vehicles', weight: 0.04 }
     ],
     'major:action_group': [
       { subId: 'hand_gesture', weight: 0.42 },
@@ -6261,12 +6835,14 @@ DESC_MAP.clear();
       { subId: 'foot_action', weight: 0.04 }
     ],
     'major:outfit_group': [
-      { subId: 'legwear', weight: 0.32 },
-      { subId: 'footwear', weight: 0.26 },
-      { subId: 'headwear', weight: 0.16 },
-      { subId: 'accessory', weight: 0.14 },
-      { subId: 'neckwear', weight: 0.06 },
-      { subId: 'handwear', weight: 0.06 }
+      { subId: 'legwear', weight: 0.28 },
+      { subId: 'footwear', weight: 0.22 },
+      { subId: 'headwear', weight: 0.12 },
+      { subId: 'hats', weight: 0.08 },
+      { subId: 'accessory', weight: 0.12 },
+      { subId: 'outerwear', weight: 0.08 },
+      { subId: 'neckwear', weight: 0.05 },
+      { subId: 'handwear', weight: 0.05 }
     ],
     'major:body_state_group': [
       { subId: 'sweat_tears_saliva', weight: 0.85 },
@@ -6275,15 +6851,17 @@ DESC_MAP.clear();
     ],
     'major:style_group': [
       { subId: 'lighting', weight: 0.35 },
-      { subId: 'composition', weight: 0.30 },
-      { subId: 'camera', weight: 0.25 },
-      { subId: 'style', weight: 0.10 }
+      { subId: 'camera', weight: 0.30 },
+      { subId: 'composition', weight: 0.25 },
+      { subId: 'style', weight: 0.10 },
+      { subId: 'quality', weight: 0 }
     ],
     'major:character_base': [
-      { subId: 'eyes', weight: 0.30 },
-      { subId: 'expression', weight: 0.30 },
+      { subId: 'eyes', weight: 0.28 },
+      { subId: 'expression', weight: 0.28 },
       { subId: 'body', weight: 0.18 },
       { subId: 'mouth', weight: 0.08 },
+      { subId: 'makeup_nails', weight: 0.04 },
       { subId: 'ears', weight: 0.06 },
       { subId: 'tail', weight: 0.05 },
       { subId: 'wings', weight: 0.03 }
@@ -6321,19 +6899,21 @@ DESC_MAP.clear();
       { subId: 'injury_blood', weight: 0 }
     ],
     'major:outfit_group': [
-      { subId: 'underwear', weight: 0.36 },
-      { subId: 'outfit_state', weight: 0.24 },
-      { subId: 'chestwear', weight: 0.20 },
+      { subId: 'underwear', weight: 0.30 },
+      { subId: 'swimwear', weight: 0.12 },
+      { subId: 'outfit_state', weight: 0.22 },
+      { subId: 'chestwear', weight: 0.18 },
       { subId: 'legwear', weight: 0.10 },
-      { subId: 'body_markings', weight: 0.10 }
+      { subId: 'body_markings', weight: 0.08 }
     ],
     'major:props_group': [
       { subId: 'sex_toys', weight: 0.50 },
       { subId: 'restraints', weight: 0.50 }
     ],
     'major:scene_group': [
-      { subId: 'indoor', weight: 0.85 },
-      { subId: 'fantasy_scifi', weight: 0.15 },
+      { subId: 'indoor', weight: 0.70 },
+      { subId: 'furniture', weight: 0.18 },
+      { subId: 'fantasy_scifi', weight: 0.12 },
       { subId: 'nature', weight: 0 },
       { subId: 'urban', weight: 0 },
       { subId: 'weather_time', weight: 0 }
@@ -6403,7 +6983,7 @@ DESC_MAP.clear();
     const mid = majorTargetId ? String(majorTargetId).replace(/^(nsfw_)?major:/, '') : '';
     const m = mid ? (MAJORS.find(x => x.id === mid) || (window.PG_TAG_FS && Array.isArray(window.PG_TAG_FS.majors) ? window.PG_TAG_FS.majors.find(x => x.id === mid) : null)) : null;
     const validIds = (m && Array.isArray(m.children) && m.children.length)
-      ? new Set(m.children.filter(s => s && s.id && s.id !== 'negative').map(s => s.id))
+      ? new Set(m.children.filter(s => s && s.id && !isNegSubId(s.id)).map(s => s.id))
       : null;
 
     const weightAcc = new Map();
@@ -6431,7 +7011,7 @@ DESC_MAP.clear();
 
     if (m && Array.isArray(m.children)) {
       m.children.forEach(s => {
-        if (s && s.id && s.id !== 'negative' && !weightAcc.has(s.id)) {
+        if (s && s.id && !isNegSubId(s.id) && !weightAcc.has(s.id)) {
           weightAcc.set(s.id, 0);
           orderedKeys.push(s.id);
         }
@@ -6561,11 +7141,12 @@ DESC_MAP.clear();
           minCount: 1,
           maxCount: 1,
           subWeights: normalizeSubWeightsList([
-            { subId: 'underwear', weight: 0.36 },
-            { subId: 'outfit_state', weight: 0.24 },
-            { subId: 'chestwear', weight: 0.20 },
+            { subId: 'underwear', weight: 0.30 },
+            { subId: 'swimwear', weight: 0.12 },
+            { subId: 'outfit_state', weight: 0.22 },
+            { subId: 'chestwear', weight: 0.18 },
             { subId: 'legwear', weight: 0.10 },
-            { subId: 'body_markings', weight: 0.10 }
+            { subId: 'body_markings', weight: 0.08 }
           ], 'major:outfit_group')
         },
         {
@@ -6640,7 +7221,7 @@ DESC_MAP.clear();
     return [];
   }
 
-  /* V1.3.5: 默认抽取规则（同步 9 大类/76 子类体系，支持连衣裙与上装/下装互斥防穿模、持物/武器/载具加权校准） */
+  /* V1.3.6: 默认抽取规则（同步 9 大类/90 子类体系，支持连衣裙与上装/下装互斥防穿模、持物/餐具/数码/乐器/植物/家居加权校准） */
   function buildDefaultDrawRulesV122() {
     return [
       { id: 'dr_base', attr: 'add', targetId: 'base', isMajorGroup: false, expanded: false, mode: 'prob', level: 'sfw', count: 1, minCount: 1, maxCount: 1, prob: 25 },
@@ -6664,12 +7245,14 @@ DESC_MAP.clear();
         maxCount: 1,
         prob: 45,
         subWeights: normalizeSubWeightsList([
-          { subId: 'legwear', weight: 0.32 },
-          { subId: 'footwear', weight: 0.26 },
-          { subId: 'headwear', weight: 0.16 },
-          { subId: 'accessory', weight: 0.14 },
-          { subId: 'neckwear', weight: 0.06 },
-          { subId: 'handwear', weight: 0.06 }
+          { subId: 'legwear', weight: 0.28 },
+          { subId: 'footwear', weight: 0.22 },
+          { subId: 'headwear', weight: 0.12 },
+          { subId: 'hats', weight: 0.08 },
+          { subId: 'accessory', weight: 0.12 },
+          { subId: 'outerwear', weight: 0.08 },
+          { subId: 'neckwear', weight: 0.05 },
+          { subId: 'handwear', weight: 0.05 }
         ], 'major:outfit_group')
       },
       { id: 'dr_pose', attr: 'add', targetId: 'pose', isMajorGroup: false, expanded: false, mode: 'fixed', level: 'sfw', count: 1, minCount: 1, maxCount: 1, prob: 100 },
@@ -6706,11 +7289,15 @@ DESC_MAP.clear();
         maxCount: 1,
         prob: 22,
         subWeights: normalizeSubWeightsList([
-          { subId: 'items', weight: 0.45 },
-          { subId: 'food', weight: 0.20 },
-          { subId: 'tools', weight: 0.18 },
-          { subId: 'weapons', weight: 0.12 },
-          { subId: 'vehicles', weight: 0.05 }
+          { subId: 'items', weight: 0.30 },
+          { subId: 'food', weight: 0.16 },
+          { subId: 'tableware', weight: 0.08 },
+          { subId: 'tools', weight: 0.12 },
+          { subId: 'digital_devices', weight: 0.08 },
+          { subId: 'instruments', weight: 0.06 },
+          { subId: 'plants_flowers', weight: 0.08 },
+          { subId: 'weapons', weight: 0.08 },
+          { subId: 'vehicles', weight: 0.04 }
         ], 'major:props_group')
       },
       {
@@ -6726,9 +7313,10 @@ DESC_MAP.clear();
         maxCount: 1,
         prob: 50,
         subWeights: normalizeSubWeightsList([
-          { subId: 'nature', weight: 0.35 },
-          { subId: 'urban', weight: 0.30 },
-          { subId: 'indoor', weight: 0.20 },
+          { subId: 'nature', weight: 0.30 },
+          { subId: 'urban', weight: 0.28 },
+          { subId: 'indoor', weight: 0.18 },
+          { subId: 'furniture', weight: 0.09 },
           { subId: 'weather_time', weight: 0.10 },
           { subId: 'fantasy_scifi', weight: 0.05 }
         ], 'major:scene_group')
@@ -7067,7 +7655,7 @@ DESC_MAP.clear();
       });
     };
 
-    const isMigratingToV135 = !state.randCfg._v135TaxonomyCalibrated;
+    const isMigratingToV135 = !state.randCfg._v135TaxonomyCalibrated || !state.randCfg._v136TaxonomyCalibrated;
     if (isMigratingToV135) {
       const defSwNsfwRules = buildBuiltinSwitchRules('sw_nsfw');
       const swNsfwObj = state.randCfg.switches.find(s => s && s.id === 'sw_nsfw');
@@ -7084,7 +7672,7 @@ DESC_MAP.clear();
           swAct.subWeights = getDefaultSubWeightsForMajor('major:action_group', 'nsfw');
         }
         const swOut = swNsfwObj.rules.find(r => r && r.id === 'sr_nsfw_outfit_major');
-        if (swOut && !swOut.subWeights.some(x => x.subId === 'body_markings' && x.weight > 0)) {
+        if (swOut && (!swOut.subWeights.some(x => x.subId === 'body_markings' && x.weight > 0) || !swOut.subWeights.some(x => x.subId === 'swimwear' && x.weight > 0))) {
           const defOut = defSwNsfwRules.find(r => r && r.id === 'sr_nsfw_outfit_major');
           if (defOut) swOut.subWeights = JSON.parse(JSON.stringify(defOut.subWeights));
         }
@@ -7132,6 +7720,7 @@ DESC_MAP.clear();
     state.randCfg._v123MajorSubEngine = true;
     state.randCfg._v124EngineFixed = true;
     state.randCfg._v135TaxonomyCalibrated = true;
+    state.randCfg._v136TaxonomyCalibrated = true;
 
     if (state.randCfg.activeRuleScope !== 'default' && !state.randCfg.switches.some(s => s && s.id === state.randCfg.activeRuleScope)) {
       state.randCfg.activeRuleScope = 'default';
@@ -7150,11 +7739,13 @@ DESC_MAP.clear();
           const curSc = state.randCfg.schemes[existIdx];
           const extCal = !!(sc.data && sc.data._v135TaxonomyCalibrated);
           const curCal = !!(curSc && curSc.data && curSc.data._v135TaxonomyCalibrated);
+          const extCal136 = !!(sc.data && sc.data._v136TaxonomyCalibrated);
+          const curCal136 = !!(curSc && curSc.data && curSc.data._v136TaxonomyCalibrated);
           const extFixed = !!(sc.data && sc.data._v124EngineFixed);
           const curFixed = !!(curSc && curSc.data && curSc.data._v124EngineFixed);
           const extTs = String(sc.updatedAt || '');
           const curTs = String((curSc && curSc.updatedAt) || '');
-          if ((extCal && !curCal) || (extFixed && !curFixed) || (extTs && (!curTs || extTs > curTs))) {
+          if ((extCal136 && !curCal136) || (extCal && !curCal) || (extFixed && !curFixed) || (extTs && (!curTs || extTs > curTs))) {
             state.randCfg.schemes[existIdx] = JSON.parse(JSON.stringify(sc));
           }
         }
@@ -7166,7 +7757,7 @@ DESC_MAP.clear();
     state.randCfg.schemes.forEach(sc => {
       if (!sc || !sc.data || typeof sc.data !== 'object') return;
       const d = sc.data;
-      const scMigV135 = !d._v135TaxonomyCalibrated;
+      const scMigV135 = !d._v135TaxonomyCalibrated || !d._v136TaxonomyCalibrated;
       if (Array.isArray(d.switches)) {
         if (scMigV135) {
           const swNsfw = d.switches.find(s => s && s.id === 'sw_nsfw');
@@ -7178,6 +7769,11 @@ DESC_MAP.clear();
                 const propsIdx = swNsfw.rules.findIndex(r => r && r.targetId === 'major:props_group');
                 swNsfw.rules.splice(propsIdx >= 0 ? propsIdx : swNsfw.rules.length, 0, JSON.parse(JSON.stringify(bsRule)));
               }
+            }
+            const swOut = swNsfw.rules.find(r => r && r.id === 'sr_nsfw_outfit_major');
+            if (swOut && (!swOut.subWeights.some(x => x.subId === 'body_markings' && x.weight > 0) || !swOut.subWeights.some(x => x.subId === 'swimwear' && x.weight > 0))) {
+              const defOut = defNsfw.find(r => r && r.id === 'sr_nsfw_outfit_major');
+              if (defOut) swOut.subWeights = JSON.parse(JSON.stringify(defOut.subWeights));
             }
           }
           const swChar = d.switches.find(s => s && s.id === 'sw_char');
@@ -7199,16 +7795,26 @@ DESC_MAP.clear();
       }
       if (Array.isArray(d.drawRules)) {
         d.drawRules = dedupeForbidRules(d.drawRules.map(r => normalizeRuleItem(r, 'sfw')).filter(Boolean));
-        if (scMigV135 && !d.drawRules.some(r => r && r.targetId === 'dresses_fullbody')) {
-          const defDress = buildDefaultDrawRulesV122().find(r => r.id === 'dr_dresses_fullbody');
-          const upIdx = d.drawRules.findIndex(r => r && (r.id === 'dr_upper_body' || r.targetId === 'tops_outerwear'));
-          if (defDress) d.drawRules.splice(upIdx >= 0 ? upIdx : d.drawRules.length, 0, defDress);
+        if (scMigV135) {
+          if (!d.drawRules.some(r => r && r.targetId === 'dresses_fullbody')) {
+            const defDress = buildDefaultDrawRulesV122().find(r => r.id === 'dr_dresses_fullbody');
+            const upIdx = d.drawRules.findIndex(r => r && (r.id === 'dr_upper_body' || r.targetId === 'tops_outerwear'));
+            if (defDress) d.drawRules.splice(upIdx >= 0 ? upIdx : d.drawRules.length, 0, defDress);
+          }
+          ['dr_major_outfit_acc', 'dr_major_action', 'dr_major_props', 'dr_major_scene'].forEach(rid => {
+            const curR = d.drawRules.find(r => r && r.id === rid);
+            const defR = buildDefaultDrawRulesV122().find(r => r.id === rid);
+            if (curR && defR && defR.subWeights) {
+              curR.subWeights = normalizeSubWeightsList(JSON.parse(JSON.stringify(defR.subWeights)), curR.targetId);
+            }
+          });
         }
       }
       d._v122RuleEngine = true;
       d._v123MajorSubEngine = true;
       d._v124EngineFixed = true;
       d._v135TaxonomyCalibrated = true;
+      d._v136TaxonomyCalibrated = true;
     });
 
     if (!state.randCfg.activeSchemeId) {
@@ -7617,7 +8223,7 @@ DESC_MAP.clear();
       const tid = String(r.targetId || '');
       if (tid === 'char:library' || tid === 'char:custom') return 10;
       if (r._source !== 'default' && (tid === 'major:action_group' || tid === 'pose' || tid === 'interaction' || tid === 'social_interaction' || tid === 'sexual_action')) return 20;
-      if (tid === 'major:scene_group' || tid === 'indoor' || tid === 'nature' || tid === 'urban' || tid === 'fantasy_scifi') return 30;
+      if (tid === 'major:scene_group' || tid === 'indoor' || tid === 'furniture' || tid === 'nature' || tid === 'urban' || tid === 'fantasy_scifi') return 30;
       if (tid === 'dresses_fullbody') return 35;
       if (tid === 'background') return 80;
       if (r._source === 'default') return 40;
@@ -7752,7 +8358,7 @@ DESC_MAP.clear();
         if (!it || !it.en) return false;
         const sub = resolveSubIdForTag(it.en, it.subId) || it.subId || tagCatOf(cleanArtistEn(it.en));
         if (sub === 'dresses_fullbody') return true;
-        if (sub && sub !== 'upper_body' && sub !== 'tops_outerwear' && sub !== 'underwear') return false;
+        if (sub && sub !== 'upper_body' && sub !== 'tops_outerwear' && sub !== 'uniforms' && sub !== 'swimwear' && sub !== 'underwear' && sub !== 'armor') return false;
         return ONE_PIECE_OUTFIT_RE.test(it.en);
       });
     };
@@ -7762,7 +8368,7 @@ DESC_MAP.clear();
       return checkItems.some(it => {
         if (!it || !it.en || it.fromCharKey) return false;
         const sub = resolveSubIdForTag(it.en, it.subId) || it.subId || tagCatOf(cleanArtistEn(it.en));
-        return sub === 'tops_outerwear' || sub === 'lower_body';
+        return sub === 'tops_outerwear' || sub === 'lower_body' || sub === 'uniforms';
       });
     };
 
@@ -7771,18 +8377,18 @@ DESC_MAP.clear();
       return checkItems.some(it => {
         if (!it || !it.en) return false;
         const sub = it.subId || tagCatOf(cleanArtistEn(it.en));
-        return sub === 'indoor' || sub === 'nature' || sub === 'urban' || sub === 'fantasy_scifi';
+        return sub === 'indoor' || sub === 'furniture' || sub === 'nature' || sub === 'urban' || sub === 'fantasy_scifi';
       });
     };
 
     const MULTI_PERSON_INTERACTION_RE = /\b(gangbang|threesome|orgy|group sex|mmf|ffm|multiple boys|2boys|3boys|double penetration|triple penetration|spitroast|daisy chain)\b/i;
 
     const drawSingleSubInterval = (sid, countToDraw, baseLevel, prefixAt, ruleSource) => {
-      if (!sid || sid === 'negative') return;
+      if (!sid || isNegSubId(sid)) return;
       const wantLevel = (!allowNsfw && baseLevel === 'nsfw') ? 'sfw' : (baseLevel || 'sfw');
       if (isForbiddenFor(sid, wantLevel, ruleSource)) return;
       // 统一底层防冲突拦截：连体衣/长裙与常规上装/下装互斥，已有真实场景自动跳过简单背景
-      if ((sid === 'lower_body' || sid === 'tops_outerwear') && hasOnePieceInCurrentOut()) return;
+      if ((sid === 'lower_body' || sid === 'tops_outerwear' || sid === 'uniforms') && hasOnePieceInCurrentOut()) return;
       if (sid === 'dresses_fullbody' && hasTwoPieceInCurrentOut()) return;
       if (sid === 'background' && hasRealSceneInCurrentOut()) return;
 
@@ -7807,7 +8413,7 @@ DESC_MAP.clear();
     mergedAddRules.forEach(rule => {
       const tid = rule.targetId;
       const ruleLv = (rule.level === 'nsfw') ? 'nsfw' : 'sfw';
-      if (tid === 'negative' || isForbiddenFor(tid, ruleLv, rule._source)) return;
+      if (isNegSubId(tid) || isForbiddenFor(tid, ruleLv, rule._source)) return;
       if (ruleLv === 'nsfw' && !allowNsfw) return;
 
       const isFixed = (rule.mode === 'fixed');
@@ -7865,7 +8471,7 @@ DESC_MAP.clear();
           if (getSidebarLockedCount(sw.subId) > 0) return false;
           if (alreadyDrawnSameLayerSubs.has(sw.subId)) return false;
           if (postureAlreadyTaken && (sw.subId === 'pose' || sw.subId === 'interaction' || sw.subId === 'social_interaction' || sw.subId === 'sexual_action')) return false;
-          if ((sw.subId === 'lower_body' || sw.subId === 'tops_outerwear') && hasOnePieceInCurrentOut()) return false;
+          if ((sw.subId === 'lower_body' || sw.subId === 'tops_outerwear' || sw.subId === 'uniforms') && hasOnePieceInCurrentOut()) return false;
           if (sw.subId === 'dresses_fullbody' && hasTwoPieceInCurrentOut()) return false;
           if (sw.subId === 'background' && hasRealSceneInCurrentOut()) return false;
           return true;
@@ -7961,7 +8567,7 @@ DESC_MAP.clear();
           return false;
         }) || out.some(it => /\b(1boy|futanari|otoko no ko|male)\b/i.test(cleanArtistEn(it.en)));
 
-        const baseFallbackSubs = ['breasts', 'pussy', 'ass', 'underwear', 'chestwear', 'outfit_state', 'bodily_fluids', 'sex_toys', 'restraints'];
+        const baseFallbackSubs = ['breasts', 'pussy', 'ass', 'underwear', 'swimwear', 'chestwear', 'outfit_state', 'bodily_fluids', 'sex_toys', 'restraints'];
         if (allowPenisFallback) baseFallbackSubs.push('penis');
         const safeNsfwSubPool = baseFallbackSubs.filter(sid => !isForbiddenFor(sid, 'nsfw', 'sw_nsfw'));
 
@@ -9833,11 +10439,20 @@ DESC_MAP.clear();
     if ($('#imgNegText')) $('#imgNegText').value = '';
     if ($('#imgJsonRaw')) $('#imgJsonRaw').textContent = '暂无 JSON 数据';
     if ($('#imgJsonBox')) $('#imgJsonBox').open = false;
+    if ($('#imgRaw')) $('#imgRaw').textContent = '';
+    if ($('#imgFile')) $('#imgFile').value = '';
     if ($('#imgPreview')) {
       $('#imgPreview').hidden = true;
       $('#imgPreview').removeAttribute('src');
     }
-    if ($('#imgDrop')) $('#imgDrop').classList.remove('has-img');
+    const imgDropEl = $('#imgDrop');
+    if (imgDropEl) {
+      imgDropEl.classList.remove('has-img');
+      imgDropEl.title = '点击选择图片，也可以直接拖入网页或 Ctrl+V 粘贴';
+      const tip = imgDropEl.querySelector('.img-tip');
+      if (tip) tip.hidden = false;
+    }
+    if ($('#imgActions')) $('#imgActions').hidden = true;
     if ($('#btnImgApply')) $('#btnImgApply').disabled = true;
     const cb = $('#btnImgCopyModel');
     if (cb) cb.disabled = true;
@@ -9859,7 +10474,14 @@ DESC_MAP.clear();
       $('#imgPreview').src = _imgPreviewBlobUrl;
       $('#imgPreview').hidden = false;
     }
-    if ($('#imgDrop')) $('#imgDrop').classList.add('has-img');
+    const imgDropEl = $('#imgDrop');
+    if (imgDropEl) {
+      imgDropEl.classList.add('has-img');
+      imgDropEl.title = '点击更换图片，也可以直接拖入网页或 Ctrl+V 粘贴';
+      const tip = imgDropEl.querySelector('.img-tip');
+      if (tip) tip.hidden = true;
+    }
+    if ($('#imgActions')) $('#imgActions').hidden = false;
     if ($('#imgStatus')) $('#imgStatus').textContent = '正在检测 ' + (file.name || '图片') + ' 的 ComfyUI 标签与生成信息…';
 
     try {
@@ -10100,14 +10722,26 @@ DESC_MAP.clear();
       biligame: 'biligame 维基', danbooru: 'Danbooru',
       vision: '视觉识图', kitsu: 'Kitsu'
     };
+    const safeHttpUrl = (raw) => {
+      try {
+        const parsed = new URL(String(raw || '').trim());
+        return (parsed.protocol === 'http:' || parsed.protocol === 'https:') ? parsed.href : '';
+      } catch (e) {
+        return '';
+      }
+    };
     const parts = list.map(s => {
       const nm = NAME[s.type] || s.type;
       if (s.type === 'danbooru') {
         const extra = s.total ? `（站内 ${s.posts} 张图 · 取了 ${s.total} 张统计外观）` : `（站内 ${s.posts} 张图）`;
-        return `<a href="https://danbooru.donmai.us/wiki_pages/${encodeURIComponent(String(s.tag).replace(/ /g, '_'))}" target="_blank" rel="noreferrer">${esc(nm)}</a> · ${esc(s.tag)}${extra}`;
+        return `<a href="https://danbooru.donmai.us/wiki_pages/${encodeURIComponent(String(s.tag).replace(/ /g, '_'))}" target="_blank" rel="noopener noreferrer">${esc(nm)}</a> · ${esc(s.tag)}${extra}`;
       }
       if ((s.type === 'biligame' || s.type === 'baike') && s.url) {
-        return `<a href="${esc(s.url)}" target="_blank" rel="noreferrer">${esc(nm)}</a> · ${esc(s.tag)}`;
+        const safeUrl = safeHttpUrl(s.url);
+        if (safeUrl) {
+          return `<a href="${esc(safeUrl)}" target="_blank" rel="noopener noreferrer">${esc(nm)}</a> · ${esc(s.tag)}`;
+        }
+        return `${esc(nm)} · ${esc(s.tag)}`;
       }
       if (s.type === 'vision') {
         return `${esc(nm)} · ${esc(s.tag)}${s.total ? '（识别出 ' + s.total + ' 个外观标签）' : ''}`;
@@ -11154,8 +11788,6 @@ function ipMergeMap() { return window.PG_IP_MERGE || {}; }
         model: state.model, mossMode: state.mossMode, rightSidebarOpen: state.rightSidebarOpen,
         randCfg: state.randCfg, modelPrefix: state.modelPrefix, presetCat: state.presetCat,
         theme: curTheme,
-        glassPack: (typeof window.getCurrentGlassPack === 'function') ? window.getCurrentGlassPack() : (state.glassPack || 'glacial'),
-        glassStrength: (typeof window.getCurrentGlassStrength === 'function') ? window.getCurrentGlassStrength() : (state.glassStrength || 'balanced'),
         logoStyle: state.logoStyle || (localStorage.getItem('pg_logo_style') === 'dp' ? 'dp' : 'chibi'),
         favTags: state.favTags, recentTags: state.recentTags, favChars: state.favChars,
         recentChars: state.recentChars, recentCharTags: state.recentCharTags
@@ -11330,14 +11962,6 @@ function ipMergeMap() { return window.PG_IP_MERGE || {}; }
           if (s2.theme === 'light' || s2.theme === 'dark') {
             applyTheme(s2.theme, true);
           }
-          if (s2.glassPack === 'glacial' || s2.glassPack === 'washi' || s2.glassPack === 'prism') {
-            state.glassPack = s2.glassPack;
-            if (typeof window.applyGlassPack === 'function') window.applyGlassPack(s2.glassPack, true);
-          }
-          if (s2.glassStrength === 'balanced' || s2.glassStrength === 'solid') {
-            state.glassStrength = s2.glassStrength;
-            if (typeof window.applyGlassStrength === 'function') window.applyGlassStrength(s2.glassStrength, true);
-          }
           if (s2.logoStyle === 'dp' || s2.logoStyle === 'chibi') {
             state.logoStyle = s2.logoStyle;
             try { localStorage.setItem('pg_logo_style', s2.logoStyle); } catch (e) {}
@@ -11386,6 +12010,10 @@ function ipMergeMap() { return window.PG_IP_MERGE || {}; }
         if ($('#chkZh')) $('#chkZh').checked = !!state.showZh;
         if ($('#setShowZh')) $('#setShowZh').checked = !!state.showZh;
         if ($('#chkShowNsfw')) $('#chkShowNsfw').checked = !!state.showNsfw;
+        if (!state.showNsfw) {
+          state.nsfwNavOpen = false;
+          if (isNsfwMappedCat(state.cat)) state.cat = 'all';
+        }
         if ($('#chkOrder')) $('#chkOrder').checked = !!state.autoOrder;
         if ($('#setAutoOrder')) $('#setAutoOrder').checked = !!state.autoOrder;
         if ($('#chkMossMode')) $('#chkMossMode').checked = !!state.mossMode;
@@ -11401,7 +12029,7 @@ function ipMergeMap() { return window.PG_IP_MERGE || {}; }
         if (typeof renderRandSwitchBar === 'function') renderRandSwitchBar();
         renderAll();
         syncRightSidebarUI();
-        save(true);
+        save();
         if (typeof syncSavesHistoryBidirectional === 'function') syncSavesHistoryBidirectional({ silent: true });
         toast(hasCustom ? '✅ 导入成功，备份与自定义预设/角色已合并生效' : '✅ 导入成功');
       } catch (e) {
@@ -11946,7 +12574,7 @@ function ipMergeMap() { return window.PG_IP_MERGE || {}; }
               if (tc) {
                 bodyHtml = '<div class="sub-sec-body">';
                 (tc.tags || []).forEach(t => {
-                  if (state.showNsfw === false && isNsfwTag(t.en, tc.id, t)) return;
+                  if (!state.showNsfw && isNsfwTag(t.en, tc.id, t)) return;
                   bodyHtml += chipHTML(t, { custom: true, subId: tc.id });
                 });
                 bodyHtml += `<button type="button" class="chip chip-add" data-sub-add-tag="${esc(tc.id)}" title="在此小分类末尾新增提示词">＋ 新增</button></div>`;
@@ -12127,10 +12755,26 @@ function ipMergeMap() { return window.PG_IP_MERGE || {}; }
         if (act === 'lock') {
           recordHistorySnapshot(`${ch.locked ? '取消上锁' : '上锁'}角色: ${ch.name}`);
           ch.locked = !ch.locked;
-          const cKeySet = new Set((ch.tags || []).map(k => norm(k)));
+          const cKeySet = new Set((ch.tags || []).map(k => norm(cleanArtistEn(k))).filter(Boolean));
+          const otherLockedCharKeys = new Set((state.chars || []).filter(c => c && c.key !== ch.key && c.locked).map(c => c.key));
+          const otherLockedTagSet = new Set();
+          (state.chars || []).forEach(c => {
+            if (c && c.key !== ch.key && c.locked) {
+              (c.tags || []).forEach(t => {
+                const tk = norm(cleanArtistEn(t));
+                if (tk) otherLockedTagSet.add(tk);
+              });
+            }
+          });
           state.sel.forEach(it => {
-            if (it.fromCharKey === ch.key || cKeySet.has(it.key)) {
-              it.locked = ch.locked;
+            const itK = norm(cleanArtistEn(it.en));
+            const belongsToCh = (it.fromCharKey === ch.key) || (!it.fromCharKey && (cKeySet.has(it.key) || cKeySet.has(itK)));
+            if (belongsToCh) {
+              if (!ch.locked && (otherLockedCharKeys.has(it.fromCharKey) || otherLockedTagSet.has(it.key) || otherLockedTagSet.has(itK))) {
+                it.locked = true;
+              } else {
+                it.locked = ch.locked;
+              }
             }
           });
           renderSelected();
@@ -12354,31 +12998,67 @@ function ipMergeMap() { return window.PG_IP_MERGE || {}; }
       renderGrid();
     });
 
-    /* (Req 5 & Req 6) 右侧侧边栏清空按钮取消二次验证，直接清空并支持撤回 */
-    $('#btnClear').addEventListener('click', () => {
+    /* (Req 5 & Req 6) 右侧侧边栏清空按钮：优先清空未锁定项并保留已锁定项；仅剩已锁定项或按住 Shift 点击时弹窗确认解锁并全部清空 */
+    $('#btnClear').addEventListener('click', e => {
       const list = currentList();
-      if (!list.length) {
-        toast(`当前${state.mode === 'pos' ? '正向' : '负面'}列表已经是空的`);
+      const modeLabel = state.mode === 'pos' ? '正向' : '负面';
+      const hasChars = (state.mode === 'pos' && Array.isArray(state.chars) && state.chars.length > 0);
+      if (!list.length && !hasChars) {
+        toast(`当前${modeLabel}列表已经是空的`);
         return;
       }
-      recordHistorySnapshot(`清空${state.mode === 'pos' ? '正向' : '负面'}列表 (${list.length} 项)`);
+      const lockedChars = (state.mode === 'pos') ? (state.chars || []).filter(c => c && c.locked) : [];
+      const lockedCharKeySet = new Set(lockedChars.map(c => c.key));
+      const lockedCharTagSet = new Set();
+      lockedChars.forEach(c => (c.tags || []).forEach(t => {
+        const tk = norm(cleanArtistEn(t));
+        if (tk) lockedCharTagSet.add(tk);
+      }));
+      const kept = (state.mode === 'pos')
+        ? list.filter(it => it && (it.locked || lockedCharTagSet.has(it.key) || lockedCharTagSet.has(norm(cleanArtistEn(it.en))) || (it.fromCharKey && lockedCharKeySet.has(it.fromCharKey))))
+        : list.filter(it => it && it.locked);
+      const removedItemsCount = list.length - kept.length;
+      const removedCharsCount = (state.mode === 'pos') ? ((state.chars || []).length - lockedChars.length) : 0;
+      const forceAll = !!(e && e.shiftKey) || (removedItemsCount === 0 && removedCharsCount === 0);
+
+      if (forceAll) {
+        const totalRemaining = list.length || lockedChars.length;
+        const confirmMsg = (e && e.shiftKey)
+          ? `确定解除锁定并强制清空当前${modeLabel}列表全部内容吗？（共 ${totalRemaining} 项，可按 Ctrl+Z 撤回）`
+          : `当前${modeLabel}列表仅剩 ${totalRemaining} 项已锁定内容，是否解除锁定并全部清空？（可按 Ctrl+Z 撤回）`;
+        askConfirmModal(confirmMsg, () => {
+          recordHistorySnapshot(`强制清空${modeLabel}列表 (${totalRemaining} 项)`);
+          list.length = 0;
+          if (state.mode === 'pos') {
+            state.chars = [];
+            syncCharTags();
+          }
+          renderAll();
+          saveNow();
+          toast(`已解除锁定并清空当前${modeLabel}列表（可按 Ctrl+Z 撤回）`);
+        }, '⚠️ 确认清空已锁定项');
+        return;
+      }
+
+      recordHistorySnapshot(`清空${modeLabel}列表 (${removedItemsCount} 项)`);
+      list.length = 0;
+      kept.forEach(it => {
+        if (state.mode === 'pos' && it.fromCharKey && !lockedCharKeySet.has(it.fromCharKey)) {
+          delete it.fromCharKey;
+        }
+        list.push(it);
+      });
       if (state.mode === 'pos') {
-        const lockedChars = (state.chars || []).filter(c => c.locked);
-        const lockedCharTagSet = new Set();
-        lockedChars.forEach(c => (c.tags || []).forEach(t => lockedCharTagSet.add(norm(t))));
-        const kept = list.filter(it => it.locked || lockedCharTagSet.has(it.key) || (it.fromCharKey && lockedChars.some(c => c.key === it.fromCharKey)));
-        list.length = 0;
-        kept.forEach(it => list.push(it));
         state.chars = lockedChars;
         syncCharTags();
-      } else {
-        const kept = list.filter(it => it.locked);
-        list.length = 0;
-        kept.forEach(it => list.push(it));
       }
       renderAll();
-      save();
-      toast('已清空当前列表（可按 Ctrl+Z 撤回）');
+      saveNow();
+      if (kept.length > 0 || lockedChars.length > 0) {
+        toast(`已清空 ${removedItemsCount} 项未锁定标签，保留 ${kept.length} 项已锁定标签（再次点击清空可解锁并全部清除，可按 Ctrl+Z 撤回）`);
+      } else {
+        toast('已清空当前列表（可按 Ctrl+Z 撤回）');
+      }
     });
 
     /* 搜索（V1.3.1 Fix Bug 6：完整支持单字输入、中文输入法 IME 合成事件与即时清空） */
@@ -12446,7 +13126,13 @@ function ipMergeMap() { return window.PG_IP_MERGE || {}; }
     if ($('#chkShowNsfw')) {
       $('#chkShowNsfw').addEventListener('change', e => {
         state.showNsfw = !!e.target.checked;
+        if (!state.showNsfw) {
+          state.nsfwNavOpen = false;
+          if (isNsfwMappedCat(state.cat)) state.cat = 'all';
+        }
+        renderNav();
         renderGrid();
+        renderCoocRecommendations(true);
         save();
       });
     }
@@ -12688,6 +13374,7 @@ function ipMergeMap() { return window.PG_IP_MERGE || {}; }
       imgDrop.addEventListener('click', e => { if (e.target !== imgFileEl) imgFileEl.click(); });
       imgFileEl.addEventListener('change', () => {
         const f = imgFileEl.files && imgFileEl.files[0];
+        imgFileEl.value = '';
         if (f) handleImage(f);
       });
       imgDrop.addEventListener('dragover', e => { e.preventDefault(); imgDrop.classList.add('over'); });
@@ -12699,6 +13386,8 @@ function ipMergeMap() { return window.PG_IP_MERGE || {}; }
         if (f) handleImage(f);
       });
     }
+    const btnImgRemove = $('#btnImgRemove');
+    if (btnImgRemove) btnImgRemove.addEventListener('click', resetImg);
     document.addEventListener('paste', e => {
       const box = $('#modalImg');
       if (!box || box.hidden) return;
@@ -12961,9 +13650,16 @@ function ipMergeMap() { return window.PG_IP_MERGE || {}; }
       recordHistorySnapshot(`应用随机组合 (${list.length} 项)`);
       const had = state.sel.length + (state.chars || []).length;
       const lockedChars = (state.chars || []).filter(c => c && c.locked);
+      const lockedCharKeySet = new Set(lockedChars.map(c => c.key));
       const lockedCharTagSet = new Set();
-      lockedChars.forEach(c => (c.tags || []).forEach(t => lockedCharTagSet.add(norm(t))));
-      state.sel = (state.sel || []).filter(x => x && (x.locked || lockedCharTagSet.has(x.key) || (x.fromCharKey && lockedChars.some(c => c.key === x.fromCharKey))));
+      lockedChars.forEach(c => (c.tags || []).forEach(t => {
+        const tk = norm(cleanArtistEn(t));
+        if (tk) lockedCharTagSet.add(tk);
+      }));
+      state.sel = (state.sel || []).filter(x => x && (x.locked || lockedCharTagSet.has(x.key) || lockedCharTagSet.has(norm(cleanArtistEn(x.en))) || (x.fromCharKey && lockedCharKeySet.has(x.fromCharKey))));
+      state.sel.forEach(x => {
+        if (x && x.fromCharKey && !lockedCharKeySet.has(x.fromCharKey)) delete x.fromCharKey;
+      });
       state.chars = lockedChars.slice();
       stateCharTags = [];
       syncCharTags();
@@ -12976,8 +13672,10 @@ function ipMergeMap() { return window.PG_IP_MERGE || {}; }
         if (ch && !state.chars.some(x => x.key === ch.key)) {
           touchRecentChar(ch.key);
           state.chars.push({
-            key: ch.key, name: ch.name, tag: ch.tag, charZh: ch.charZh,
-            tags: [norm(ch.tag)].concat((ch.auto || []).map(a => norm(a.en)))
+            key: ch.key, name: ch.name, game: ch.game || ch.subName || '角色', tag: ch.tag, charZh: ch.charZh,
+            tags: [norm(ch.tag)].concat((ch.auto || []).map(a => norm(a.en))),
+            expanded: false,
+            locked: false
           });
         }
       });
@@ -13197,7 +13895,8 @@ function ipMergeMap() { return window.PG_IP_MERGE || {}; }
       const k = norm(item.en);
       if (!existing.has(k)) {
         existing.add(k);
-        state.neg.push({ key: k, en: item.en, zh: item.zh, subId: 'negative', w: 1 });
+        const negSid = resolveSubIdForTag(item.en, 'neg_quality') || 'neg_quality';
+        state.neg.push({ key: k, en: item.en, zh: item.zh, subId: negSid, w: 1 });
       }
     });
   }
@@ -13463,46 +14162,102 @@ function ipMergeMap() { return window.PG_IP_MERGE || {}; }
     }
     on('#coocRecToggle', 'click', () => {
       state._recOpenPanel = (state._recOpenPanel === 'cooc') ? '' : 'cooc';
-      const cBox = $('#coocRecBox');
-      const aBox = $('#artistRecBox');
-      if (cBox) cBox.classList.toggle('collapsed', state._recOpenPanel !== 'cooc');
-      if (aBox) aBox.classList.toggle('collapsed', state._recOpenPanel !== 'artist');
+      paintActiveRecFlyout();
+      if (state._recOpenPanel === 'cooc') renderCoocRecommendations();
     });
     on('#artistRecToggle', 'click', () => {
       state._recOpenPanel = (state._recOpenPanel === 'artist') ? '' : 'artist';
-      const cBox = $('#coocRecBox');
-      const aBox = $('#artistRecBox');
-      if (cBox) cBox.classList.toggle('collapsed', state._recOpenPanel !== 'cooc');
-      if (aBox) aBox.classList.toggle('collapsed', state._recOpenPanel !== 'artist');
+      paintActiveRecFlyout();
+      if (state._recOpenPanel === 'artist') renderSidebarArtistRecommendations();
     });
-    const artRecBody = $('#artistRecBody');
-    if (artRecBody) {
-      artRecBody.addEventListener('click', e => {
-        const btn = e.target.closest('[data-side-artist]');
-        if (!btn) return;
-        const en = btn.getAttribute('data-side-artist');
-        if (!en) return;
-        recordHistorySnapshot('画师推荐切换: ' + en);
-        toggleTag(en, e.altKey, 'artist');
-        renderSelected();
-        renderGrid();
-        save();
-      });
-    }
-    const coocBody = $('#coocRecBody');
-    if (coocBody) {
-      coocBody.addEventListener('click', e => {
-        const btn = e.target.closest('[data-cooc-add]');
-        if (!btn) return;
-        const en = btn.getAttribute('data-cooc-add');
-        if (!en) return;
-        const sid = tagCatOf(en) || '';
-        recordHistorySnapshot('智能推荐加入: ' + en);
-        if (addTag(en, zhLookup(en), e.altKey ? 1.2 : 1, '', sid)) {
+    on('#btnRecFlyoutClose', 'click', () => {
+      state._recOpenPanel = '';
+      syncRecDrawerUI();
+    });
+    const recFlyoutEl = $('#recFlyoutDrawer');
+    if (recFlyoutEl) {
+      recFlyoutEl.addEventListener('click', e => {
+        const minBtn = e.target.closest('[data-art-min-cooc]');
+        if (minBtn) {
+          const nextMin = Number(minBtn.getAttribute('data-art-min-cooc')) || 3;
+          if (_recState.artistMinCooc !== nextMin) {
+            _recState.artistMinCooc = nextMin;
+            _recState.artistPage = 1;
+            renderSidebarArtistRecommendations(true);
+          }
+          return;
+        }
+        const artPageBtn = e.target.closest('[data-art-page]');
+        if (artPageBtn && !artPageBtn.disabled) {
+          _recState.artistPage = Math.max(1, Number(artPageBtn.getAttribute('data-art-page')) || 1);
+          paintArtistFlyout(_recState.artistData);
+          const b = $('#recFlyoutBody');
+          if (b) b.scrollTop = 0;
+          return;
+        }
+        const artBtn = e.target.closest('[data-side-artist]');
+        if (artBtn) {
+          const en = artBtn.getAttribute('data-side-artist');
+          if (!en) return;
+          recordHistorySnapshot('画师推荐切换: ' + en);
+          toggleTag(en, e.altKey, 'artist');
           renderSelected();
           renderGrid();
           save();
-          toast('🔗 已加入关联推荐词：' + en);
+          return;
+        }
+        const tabBtn = e.target.closest('[data-cooc-tab]');
+        if (tabBtn) {
+          const nextTab = tabBtn.getAttribute('data-cooc-tab') || 'General';
+          if (_recState.coocTab !== nextTab) {
+            const prevTab = _recState.coocTab;
+            _recState.coocTab = nextTab;
+            _recState.coocPage = 1;
+            if (nextTab === 'groups') {
+              paintCoocFlyout(_recState.coocData);
+            } else if (prevTab === 'groups' && _recState.coocKey.indexOf(`::${nextTab}::`) >= 0 && _recState.coocData) {
+              paintCoocFlyout(_recState.coocData);
+            } else {
+              renderCoocRecommendations(true);
+            }
+            const b = $('#recFlyoutBody');
+            if (b) b.scrollTop = 0;
+          }
+          return;
+        }
+        const coocPageBtn = e.target.closest('[data-cooc-page]');
+        if (coocPageBtn && !coocPageBtn.disabled) {
+          _recState.coocPage = Math.max(1, Number(coocPageBtn.getAttribute('data-cooc-page')) || 1);
+          paintCoocFlyout(_recState.coocData);
+          const b = $('#recFlyoutBody');
+          if (b) b.scrollTop = 0;
+          return;
+        }
+        const grpBtn = e.target.closest('[data-rec-group-toggle]');
+        if (grpBtn) {
+          const gName = grpBtn.getAttribute('data-rec-group-toggle') || '';
+          if (gName) {
+            if (_recState.coocOpenGroups.has(gName)) {
+              _recState.coocOpenGroups.delete(gName);
+            } else {
+              _recState.coocOpenGroups.add(gName);
+            }
+            paintCoocFlyout(_recState.coocData);
+          }
+          return;
+        }
+        const addBtn = e.target.closest('[data-cooc-add]');
+        if (addBtn) {
+          const en = addBtn.getAttribute('data-cooc-add');
+          if (!en) return;
+          const sid = tagCatOf(en) || '';
+          recordHistorySnapshot('智能推荐加入: ' + en);
+          if (addTag(en, zhLookup(en), e.altKey ? 1.2 : 1, '', sid)) {
+            renderSelected();
+            renderGrid();
+            save();
+            toast('🔗 已加入关联推荐词：' + en);
+          }
         }
       });
     }
@@ -13796,7 +14551,7 @@ function ipMergeMap() { return window.PG_IP_MERGE || {}; }
     renderSelected();
     renderOutput();
     renderHistory();
-    save(true);
+    save();
   }
 
   function recordHistorySnapshot(label, includeTree) {
@@ -14175,7 +14930,7 @@ function ipMergeMap() { return window.PG_IP_MERGE || {}; }
           pickId: 'major:' + m.id,
           name: m.name,
           icon: m.icon || '📁',
-          subs: (m.children || []).filter(s => s.id !== 'negative').map(s => ({
+          subs: (m.children || []).filter(s => !isNegSubId(s.id)).map(s => ({
             id: s.id,
             name: s.name,
             icon: s.icon || '•',
@@ -14705,6 +15460,8 @@ function ipMergeMap() { return window.PG_IP_MERGE || {}; }
     if ($('#rightSidebarBadge')) {
       $('#rightSidebarBadge').textContent = String((state.sel ? state.sel.length : 0) + (state.neg ? state.neg.length : 0));
     }
+    if (!isOpen) state._recOpenPanel = '';
+    if (typeof syncRecDrawerUI === 'function') syncRecDrawerUI();
   }
 
   function toggleRightSidebar(forceState) {
@@ -14736,13 +15493,20 @@ function ipMergeMap() { return window.PG_IP_MERGE || {}; }
     recordHistorySnapshot(appendMode ? `右侧骰子追加抽取 (${drawn.length} 项)` : `右侧骰子快捷抽词 (${drawn.length} 项)`);
     const prevMode = state.mode;
     state.mode = 'pos';
-    const lockedChars = (state.chars || []).filter(c => c.locked);
+    const lockedChars = (state.chars || []).filter(c => c && c.locked);
+    const lockedCharKeySet = new Set(lockedChars.map(c => c.key));
     const lockedCharTagSet = new Set();
-    lockedChars.forEach(c => (c.tags || []).forEach(t => lockedCharTagSet.add(norm(t))));
+    lockedChars.forEach(c => (c.tags || []).forEach(t => {
+      const tk = norm(cleanArtistEn(t));
+      if (tk) lockedCharTagSet.add(tk);
+    }));
 
     if (!appendMode) {
       /* 非追加模式清空时保留已固定标签与已上锁的角色整体 */
-      state.sel = state.sel.filter(x => x.locked || lockedCharTagSet.has(x.key) || (x.fromCharKey && lockedChars.some(c => c.key === x.fromCharKey)));
+      state.sel = state.sel.filter(x => x && (x.locked || lockedCharTagSet.has(x.key) || lockedCharTagSet.has(norm(cleanArtistEn(x.en))) || (x.fromCharKey && lockedCharKeySet.has(x.fromCharKey))));
+      state.sel.forEach(x => {
+        if (x && x.fromCharKey && !lockedCharKeySet.has(x.fromCharKey)) delete x.fromCharKey;
+      });
       state.chars = lockedChars.slice();
       syncCharTags();
     }
@@ -14752,8 +15516,10 @@ function ipMergeMap() { return window.PG_IP_MERGE || {}; }
         touchRecentChar(ch.key);
         if (!state.chars.some(x => x.key === ch.key)) {
           state.chars.push({
-            key: ch.key, name: ch.name, tag: ch.tag, charZh: ch.charZh,
-            tags: [norm(ch.tag)].concat((ch.auto || []).map(a => norm(a.en)))
+            key: ch.key, name: ch.name, game: ch.game || ch.subName || '角色', tag: ch.tag, charZh: ch.charZh,
+            tags: [norm(ch.tag)].concat((ch.auto || []).map(a => norm(a.en))),
+            expanded: false,
+            locked: false
           });
         }
       }
@@ -14964,8 +15730,19 @@ function ipMergeMap() { return window.PG_IP_MERGE || {}; }
     if (prevKeys !== nextKeys) {
       recordHistorySnapshot('编辑并排序提示词');
     }
-    if (state.mode === 'neg') state.neg = newList;
-    else state.sel = newList;
+    if (state.mode === 'neg') {
+      state.neg = newList;
+    } else {
+      state.sel = newList;
+      if (Array.isArray(state.chars) && state.chars.length) {
+        state.chars = state.chars.filter(ch => {
+          if (!ch || !ch.key) return false;
+          const cKeySet = new Set((ch.tags || []).map(k => norm(cleanArtistEn(k))).filter(Boolean));
+          return newList.some(it => it && (it.fromCharKey === ch.key || cKeySet.has(it.key) || cKeySet.has(norm(cleanArtistEn(it.en)))));
+        });
+        syncCharTags();
+      }
+    }
 
     renderSelected();
     const sortedList = viewList(currentList());
@@ -16015,6 +16792,7 @@ function ipMergeMap() { return window.PG_IP_MERGE || {}; }
     const lines = String(rawText || '').split(/\r?\n/);
     const rows = [];
     const seenInBatch = new Set();
+    const existMap = buildExistingTagLookup(true);
 
     lines.forEach(line => {
       const t = line.trim();
@@ -16043,18 +16821,26 @@ function ipMergeMap() { return window.PG_IP_MERGE || {}; }
       }
       if (/^(英文|提示词|tag|prompt|english)$/i.test(en) && /^(中文|释义|翻译|zh|chinese)$/i.test(zh)) return;
       if (!en) return;
-      const k = norm(cleanArtistEn(en));
+      const cleanEn = cleanArtistEn(en);
+      const k = norm(cleanEn);
       const batchDup = seenInBatch.has(k);
       seenInBatch.add(k);
-      const dupInfo = checkTagDuplication(en, targetSubId);
+      const dk = normDedupKey(cleanEn);
+      const hits = dk ? (existMap.get(dk) || []) : [];
+      let inSame = false;
+      const otherSubs = [];
+      for (let hi = 0; hi < hits.length; hi++) {
+        if (hits[hi].subId === targetSubId) inSame = true;
+        else if (otherSubs.indexOf(hits[hi].subName) < 0) otherSubs.push(hits[hi].subName);
+      }
       rows.push({
-        en: cleanArtistEn(en),
+        en: cleanEn,
         zh: zh || zhLookup(en) || '',
         desc: desc || descLookup(en, targetSubId) || '',
         key: k,
         batchDup,
-        inSame: dupInfo.inSame,
-        otherSubs: dupInfo.otherSubs
+        inSame,
+        otherSubs
       });
     });
     return rows;
@@ -16077,31 +16863,41 @@ function ipMergeMap() { return window.PG_IP_MERGE || {}; }
       return;
     }
     let okCount = 0, sameCount = 0, otherCount = 0, batchDupCount = 0;
-    const htmlRows = _parsedBatchItems.map((r, idx) => {
+    const PREVIEW_CAP = 200;
+    const htmlParts = [];
+    for (let idx = 0; idx < _parsedBatchItems.length; idx++) {
+      const r = _parsedBatchItems[idx];
       let badge = '';
       if (r.batchDup) {
         batchDupCount++;
-        badge = `<span class="precheck-badge same">粘贴内容内部重复</span>`;
+        if (idx < PREVIEW_CAP) badge = `<span class="precheck-badge same">粘贴内容内部重复</span>`;
       } else if (r.inSame) {
         sameCount++;
-        badge = `<span class="precheck-badge same">⚠ 当前小分类已存在</span>` + (r.otherSubs.length ? ` <span class="precheck-badge other">同时存在于：${esc(r.otherSubs.join('、'))}</span>` : '');
+        if (idx < PREVIEW_CAP) badge = `<span class="precheck-badge same">⚠ 当前小分类已存在</span>` + (r.otherSubs.length ? ` <span class="precheck-badge other">同时存在于：${esc(r.otherSubs.join('、'))}</span>` : '');
       } else if (r.otherSubs.length) {
         otherCount++;
-        badge = `<span class="precheck-badge other">⚠ 其他小分类已存在（${esc(r.otherSubs.join('、'))}）</span> ` +
-          `<label class="imp-move-chk"><input type="checkbox" data-subadd-move-row="${idx}" ${r.moveFromOther ? 'checked' : ''}> ⇄ 移动至目标分类</label>`;
+        if (idx < PREVIEW_CAP) {
+          badge = `<span class="precheck-badge other">⚠ 其他小分类已存在（${esc(r.otherSubs.join('、'))}）</span> ` +
+            `<label class="imp-move-chk"><input type="checkbox" data-subadd-move-row="${idx}" ${r.moveFromOther ? 'checked' : ''}> ⇄ 移动至目标分类</label>`;
+        }
       } else {
         okCount++;
-        badge = `<span class="precheck-badge ok">✅ 无重复，可新增</span>`;
+        if (idx < PREVIEW_CAP) badge = `<span class="precheck-badge ok">✅ 无重复，可新增</span>`;
       }
-      return `<tr>
-        <td>${idx + 1}</td>
-        <td><code>${esc(r.en)}</code></td>
-        <td>${esc(r.zh || '—')}</td>
-        <td><input type="text" data-subadd-desc-row="${idx}" value="${esc(r.desc || '')}" placeholder="默认留空" style="width:100%"></td>
-        <td>${badge}</td>
-      </tr>`;
-    }).join('');
-    if (tbody) tbody.innerHTML = htmlRows;
+      if (idx < PREVIEW_CAP) {
+        htmlParts.push(`<tr>
+          <td>${idx + 1}</td>
+          <td><code>${esc(r.en)}</code></td>
+          <td>${esc(r.zh || '—')}</td>
+          <td><input type="text" data-subadd-desc-row="${idx}" value="${esc(r.desc || '')}" placeholder="默认留空" style="width:100%"></td>
+          <td>${badge}</td>
+        </tr>`);
+      }
+    }
+    if (_parsedBatchItems.length > PREVIEW_CAP) {
+      htmlParts.push(`<tr><td colspan="5" class="muted" style="text-align:center;padding:10px">为保证流畅性，仅预览前 ${PREVIEW_CAP} 条（其余 ${_parsedBatchItems.length - PREVIEW_CAP} 条将按上方设置一并导入）</td></tr>`);
+    }
+    if (tbody) tbody.innerHTML = htmlParts.join('');
     if (wrap) wrap.hidden = false;
     if (stat) {
       stat.textContent = `共解析 ${_parsedBatchItems.length} 条：✅ 全新 ${okCount} 条 · ⚠ 当前小分类重复 ${sameCount} 条 · ⚠ 其他小分类重复 ${otherCount} 条` + (batchDupCount ? ` · 粘贴内容内重复 ${batchDupCount} 条` : '');
@@ -16162,14 +16958,21 @@ function ipMergeMap() { return window.PG_IP_MERGE || {}; }
     const touchedMap = new Map();
     let added = 0, updated = 0, skipped = 0, moved = 0;
     hit.sub.tags = hit.sub.tags || [];
+    const targetTagByKey = new Map();
+    for (let i = 0; i < hit.sub.tags.length; i++) {
+      const tk = norm(hit.sub.tags[i].en);
+      if (tk && !targetTagByKey.has(tk)) targetTagByKey.set(tk, hit.sub.tags[i]);
+    }
+    const keysToRemoveOther = new Set();
     for (const item of _parsedBatchItems) {
       if (item.batchDup) { skipped++; continue; }
       const shouldMoveOther = (typeof item.moveFromOther === 'boolean') ? item.moveFromOther : globalMoveOther;
       if (skipOther && item.otherSubs.length && !shouldMoveOther) { skipped++; continue; }
       if (item.otherSubs.length && shouldMoveOther) {
-        moved += removeTagFromOtherSubsInTree(item.en, hit.sub.id, touchedMap);
+        const rk = norm(cleanArtistEn(item.en));
+        if (rk) keysToRemoveOther.add(rk);
       }
-      const ex = hit.sub.tags.find(t => norm(t.en) === item.key);
+      const ex = targetTagByKey.get(item.key);
       if (ex) {
         if (dupMode === 'overwrite') {
           if (item.zh) ex.zh = item.zh;
@@ -16187,11 +16990,19 @@ function ipMergeMap() { return window.PG_IP_MERGE || {}; }
         if (isNsfwDest) newTag.nsfw = true;
         markTagObjectAsNew(newTag, item.en);
         hit.sub.tags.push(newTag);
+        if (item.key) targetTagByKey.set(item.key, newTag);
         added++;
       }
     }
+    if (keysToRemoveOther.size > 0) {
+      moved += batchRemoveTagsFromOtherSubsInTree(keysToRemoveOther, hit.sub.id, touchedMap);
+    }
     hit.sub.updatedAt = new Date().toISOString();
     touchedMap.set(hit.sub.id, { major: hit.major, sub: hit.sub });
+    if ($('#subAddBatchInput')) $('#subAddBatchInput').value = '';
+    if ($('#subAddPrecheckBody')) $('#subAddPrecheckBody').innerHTML = '';
+    if ($('#subAddPrecheckWrap')) $('#subAddPrecheckWrap').hidden = true;
+    _parsedBatchItems = [];
     await window.PG_TAG_FS.persistOp({ action: 'sync_all', majors: window.PG_TAG_FS.majors });
     if (state.expandedSubs.indexOf(targetSubId) < 0) state.expandedSubs.push(targetSubId);
     refreshAllFromTree();
@@ -16208,7 +17019,12 @@ function ipMergeMap() { return window.PG_IP_MERGE || {}; }
   let _impPrecheck = [];
   let _impPrevPage = 0;
   const IMP_PAGE_SIZE = 120;
+  const STAGE_GROUP_RENDER_STEP = 200;
   let _impStage = loadImpStageFromLocal();
+  let _impStageVersion = 1;
+  let _impStageDupCache = { treeVer: -1, customSig: '', stageVer: -1, dupTotal: 0 };
+  let _impStageRenderLimits = new Map(); // gKey -> rendered tag limit
+  let _impInputTimer = null;
   let _impExpandedMajors = new Set();
   let _impExpandedGroups = new Set();
   let _stageSelectMode = false;
@@ -16218,22 +17034,23 @@ function ipMergeMap() { return window.PG_IP_MERGE || {}; }
   let _miniSubId = '';
 
   const IMP_HEADER_HINT_MAP = {
-    '画风': 'style', '质量': 'style', '风格': 'style', '质量风格': 'style',
+    '画质': 'quality', '质量': 'quality', '评分': 'quality',
+    '画风': 'style', '风格': 'style', '质量风格': 'style', '媒介': 'style',
     '画师': 'artist', '艺术家': 'artist',
-    '人物': 'base', '角色': 'base', '基础': 'base', '人数': 'base', '职业': 'occupation_uniform', '种族': 'species', '动物': 'animals_creatures',
+    '人物': 'base', '角色': 'base', '基础': 'base', '人数': 'base', '职业': 'occupation_uniform', '身份': 'occupation_uniform', '种族': 'species', '动物': 'animals_creatures', '植物': 'plants_flowers', '花卉': 'plants_flowers',
     '头发': 'hair_style', '发色': 'hair_color', '发型': 'hair_style', '头发颜色': 'hair_color', '发型发色': 'hair_style',
-    '五官': 'eyes', '眼睛': 'eyes', '瞳色': 'eyes', '鼻子': 'nose', '鼻部': 'nose', '脸型': 'head', '面部': 'head', '嘴部': 'mouth', '耳朵': 'ears',
+    '五官': 'eyes', '眼睛': 'eyes', '瞳色': 'eyes', '鼻子': 'nose', '鼻部': 'nose', '脸型': 'head', '面部': 'head', '嘴部': 'mouth', '耳朵': 'ears', '妆容': 'makeup_nails', '美甲': 'makeup_nails',
     '表情': 'expression', '神态': 'expression', '情绪': 'expression', '神态表情': 'expression',
     '身体': 'body', '身材': 'body', '体型': 'body', '肤色': 'skin', '身体特征': 'body', '尾巴': 'tail', '翅膀': 'wings',
-    '服装': 'tops_outerwear', '穿搭': 'outfit_state', '衣服': 'tops_outerwear', '服饰': 'tops_outerwear', '上装': 'tops_outerwear', '连衣裙': 'dresses_fullbody', '下装': 'lower_body', '内衣': 'underwear', '鞋袜': 'legwear', '袜子': 'legwear', '鞋子': 'footwear',
-    '配饰': 'accessory', '饰品': 'accessory', '纹身': 'body_markings', '道具': 'items', '食物': 'food', '工具': 'tools', '武器': 'weapons', '载具': 'vehicles', '束缚': 'restraints', '性玩具': 'sex_toys',
+    '服装': 'tops_outerwear', '穿搭': 'outfit_state', '衣服': 'tops_outerwear', '服饰': 'tops_outerwear', '上装': 'tops_outerwear', '上衣': 'tops_outerwear', '外套': 'outerwear', '大衣': 'outerwear', '制服': 'uniforms', '套装': 'uniforms', '盔甲': 'armor', '泳装': 'swimwear', '帽子': 'hats', '发饰': 'headwear', '头饰': 'headwear', '连衣裙': 'dresses_fullbody', '下装': 'lower_body', '内衣': 'underwear', '鞋袜': 'legwear', '袜子': 'legwear', '鞋子': 'footwear',
+    '配饰': 'accessory', '饰品': 'accessory', '纹身': 'body_markings', '道具': 'items', '食物': 'food', '餐具': 'tableware', '数码': 'digital_devices', '乐器': 'instruments', '工具': 'tools', '武器': 'weapons', '载具': 'vehicles', '束缚': 'restraints', '性玩具': 'sex_toys',
     '动作': 'pose', '姿势': 'pose', '姿态': 'pose', '视线': 'head_action', '手部动作': 'hand_gesture', '持物': 'holding_action', '嘴部动作': 'mouth_action', '腿脚动作': 'foot_action', '互动': 'social_interaction', '节日': 'festival_event', '概念': 'theme_concept',
-    '场景': 'nature', '背景': 'nature', '环境': 'nature', '室内': 'indoor', '城市': 'urban', '奇幻': 'fantasy_scifi',
+    '场景': 'nature', '背景': 'background', '环境': 'nature', '室内': 'indoor', '家具': 'furniture', '家居': 'furniture', '城市': 'urban', '奇幻': 'fantasy_scifi',
     '天气': 'weather_time', '季节': 'weather_time', '时间': 'weather_time', '自然': 'nature', '天气时刻': 'weather_time',
     '光影': 'lighting', '光线': 'lighting', '灯光': 'lighting', '氛围': 'lighting', '光影氛围': 'lighting',
     '镜头': 'camera', '视角': 'camera', '景别': 'camera', '机位': 'camera', '镜头视角': 'camera',
-    '构图': 'composition', '特效': 'composition', '画面': 'composition', '构图特效': 'composition',
-    '负面': 'negative', '负向': 'negative', '反向': 'negative', '负面提示词': 'negative'
+    '构图': 'composition', '版式': 'composition', '特效': 'effect_element', '画面': 'composition', '构图特效': 'composition',
+    '负面': 'neg_quality', '负向': 'neg_quality', '反向': 'neg_quality', '负面提示词': 'neg_quality'
   };
 
   function loadImpStageFromLocal() {
@@ -16248,11 +17065,45 @@ function ipMergeMap() { return window.PG_IP_MERGE || {}; }
     return { groups: [] };
   }
 
+  function getCleanImpStageForPersist() {
+    const src = (typeof _impStage !== 'undefined' && _impStage && Array.isArray(_impStage.groups)) ? _impStage : { groups: [] };
+    return {
+      groups: src.groups.map(g => {
+        if (!g || !Array.isArray(g.tags)) return null;
+        const cleanGroup = Object.assign({}, g);
+        delete cleanGroup._remained;
+        cleanGroup.tags = g.tags.map(t => {
+          if (!t || typeof t !== 'object') return t;
+          const ct = Object.assign({}, t);
+          delete ct._dupHits;
+          delete ct._isExtraIntraCopy;
+          return ct;
+        });
+        return cleanGroup;
+      }).filter(Boolean)
+    };
+  }
+
   function saveImpStageToLocal() {
+    _impStageVersion++;
     if (!IS_HTML_EPHEMERAL) try {
-      localStorage.setItem(IMP_STAGE_KEY, JSON.stringify(_impStage));
+      localStorage.setItem(IMP_STAGE_KEY, JSON.stringify(getCleanImpStageForPersist()));
     } catch (e) {}
     updateImpStepBadges();
+  }
+
+  function clearImpInputState(statusMsg) {
+    if (_impInputTimer) {
+      clearTimeout(_impInputTimer);
+      _impInputTimer = null;
+    }
+    const inp = $('#impInput');
+    if (inp) inp.value = '';
+    _impGrid = [];
+    _impColPairs = [];
+    renderImpLayoutCfg();
+    const info = $('#impPasteInfo');
+    if (info) info.textContent = statusMsg || '等待粘贴或载入数据…';
   }
 
   function totalImpStageTags() {
@@ -16340,7 +17191,9 @@ function ipMergeMap() { return window.PG_IP_MERGE || {}; }
       return { majorId: 'custom', subId: firstCust };
     }
     if (curCat === 'negative') {
-      return { majorId: 'negative', subId: 'negative' };
+      const nm = findTreeMajor('negative');
+      const firstNegSub = (nm && nm.children && nm.children[0] && nm.children[0].id) || 'neg_quality';
+      return { majorId: 'negative', subId: firstNegSub };
     }
     if (curCat.indexOf('nsfw_major:') === 0) {
       const mid = curCat.slice(11);
@@ -16516,14 +17369,13 @@ function ipMergeMap() { return window.PG_IP_MERGE || {}; }
 
   function openImportStudio(preferSubId) {
     ensureCustomCategoriesStructure();
+    _impStageDupCache.stageVer = -1;
     const resolved = resolveCurrentActiveMajorAndSub(preferSubId);
     if ($('#impTitleRow')) $('#impTitleRow').value = '0';
     if ($('#impDataStart')) $('#impDataStart').value = '1';
     openModal('modalTagImport');
     fillImpTargetSel(resolved.subId, resolved.majorId);
     switchImpStep(1);
-    renderImpPrecheck();
-    renderImpStash();
     setTimeout(() => { if ($('#impInput')) $('#impInput').focus(); }, 20);
   }
 
@@ -16920,9 +17772,14 @@ function ipMergeMap() { return window.PG_IP_MERGE || {}; }
 
     let addedTotal = 0;
     let mergedTotal = 0;
+    const existingGroupByKey = new Map();
+    (_impStage.groups || []).forEach(g => {
+      if (g) existingGroupByKey.set(`${g.majorId || ''}::${g.id || ''}`, g);
+    });
     stagedBuckets.forEach(bucket => {
       if (!bucket.tags.length) return;
-      let g = (_impStage.groups || []).find(x => x.id === bucket.id && x.majorId === bucket.majorId);
+      const gMapKey = `${bucket.majorId || ''}::${bucket.id || ''}`;
+      let g = existingGroupByKey.get(gMapKey);
       if (!g) {
         g = {
           id: bucket.id,
@@ -16937,6 +17794,7 @@ function ipMergeMap() { return window.PG_IP_MERGE || {}; }
           tags: []
         };
         _impStage.groups.push(g);
+        existingGroupByKey.set(gMapKey, g);
       } else {
         g.name = bucket.name || g.name;
         g.majorId = bucket.majorId || g.majorId;
@@ -16948,10 +17806,15 @@ function ipMergeMap() { return window.PG_IP_MERGE || {}; }
           g._charSubMeta = bucket._charSubMeta || g._charSubMeta;
         }
       }
+      const tagByKey = new Map();
+      for (let i = 0; i < g.tags.length; i++) {
+        const tk = norm(g.tags[i].en);
+        if (tk && !tagByKey.has(tk)) tagByKey.set(tk, g.tags[i]);
+      }
       bucket.tags.forEach(it => {
         const k = norm(it.en);
         if (!k) return;
-        const ex = g.tags.find(x => norm(x.en) === k);
+        const ex = tagByKey.get(k);
         if (ex) {
           if (it.zh && !ex.zh) ex.zh = it.zh;
           applyExtraTagMeta(ex, it);
@@ -16960,6 +17823,7 @@ function ipMergeMap() { return window.PG_IP_MERGE || {}; }
           mergedTotal++;
         } else {
           g.tags.push(it);
+          tagByKey.set(k, it);
           addedTotal++;
         }
       });
@@ -16973,12 +17837,8 @@ function ipMergeMap() { return window.PG_IP_MERGE || {}; }
     }
 
     saveImpStageToLocal();
-    updateImpStepBadges();
-    renderImpStash();
+    clearImpInputState(`✅ JSON 识别成功（${sourceLabel || 'JSON'}）：存入暂存库 ${addedTotal} 条` + (mergedTotal ? `（合并 ${mergedTotal} 条）` : '') + '，输入框已自动清空');
     switchImpStep(3);
-    if ($('#impPasteInfo')) {
-      $('#impPasteInfo').textContent = `✅ JSON 识别成功（${sourceLabel || 'JSON'}）：存入暂存库 ${addedTotal} 条` + (mergedTotal ? `（合并 ${mergedTotal} 条）` : '');
-    }
     toast(`✅ JSON 已存入暂存库：共 ${stagedBuckets.size} 个小分类，新增 ${addedTotal} 条` + (mergedTotal ? `，合并 ${mergedTotal} 条` : ''));
     return true;
   }
@@ -16993,7 +17853,15 @@ function ipMergeMap() { return window.PG_IP_MERGE || {}; }
     let sep = '\t';
     if (first.includes('\t')) sep = '\t';
     else if (first.includes('|') && !first.includes(',')) sep = '|';
-    else if ((first.match(/,/g) || []).length >= 1) sep = ',';
+    else if ((first.match(/,/g) || []).length >= 1) {
+      const commaCount = (first.match(/,/g) || []).length;
+      const hasZh = /[\u4e00-\u9fff]/.test(first);
+      // 避免将单行或少行纯英文逗号分隔的大量 tag 误拆成上千列导致宽表卡死
+      if (commaCount >= 12 && lines.length <= 5 && !hasZh) {
+        return lines.map(l => [l.trim()]);
+      }
+      sep = ',';
+    }
 
     const parseLine = line => {
       if (sep === '\t') return line.split('\t').map(c => c.trim());
@@ -17068,8 +17936,23 @@ function ipMergeMap() { return window.PG_IP_MERGE || {}; }
 
   function detectAndSetupImpGrid() {
     const raw = ($('#impInput') && $('#impInput').value) || '';
-    _impGrid = parseImpRawTextToGrid(raw);
+    const trimmed = raw.trim();
     const info = $('#impPasteInfo');
+    if (!trimmed) {
+      if (info) info.textContent = '等待粘贴或载入数据…';
+      _impGrid = [];
+      _impColPairs = [];
+      renderImpLayoutCfg();
+      return false;
+    }
+    if (trimmed.startsWith('{') || trimmed.startsWith('[')) {
+      _impGrid = [];
+      _impColPairs = [];
+      renderImpLayoutCfg();
+      if (info) info.textContent = `已检测到 JSON 格式内容（${trimmed.length.toLocaleString()} 字符），请点击「🔍 解析数据」或「📦 JSON 识别」导入暂存库`;
+      return false;
+    }
+    _impGrid = parseImpRawTextToGrid(raw);
     if (!_impGrid.length) {
       if (info) info.textContent = '等待粘贴或载入数据…';
       _impColPairs = [];
@@ -17147,21 +18030,36 @@ function ipMergeMap() { return window.PG_IP_MERGE || {}; }
         wideBox.innerHTML = '';
         return;
       }
-      wideBox.innerHTML = _impColPairs.map((p, idx) => {
+      const PAIR_RENDER_CAP = 80;
+      const majorOptsCache = new Map();
+      const subOptsCache = new Map();
+      const getMajOpts = mId => {
+        if (!majorOptsCache.has(mId)) majorOptsCache.set(mId, buildMajorOptionsHtml(mId, true));
+        return majorOptsCache.get(mId);
+      };
+      const getSubOpts = (mId, sId) => {
+        const ck = `${mId}::${sId}`;
+        if (!subOptsCache.has(ck)) subOptsCache.set(ck, buildSubOptionsForMajorHtml(mId, sId));
+        return subOptsCache.get(ck);
+      };
+      const shownPairs = _impColPairs.slice(0, PAIR_RENDER_CAP);
+      wideBox.innerHTML = shownPairs.map((p, idx) => {
         const majId = resolveMajorIdForSub(p.subId, true);
         return `
         <div class="ts-pair">
           <label class="chk"><input type="checkbox" data-imp-pair-on="${idx}" ${p.enabled ? 'checked' : ''}> <span class="ts-col-lbl">列 ${colIndexToLetter(p.enCol)}+${colIndexToLetter(p.zhCol)}</span></label>
           <span class="muted small" title="原表头名称"><b>${esc(p.rawTitle)}</b></span>
           <div style="display:flex;gap:6px;flex:1;min-width:220px">
-            <select data-imp-pair-major="${idx}" style="flex:1;min-width:110px" title="左边：大分类（含自定义）">${buildMajorOptionsHtml(majId, true)}</select>
-            <select data-imp-pair-sub="${idx}" style="flex:1;min-width:120px" title="右边：小分类">${buildSubOptionsForMajorHtml(majId, p.subId)}</select>
+            <select data-imp-pair-major="${idx}" style="flex:1;min-width:110px" title="左边：大分类（含自定义）">${getMajOpts(majId)}</select>
+            <select data-imp-pair-sub="${idx}" style="flex:1;min-width:120px" title="右边：小分类">${getSubOpts(majId, p.subId)}</select>
           </div>
         </div>
       `;
-      }).join('');
+      }).join('') + (_impColPairs.length > PAIR_RENDER_CAP
+        ? `<div class="muted small" style="padding:6px 4px">检测到 ${_impColPairs.length} 组列（仅展示前 ${PAIR_RENDER_CAP} 组以避免页面卡顿，其余列仍可按当前目标分类解析）</div>`
+        : '');
     } else if (layout === 'long' && longBox) {
-      const nCols = (_impGrid[0] && _impGrid[0].length) || 3;
+      const nCols = Math.min(200, (_impGrid[0] && _impGrid[0].length) || 3);
       const colOpts = (selIdx, allowNone) => {
         let h = allowNone ? `<option value="-1">（无）</option>` : '';
         for (let c = 0; c < nCols; c++) {
@@ -17238,7 +18136,7 @@ function ipMergeMap() { return window.PG_IP_MERGE || {}; }
     return map;
   }
 
-  function buildImpPrecheckList() {
+  function buildImpPrecheckList(skipRender) {
     if (!_impGrid.length) {
       if (!detectAndSetupImpGrid()) {
         toast('请先在文本框中粘贴 Excel 表格或文本数据');
@@ -17421,11 +18319,15 @@ function ipMergeMap() { return window.PG_IP_MERGE || {}; }
     _impPrecheck = list;
     _impPrevPage = 0;
     updateImpStepBadges();
-    renderImpPrecheck();
+    if (!skipRender) renderImpPrecheck();
     return true;
   }
 
   function parseImport() {
+    if (_impInputTimer) {
+      clearTimeout(_impInputTimer);
+      _impInputTimer = null;
+    }
     const raw = (($('#impInput') && $('#impInput').value) || '').trim();
     if (raw.startsWith('{') || raw.startsWith('[')) {
       if (importJsonToStaging(raw, '粘贴 JSON')) return;
@@ -17434,9 +18336,11 @@ function ipMergeMap() { return window.PG_IP_MERGE || {}; }
       toast('请先粘贴 Excel 表格或文本内容');
       return;
     }
-    if (buildImpPrecheckList()) {
+    if (buildImpPrecheckList(true)) {
+      const parsedCount = _impPrecheck.length;
+      clearImpInputState(`✅ 已解析 ${parsedCount} 条至「2 · 预检」（输入框已自动清空）`);
       switchImpStep(2);
-      toast(`解析完成：共识别 ${_impPrecheck.length} 条记录`);
+      toast(`解析完成：共识别 ${parsedCount} 条记录`);
     }
   }
 
@@ -17477,6 +18381,11 @@ function ipMergeMap() { return window.PG_IP_MERGE || {}; }
     const cBad = _impPrecheck.filter(x => x.status === 'bad').length;
     const cSel = _impPrecheck.filter(x => x.checked).length;
 
+    const btnDelSel = $('#btnImpDelSel');
+    if (btnDelSel) {
+      btnDelSel.textContent = cSel > 0 ? `🗑 清空已选 (${cSel})` : '🗑 清空已选';
+    }
+
     if (stat) {
       if (!_impPrecheck.length) {
         stat.innerHTML = `<span>等待在「1 · 解析」中粘贴数据并点击解析…</span>`;
@@ -17503,6 +18412,17 @@ function ipMergeMap() { return window.PG_IP_MERGE || {}; }
     if (_impPrevPage >= pages) _impPrevPage = pages - 1;
     if (_impPrevPage < 0) _impPrevPage = 0;
     const slice = filtered.slice(_impPrevPage * IMP_PAGE_SIZE, (_impPrevPage + 1) * IMP_PAGE_SIZE);
+    const majOptsCache = new Map();
+    const subOptsCache = new Map();
+    const getMajOpts = mId => {
+      if (!majOptsCache.has(mId)) majOptsCache.set(mId, buildMajorOptionsHtml(mId, true));
+      return majOptsCache.get(mId);
+    };
+    const getSubOpts = (mId, sId) => {
+      const ck = `${mId}::${sId}`;
+      if (!subOptsCache.has(ck)) subOptsCache.set(ck, buildSubOptionsForMajorHtml(mId, sId));
+      return subOptsCache.get(ck);
+    };
 
     tbody.innerHTML = slice.map(r => {
       const majId = resolveMajorIdForSub(r.subId, true);
@@ -17514,8 +18434,8 @@ function ipMergeMap() { return window.PG_IP_MERGE || {}; }
         <td><input type="text" data-imp-desc="${r.id}" value="${esc(r.desc || '')}" placeholder="默认留空" autocomplete="off"></td>
         <td>
           <div style="display:flex;gap:4px">
-            <select data-imp-grp-major="${r.id}" style="width:96px" title="大分类（含自定义）">${buildMajorOptionsHtml(majId, true)}</select>
-            <select data-imp-grp="${r.id}" style="width:105px" title="小分类">${buildSubOptionsForMajorHtml(majId, r.subId)}</select>
+            <select data-imp-grp-major="${r.id}" style="width:96px" title="大分类（含自定义）">${getMajOpts(majId)}</select>
+            <select data-imp-grp="${r.id}" style="width:105px" title="小分类">${getSubOpts(majId, r.subId)}</select>
           </div>
         </td>
         <td>${impBadge(r)}</td>
@@ -17543,9 +18463,30 @@ function ipMergeMap() { return window.PG_IP_MERGE || {}; }
       toast('请先勾选要加入暂存库的条目');
       return;
     }
+    ensureCustomCategoriesStructure();
     const joiner = ($('#impSelJoin') && $('#impSelJoin').value) || '，';
     const strict = !!($('#impChkStrict') && $('#impChkStrict').checked);
     let added = 0, merged = 0;
+
+    const subInfoCache = new Map();
+    const getInfoCached = sId => {
+      if (!subInfoCache.has(sId)) subInfoCache.set(sId, getSubDisplayInfo(sId));
+      return subInfoCache.get(sId);
+    };
+    const stageGroupMap = new Map();
+    const stageGroupTagMaps = new Map();
+    (_impStage.groups || []).forEach(g => {
+      if (!g) return;
+      const mId = g.majorId || getInfoCached(g.id).majorId;
+      const gk = `${mId}::${g.id}`;
+      stageGroupMap.set(gk, g);
+      const tMap = new Map();
+      (g.tags || []).forEach(t => {
+        const tk = normImpTagKey(t.en, strict);
+        if (tk && !tMap.has(tk)) tMap.set(tk, t);
+      });
+      stageGroupTagMaps.set(gk, tMap);
+    });
 
     picked.forEach(r => {
       const en = cleanArtistEn(String(r.en || '').trim());
@@ -17553,8 +18494,10 @@ function ipMergeMap() { return window.PG_IP_MERGE || {}; }
       const desc = String(r.desc || '').trim();
       const subId = r.subId || (CATS[0] && CATS[0].id) || 'style';
       if (!en) return;
-      const info = getSubDisplayInfo(subId);
-      let g = (_impStage.groups || []).find(x => x.id === info.id && (x.majorId || getSubDisplayInfo(x.id, x).majorId) === info.majorId);
+      const info = getInfoCached(subId);
+      const gk = `${info.majorId}::${info.id}`;
+      let g = stageGroupMap.get(gk);
+      let tMap = stageGroupTagMaps.get(gk);
       if (!g) {
         g = {
           id: info.id,
@@ -17566,13 +18509,16 @@ function ipMergeMap() { return window.PG_IP_MERGE || {}; }
           tags: []
         };
         _impStage.groups.push(g);
+        stageGroupMap.set(gk, g);
+        tMap = new Map();
+        stageGroupTagMaps.set(gk, tMap);
       } else {
         g.majorId = info.majorId;
         g.majorName = info.majorName;
         g.majorIcon = info.majorIcon;
       }
       const k = normImpTagKey(en, strict);
-      const ex = g.tags.find(t => normImpTagKey(t.en, strict) === k);
+      const ex = tMap.get(k);
       if (ex) {
         if (zh && ex.zh && !ex.zh.includes(zh)) {
           ex.zh = ex.zh + joiner + zh;
@@ -17587,16 +18533,18 @@ function ipMergeMap() { return window.PG_IP_MERGE || {}; }
         if (r.status === 'other') stItem.moveFromOther = !!r.moveFromOther;
         if (desc) stItem.desc = desc;
         g.tags.push(stItem);
+        if (k) tMap.set(k, stItem);
         added++;
       }
       _impExpandedMajors.add(info.majorId);
-      _impExpandedGroups.add(stageGroupKey(g));
+      _impExpandedGroups.add(gk);
     });
 
     _impPrecheck = _impPrecheck.filter(r => !r.checked);
     saveImpStageToLocal();
-    renderImpPrecheck();
-    renderImpStash();
+    if ($('#impInput') && $('#impInput').value) {
+      clearImpInputState(`✅ 已加入暂存库：新增 ${added} 条` + (merged ? `，合并 ${merged} 条` : '') + '（输入框已清空）');
+    }
     if ($('#impCommitInfo')) {
       $('#impCommitInfo').textContent = `✅ 已加入暂存库：新增 ${added} 条，合并 ${merged} 条`;
     }
@@ -17609,8 +18557,9 @@ function ipMergeMap() { return window.PG_IP_MERGE || {}; }
      ===================================================================== */
   function stageGroupKey(g) {
     if (!g) return '';
+    if (g.majorId) return `${g.majorId}::${g.id || ''}`;
     const info = getSubDisplayInfo(g.id, g);
-    return `${g.majorId || info.majorId || ''}::${g.id || ''}`;
+    return `${info.majorId || ''}::${g.id || ''}`;
   }
 
   function findStageGroupByRef(ref) {
@@ -17634,12 +18583,14 @@ function ipMergeMap() { return window.PG_IP_MERGE || {}; }
     const groups = (_impStage.groups || []).filter(g => g && Array.isArray(g.tags) && g.tags.length > 0);
     const byMajor = new Map();
     groups.forEach(g => {
-      const info = getSubDisplayInfo(g.id, g);
-      g.name = g.name || info.name;
-      g.icon = g.icon || info.icon;
-      g.majorId = g.majorId || info.majorId;
-      g.majorName = g.majorName || info.majorName;
-      g.majorIcon = g.majorIcon || info.majorIcon;
+      if (!g.majorId || !g.majorName || !g.name) {
+        const info = getSubDisplayInfo(g.id, g);
+        g.name = g.name || info.name;
+        g.icon = g.icon || info.icon;
+        g.majorId = g.majorId || info.majorId;
+        g.majorName = g.majorName || info.majorName;
+        g.majorIcon = g.majorIcon || info.majorIcon;
+      }
       if (!byMajor.has(g.majorId)) {
         byMajor.set(g.majorId, {
           id: g.majorId,
@@ -17659,8 +18610,8 @@ function ipMergeMap() { return window.PG_IP_MERGE || {}; }
     if (_stageSelectedTags.has(`${gk}##${ti}`)) return true;
     if (_stageSelectedSubs.has(gk)) return true;
     if (g) {
-      const info = getSubDisplayInfo(g.id, g);
-      if (_stageSelectedMajors.has(g.majorId || info.majorId)) return true;
+      const mId = g.majorId || getSubDisplayInfo(g.id, g).majorId;
+      if (_stageSelectedMajors.has(mId)) return true;
     }
     return false;
   }
@@ -17670,16 +18621,19 @@ function ipMergeMap() { return window.PG_IP_MERGE || {}; }
     if (!g) return false;
     const gk = stageGroupKey(g);
     if (_stageSelectedSubs.has(gk)) return true;
-    const info = getSubDisplayInfo(g.id, g);
-    if (_stageSelectedMajors.has(g.majorId || info.majorId)) return true;
+    const mId = g.majorId || getSubDisplayInfo(g.id, g).majorId;
+    if (_stageSelectedMajors.has(mId)) return true;
     if (!g.tags || !g.tags.length) return false;
-    return g.tags.every((_, ti) => _stageSelectedTags.has(`${gk}##${ti}`));
+    if (_stageSelectedTags.size < g.tags.length) return false;
+    for (let ti = 0; ti < g.tags.length; ti++) {
+      if (!_stageSelectedTags.has(`${gk}##${ti}`)) return false;
+    }
+    return true;
   }
 
-  function isStageMajorSelected(majorId) {
+  function isStageMajorSelected(majorId, majorNodeHint) {
     if (_stageSelectedMajors.has(majorId)) return true;
-    const tree = getStageTreeByMajor();
-    const m = tree.find(x => x.id === majorId);
+    const m = majorNodeHint || getStageTreeByMajor().find(x => x.id === majorId);
     if (!m || !m.subs.length) return false;
     return m.subs.every(s => isStageSubSelected(s));
   }
@@ -17688,7 +18642,7 @@ function ipMergeMap() { return window.PG_IP_MERGE || {}; }
     const tree = getStageTreeByMajor();
     const m = tree.find(x => x.id === majorId);
     if (!m) return;
-    const next = typeof forceState === 'boolean' ? forceState : !isStageMajorSelected(majorId);
+    const next = typeof forceState === 'boolean' ? forceState : !isStageMajorSelected(majorId, m);
     if (next) _stageSelectedMajors.add(majorId);
     else _stageSelectedMajors.delete(majorId);
     m.subs.forEach(s => {
@@ -17707,12 +18661,12 @@ function ipMergeMap() { return window.PG_IP_MERGE || {}; }
     const g = (gRef && typeof gRef === 'object') ? gRef : findStageGroupByRef(gRef);
     if (!g) return;
     const gk = stageGroupKey(g);
-    const info = getSubDisplayInfo(g.id, g);
+    const mId = g.majorId || getSubDisplayInfo(g.id, g).majorId;
     const next = typeof forceState === 'boolean' ? forceState : !isStageSubSelected(g);
     if (next) _stageSelectedSubs.add(gk);
     else {
       _stageSelectedSubs.delete(gk);
-      _stageSelectedMajors.delete(g.majorId || info.majorId);
+      _stageSelectedMajors.delete(mId);
     }
     (g.tags || []).forEach((_, ti) => {
       if (next) _stageSelectedTags.add(`${gk}##${ti}`);
@@ -17725,11 +18679,10 @@ function ipMergeMap() { return window.PG_IP_MERGE || {}; }
     const g = (gRef && typeof gRef === 'object') ? gRef : findStageGroupByRef(gRef);
     const gk = g ? stageGroupKey(g) : String(gRef || '');
     const key = `${gk}##${ti}`;
-    const info = g ? getSubDisplayInfo(g.id, g) : { majorId: '' };
+    const mId = g ? (g.majorId || getSubDisplayInfo(g.id, g).majorId) : '';
     const cur = isStageTagSelected(g || gk, ti);
     const next = typeof forceState === 'boolean' ? forceState : !cur;
     if (cur && !next) {
-      const mId = (g && g.majorId) || info.majorId;
       if (_stageSelectedMajors.has(mId)) {
         _stageSelectedMajors.delete(mId);
         const m = getStageTreeByMajor().find(x => x.id === mId);
@@ -17753,12 +18706,25 @@ function ipMergeMap() { return window.PG_IP_MERGE || {}; }
   }
 
   function countStageSelectedTags() {
+    if (_stageSelectedMajors.size === 0 && _stageSelectedSubs.size === 0 && _stageSelectedTags.size === 0) return 0;
     let n = 0;
-    (_impStage.groups || []).forEach(g => {
-      (g.tags || []).forEach((_, ti) => {
-        if (isStageTagSelected(g, ti)) n++;
-      });
-    });
+    const groups = _impStage.groups || [];
+    for (let gi = 0; gi < groups.length; gi++) {
+      const g = groups[gi];
+      const tags = g && g.tags;
+      if (!tags || !tags.length) continue;
+      const mId = g.majorId || getSubDisplayInfo(g.id, g).majorId;
+      const gk = `${mId}::${g.id || ''}`;
+      if (_stageSelectedMajors.has(mId) || _stageSelectedSubs.has(gk)) {
+        n += tags.length;
+        continue;
+      }
+      if (_stageSelectedTags.size > 0) {
+        for (let ti = 0; ti < tags.length; ti++) {
+          if (_stageSelectedTags.has(`${gk}##${ti}`)) n++;
+        }
+      }
+    }
     return n;
   }
 
@@ -17837,33 +18803,15 @@ function ipMergeMap() { return window.PG_IP_MERGE || {}; }
     }
   }
 
-  function renderImpStash() {
-    const box = $('#impStash');
-    const stat = $('#impStageStat');
-    updateImpStepBadges();
-    if (!box) return;
-
-    const selCount = countStageSelectedTags();
-    const hasSel = _stageSelectMode || selCount > 0;
-    const btnSelMode = $('#btnStageSelectMode');
-    const btnSelAll = $('#btnStageSelAll');
-    const btnSelNone = $('#btnStageSelNone');
-    const btnBatchImp = $('#btnStageBatchImport');
-    const btnBatchDel = $('#btnStageBatchDelete');
-    if (btnSelMode) {
-      btnSelMode.classList.toggle('primary', hasSel);
-      btnSelMode.textContent = hasSel ? `☑ 选择中 (${selCount})` : '☑ 选择';
+  function ensureStageDupAnnotations() {
+    const curCustomSig = getCustomCatsFingerprint();
+    if (
+      _impStageDupCache.treeVer === _catsTreeVersion &&
+      _impStageDupCache.customSig === curCustomSig &&
+      _impStageDupCache.stageVer === _impStageVersion
+    ) {
+      return _impStageDupCache.dupTotal;
     }
-    if (btnSelAll) btnSelAll.hidden = !hasSel;
-    if (btnSelNone) btnSelNone.hidden = !hasSel;
-    if (btnBatchImp) btnBatchImp.hidden = !(hasSel && selCount > 0);
-    if (btnBatchDel) btnBatchDel.hidden = !(hasSel && selCount > 0);
-
-    const majorTree = getStageTreeByMajor();
-    const total = totalImpStageTags();
-    const subCount = (_impStage.groups || []).filter(g => g.tags && g.tags.length).length;
-
-    // Build existing tag lookup & intra-staging duplicate frequency map (V1.2.5 Req 2: unify '_' and ' ')
     const existMap = buildExistingTagLookup(true);
     const stageFreq = new Map();
     (_impStage.groups || []).forEach(g => {
@@ -17893,6 +18841,43 @@ function ipMergeMap() { return window.PG_IP_MERGE || {}; }
         }
       });
     });
+    _impStageDupCache = {
+      treeVer: _catsTreeVersion,
+      customSig: curCustomSig,
+      stageVer: _impStageVersion,
+      dupTotal
+    };
+    return dupTotal;
+  }
+
+  function renderImpStash() {
+    const box = $('#impStash');
+    const stat = $('#impStageStat');
+    updateImpStepBadges();
+    if (!box) return;
+
+    const selCount = countStageSelectedTags();
+    const hasSel = _stageSelectMode || selCount > 0;
+    const btnSelMode = $('#btnStageSelectMode');
+    const btnSelAll = $('#btnStageSelAll');
+    const btnSelNone = $('#btnStageSelNone');
+    const btnBatchImp = $('#btnStageBatchImport');
+    const btnBatchDel = $('#btnStageBatchDelete');
+    if (btnSelMode) {
+      btnSelMode.classList.toggle('primary', hasSel);
+      btnSelMode.textContent = hasSel ? `☑ 选择中 (${selCount})` : '☑ 选择';
+    }
+    if (btnSelAll) btnSelAll.hidden = !hasSel;
+    if (btnSelNone) btnSelNone.hidden = !hasSel;
+    if (btnBatchImp) btnBatchImp.hidden = !(hasSel && selCount > 0);
+    if (btnBatchDel) btnBatchDel.hidden = !(hasSel && selCount > 0);
+
+    const majorTree = getStageTreeByMajor();
+    const total = totalImpStageTags();
+    const subCount = (_impStage.groups || []).filter(g => g.tags && g.tags.length).length;
+
+    // Build existing tag lookup & intra-staging duplicate frequency map (cached across UI toggles)
+    const dupTotal = majorTree.length ? ensureStageDupAnnotations() : 0;
 
     if (stat) {
       stat.innerHTML = `
@@ -17905,6 +18890,7 @@ function ipMergeMap() { return window.PG_IP_MERGE || {}; }
     }
 
     if (!majorTree.length) {
+      _impStageRenderLimits.clear();
       box.innerHTML = `<div class="muted" style="text-align:center;padding:32px">暂存库为空 · 请在「1 · 解析」中粘贴数据解析或点击右上角「📦 JSON 识别」导入</div>`;
       return;
     }
@@ -17912,24 +18898,57 @@ function ipMergeMap() { return window.PG_IP_MERGE || {}; }
     box.innerHTML = majorTree.map(m => {
       const mExp = _impExpandedMajors.has(m.id);
       const mTotal = m.subs.reduce((s, g) => s + (g.tags ? g.tags.length : 0), 0);
-      const mChecked = isStageMajorSelected(m.id);
+      const mChecked = isStageMajorSelected(m.id, m);
+      const majorAllSel = _stageSelectedMajors.has(m.id);
 
       const subsHtml = mExp ? `<div class="ts-major-body">${m.subs.map(g => {
         const gKey = stageGroupKey(g);
         const gExp = _impExpandedGroups.has(gKey) || _impExpandedGroups.has(g.id);
-        const gChecked = isStageSubSelected(g);
-        const tagsHtml = gExp ? `<div class="ts-sub-body"><div class="ts-tag-grid">${(g.tags || []).map((t, ti) => {
-          const tChecked = isStageTagSelected(g, ti);
-          const dupHits = t._dupHits || [];
-          const isDup = dupHits.length > 0;
-          const dupLocs = isDup ? dupHits.map(h => h.subName).join('、') : '';
-          return `<div class="ts-tag-card ${tChecked ? 'selected st-selected' : ''} ${isDup ? 'is-dup-tag' : ''}" data-st-tag="${esc(gKey)}##${ti}" data-sid="${esc(gKey)}" data-ti="${ti}" title="${esc(t.en)}${t.zh ? ' · ' + esc(t.zh) : ''}${isDup ? ' · ⚠ 库内已存在: ' + esc(dupLocs) : ''}（点击编辑，右键可导入/删除，支持拖拽框选）">
-            ${hasSel ? `<input type="checkbox" class="st-chk" data-st-chk-tag="${esc(gKey)}##${ti}" ${tChecked ? 'checked' : ''}>` : ''}
-            <span class="en">${esc(t.en)}</span>
-            ${t.zh ? `<span class="zh">${esc(t.zh)}</span>` : ''}
-            ${isDup ? `<span class="st-dup-badge" title="已在库内存在：${esc(dupLocs)}">重·${esc(dupHits[0].subName.split('›').pop().trim())}</span>` : ''}
-          </div>`;
-        }).join('')}</div></div>` : '';
+        const gChecked = majorAllSel || isStageSubSelected(g);
+        const subAllSel = majorAllSel || _stageSelectedSubs.has(gKey);
+        const allTags = g.tags || [];
+        let tagsHtml = '';
+        if (gExp) {
+          const curLimit = _impStageRenderLimits.get(gKey) || STAGE_GROUP_RENDER_STEP;
+          const showCount = Math.min(allTags.length, curLimit);
+          const cardsHtml = [];
+          const escGKey = esc(gKey);
+          for (let ti = 0; ti < showCount; ti++) {
+            const t = allTags[ti];
+            const tChecked = subAllSel || _stageSelectedTags.has(`${gKey}##${ti}`);
+            const dupHits = t._dupHits || [];
+            const isDup = dupHits.length > 0;
+            const dupLocs = isDup ? dupHits.map(h => h.subName).join('、') : '';
+            cardsHtml.push(`<div class="ts-tag-card ${tChecked ? 'selected st-selected' : ''} ${isDup ? 'is-dup-tag' : ''}" data-st-tag="${escGKey}##${ti}" data-sid="${escGKey}" data-ti="${ti}" title="${esc(t.en)}${t.zh ? ' · ' + esc(t.zh) : ''}${isDup ? ' · ⚠ 库内已存在: ' + esc(dupLocs) : ''}（点击编辑，右键可导入/删除，支持拖拽框选）">
+              ${hasSel ? `<input type="checkbox" class="st-chk" data-st-chk-tag="${escGKey}##${ti}" ${tChecked ? 'checked' : ''}>` : ''}
+              <span class="en">${esc(t.en)}</span>
+              ${t.zh ? `<span class="zh">${esc(t.zh)}</span>` : ''}
+              ${isDup ? `<span class="st-dup-badge" title="已在库内存在：${esc(dupLocs)}">重·${esc(dupHits[0].subName.split('›').pop().trim())}</span>` : ''}
+            </div>`);
+          }
+          let footerBar = '';
+          if (allTags.length > STAGE_GROUP_RENDER_STEP) {
+            const remain = allTags.length - showCount;
+            let hiddenSel = 0;
+            if (remain > 0 && hasSel) {
+              if (subAllSel) hiddenSel = remain;
+              else if (_stageSelectedTags.size > 0) {
+                for (let ti = showCount; ti < allTags.length; ti++) {
+                  if (_stageSelectedTags.has(`${gKey}##${ti}`)) hiddenSel++;
+                }
+              }
+            }
+            footerBar = `<div class="ts-stage-more-bar" style="display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;padding:8px 4px 2px;margin-top:6px;border-top:1px dashed var(--line)">
+              <span class="muted small">已显示 ${showCount} / ${allTags.length} 条${hiddenSel > 0 ? `（折叠项中含 ${hiddenSel} 条已选）` : ''} · 上方导入/删除/全选/选重复对全量生效</span>
+              <div style="display:inline-flex;gap:6px">
+                ${remain > 0 ? `<button type="button" class="mini ghost" data-st-more="${escGKey}">加载更多 (+${Math.min(STAGE_GROUP_RENDER_STEP, remain)})</button>` : ''}
+                ${remain > 0 ? `<button type="button" class="mini ghost" data-st-all="${escGKey}">展开全部 (${allTags.length})</button>` : ''}
+                ${showCount > STAGE_GROUP_RENDER_STEP ? `<button type="button" class="mini ghost" data-st-collapse="${escGKey}">收起至 ${STAGE_GROUP_RENDER_STEP} 条</button>` : ''}
+              </div>
+            </div>`;
+          }
+          tagsHtml = `<div class="ts-sub-body"><div class="ts-tag-grid">${cardsHtml.join('')}</div>${footerBar}</div>`;
+        }
 
         // V1.0.1 Req 4: 小分类右侧删除「编辑」按钮，仅保留「导入」与「删除」
         return `<div class="ts-sub-group ${gExp ? 'open' : ''} ${gChecked ? 'selected st-selected' : ''}" data-st-sub="${esc(gKey)}">
@@ -17937,7 +18956,7 @@ function ipMergeMap() { return window.PG_IP_MERGE || {}; }
             ${hasSel ? `<input type="checkbox" class="st-chk" data-st-chk-sub="${esc(gKey)}" ${gChecked ? 'checked' : ''}>` : ''}
             <span class="ts-caret">${gExp ? '▾' : '▸'}</span>
             <span class="ts-sub-title">${esc(g.icon || '🏷')} ${esc(g.name)}</span>
-            <span class="ts-cnt">${(g.tags || []).length} 条</span>
+            <span class="ts-cnt">${allTags.length} 条</span>
             <div class="ts-inline-acts" style="margin-left:auto;display:inline-flex;gap:6px">
               <button type="button" class="mini primary" data-st-act="import-sub" data-sid="${esc(gKey)}">导入</button>
               <button type="button" class="mini danger" data-st-act="del-sub" data-sid="${esc(gKey)}">删除</button>
@@ -18009,21 +19028,25 @@ function ipMergeMap() { return window.PG_IP_MERGE || {}; }
     if (html) placeContextMenu(x, y, html);
   }
 
-  function removeTagFromOtherSubsInTree(en, targetSubId, touchedMap) {
+  function batchRemoveTagsFromOtherSubsInTree(keySet, targetSubId, touchedMap) {
+    if (!keySet || !keySet.size) return 0;
     ensureCustomCategoriesStructure();
-    const k = norm(cleanArtistEn(en));
-    if (!k) return 0;
     let movedCount = 0;
+    const nowIso = new Date().toISOString();
     const fs = window.PG_TAG_FS;
     (fs.majors || []).forEach(m => {
       (m.children || []).forEach(s => {
         if (s.id === targetSubId) return;
         const before = (s.tags || []).length;
         if (!before) return;
-        const nextTags = s.tags.filter(t => norm(cleanArtistEn(t.en)) !== k);
+        const nextTags = s.tags.filter(t => {
+          const k1 = norm(cleanArtistEn(t.en));
+          const k2 = normDedupKey(t.en);
+          return !keySet.has(k1) && !keySet.has(k2);
+        });
         if (nextTags.length !== before) {
           s.tags = nextTags;
-          s.updatedAt = new Date().toISOString();
+          s.updatedAt = nowIso;
           movedCount += (before - nextTags.length);
           if (touchedMap) touchedMap.set(s.id, { major: m, sub: s });
         }
@@ -18033,14 +19056,28 @@ function ipMergeMap() { return window.PG_IP_MERGE || {}; }
       if (c.id === targetSubId) return;
       const before = (c.tags || []).length;
       if (!before) return;
-      const nextTags = c.tags.filter(t => norm(cleanArtistEn(t.en)) !== k);
+      const nextTags = c.tags.filter(t => {
+        const k1 = norm(cleanArtistEn(t.en));
+        const k2 = normDedupKey(t.en);
+        return !keySet.has(k1) && !keySet.has(k2);
+      });
       if (nextTags.length !== before) {
         c.tags = nextTags;
         movedCount += (before - nextTags.length);
       }
     });
-    syncFlatCustomFromTagCats();
+    if (movedCount > 0) syncFlatCustomFromTagCats();
     return movedCount;
+  }
+
+  function removeTagFromOtherSubsInTree(en, targetSubId, touchedMap) {
+    ensureCustomCategoriesStructure();
+    const k = norm(cleanArtistEn(en));
+    if (!k) return 0;
+    const s = new Set([k]);
+    const dk = normDedupKey(en);
+    if (dk) s.add(dk);
+    return batchRemoveTagsFromOtherSubsInTree(s, targetSubId, touchedMap);
   }
 
   async function executeStageSubsetImport(filterFn, labelDesc) {
@@ -18080,6 +19117,52 @@ function ipMergeMap() { return window.PG_IP_MERGE || {}; }
     const touchedMap = new Map();
     let added = 0, updated = 0, moved = 0, skippedDup = 0;
 
+    // 预建全库去重索引（O(M) 一次扫描替代 O(N*M) 逐条扫描）
+    const existSubsByDk = new Map();
+    const subRefMap = new Map();
+    const registerSubInIndex = (subId, majorObj, subObj, isCustom) => {
+      if (!subRefMap.has(subId)) {
+        subRefMap.set(subId, { major: majorObj, sub: subObj, isCustom: !!isCustom });
+      }
+      const tags = subObj && subObj.tags;
+      if (!Array.isArray(tags)) return;
+      for (let i = 0; i < tags.length; i++) {
+        const dk = normDedupKey(tags[i].en);
+        if (!dk) continue;
+        let set = existSubsByDk.get(dk);
+        if (!set) { set = new Set(); existSubsByDk.set(dk, set); }
+        set.add(subId);
+      }
+    };
+    const fs = window.PG_TAG_FS;
+    (fs.majors || []).forEach(m => {
+      (m.children || []).forEach(s => registerSubInIndex(s.id, m, s, false));
+    });
+    (state.customTagCats || []).forEach(c => registerSubInIndex(c.id, null, c, true));
+
+    const pendingRemovalsBySub = new Map(); // otherSubId -> Set<dk>
+    const scheduleOtherRemovals = (dk, targetSubId) => {
+      const subsSet = existSubsByDk.get(dk);
+      if (!subsSet) return;
+      const toDel = [];
+      subsSet.forEach(sid => {
+        if (sid !== targetSubId) toDel.push(sid);
+      });
+      for (let i = 0; i < toDel.length; i++) {
+        const otherSid = toDel[i];
+        subsSet.delete(otherSid);
+        let rmSet = pendingRemovalsBySub.get(otherSid);
+        if (!rmSet) { rmSet = new Set(); pendingRemovalsBySub.set(otherSid, rmSet); }
+        rmSet.add(dk);
+      }
+    };
+    const hasOtherSubDup = (dk, targetSubId) => {
+      const subsSet = existSubsByDk.get(dk);
+      if (!subsSet || subsSet.size === 0) return false;
+      if (subsSet.size > 1) return true;
+      return !subsSet.has(targetSubId);
+    };
+
     for (const [, bundle] of toImportBySub.entries()) {
       const gMeta = bundle.groupMeta;
       const subId = gMeta.id;
@@ -18109,22 +19192,28 @@ function ipMergeMap() { return window.PG_IP_MERGE || {}; }
 
       if (custSub) {
         custSub.tags = custSub.tags || [];
+        if (!subRefMap.has(custSub.id)) subRefMap.set(custSub.id, { major: null, sub: custSub, isCustom: true });
+        const targetByKey = new Map();
+        for (let i = 0; i < custSub.tags.length; i++) {
+          const tk = norm(cleanArtistEn(custSub.tags[i].en));
+          if (tk && !targetByKey.has(tk)) targetByKey.set(tk, custSub.tags[i]);
+        }
         bundle.tags.forEach(item => {
           const meta = normalizeImportedTagMeta(item);
           if (!meta) return;
           const { en, zh } = meta;
           const k = norm(en);
-          const dup = checkTagDuplication(en, custSub.id);
-          if (dup.otherSubs.length) {
+          const dk = normDedupKey(en);
+          if (dk && hasOtherSubDup(dk, custSub.id)) {
             const shouldMoveOther = (typeof item.moveFromOther === 'boolean') ? (globalMoveOther && item.moveFromOther) : globalMoveOther;
             if (shouldMoveOther) {
-              moved += removeTagFromOtherSubsInTree(en, custSub.id, touchedMap);
+              scheduleOtherRemovals(dk, custSub.id);
             } else {
               skippedDup++;
               return;
             }
           }
-          const ex = custSub.tags.find(t => norm(cleanArtistEn(t.en)) === k);
+          const ex = targetByKey.get(k);
           if (ex) {
             if (zh && ex.zh !== zh) { ex.zh = zh; updated++; }
             applyExtraTagMeta(ex, meta);
@@ -18133,6 +19222,12 @@ function ipMergeMap() { return window.PG_IP_MERGE || {}; }
             const newTagObj = Object.assign({ isNew: true }, meta);
             markTagObjectAsNew(newTagObj, en);
             custSub.tags.push(newTagObj);
+            if (k) targetByKey.set(k, newTagObj);
+            if (dk) {
+              let set = existSubsByDk.get(dk);
+              if (!set) { set = new Set(); existSubsByDk.set(dk, set); }
+              set.add(custSub.id);
+            }
             added++;
           }
         });
@@ -18204,24 +19299,30 @@ function ipMergeMap() { return window.PG_IP_MERGE || {}; }
 
       const isNsfwDest = isNsfwSubId(hit.sub.id) || hit.major.id === 'nsfw_group';
       hit.sub.tags = hit.sub.tags || [];
+      if (!subRefMap.has(hit.sub.id)) subRefMap.set(hit.sub.id, { major: hit.major, sub: hit.sub, isCustom: false });
+      const targetByKey = new Map();
+      for (let i = 0; i < hit.sub.tags.length; i++) {
+        const tk = norm(cleanArtistEn(hit.sub.tags[i].en));
+        if (tk && !targetByKey.has(tk)) targetByKey.set(tk, hit.sub.tags[i]);
+      }
 
       bundle.tags.forEach(item => {
         const meta = normalizeImportedTagMeta(item);
         if (!meta) return;
         const { en, zh } = meta;
         const k = norm(en);
-        const dup = checkTagDuplication(en, hit.sub.id);
-        if (dup.otherSubs.length) {
+        const dk = normDedupKey(en);
+        if (dk && hasOtherSubDup(dk, hit.sub.id)) {
           const shouldMoveOther = (typeof item.moveFromOther === 'boolean') ? (globalMoveOther && item.moveFromOther) : globalMoveOther;
           if (shouldMoveOther) {
-            moved += removeTagFromOtherSubsInTree(en, hit.sub.id, touchedMap);
+            scheduleOtherRemovals(dk, hit.sub.id);
           } else {
             skippedDup++;
             return;
           }
         }
 
-        const ex = hit.sub.tags.find(t => norm(cleanArtistEn(t.en)) === k);
+        const ex = targetByKey.get(k);
         if (ex) {
           if (zh && ex.zh !== zh) { ex.zh = zh; updated++; }
           applyExtraTagMeta(ex, meta);
@@ -18238,6 +19339,12 @@ function ipMergeMap() { return window.PG_IP_MERGE || {}; }
           }
           markTagObjectAsNew(newTagObj, en);
           hit.sub.tags.push(newTagObj);
+          if (k) targetByKey.set(k, newTagObj);
+          if (dk) {
+            let set = existSubsByDk.get(dk);
+            if (!set) { set = new Set(); existSubsByDk.set(dk, set); }
+            set.add(hit.sub.id);
+          }
           added++;
         }
       });
@@ -18245,6 +19352,25 @@ function ipMergeMap() { return window.PG_IP_MERGE || {}; }
       hit.sub.updatedAt = new Date().toISOString();
       touchedMap.set(hit.sub.id, { major: hit.major, sub: hit.sub });
       if (state.expandedSubs.indexOf(hit.sub.id) < 0) state.expandedSubs.push(hit.sub.id);
+    }
+
+    // 批量从原分类移除跨分类移入的重复标签（每个受影响小分类仅过滤一次）
+    if (pendingRemovalsBySub.size > 0) {
+      const rmNowIso = new Date().toISOString();
+      pendingRemovalsBySub.forEach((rmDkSet, otherSid) => {
+        const ref = subRefMap.get(otherSid);
+        if (!ref || !ref.sub || !Array.isArray(ref.sub.tags) || !ref.sub.tags.length) return;
+        const before = ref.sub.tags.length;
+        const nextTags = ref.sub.tags.filter(t => !rmDkSet.has(normDedupKey(t.en)));
+        if (nextTags.length !== before) {
+          ref.sub.tags = nextTags;
+          moved += (before - nextTags.length);
+          if (!ref.isCustom) {
+            ref.sub.updatedAt = rmNowIso;
+            touchedMap.set(otherSid, { major: ref.major, sub: ref.sub });
+          }
+        }
+      });
     }
 
     syncFlatCustomFromTagCats();
@@ -18265,8 +19391,8 @@ function ipMergeMap() { return window.PG_IP_MERGE || {}; }
 
     await window.PG_TAG_FS.persistOp({ action: 'sync_all', majors: window.PG_TAG_FS.majors });
 
-    renderImpStash();
     refreshAllFromTree();
+    renderImpStash();
     save();
     toast(`✅ 导入完成：新增 ${added} 条` + (updated ? `，更新 ${updated} 条` : '') + (moved ? `，跨分类移入 ${moved} 条` : '') + (skippedDup ? `，跳过重复 ${skippedDup} 条` : ''));
   }
@@ -18459,7 +19585,7 @@ function ipMergeMap() { return window.PG_IP_MERGE || {}; }
       c.auto.forEach(a => idxAdd(a.en, a.zh));
     });
     PRESETS.forEach(p => p.tags.forEach(t => idxAdd(t.en, t.zh)));
-    ensureCustomCategoriesStructure();
+    ensureCustomCategoriesStructure(true);
     state.custom.forEach(t => idxAdd(t.en, t.zh, t.desc));
     CATS.forEach(c => c.tags.forEach(t => {
       if (!t.zh) return;
@@ -20038,8 +21164,8 @@ function ipMergeMap() { return window.PG_IP_MERGE || {}; }
       const hr = new Date().getHours();
       const isDay = hr >= 6 && hr < 19;
       toast(next === 'light'
-        ? `☀️ 已切换为白天高透毛玻璃模式（当前时段 ${isDay ? '06:00-19:00 日间' : '夜间'}）`
-        : '🌙 已切换为夜间深邃毛玻璃模式');
+        ? `☀️ 已切换为浅色极光冰晶模式（当前时段 ${isDay ? '06:00-19:00 日间' : '夜间'}）`
+        : '🌙 已切换为深色极光冰晶模式');
     });
 
     /* (Req 3, Req 4, Req 5, Req 14) 右侧常驻展开/收起按钮 + 右侧侧边栏快捷骰子按钮 + 右上角保存按钮 */
@@ -20133,6 +21259,12 @@ function ipMergeMap() { return window.PG_IP_MERGE || {}; }
         if (anyModalOpen) {
           e.preventDefault();
           closeTopModal();
+          return;
+        }
+        if (state._recOpenPanel) {
+          e.preventDefault();
+          state._recOpenPanel = '';
+          syncRecDrawerUI();
           return;
         }
         if (inEditable) {
@@ -22164,18 +23296,18 @@ function ipMergeMap() { return window.PG_IP_MERGE || {}; }
         tipEl.style.top = top + 'px';
       };
 
-      [el.grid, el.selList].forEach(container => {
+      [el.grid, el.selList, $('#recFlyoutBody')].forEach(container => {
         if (!container) return;
         container.addEventListener('mouseover', e => {
           if (e.target.closest('button[data-act], button[data-char-act-row], .sub-head-btn, .cbc-remove-btn')) {
             tipEl.hidden = true;
             return;
           }
-          const hit = e.target.closest('.chip[data-en], .char-big-card[data-char], .sel-item[data-hover-tip]');
+          const hit = e.target.closest('.chip[data-en], .char-big-card[data-char], .sel-item[data-hover-tip], .rec-row[data-hover-tip]');
           showTipForTarget(hit);
         });
         container.addEventListener('mouseout', e => {
-          const hit = e.target.closest('.chip[data-en], .char-big-card[data-char], .sel-item[data-hover-tip]');
+          const hit = e.target.closest('.chip[data-en], .char-big-card[data-char], .sel-item[data-hover-tip], .rec-row[data-hover-tip]');
           if (hit && !hit.contains(e.relatedTarget)) {
             tipEl.hidden = true;
           }
@@ -22229,7 +23361,7 @@ function ipMergeMap() { return window.PG_IP_MERGE || {}; }
         const under = lower.replace(/\s+/g, '_');
         const amap = window.__EXT_ALIAS_MAP__ || {};
         const fdict = window.__EXT_FULL_DICT__ || {};
-        const allowNsfwAc = (state.showNsfw !== false);
+        const allowNsfwAc = !!state.showNsfw;
         const out = [];
         const seen = new Set();
 
@@ -22623,10 +23755,18 @@ function ipMergeMap() { return window.PG_IP_MERGE || {}; }
       switchImpStep(Number(btn.getAttribute('data-ts-step')) || 1);
     });
     on('#impInput', 'input', () => {
-      detectAndSetupImpGrid();
+      if (_impInputTimer) clearTimeout(_impInputTimer);
+      _impInputTimer = setTimeout(() => {
+        _impInputTimer = null;
+        detectAndSetupImpGrid();
+      }, 120);
     });
     /* (V1.0 Req 1) 右上角「📦 JSON 识别」按钮与文件选择事件 */
     on('#btnImpJsonDetect', 'click', () => {
+      if (_impInputTimer) {
+        clearTimeout(_impInputTimer);
+        _impInputTimer = null;
+      }
       const raw = (($('#impInput') && $('#impInput').value) || '').trim();
       if (raw && (raw.startsWith('{') || raw.startsWith('['))) {
         importJsonToStaging(raw, '粘贴 JSON 数据');
@@ -22641,7 +23781,6 @@ function ipMergeMap() { return window.PG_IP_MERGE || {}; }
       const r = new FileReader();
       r.onload = () => {
         const txt = String(r.result || '');
-        if ($('#impInput')) $('#impInput').value = txt;
         importJsonToStaging(txt, f.name);
       };
       r.readAsText(f, 'utf-8');
@@ -22739,6 +23878,17 @@ function ipMergeMap() { return window.PG_IP_MERGE || {}; }
       });
       renderImpPrecheck();
       toast(`已将 ${c} 条跨分类重复标签设为移动至目标分类`);
+    });
+    on('#btnImpDelSel', 'click', () => {
+      const checkedCount = _impPrecheck.filter(r => r.checked).length;
+      if (!checkedCount) {
+        toast('请先勾选要清空的预检标签');
+        return;
+      }
+      _impPrecheck = _impPrecheck.filter(r => !r.checked);
+      updateImpStepBadges();
+      renderImpPrecheck();
+      toast(`🗑 已从预检列表清空 ${checkedCount} 条已选标签`);
     });
     on('#impPrevPager', 'click', e => {
       const b = e.target.closest('button[data-imp-page]');
@@ -22847,38 +23997,27 @@ function ipMergeMap() { return window.PG_IP_MERGE || {}; }
       renderImpStash();
     });
     on('#btnStageSelDups', 'click', () => {
-      const existMap = buildExistingTagLookup(true);
-      const stageFreq = new Map();
-      (_impStage.groups || []).forEach(g => {
-        (g.tags || []).forEach(t => {
-          const k = normImpTagKey(t.en);
-          if (k) stageFreq.set(k, (stageFreq.get(k) || 0) + 1);
-        });
-      });
+      ensureStageDupAnnotations();
       _stageSelectMode = true;
       _stageSelectedTags.clear();
       _stageSelectedSubs.clear();
       _stageSelectedMajors.clear();
       let picked = 0;
-      const seenIntra = new Set();
       (_impStage.groups || []).forEach(g => {
-        const info = getSubDisplayInfo(g.id, g);
+        const mId = g.majorId || getSubDisplayInfo(g.id, g).majorId;
         const gk = stageGroupKey(g);
         let groupHasDup = false;
         (g.tags || []).forEach((t, ti) => {
-          const k = normImpTagKey(t.en);
-          if (!k) return;
-          const inLib = (existMap.get(k) || []).length > 0;
-          const inStageDup = (stageFreq.get(k) || 0) > 1 && seenIntra.has(k);
-          seenIntra.add(k);
-          if (inLib || inStageDup || (t._dupHits && t._dupHits.length > 0)) {
+          const hits = t._dupHits || [];
+          const hasLibDup = hits.some(h => h.subId !== '__stage_dup__');
+          if (hasLibDup || t._isExtraIntraCopy) {
             _stageSelectedTags.add(`${gk}##${ti}`);
             groupHasDup = true;
             picked++;
           }
         });
         if (groupHasDup) {
-          _impExpandedMajors.add(g.majorId || info.majorId);
+          _impExpandedMajors.add(mId);
           _impExpandedGroups.add(gk);
         }
       });
@@ -22914,6 +24053,7 @@ function ipMergeMap() { return window.PG_IP_MERGE || {}; }
         let lastClientX = 0, lastClientY = 0;
         let appendMode = false;
         let autoScrollRaf = 0;
+        let moveUpdateRaf = 0;
 
         const getBoxEl = () => {
           let b = document.getElementById('tagMarqueeBox');
@@ -22932,6 +24072,10 @@ function ipMergeMap() { return window.PG_IP_MERGE || {}; }
             cancelAnimationFrame(autoScrollRaf);
             autoScrollRaf = 0;
           }
+          if (moveUpdateRaf) {
+            cancelAnimationFrame(moveUpdateRaf);
+            moveUpdateRaf = 0;
+          }
         };
 
         const updateStageMarquee = () => {
@@ -22949,6 +24093,17 @@ function ipMergeMap() { return window.PG_IP_MERGE || {}; }
           const visTop = Math.min(visStartY, curY);
           const visBottom = Math.max(visStartY, curY);
 
+          const hitTop = Math.min(anchorY, curY);
+          const hitBottom = Math.max(anchorY, curY);
+
+          // 读写分离：先批量读取所有卡片 rect，再统一写入 classList，避免逐卡触发布局抖动
+          const cards = impStashBox.querySelectorAll('.ts-tag-card[data-st-tag]');
+          const hitResults = new Array(cards.length);
+          for (let i = 0; i < cards.length; i++) {
+            const r = cards[i].getBoundingClientRect();
+            hitResults[i] = !(r.right < left || r.left > right || r.bottom < hitTop || r.top > hitBottom);
+          }
+
           const boxEl = getBoxEl();
           if (boxEl) {
             boxEl.hidden = false;
@@ -22958,25 +24113,21 @@ function ipMergeMap() { return window.PG_IP_MERGE || {}; }
             boxEl.style.height = Math.max(0, visBottom - visTop) + 'px';
           }
 
-          const hitTop = Math.min(anchorY, curY);
-          const hitBottom = Math.max(anchorY, curY);
           if (!appendMode) {
             _stageSelectedTags.clear();
             _stageSelectedSubs.clear();
             _stageSelectedMajors.clear();
           }
-          const cards = impStashBox.querySelectorAll('.ts-tag-card[data-st-tag]');
-          cards.forEach(card => {
-            const r = card.getBoundingClientRect();
-            const hit = !(r.right < left || r.left > right || r.bottom < hitTop || r.top > hitBottom);
+          for (let i = 0; i < cards.length; i++) {
+            const card = cards[i];
             const key = card.getAttribute('data-st-tag');
-            if (hit && key) {
+            if (hitResults[i] && key) {
               _stageSelectedTags.add(key);
               card.classList.add('selected', 'st-selected');
             } else if (!appendMode && key) {
               card.classList.remove('selected', 'st-selected');
             }
-          });
+          }
         };
 
         const autoScrollTick = () => {
@@ -23029,7 +24180,12 @@ function ipMergeMap() { return window.PG_IP_MERGE || {}; }
           }
           if (!isDragging) return;
           e.preventDefault();
-          updateStageMarquee();
+          if (!moveUpdateRaf) {
+            moveUpdateRaf = requestAnimationFrame(() => {
+              moveUpdateRaf = 0;
+              updateStageMarquee();
+            });
+          }
         });
 
         window.addEventListener('mouseup', () => {
@@ -23056,6 +24212,32 @@ function ipMergeMap() { return window.PG_IP_MERGE || {}; }
 
       impStashBox.addEventListener('click', async e => {
         if (window._justStageMarqueeEnded) return;
+        const moreBtn = e.target.closest('[data-st-more]');
+        if (moreBtn) {
+          e.stopPropagation();
+          const gk = moreBtn.getAttribute('data-st-more');
+          const cur = _impStageRenderLimits.get(gk) || STAGE_GROUP_RENDER_STEP;
+          _impStageRenderLimits.set(gk, cur + STAGE_GROUP_RENDER_STEP);
+          renderImpStash();
+          return;
+        }
+        const allBtn = e.target.closest('[data-st-all]');
+        if (allBtn) {
+          e.stopPropagation();
+          const gk = allBtn.getAttribute('data-st-all');
+          const g = findStageGroupByRef(gk);
+          _impStageRenderLimits.set(gk, (g && g.tags ? g.tags.length : 100000));
+          renderImpStash();
+          return;
+        }
+        const collapseBtn = e.target.closest('[data-st-collapse]');
+        if (collapseBtn) {
+          e.stopPropagation();
+          const gk = collapseBtn.getAttribute('data-st-collapse');
+          _impStageRenderLimits.set(gk, STAGE_GROUP_RENDER_STEP);
+          renderImpStash();
+          return;
+        }
         const actBtn = e.target.closest('[data-st-act]');
         if (actBtn) {
           e.stopPropagation();
@@ -24071,6 +25253,8 @@ function ipMergeMap() { return window.PG_IP_MERGE || {}; }
     const btnGlobalDropCancel = $('#btnGlobalDropCancel');
     let _dragLeaveWatchdog = null;
     let _isInternalPageDrag = false;
+    let _dragOverlayActive = false;
+    let _dragDismissListenersBound = false;
 
     document.addEventListener('dragstart', () => { _isInternalPageDrag = true; }, true);
     document.addEventListener('dragend', () => { _isInternalPageDrag = false; clearDraggingFileOverlay(); }, true);
@@ -24080,7 +25264,32 @@ function ipMergeMap() { return window.PG_IP_MERGE || {}; }
       globalDropOverlay.querySelectorAll('.global-drop-zone.is-active').forEach(z => z.classList.remove('is-active'));
     };
 
+    const unbindDragDismissListeners = () => {
+      if (!_dragDismissListenersBound) return;
+      _dragDismissListenersBound = false;
+      window.removeEventListener('mousemove', clearDraggingFileOverlay);
+      window.removeEventListener('pointermove', clearDraggingFileOverlay);
+      window.removeEventListener('mousedown', clearDraggingFileOverlay);
+      window.removeEventListener('pointerdown', clearDraggingFileOverlay);
+      window.removeEventListener('mouseup', clearDraggingFileOverlay);
+    };
+
+    const bindDragDismissListeners = () => {
+      if (_dragDismissListenersBound) return;
+      _dragDismissListenersBound = true;
+      window.addEventListener('mousemove', clearDraggingFileOverlay, { passive: true });
+      window.addEventListener('pointermove', clearDraggingFileOverlay, { passive: true });
+      window.addEventListener('mousedown', clearDraggingFileOverlay, { passive: true });
+      window.addEventListener('pointerdown', clearDraggingFileOverlay, { passive: true });
+      window.addEventListener('mouseup', clearDraggingFileOverlay, { passive: true });
+    };
+
     const clearDraggingFileOverlay = () => {
+      if (!_dragOverlayActive && !_dragLeaveWatchdog && (!globalDropOverlay || globalDropOverlay.hidden) && !document.body.classList.contains('dragging-file')) {
+        return;
+      }
+      _dragOverlayActive = false;
+      unbindDragDismissListeners();
       if (_dragLeaveWatchdog) {
         clearTimeout(_dragLeaveWatchdog);
         _dragLeaveWatchdog = null;
@@ -24095,6 +25304,8 @@ function ipMergeMap() { return window.PG_IP_MERGE || {}; }
     };
 
     const showDraggingFileOverlay = () => {
+      _dragOverlayActive = true;
+      bindDragDismissListeners();
       if (globalDropOverlay && globalDropOverlay.hidden) {
         globalDropOverlay.hidden = false;
       }
@@ -24239,11 +25450,6 @@ function ipMergeMap() { return window.PG_IP_MERGE || {}; }
     document.addEventListener('visibilitychange', () => {
       if (document.hidden) clearDraggingFileOverlay();
     });
-    window.addEventListener('mousemove', clearDraggingFileOverlay, { passive: true });
-    window.addEventListener('pointermove', clearDraggingFileOverlay, { passive: true });
-    window.addEventListener('mousedown', clearDraggingFileOverlay, { passive: true });
-    window.addEventListener('pointerdown', clearDraggingFileOverlay, { passive: true });
-    window.addEventListener('mouseup', clearDraggingFileOverlay, { passive: true });
     window.addEventListener('keydown', e => {
       if (e.key === 'Escape') clearDraggingFileOverlay();
     });
@@ -24294,13 +25500,13 @@ function ipMergeMap() { return window.PG_IP_MERGE || {}; }
       for (let i = 1; i < dupRightBtns.length; i++) dupRightBtns[i].remove();
     }
     load();
-    if (state.chars && state.chars.length) {
+    if ((state.chars && state.chars.length) || (state.sel && state.sel.some(it => it && it.fromCharKey))) {
       state.chars = reconcileLoadedChars(state.chars, state.sel);
     }
     syncCharTags();
     el.search.value = '';
     if ($('#chkZh')) $('#chkZh').checked = state.showZh;
-    if ($('#chkShowNsfw')) $('#chkShowNsfw').checked = state.showNsfw !== false;
+    if ($('#chkShowNsfw')) $('#chkShowNsfw').checked = !!state.showNsfw;
     if ($('#chkOrder')) $('#chkOrder').checked = state.autoOrder;
     if ($('#chkMossMode')) $('#chkMossMode').checked = !!state.mossMode;
     if ($('#chkOnline')) $('#chkOnline').checked = state.online;
@@ -24320,10 +25526,15 @@ function ipMergeMap() { return window.PG_IP_MERGE || {}; }
     syncModeSeg();
     syncRightSidebarUI();
     if ($('#chkMossMode')) $('#chkMossMode').checked = !!state.mossMode;
+    if (window.PG_TAG_FS && window.PG_TAG_FS.userData) {
+      hydrateFromExternalUserData(window.PG_TAG_FS.userData);
+    }
     renderRandSwitchBar();
     renderAll();
-    loadAndRenderHelpMd(false);
-    loadAndRenderChangelogMd();
+    if (!window.PG_TAG_FS) {
+      loadAndRenderHelpMd(false);
+      loadAndRenderChangelogMd();
+    }
     updateFsBadge();
     state.undoStack = [];
     state.redoStack = [];
@@ -24402,13 +25613,14 @@ function ipMergeMap() { return window.PG_IP_MERGE || {}; }
       if (u.charDescMap && typeof u.charDescMap === 'object') state.charDescMap = Object.assign({}, u.charDescMap, state.charDescMap || {});
       if (u.settings && typeof u.settings === 'object') {
         const us = u.settings;
+        const prevShowNsfw = !!state.showNsfw;
         let hasLocalSettings = false;
         try { hasLocalSettings = !!localStorage.getItem(LS_KEY); } catch (e) {}
         if (!hasLocalSettings) {
           if (typeof us.autosave === 'boolean' && Number(us.settingsVersion || 0) >= 2.9) state.autosave = us.autosave; else state.autosave = false;
           if (typeof us.autoTr === 'boolean') state.autoTr = us.autoTr;
           if (typeof us.showZh === 'boolean') state.showZh = us.showZh;
-          if (typeof us.showNsfw === 'boolean') state.showNsfw = us.showNsfw;
+          if (typeof us.showNsfw === 'boolean' && Number(us.settingsVersion || 0) >= 3.6) state.showNsfw = us.showNsfw; else state.showNsfw = false;
           if (typeof us.autoOrder === 'boolean') state.autoOrder = us.autoOrder;
           if (typeof us.mossMode === 'boolean') {
             state.mossMode = us.mossMode;
@@ -24420,14 +25632,6 @@ function ipMergeMap() { return window.PG_IP_MERGE || {}; }
           if (us.theme === 'light' || us.theme === 'dark') {
             state.theme = us.theme;
             if (typeof window.applyTheme === 'function') window.applyTheme(us.theme, true);
-          }
-          if (us.glassPack === 'glacial' || us.glassPack === 'washi' || us.glassPack === 'prism') {
-            state.glassPack = us.glassPack;
-            if (typeof window.applyGlassPack === 'function') window.applyGlassPack(us.glassPack, true);
-          }
-          if (us.glassStrength === 'balanced' || us.glassStrength === 'solid') {
-            state.glassStrength = us.glassStrength;
-            if (typeof window.applyGlassStrength === 'function') window.applyGlassStrength(us.glassStrength, true);
           }
         }
         if (us.logoStyle === 'dp' || us.logoStyle === 'chibi') {
@@ -24450,7 +25654,15 @@ function ipMergeMap() { return window.PG_IP_MERGE || {}; }
         if (typeof window.applyLogoIconStyle === 'function') window.applyLogoIconStyle(effLogo);
         if ($('#setLogoStyle')) $('#setLogoStyle').value = effLogo;
         if ($('#chkZh')) $('#chkZh').checked = !!state.showZh;
-        if ($('#chkShowNsfw')) $('#chkShowNsfw').checked = state.showNsfw !== false;
+        if ($('#chkShowNsfw')) $('#chkShowNsfw').checked = !!state.showNsfw;
+        if (!state.showNsfw) {
+          state.nsfwNavOpen = false;
+          if (isNsfwMappedCat(state.cat)) state.cat = 'all';
+        }
+        if (prevShowNsfw !== !!state.showNsfw) {
+          renderNav();
+          renderGrid();
+        }
         if ($('#setAutosave')) $('#setAutosave').checked = !!state.autosave;
         if ($('#setAutoTr')) $('#setAutoTr').checked = !!state.autoTr;
         if ($('#chkMossMode')) $('#chkMossMode').checked = !!state.mossMode;
@@ -24485,25 +25697,44 @@ function ipMergeMap() { return window.PG_IP_MERGE || {}; }
           renderRandSwitchBar();
         }
       }
+      if (!IS_HTML_EPHEMERAL && !state.autosave) {
+        const hasStaleExtWs = (Array.isArray(u.sel) && u.sel.length > 0) ||
+          (Array.isArray(u.neg) && u.neg.length > 0) ||
+          (Array.isArray(u.chars) && u.chars.length > 0);
+        if (hasStaleExtWs) {
+          u.sel = [];
+          u.neg = [];
+          u.chars = [];
+          return true;
+        }
+      }
+      return false;
     }
-    loadCharImgCacheFromIdb().then(() => { hydrateCharCardImages(); });
+    const charImgHydratePromise = loadCharImgCacheFromIdb().then(() => { hydrateCharCardImages(); });
     if (window.PG_TAG_FS) {
-      window.PG_TAG_FS.bootExternalData().then(() => {
+      window.PG_TAG_FS.bootExternalData().then((bootRes) => {
         hydrateFromExternalUserData(window.PG_TAG_FS.userData);
-        loadCharImgCacheFromIdb().then(() => { hydrateCharCardImages(); });
-        refreshAllFromTree();
+        if (bootRes && bootRes.changed) {
+          refreshAllFromTree();
+          charImgHydratePromise.then(() => { hydrateCharCardImages(); });
+        }
         renderSaves();
         renderHistory();
-        loadAndRenderHelpMd(false);
-    loadAndRenderChangelogMd();
         return window.PG_TAG_FS.connectExternalFiles();
       }).then(res => {
+        let hadStaleExtWs = false;
         if (res && res.ok) {
-          hydrateFromExternalUserData(window.PG_TAG_FS.userData);
+          hadStaleExtWs = !!hydrateFromExternalUserData(window.PG_TAG_FS.userData);
           refreshAllFromTree();
+          charImgHydratePromise.then(() => { hydrateCharCardImages(); });
           renderSaves();
           renderHistory();
         }
+        if (hadStaleExtWs && !state.autosave) {
+          save();
+        }
+        loadAndRenderHelpMd(false);
+        loadAndRenderChangelogMd();
         return syncSavesHistoryBidirectional();
       });
       let _lastFocusSyncAt = 0;
@@ -24573,10 +25804,6 @@ function ipMergeMap() { return window.PG_IP_MERGE || {}; }
   const btnSet = $('#btnSettings');
   if (btnSet) btnSet.addEventListener('click', () => {
     const s = $('#setTheme'); if (s) s.value = currentTheme();
-    const curPack = typeof window.getCurrentGlassPack === 'function' ? window.getCurrentGlassPack() : (state.glassPack || 'glacial');
-    const gp = $('#setGlassPack'); if (gp) gp.value = curPack;
-    if (typeof window.syncGlassPackUI === 'function') window.syncGlassPackUI(curPack);
-    const gs = $('#setGlassStrength'); if (gs && typeof window.getCurrentGlassStrength === 'function') gs.value = window.getCurrentGlassStrength();
   });
 
 

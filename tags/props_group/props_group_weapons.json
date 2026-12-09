@@ -4,9 +4,9 @@
   "icon": "⚔️",
   "parentId": "props_group",
   "level": 2,
-  "order": 4,
+  "order": 7,
   "file": "props_group/props_group_weapons.json",
-  "updatedAt": "2026-12-02T06:01:47.893Z",
+  "updatedAt": "2026-12-08T12:55:07.563Z",
   "children": [],
   "tags": [
     {
@@ -1245,6 +1245,30 @@
       "rating": "g",
       "nsfw": false,
       "isPhrase": true
+    },
+    {
+      "en": "trident",
+      "zh": "三叉戟",
+      "desc": "一种末端有三个尖头的长柄武器。通常用于捕鱼，也用于水栖或恶魔生物。若尖端不锋利且无倒刺，请使用草叉标签；若武器较短，则使用短叉标签。",
+      "count": 7596,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "dynamite",
+      "zh": "炸药",
+      "desc": "阿尔弗雷德·诺贝尔发明的高爆炸药，常呈棒状",
+      "count": 1017,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "turret",
+      "zh": "炮塔",
+      "desc": "装甲外壳包裹的炮台，通常安装在军舰或坦克上，可旋转以多方向射击",
+      "count": 740,
+      "rating": "g",
+      "nsfw": false
     }
   ]
 }

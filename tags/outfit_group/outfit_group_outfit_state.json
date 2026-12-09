@@ -4,9 +4,9 @@
   "icon": "🧷",
   "parentId": "outfit_group",
   "level": 2,
-  "order": 18,
+  "order": 22,
   "file": "outfit_group/outfit_group_outfit_state.json",
-  "updatedAt": "2026-12-02T06:01:47.860Z",
+  "updatedAt": "2026-12-09T04:42:33.163Z",
   "children": [],
   "tags": [
     {
@@ -317,6 +317,82 @@
       "nsfw": true
     },
     {
+      "en": "bra removed",
+      "zh": "摘下的胸罩",
+      "desc": "画面中有但没被穿着的胸罩",
+      "kw": "脱下的胸罩,被脱掉的胸罩,没穿胸罩,胸罩未被穿着",
+      "count": 7009,
+      "rating": "s",
+      "nsfw": false,
+      "isNew": true
+    },
+    {
+      "en": "mask removed",
+      "zh": "摘下的面具",
+      "desc": "出现但未戴在脸上的面具",
+      "kw": "摘下的面具,脱下的面具,拿在手里的面具,没戴在脸上的面具",
+      "count": 8706,
+      "rating": "g",
+      "nsfw": false,
+      "isNew": true
+    },
+    {
+      "en": "boots removed",
+      "zh": "脱下的靴子",
+      "desc": "画面中有但无人穿着的靴子。",
+      "kw": "脱下的靴子,没穿的靴子,靴子脱下,闲置靴子",
+      "count": 3656,
+      "rating": "g",
+      "nsfw": false,
+      "isNew": true
+    },
+    {
+      "en": "dress removed",
+      "zh": "脱下裙子",
+      "desc": "画面中有但没被穿着的连衣裙",
+      "kw": "脱下的连衣裙,没有穿上的连衣裙,闲置的连衣裙,未上身连衣裙",
+      "count": 2585,
+      "rating": "s",
+      "nsfw": false,
+      "isNew": true
+    },
+    {
+      "en": "socks removed",
+      "zh": "脱袜子",
+      "desc": "画面中出现但无人穿着的袜子。",
+      "kw": "脱下的袜子,没穿袜子,无人穿着的袜子,闲置袜子",
+      "count": 3659,
+      "rating": "g",
+      "nsfw": false,
+      "isNew": true
+    },
+    {
+      "en": "gloves removed",
+      "zh": "脱下手套",
+      "desc": "画面中有但没被戴上的手套",
+      "kw": "脱下的手套,没戴的手套,摘下的手套,未佩戴手套",
+      "count": 3304,
+      "rating": "g",
+      "nsfw": false,
+      "isNew": true
+    },
+    {
+      "en": "panties removed",
+      "zh": "脱下内裤",
+      "rating": "q",
+      "nsfw": true
+    },
+    {
+      "en": "bikini top removed",
+      "zh": "脱下了比基尼上衣",
+      "desc": "画面中有但没被穿上的比基尼上装。",
+      "kw": "未穿比基尼上衣,脱下的比基尼上衣,比基尼胸罩脱下,解开比基尼上衣",
+      "count": 3180,
+      "rating": "s",
+      "nsfw": false,
+      "isNew": true
+    },
+    {
       "en": "missing legwear",
       "zh": "未穿腿部衣物",
       "desc": "角色平时穿腿部衣物（如丝袜、过膝袜）但图中未穿。",
@@ -324,12 +400,6 @@
       "count": 5755,
       "rating": "g",
       "nsfw": false
-    },
-    {
-      "en": "panties removed",
-      "zh": "脱下内裤",
-      "rating": "q",
-      "nsfw": true
     },
     {
       "en": "untied",
@@ -536,6 +606,16 @@
       "nsfw": true
     },
     {
+      "en": "bikini aside",
+      "zh": "从三点剥开的比基尼",
+      "desc": "拨开比基尼下装露出下体",
+      "kw": "拨开比基尼,拉开比基尼下装,侧拨比基尼,比基尼下装拉开",
+      "count": 10212,
+      "rating": "q",
+      "nsfw": true,
+      "isNew": true
+    },
+    {
       "en": "panties aside",
       "zh": "内裤拨开",
       "desc": "把内裤拨到一旁露出下体。",
@@ -561,6 +641,16 @@
       "count": 646,
       "rating": "q",
       "nsfw": true
+    },
+    {
+      "en": "untied bikini",
+      "zh": "解开的比基尼",
+      "desc": "比基尼的系带被解开，可能位于侧面、正面或背面",
+      "kw": "解开的比基尼,比基尼,泳装",
+      "count": 180,
+      "rating": "s",
+      "nsfw": false,
+      "isNew": true
     },
     {
       "en": "untied panties",
@@ -1083,6 +1173,66 @@
       "count": 11752,
       "rating": "q",
       "nsfw": true
+    },
+    {
+      "en": "pants down",
+      "zh": "褪下裤子",
+      "desc": "把裤子从正常位置往下拉",
+      "kw": "拽裤子,拉裤子,裤子下拉,拉下裤子",
+      "count": 16589,
+      "rating": "s",
+      "nsfw": false,
+      "isNew": true
+    },
+    {
+      "en": "sheer clothes",
+      "zh": "透明的衣服",
+      "desc": "衣物部分或全部透明，可见身体轮廓",
+      "kw": "透明衣服,透明服装,透视服装,半透明衣服",
+      "count": 225555,
+      "rating": "s",
+      "nsfw": false,
+      "isNew": true
+    },
+    {
+      "en": "bra through clothes",
+      "zh": "透过衣服可以看到胸罩",
+      "desc": "透过衣服能看见胸罩。",
+      "kw": "透出内衣,胸罩透出,湿衣透出胸罩,透出胸罩痕迹",
+      "count": 12182,
+      "rating": "s",
+      "nsfw": false,
+      "isNew": true
+    },
+    {
+      "en": "sheer legwear",
+      "zh": "透明的裤袜",
+      "desc": "非常透明、几乎不带自身颜色的腿部衣袜",
+      "kw": "透明腿部衣袜,透视腿袜,透明腿袜,透视腿部穿着",
+      "count": 3731,
+      "rating": "s",
+      "nsfw": false,
+      "isNew": true
+    },
+    {
+      "en": "sleeves folded up",
+      "zh": "叠起来的袖子",
+      "desc": "将袖子卷起",
+      "kw": "卷袖子,挽袖子,撸袖子,撩袖子",
+      "count": 60651,
+      "rating": "g",
+      "nsfw": false,
+      "isNew": true
+    },
+    {
+      "en": "legwear under shorts",
+      "zh": "短裤穿在裤袜外面",
+      "desc": "在短裤里面穿连裤袜。",
+      "kw": "短裤内连裤袜,短裤配连裤袜,短裤下连裤袜,连裤袜配短裤",
+      "count": 17883,
+      "rating": "g",
+      "nsfw": false,
+      "isNew": true
     },
     {
       "en": "translucent bunnysuit",

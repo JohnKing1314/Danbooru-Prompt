@@ -3,7 +3,7 @@
   "version": "1.1",
   "type": "layout_order",
   "note": "仅影响页面大分类与小分类展示排序，不修改标签库数据文件",
-  "updatedAt": "2026-12-02T10:43:25.547Z",
+  "updatedAt": "2026-12-08T12:55:07.908Z",
   "majorOrder": [
     "style_group",
     "character_base",
@@ -17,15 +17,17 @@
   ],
   "subOrderByMajor": {
     "style_group": [
+      "quality",
       "style",
       "artist",
-      "composition",
       "camera",
+      "composition",
       "lighting",
       "background"
     ],
     "character_base": [
       "base",
+      "occupation_uniform",
       "species",
       "body",
       "skin",
@@ -36,6 +38,7 @@
       "eyes",
       "nose",
       "mouth",
+      "makeup_nails",
       "expression",
       "breasts",
       "ass",
@@ -48,12 +51,16 @@
       "body_parts"
     ],
     "outfit_group": [
-      "occupation_uniform",
+      "uniforms",
       "tops_outerwear",
+      "outerwear",
       "dresses_fullbody",
       "lower_body",
+      "armor",
+      "swimwear",
       "chestwear",
       "underwear",
+      "hats",
       "headwear",
       "eyewear",
       "neckwear",
@@ -84,16 +91,21 @@
     ],
     "props_group": [
       "food",
+      "tableware",
       "items",
+      "digital_devices",
+      "instruments",
       "tools",
       "weapons",
       "vehicles",
       "restraints",
       "sex_toys",
-      "animals_creatures"
+      "animals_creatures",
+      "plants_flowers"
     ],
     "scene_group": [
       "indoor",
+      "furniture",
       "urban",
       "nature",
       "fantasy_scifi",
@@ -108,17 +120,21 @@
       "uncategorized"
     ],
     "negative": [
-      "negative"
+      "neg_quality",
+      "neg_anatomy",
+      "neg_text_meta"
     ]
   },
   "allSubOrder": [
+    "quality",
     "style",
     "artist",
-    "composition",
     "camera",
+    "composition",
     "lighting",
     "background",
     "base",
+    "occupation_uniform",
     "species",
     "body",
     "skin",
@@ -129,6 +145,7 @@
     "eyes",
     "nose",
     "mouth",
+    "makeup_nails",
     "expression",
     "breasts",
     "ass",
@@ -139,12 +156,16 @@
     "pussy",
     "penis",
     "body_parts",
-    "occupation_uniform",
+    "uniforms",
     "tops_outerwear",
+    "outerwear",
     "dresses_fullbody",
     "lower_body",
+    "armor",
+    "swimwear",
     "chestwear",
     "underwear",
+    "hats",
     "headwear",
     "eyewear",
     "neckwear",
@@ -169,14 +190,19 @@
     "injury_blood",
     "bodily_fluids",
     "food",
+    "tableware",
     "items",
+    "digital_devices",
+    "instruments",
     "tools",
     "weapons",
     "vehicles",
     "restraints",
     "sex_toys",
     "animals_creatures",
+    "plants_flowers",
     "indoor",
+    "furniture",
     "urban",
     "nature",
     "fantasy_scifi",
@@ -187,7 +213,9 @@
     "text_symbol",
     "meta_info",
     "uncategorized",
-    "negative"
+    "neg_quality",
+    "neg_anatomy",
+    "neg_text_meta"
   ],
   "charSubOrderByMode": {}
 }

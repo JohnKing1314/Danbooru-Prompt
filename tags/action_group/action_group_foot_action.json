@@ -6,7 +6,7 @@
   "level": 2,
   "order": 6,
   "file": "action_group/action_group_foot_action.json",
-  "updatedAt": "2026-12-02T06:01:47.872Z",
+  "updatedAt": "2026-12-08T12:55:07.548Z",
   "children": [],
   "tags": [
     {
@@ -286,6 +286,16 @@
       "nsfw": false
     },
     {
+      "en": "leg between thighs",
+      "zh": "腿顶在大腿之间",
+      "desc": "把一条腿伸到对方双腿之间",
+      "kw": "腿放到对方腿间,腿伸进大腿间,用腿夹对方,腿顶在腿间",
+      "count": 2477,
+      "rating": "s",
+      "nsfw": false,
+      "isNew": true
+    },
+    {
       "en": "marching",
       "zh": "行进",
       "desc": "一群人按节拍整齐向前行进的队伍",
@@ -492,6 +502,16 @@
       "count": 634,
       "rating": "s",
       "nsfw": false
+    },
+    {
+      "en": "between thighs",
+      "zh": "(强调)大腿之间",
+      "desc": "物体或身体部位夹在大腿之间",
+      "kw": "腿间,两腿之间,双腿之间,大腿间",
+      "count": 3350,
+      "rating": "s",
+      "nsfw": false,
+      "isNew": true
     },
     {
       "en": "plantar flexion",

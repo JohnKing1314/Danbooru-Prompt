@@ -4,9 +4,9 @@
   "icon": "👄",
   "parentId": "character_base",
   "level": 2,
-  "order": 11,
+  "order": 12,
   "file": "character_base/character_base_mouth.json",
-  "updatedAt": "2026-12-02T06:01:47.829Z",
+  "updatedAt": "2026-12-09T04:35:48.734Z",
   "children": [],
   "tags": [
     {
@@ -795,6 +795,14 @@
       "desc": "只画出上排牙齿的嘴部。",
       "kw": "只露上牙 / 上牙外露 / 只露上齿 / 露上排齿 / 仅露出上排牙齿 / 笑容 / 牙齿 / upper teeth",
       "count": 268653,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "uvula",
+      "zh": "小舌",
+      "desc": "悬挂在喉咙后部的小肉瓣，是软腭的延伸",
+      "count": 2336,
       "rating": "g",
       "nsfw": false
     }

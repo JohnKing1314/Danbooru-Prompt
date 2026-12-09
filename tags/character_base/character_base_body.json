@@ -4,9 +4,9 @@
   "icon": "📏",
   "parentId": "character_base",
   "level": 2,
-  "order": 3,
+  "order": 4,
   "file": "character_base/character_base_body.json",
-  "updatedAt": "2026-12-02T06:01:47.823Z",
+  "updatedAt": "2026-12-09T04:35:48.723Z",
   "children": [],
   "tags": [
     {
@@ -403,6 +403,16 @@
       "nsfw": true
     },
     {
+      "en": "oppai loli",
+      "zh": "巨乳萝莉",
+      "desc": "身形娇小如萝莉却拥有巨乳的角色。",
+      "kw": "萝莉巨乳,爆乳萝莉,幼女巨乳,巨乳幼女",
+      "count": 10858,
+      "rating": "s",
+      "nsfw": false,
+      "isNew": true
+    },
+    {
       "en": "giant male",
       "zh": "巨人男性",
       "desc": "体型远大于周围环境的男性角色。",
@@ -497,6 +507,16 @@
       "count": 509,
       "rating": "g",
       "nsfw": false
+    },
+    {
+      "en": "mole on neck",
+      "zh": "脖子上有痣",
+      "desc": "颈部皮肤上长的痣",
+      "kw": "颈部痣,脖痣,脖子有痣,颈上痣",
+      "count": 12915,
+      "rating": "g",
+      "nsfw": false,
+      "isNew": true
     },
     {
       "en": "full stomach",

@@ -3,8 +3,20 @@
   "categorizedTagCount": 19533,
   "fullOfflineDictCount": 336171,
   "aliasCount": 198486,
-  "coocSeedCount": 14457,
-  "artistProfileCount": 5877,
+  "coocSeedCount": 16521,
+  "artistProfileCount": 20142,
   "characterCount": 2322,
-  "characterPortraitCount": 2322
+  "characterPortraitCount": 2322,
+  "artistTagCount": 10543,
+  "sqliteFull": {
+    "file": "tags/_offline_db_/offline-rec.sqlite",
+    "sizeMB": 95.28,
+    "tagCount": 55028,
+    "coocSeedCount": 54834,
+    "coocEdgeCount": 3965574,
+    "artistCount": 26120,
+    "artistTagCount": 28530,
+    "tagArtistEdgeCount": 653317,
+    "groupCount": 90
+  }
 }

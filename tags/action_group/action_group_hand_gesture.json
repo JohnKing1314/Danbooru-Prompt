@@ -6,7 +6,7 @@
   "level": 2,
   "order": 4,
   "file": "action_group/action_group_hand_gesture.json",
-  "updatedAt": "2026-12-02T06:01:47.867Z",
+  "updatedAt": "2026-12-08T12:55:07.545Z",
   "children": [],
   "tags": [
     {
@@ -643,6 +643,16 @@
       "count": 697,
       "rating": "g",
       "nsfw": false
+    },
+    {
+      "en": "hand in hair",
+      "zh": "手埋在头发里",
+      "desc": "角色将手插进或放在自己的头发里。",
+      "kw": "手插头发,手在发间,手指插进头发,手抓自己头发",
+      "count": 48527,
+      "rating": "g",
+      "nsfw": false,
+      "isNew": true
     },
     {
       "en": "hand milking",
@@ -4006,6 +4016,16 @@
       "nsfw": false
     },
     {
+      "en": "chin grab",
+      "zh": "抬下巴",
+      "desc": "捏住或抬起他人下巴，常带支配或亲密意味。",
+      "kw": "捏下巴,托下巴,勾下巴,抬起下巴",
+      "count": 3150,
+      "rating": "g",
+      "nsfw": false,
+      "isNew": true
+    },
+    {
       "en": "horn grab",
       "zh": "抓角",
       "desc": "角色被抓住角部的动作",
@@ -4040,6 +4060,16 @@
       "count": 86,
       "rating": "g",
       "nsfw": false
+    },
+    {
+      "en": "belly grab",
+      "zh": "捏着肚子",
+      "desc": "用手抓住腹部的动作，常用于表达对体重的关注",
+      "kw": "摸肚子,动作,抓握",
+      "count": 199,
+      "rating": "g",
+      "nsfw": false,
+      "isNew": true
     },
     {
       "en": "scarf grab",
@@ -5262,6 +5292,16 @@
       "count": 4556,
       "rating": "g",
       "nsfw": false
+    },
+    {
+      "en": "covering eyes",
+      "zh": "遮住眼睛",
+      "desc": "自己遮住双眼，多为害羞或隐瞒身份",
+      "kw": "遮眼,捂住眼睛,蒙住眼睛,遮挡双眼",
+      "count": 5518,
+      "rating": "g",
+      "nsfw": false,
+      "isNew": true
     },
     {
       "en": "covering own eyes",
@@ -7591,6 +7631,16 @@
       "zh": "胸部挤压",
       "rating": "s",
       "nsfw": false
+    },
+    {
+      "en": "breast squeeze",
+      "zh": "从两侧挤胸",
+      "desc": "用手臂或手将双乳挤在一起；仅抓握使用 grabbing another's breast。",
+      "kw": "胸部挤压,双乳挤在一起,挤乳沟,双手挤胸",
+      "count": 38824,
+      "rating": "s",
+      "nsfw": false,
+      "isNew": true
     },
     {
       "en": "breast suppress",

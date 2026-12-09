@@ -4,9 +4,9 @@
   "icon": "💇",
   "parentId": "character_base",
   "level": 2,
-  "order": 6,
+  "order": 7,
   "file": "character_base/character_base_hair_style.json",
-  "updatedAt": "2026-12-02T06:01:47.825Z",
+  "updatedAt": "2026-12-09T04:35:48.727Z",
   "children": [],
   "tags": [
     {
@@ -23,6 +23,16 @@
       "count": 384091,
       "rating": "g",
       "nsfw": false
+    },
+    {
+      "en": "side bun",
+      "zh": "披在两侧的发髻",
+      "desc": "只在头部侧面扎一个丸子头。",
+      "kw": "单侧发包,侧丸子头,单边丸子头,侧面丸子头",
+      "count": 40253,
+      "rating": "g",
+      "nsfw": false,
+      "isNew": true
     },
     {
       "en": "messy bun",
@@ -998,6 +1008,13 @@
       "nsfw": false
     },
     {
+      "en": "shiny hair",
+      "zh": "有光泽的头发",
+      "rating": "g",
+      "nsfw": false,
+      "isNew": true
+    },
+    {
       "en": "short hair",
       "zh": "短发",
       "desc": "头发长度到脖子但未过肩",
@@ -1502,6 +1519,16 @@
       "nsfw": false
     },
     {
+      "en": "hairlocs",
+      "zh": "脏辫",
+      "desc": "头发扭成紧密绳索状的脏辫发型。",
+      "kw": "雷鬼头,锁发,脏辫发型,长发绺",
+      "count": 5939,
+      "rating": "g",
+      "nsfw": false,
+      "isNew": true
+    },
+    {
       "en": "marumage",
       "zh": "丸髻",
       "desc": "日本已婚女性传统的圆形发髻。",
@@ -1536,6 +1563,16 @@
       "count": 132818,
       "rating": "g",
       "nsfw": false
+    },
+    {
+      "en": "long ponytail",
+      "zh": "长马尾",
+      "desc": "头发在脑后扎起自然下垂的发型",
+      "kw": "马尾辫,马尾发,单马尾,脑后马尾",
+      "count": 989824,
+      "rating": "g",
+      "nsfw": false,
+      "isNew": true
     },
     {
       "en": "side ponytail",

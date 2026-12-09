@@ -6,7 +6,7 @@
   "level": 2,
   "order": 4,
   "file": "concept_meta_group/concept_meta_group_text_symbol.json",
-  "updatedAt": "2026-12-02T06:01:47.915Z",
+  "updatedAt": "2026-12-08T12:55:07.581Z",
   "children": [],
   "tags": [
     {
@@ -1777,6 +1777,16 @@
       "nsfw": false
     },
     {
+      "en": "keep out",
+      "zh": "KEEP-OUT警戒线",
+      "desc": "画面中出现禁止进入的标识或警戒带",
+      "kw": "禁止入内,立入禁止,禁止通行,警戒线",
+      "count": 1345,
+      "rating": "g",
+      "nsfw": false,
+      "isNew": true
+    },
+    {
       "en": "ranguage",
       "zh": "日式外语",
       "desc": "日本人使用外语时犯错，常为拼写或语法错误",
@@ -3105,6 +3115,16 @@
       "count": 7829,
       "rating": "q",
       "nsfw": true
+    },
+    {
+      "en": "identity censor",
+      "zh": "眼部打码",
+      "desc": "用条状、马赛克等遮住脸以隐藏身份",
+      "kw": "身份遮挡,身份遮蔽,面部打码,脸部打码",
+      "count": 4391,
+      "rating": "g",
+      "nsfw": false,
+      "isNew": true
     },
     {
       "en": "scribble censor",

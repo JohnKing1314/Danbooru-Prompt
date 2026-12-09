@@ -6,7 +6,7 @@
   "order": 6,
   "file": "props_group/props_group.json",
   "subDir": "props_group",
-  "updatedAt": "2026-12-02T06:01:47.881Z",
+  "updatedAt": "2026-12-08T12:55:07.555Z",
   "children": [
     {
       "id": "food",
@@ -16,53 +16,81 @@
       "file": "props_group/props_group_food.json"
     },
     {
+      "id": "tableware",
+      "name": "餐具与器皿",
+      "icon": "🍽️",
+      "order": 2,
+      "file": "props_group/props_group_tableware.json"
+    },
+    {
       "id": "items",
       "name": "日常物品",
       "icon": "📦",
-      "order": 2,
+      "order": 3,
       "file": "props_group/props_group_items.json"
     },
     {
+      "id": "digital_devices",
+      "name": "数码与电子",
+      "icon": "📱",
+      "order": 4,
+      "file": "props_group/props_group_digital_devices.json"
+    },
+    {
+      "id": "instruments",
+      "name": "乐器与音频",
+      "icon": "🎸",
+      "order": 5,
+      "file": "props_group/props_group_instruments.json"
+    },
+    {
       "id": "tools",
-      "name": "工具与乐器",
+      "name": "工具与器械",
       "icon": "🔧",
-      "order": 3,
+      "order": 6,
       "file": "props_group/props_group_tools.json"
     },
     {
       "id": "weapons",
       "name": "武器与军火",
       "icon": "⚔️",
-      "order": 4,
+      "order": 7,
       "file": "props_group/props_group_weapons.json"
     },
     {
       "id": "vehicles",
       "name": "载具与机械",
       "icon": "🚗",
-      "order": 5,
+      "order": 8,
       "file": "props_group/props_group_vehicles.json"
     },
     {
       "id": "restraints",
       "name": "拘束具与刑具",
       "icon": "⛓",
-      "order": 6,
+      "order": 9,
       "file": "props_group/props_group_restraints.json"
     },
     {
       "id": "sex_toys",
       "name": "性玩具",
       "icon": "🔞",
-      "order": 7,
+      "order": 10,
       "file": "props_group/props_group_sex_toys.json"
     },
     {
       "id": "animals_creatures",
       "name": "动物与幻想生物",
       "icon": "🐾",
-      "order": 8,
+      "order": 11,
       "file": "props_group/props_group_animals_creatures.json"
+    },
+    {
+      "id": "plants_flowers",
+      "name": "植物与花卉",
+      "icon": "🌸",
+      "order": 12,
+      "file": "props_group/props_group_plants_flowers.json"
     }
   ]
 }

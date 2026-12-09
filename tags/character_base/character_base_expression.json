@@ -4,9 +4,9 @@
   "icon": "😊",
   "parentId": "character_base",
   "level": 2,
-  "order": 12,
+  "order": 14,
   "file": "character_base/character_base_expression.json",
-  "updatedAt": "2026-12-02T06:01:47.830Z",
+  "updatedAt": "2026-12-09T04:35:48.738Z",
   "children": [],
   "tags": [
     {
@@ -500,6 +500,13 @@
       "count": 4206915,
       "rating": "g",
       "nsfw": false
+    },
+    {
+      "en": "full blush",
+      "zh": "整张脸泛红",
+      "rating": "g",
+      "nsfw": false,
+      "isNew": true
     },
     {
       "en": "heavy blush",
@@ -2120,6 +2127,14 @@
       "rating": "g",
       "nsfw": false,
       "isPhrase": true
+    },
+    {
+      "en": "cocked eyebrow",
+      "zh": "挑眉",
+      "desc": "一边眉毛上扬，另一边眉毛下垂的表情",
+      "count": 850,
+      "rating": "g",
+      "nsfw": false
     }
   ]
 }

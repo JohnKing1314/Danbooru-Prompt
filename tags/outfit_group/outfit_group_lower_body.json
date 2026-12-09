@@ -4,9 +4,9 @@
   "icon": "👖",
   "parentId": "outfit_group",
   "level": 2,
-  "order": 4,
+  "order": 5,
   "file": "outfit_group/outfit_group_lower_body.json",
-  "updatedAt": "2026-12-02T06:01:47.846Z",
+  "updatedAt": "2026-12-09T04:42:33.129Z",
   "children": [],
   "tags": [
     {
@@ -585,15 +585,6 @@
       "desc": "带有拉链、方便穿脱的裙子",
       "kw": "拉链裙子 / 裙装 / 时尚服饰",
       "count": 879,
-      "rating": "g",
-      "nsfw": false
-    },
-    {
-      "en": "armored skirt",
-      "zh": "装甲裙",
-      "desc": "带装甲片或全金属的裙子",
-      "kw": "盔甲裙 / 金属裙 / 装甲片裙 / 铠甲裙 / 护甲裙 / 带甲裙 / 服装 / 盔甲",
-      "count": 1130,
       "rating": "g",
       "nsfw": false
     },
@@ -1255,12 +1246,6 @@
       "kw": "自行车短裤 / 单车裤 / 紧身短裤 / 弹力短裤 / 运动短裤 / 压缩短裤 / 单车短裤 / spats / spandex shorts / biker shorts / スパッツ",
       "count": 65302,
       "rating": "g",
-      "nsfw": false
-    },
-    {
-      "en": "swim shorts",
-      "zh": "泳裤",
-      "rating": "s",
       "nsfw": false
     },
     {

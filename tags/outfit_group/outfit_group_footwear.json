@@ -4,9 +4,9 @@
   "icon": "👠",
   "parentId": "outfit_group",
   "level": 2,
-  "order": 14,
+  "order": 18,
   "file": "outfit_group/outfit_group_footwear.json",
-  "updatedAt": "2026-12-02T06:01:47.855Z",
+  "updatedAt": "2026-12-09T04:42:33.153Z",
   "children": [],
   "tags": [
     {
@@ -187,15 +187,6 @@
       "nsfw": false
     },
     {
-      "en": "armored boots",
-      "zh": "铠甲靴",
-      "desc": "金属制成的铠甲靴，常为盔甲的一部分",
-      "kw": "金属靴 / 甲靴 / 重靴 / 板甲靴 / 钢铁靴 / 盔甲靴 / 靴子 / metal boots",
-      "count": 25659,
-      "rating": "g",
-      "nsfw": false
-    },
-    {
       "en": "frilled boots",
       "zh": "褶皱靴子",
       "desc": "带荷叶边的靴子",
@@ -221,6 +212,16 @@
       "count": 2642,
       "rating": "g",
       "nsfw": false
+    },
+    {
+      "en": "toeless boots",
+      "zh": "露趾靴",
+      "desc": "靴头开口露出脚趾的靴子",
+      "kw": "露脚趾靴,开口靴,鱼嘴靴,露趾长靴",
+      "count": 4877,
+      "rating": "g",
+      "nsfw": false,
+      "isNew": true
     },
     {
       "en": "platform boots",
@@ -861,15 +862,6 @@
       "nsfw": false
     },
     {
-      "en": "sabaton",
-      "zh": "脚甲",
-      "desc": "中世纪骑士铠甲中覆盖足部的部分",
-      "kw": "足甲 / 护足甲 / 甲靴 / 铁靴 / 骑士靴甲 / 金属战靴 / 盔甲 / 靴子 / サバトン",
-      "count": 1525,
-      "rating": "g",
-      "nsfw": false
-    },
-    {
       "en": "sandals",
       "zh": "凉鞋",
       "desc": "用带子固定脚背脚踝的开放式鞋类。",
@@ -904,6 +896,16 @@
       "count": 87,
       "rating": "g",
       "nsfw": false
+    },
+    {
+      "en": "barefoot sandals",
+      "zh": "裸足凉鞋",
+      "desc": "只由脚链和趾环组成的凉鞋状脚饰",
+      "kw": "赤足凉鞋,脚链凉鞋,趾环脚链,足饰凉鞋",
+      "count": 1663,
+      "rating": "g",
+      "nsfw": false,
+      "isNew": true
     },
     {
       "en": "platform sandals",
@@ -1342,6 +1344,13 @@
       "count": 6635,
       "rating": "g",
       "nsfw": false
+    },
+    {
+      "en": "cross-laced footwear",
+      "zh": "交叉系带鞋",
+      "rating": "g",
+      "nsfw": false,
+      "isNew": true
     },
     {
       "en": "asymmetrical footwear",

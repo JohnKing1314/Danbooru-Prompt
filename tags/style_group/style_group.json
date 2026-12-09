@@ -6,48 +6,55 @@
   "order": 1,
   "file": "style_group/style_group.json",
   "subDir": "style_group",
-  "updatedAt": "2026-12-02T10:47:33.460Z",
+  "updatedAt": "2026-12-08T12:55:07.474Z",
   "children": [
     {
-      "id": "style",
-      "name": "质量与画风",
-      "icon": "✨",
+      "id": "quality",
+      "name": "画质与评分",
+      "icon": "🏆",
       "order": 1,
+      "file": "style_group/style_group_quality.json"
+    },
+    {
+      "id": "style",
+      "name": "画风与媒介",
+      "icon": "✨",
+      "order": 2,
       "file": "style_group/style_group_style.json"
     },
     {
       "id": "artist",
       "name": "画师风格",
       "icon": "🖌",
-      "order": 2,
+      "order": 3,
       "file": "style_group/style_group_artist.json"
     },
     {
-      "id": "composition",
-      "name": "构图与遮挡",
-      "icon": "🖼",
-      "order": 3,
-      "file": "style_group/style_group_composition.json"
-    },
-    {
       "id": "camera",
-      "name": "镜头与特写",
+      "name": "镜头与视角",
       "icon": "📷",
       "order": 4,
       "file": "style_group/style_group_camera.json"
     },
     {
+      "id": "composition",
+      "name": "构图与版式",
+      "icon": "🖼",
+      "order": 5,
+      "file": "style_group/style_group_composition.json"
+    },
+    {
       "id": "lighting",
       "name": "光影与氛围",
       "icon": "💡",
-      "order": 5,
+      "order": 6,
       "file": "style_group/style_group_lighting.json"
     },
     {
       "id": "background",
       "name": "背景",
       "icon": "🖼️",
-      "order": 6,
+      "order": 7,
       "file": "style_group/style_group_background.json"
     }
   ]

@@ -4,9 +4,9 @@
   "icon": "🌃",
   "parentId": "scene_group",
   "level": 2,
-  "order": 2,
+  "order": 3,
   "file": "scene_group/scene_group_urban.json",
-  "updatedAt": "2026-12-02T06:01:47.904Z",
+  "updatedAt": "2026-12-08T12:55:07.572Z",
   "children": [],
   "tags": [
     {
@@ -2906,6 +2906,22 @@
       "rating": "g",
       "nsfw": false,
       "isPhrase": true
+    },
+    {
+      "en": "grave",
+      "zh": "坟墓",
+      "desc": "地面上的埋葬地点，通常有十字架或墓碑等标记。",
+      "count": 1607,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "handrail",
+      "zh": "扶手栏杆",
+      "desc": "栏杆顶部的圆形部分，便于抓握以提高安全性。",
+      "count": 909,
+      "rating": "g",
+      "nsfw": false
     }
   ]
 }

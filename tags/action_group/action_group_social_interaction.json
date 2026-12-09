@@ -6,7 +6,7 @@
   "level": 2,
   "order": 7,
   "file": "action_group/action_group_social_interaction.json",
-  "updatedAt": "2026-12-02T06:01:47.874Z",
+  "updatedAt": "2026-12-08T12:55:07.549Z",
   "children": [],
   "tags": [
     {
@@ -122,6 +122,16 @@
       "zh": "紧贴/依偎",
       "rating": "g",
       "nsfw": false
+    },
+    {
+      "en": "glomp",
+      "zh": "热情的拥抱|扑上来抱住",
+      "desc": "以跳跃或冲撞方式扑向并抱住对方的拥抱。",
+      "kw": "飞扑拥抱,猛扑抱,飞抱,扑身拥抱",
+      "count": 2029,
+      "rating": "g",
+      "nsfw": false,
+      "isNew": true
     },
     {
       "en": "tango",

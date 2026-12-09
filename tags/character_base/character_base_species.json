@@ -4,9 +4,9 @@
   "icon": "🧝",
   "parentId": "character_base",
   "level": 2,
-  "order": 2,
+  "order": 3,
   "file": "character_base/character_base_species.json",
-  "updatedAt": "2026-12-02T06:01:47.822Z",
+  "updatedAt": "2026-12-09T04:35:48.721Z",
   "children": [],
   "tags": [
     {
@@ -1145,6 +1145,13 @@
       "nsfw": false
     },
     {
+      "en": "goddess",
+      "zh": "女神",
+      "rating": "g",
+      "nsfw": false,
+      "isNew": true
+    },
+    {
       "en": "griffin",
       "zh": "狮鹫",
       "desc": "狮身鹰首带翅的神话生物",
@@ -1615,6 +1622,16 @@
       "count": 62812,
       "rating": "g",
       "nsfw": false
+    },
+    {
+      "en": "bunny girl",
+      "zh": "兔娘|兔女郎",
+      "desc": "长有兔耳或兔尾等真实兔子特征的女孩",
+      "kw": "兔女,兔耳娘,兔子女孩,兔族女孩",
+      "count": 62911,
+      "rating": "g",
+      "nsfw": false,
+      "isNew": true
     },
     {
       "en": "demon girl",

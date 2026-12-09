@@ -1,80 +1,14 @@
 {
   "id": "style",
-  "name": "质量与画风",
+  "name": "画风与媒介",
   "icon": "✨",
   "parentId": "style_group",
   "level": 2,
-  "order": 1,
+  "order": 2,
   "file": "style_group/style_group_style.json",
-  "updatedAt": "2026-12-02T10:47:33.461Z",
+  "updatedAt": "2026-12-08T12:55:07.476Z",
   "children": [],
   "tags": [
-    {
-      "en": "highres",
-      "zh": "高分辨率",
-      "desc": "宽至少1600像素或高至少1200像素的图",
-      "kw": "高清 / 高清图 / 高清晰度 / 高分辨率图 / 大图 / 高清分辨率 / 高解析度 / 高清画质 / hires / high res / high resolution",
-      "count": 8423932,
-      "rating": "g",
-      "nsfw": false
-    },
-    {
-      "en": "score_7",
-      "zh": "评分七分",
-      "rating": "g",
-      "nsfw": false
-    },
-    {
-      "en": "score_8",
-      "zh": "评分八分",
-      "rating": "g",
-      "nsfw": false
-    },
-    {
-      "en": "score_9",
-      "zh": "评分九分",
-      "rating": "g",
-      "nsfw": false
-    },
-    {
-      "en": "absurdres",
-      "zh": "超高清",
-      "desc": "宽至少3200或高至少2400像素的图",
-      "kw": "超高清晰度 / 超清 / 超高画质 / 超级分辨率 / 高清大图 / 超高分 / 超高像素 / insaneres / very high resolution",
-      "count": 3118776,
-      "rating": "g",
-      "nsfw": false
-    },
-    {
-      "en": "score_7_up",
-      "zh": "评分七分以上",
-      "rating": "g",
-      "nsfw": false
-    },
-    {
-      "en": "score_8_up",
-      "zh": "评分八分以上",
-      "rating": "g",
-      "nsfw": false
-    },
-    {
-      "en": "masterpiece",
-      "zh": "杰作",
-      "rating": "g",
-      "nsfw": false
-    },
-    {
-      "en": "best quality",
-      "zh": "最佳质量",
-      "rating": "g",
-      "nsfw": false
-    },
-    {
-      "en": "very aesthetic",
-      "zh": "极具美感",
-      "rating": "g",
-      "nsfw": false
-    },
     {
       "en": "3d",
       "zh": "3D",
@@ -472,7 +406,7 @@
       "desc": "模仿1940-50年代经典海报女郎招贴画风格的作品。",
       "kw": "海报女郎风格 / 画报女郎风格 / 复古招贴画风 / 海报女郎 / 复古画报女郎 / 招贴画女郎风格 / 艺术风格 / pinup / pinupgirl / ピンナップ / ピンナップガール",
       "count": 819,
-      "rating": "s",
+      "rating": "g",
       "nsfw": false
     },
     {
@@ -767,7 +701,7 @@
       "desc": "做成鼠标垫形状的图，护腕处常为角色身体部位",
       "kw": "鼠标垫媒介 / 鼠标垫图案 / 立体鼠标垫 / 痛鼠标垫 / 护腕鼠标垫 / 鼠标垫（中型） / 周边 / 立体マウスパッド / マウスパッド",
       "count": 606,
-      "rating": "s",
+      "rating": "g",
       "nsfw": false
     },
     {
@@ -785,7 +719,7 @@
       "desc": "以等身抱枕图案形式投稿的插画",
       "kw": "等身抱枕 / 抱枕插画 / 抱枕画 / 抱枕套图 / 等身抱枕图 / 抱枕 (载体) / 枕头 / dakimakura / 抱枕 / 抱き枕 / 抱きまくら",
       "count": 28582,
-      "rating": "s",
+      "rating": "g",
       "nsfw": false
     },
     {
@@ -821,18 +755,6 @@
       "desc": "用毛笔书写的文字或绘制的作品",
       "kw": "毛笔字 / 毛笔书写 / 毛笔绘画 / 毛笔画",
       "count": 840,
-      "rating": "g",
-      "nsfw": false
-    },
-    {
-      "en": "4k",
-      "zh": "4K画质",
-      "rating": "g",
-      "nsfw": false
-    },
-    {
-      "en": "8k",
-      "zh": "8K画质",
       "rating": "g",
       "nsfw": false
     },
@@ -950,6 +872,25 @@
     {
       "en": "moody",
       "zh": "忧郁",
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "photo",
+      "zh": "照片",
+      "rating": "g",
+      "nsfw": false,
+      "isNew": true
+    },
+    {
+      "en": "studio photo",
+      "zh": "棚拍照片",
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "editorial photo",
+      "zh": "杂志大片",
       "rating": "g",
       "nsfw": false
     },
@@ -1459,13 +1400,6 @@
       "desc": "有意简化比例、略带Q版感的画法",
       "kw": "Q版画风 / SD头身 / 大头小身 / 变形 / 夸张比例 / 幼态体型 / Q版风格 / SD版",
       "count": 14138,
-      "rating": "g",
-      "nsfw": false
-    },
-    {
-      "en": "detailed",
-      "zh": "细节丰富",
-      "count": 20,
       "rating": "g",
       "nsfw": false
     },
@@ -2110,18 +2044,6 @@
       "nsfw": false
     },
     {
-      "en": "dense detail",
-      "zh": "密集细节",
-      "rating": "g",
-      "nsfw": false
-    },
-    {
-      "en": "intricate details",
-      "zh": "精细细节",
-      "rating": "g",
-      "nsfw": false
-    },
-    {
       "en": "matte finish",
       "zh": "哑光质感",
       "rating": "g",
@@ -2209,18 +2131,6 @@
       "desc": "对真实美术作品的戏仿或恶搞",
       "kw": "名画模仿 / 名画戏仿 / 名画还原 / 名画致敬 / 名画cos / 名画二创 / 艺术 / 模仿 / 名画オマージュ",
       "count": 4285,
-      "rating": "g",
-      "nsfw": false
-    },
-    {
-      "en": "studio photo",
-      "zh": "棚拍照片",
-      "rating": "g",
-      "nsfw": false
-    },
-    {
-      "en": "editorial photo",
-      "zh": "杂志大片",
       "rating": "g",
       "nsfw": false
     },
@@ -2563,12 +2473,6 @@
     {
       "en": "infographic layout",
       "zh": "信息图版式",
-      "rating": "g",
-      "nsfw": false
-    },
-    {
-      "en": "high dynamic range",
-      "zh": "高动态范围",
       "rating": "g",
       "nsfw": false
     },

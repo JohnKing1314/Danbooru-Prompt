@@ -119,15 +119,54 @@
     return String(s || '').trim().toLowerCase().replace(/[^a-z0-9_-]+/g, '_').replace(/^_+|_+$/g, '') || ('cat_' + Date.now().toString(36));
   }
 
+  const _inFlightScripts = new Map();
+
+  function findExistingScriptEl(src) {
+    if (typeof document === 'undefined') return null;
+    const cleanTarget = String(src || '').split('?')[0].replace(/^\.\//, '');
+    const scripts = document.querySelectorAll('script[src]');
+    for (let i = 0; i < scripts.length; i++) {
+      const attr = String(scripts[i].getAttribute('src') || '').split('?')[0].replace(/^\.\//, '');
+      if (attr === cleanTarget) return scripts[i];
+    }
+    return null;
+  }
+
   function loadExternalScript(src) {
-    return new Promise(resolve => {
+    const cleanKey = String(src || '').split('?')[0].replace(/^\.\//, '');
+    if (_inFlightScripts.has(cleanKey)) return _inFlightScripts.get(cleanKey);
+
+    const p = new Promise(resolve => {
+      const existing = findExistingScriptEl(cleanKey);
+      if (existing) {
+        if (existing.dataset && existing.dataset.dpLoaded === '1') {
+          resolve(true);
+          return;
+        }
+        const done = (ok) => {
+          if (existing.dataset) existing.dataset.dpLoaded = ok ? '1' : '0';
+          resolve(ok);
+        };
+        existing.addEventListener('load', () => done(true), { once: true });
+        existing.addEventListener('error', () => done(false), { once: true });
+        return;
+      }
       const s = document.createElement('script');
       const isHttp = typeof location !== 'undefined' && /^https?:$/.test(location.protocol);
-      s.src = isHttp ? (src + (src.indexOf('?') >= 0 ? '&' : '?') + '_t=' + Date.now()) : src;
-      s.onload = () => resolve(true);
-      s.onerror = () => resolve(false);
+      const isLargeOfflineDb = cleanKey.indexOf('tags/_offline_db_/') === 0;
+      s.src = (isHttp && !isLargeOfflineDb) ? (src + (src.indexOf('?') >= 0 ? '&' : '?') + '_t=' + Date.now()) : src;
+      s.onload = () => {
+        if (s.dataset) s.dataset.dpLoaded = '1';
+        resolve(true);
+      };
+      s.onerror = () => {
+        _inFlightScripts.delete(cleanKey);
+        resolve(false);
+      };
       document.head.appendChild(s);
     });
+    _inFlightScripts.set(cleanKey, p);
+    return p;
   }
 
   function flattenTreeToPgTags(majors) {
@@ -334,38 +373,64 @@
     },
 
     async bootExternalData() {
-      const optLoad = (src, globalVar) => window[globalVar] ? Promise.resolve(true) : loadExternalScript(src);
-      await Promise.all([
+      const isHttp = typeof location !== 'undefined' && /^https?:$/.test(location.protocol);
+      let loadedAny = false;
+      const optLoad = (src, globalVar) => {
+        if (window[globalVar]) return Promise.resolve(false);
+        return loadExternalScript(src).then(ok => {
+          if (ok) loadedAny = true;
+          return ok;
+        });
+      };
+      const tasks = [
         optLoad('tags/aux-loader.js', 'PG_MODELS'),
         optLoad('tags/tags-loader.js', '__EXT_TAG_TREE__'),
         optLoad('tags/_characters_/chars-loader.js', '__EXT_CHAR_TREE__'),
         optLoad('img/img-loader.js', '__EXT_CHAR_IMGS__'),
         optLoad('tags/_offline_db_/alias-loader.js', '__EXT_ALIAS_MAP__'),
-        optLoad('tags/_offline_db_/cooc-loader.js', '__EXT_COOC_TOP25__'),
-        optLoad('tags/_offline_db_/artist-loader.js', '__EXT_ARTIST_DB__'),
         optLoad('tags/_offline_db_/full-dict-loader.js', '__EXT_FULL_DICT__'),
         optLoad('js/help-loader.js', '__DEFAULT_HELP_MD__'),
         optLoad('js/changelog-loader.js', '__DEFAULT_CHANGELOG_MD__'),
         optLoad('materials/materials-loader.js', '__EXT_MATERIALS__'),
         optLoad('libraries/libraries-loader.js', '__EXT_LIBRARIES_LOADED__'),
         optLoad('js/user-data-loader.js', '__EXT_USER_DATA__')
-      ]);
+      ];
+      // 在本地 HTTP 服务模式下，cooc-loader.js (9.5MB) 由 SQLite 推荐接口或按需兜底加载接管，
+      // artist-loader.js (8.8MB) 由 HTML 外壳 <script async> 异步加载，不再在启动期重复强刷注入。
+      if (!isHttp) {
+        tasks.push(optLoad('tags/_offline_db_/cooc-loader.js', '__EXT_COOC_TOP25__'));
+        tasks.push(optLoad('tags/_offline_db_/artist-loader.js', '__EXT_ARTIST_DB__'));
+      } else if (!window.__EXT_ARTIST_DB__ && !findExistingScriptEl('tags/_offline_db_/artist-loader.js')) {
+        tasks.push(optLoad('tags/_offline_db_/artist-loader.js', '__EXT_ARTIST_DB__'));
+      }
+      await Promise.all(tasks);
       if (!IS_FILE_EPHEMERAL) {
         if (!Array.isArray(window.__EXT_TAG_TREE__)) {
           const staticTags = await this.fetchStaticTagTree();
-          if (Array.isArray(staticTags)) window.__EXT_TAG_TREE__ = staticTags;
+          if (Array.isArray(staticTags)) {
+            window.__EXT_TAG_TREE__ = staticTags;
+            loadedAny = true;
+          }
         }
         if (!Array.isArray(window.__EXT_CHAR_TREE__)) {
           const staticChars = await this.fetchStaticCharTree();
-          if (Array.isArray(staticChars)) window.__EXT_CHAR_TREE__ = staticChars;
-        }
-        try {
-          const ru = await fetch('user-data.json', { cache: 'no-store' });
-          if (ru.ok) {
-            const uo = await ru.json();
-            if (uo && typeof uo === 'object') window.__EXT_USER_DATA__ = uo;
+          if (Array.isArray(staticChars)) {
+            window.__EXT_CHAR_TREE__ = staticChars;
+            loadedAny = true;
           }
-        } catch (e) {}
+        }
+        if (!window.__EXT_USER_DATA__) {
+          try {
+            const ru = await fetch('user-data.json', { cache: 'no-store' });
+            if (ru.ok) {
+              const uo = await ru.json();
+              if (uo && typeof uo === 'object') {
+                window.__EXT_USER_DATA__ = uo;
+                loadedAny = true;
+              }
+            }
+          } catch (e) {}
+        }
         try {
           const rl = await fetch('layout-order.json', { cache: 'no-store' });
           if (rl.ok) {
@@ -374,7 +439,10 @@
           }
         } catch (e) {}
       }
-      this.initSync();
+      if (loadedAny || !Array.isArray(this.majors) || !this.majors.length) {
+        this.initSync();
+      }
+      return { changed: loadedAny };
     },
 
     /* (2.9 跨电脑打包防丢补丁) 合并两棵标签树，确保外部文件与本地新增分类/小分类/Tag 双向零丢失 */
@@ -1250,19 +1318,6 @@
                 } catch (eSync) {}
               }
               this.majors = mergedTree;
-              try {
-                const rcClean = await fetch(base + '/api/tags/cleanup', {
-                  method: 'POST',
-                  headers: { 'Content-Type': 'application/json' },
-                  body: JSON.stringify({ validMajorIds: this.majors.map(m => m.id) })
-                });
-                if (rcClean.ok) {
-                  const dcClean = await rcClean.json();
-                  if (dcClean && dcClean.ok && Array.isArray(dcClean.majors)) {
-                    this.majors = dcClean.majors;
-                  }
-                }
-              } catch (eClean) {}
               this.saveLocalMirror(false);
               try {
                 const rc = await fetch(base + '/api/chars/tree', { cache: 'no-store' });

@@ -1,0 +1,1490 @@
+{
+  "id": "swimwear",
+  "name": "泳装",
+  "icon": "👙",
+  "parentId": "outfit_group",
+  "level": 2,
+  "order": 7,
+  "file": "outfit_group/outfit_group_swimwear.json",
+  "updatedAt": "2026-12-09T04:42:33.132Z",
+  "children": [],
+  "tags": [
+    {
+      "en": "one-piece thong",
+      "zh": "连体丁字裤",
+      "desc": "暴露臀部的连体泳衣或紧身连衣裤，效果类似丁字裤",
+      "kw": "丁字连体衣 / 丁字连体泳衣 / 露臀连体衣 / T字连体裤 / 丁字裤 / 性感泳装",
+      "count": 1231,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "swim briefs",
+      "zh": "三角泳裤",
+      "desc": "男性游泳用的三角紧身泳裤。",
+      "kw": "竞赛泳裤 / 男式三角泳裤 / 紧身三角泳裤 / 低腰三角泳裤 / 速比涛泳裤 / 三角泳裤（男） / 回旋镖内裤 / 游泳三角裤 / speedo / swimming briefs / 競パン / 競泳パンツ",
+      "count": 3297,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "bikini briefs",
+      "zh": "比基尼三角裤",
+      "desc": "剪裁较高的男性三角泳裤",
+      "kw": "比基尼内裤 / 比基尼小裤 / 男式比基尼内裤 / 比基尼三角泳裤 / 香蕉吊床 / 男性比基尼裤 / 比基尼底裤 / 泳装 / ビキニパンツ",
+      "count": 423,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "tankini",
+      "zh": "背心式泳衣",
+      "desc": "结合背心式上衣与比基尼下装的泳衣",
+      "kw": "背心比基尼 / 背心式比基尼 / 运动比基尼 / 上衣式比基尼 / 坦克比基尼 / 吊带比基尼 / 分体泳衣 / 两件式泳衣",
+      "count": 2550,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "swimsuit",
+      "zh": "泳装",
+      "desc": "游泳或海滩活动穿着的服装",
+      "kw": "泳衣 / 泳装服 / 游泳衣 / 水着 / 泳衣装束 / 游泳装 / 戏水服 / 泳衣裤 / mizugi / swim suit / swimsuits / bathing suit",
+      "count": 942668,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "taut swimsuit",
+      "zh": "紧绷泳衣",
+      "desc": "紧到布料在胸部或臀部绷出褶皱的泳衣。",
+      "kw": "拉紧的泳衣 / 勒紧泳装 / 泳衣紧绷 / 紧身泳衣 / 泳衣勒肉 / 绷紧泳装 / 泳装拉紧 / 泳衣绷出褶皱",
+      "count": 1080,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "dress swimsuit",
+      "zh": "连衣裙式泳装",
+      "desc": "外观像连衣裙或太阳裙的泳装",
+      "kw": "裙式泳衣 / 裙装泳衣 / 带裙摆泳装 / 连衣裙泳衣 / 裙摆式泳衣 / 泳装 / 女泳衣 / 连衣裙泳装",
+      "count": 2115,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "print swimsuit",
+      "zh": "印花泳衣",
+      "desc": "带有非普通图案的泳衣。",
+      "kw": "印花泳装 / 图案泳衣 / 花色泳衣 / 花纹泳装 / 花泳衣 / 泳装 / 服装",
+      "count": 1024,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "shiny swimsuit",
+      "zh": "闪亮的泳衣",
+      "desc": "看起来格外闪亮的泳装",
+      "kw": "发光泳衣 / 光泽泳装 / 闪亮泳装 / 亮面泳衣 / 反光泳衣 / 亮面泳装 / 泳装 / 光泽材质",
+      "count": 1794,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "o-ring swimsuit",
+      "zh": "O型环泳装",
+      "desc": "带有明显O型环装饰的连体泳衣",
+      "kw": "泳装 / 比基尼",
+      "count": 1353,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "racing swimsuit",
+      "zh": "竞泳泳衣",
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "school swimsuit",
+      "zh": "死库水",
+      "desc": "学校统一发放的连体泳装，常见蓝黑色，胸前可能有姓名条",
+      "kw": "学校泳衣 / 校园泳装 / 日式学校泳装 / 学校连体泳衣 / 校服泳装 / 学生泳装 / 学校泳装（死库水） / sukumizu / school swimsuits / sukimizu / schomizu",
+      "count": 76984,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "tracen swimsuit",
+      "zh": "特雷森泳衣",
+      "desc": "赛马娘中马娘穿的蓝色学校竞赛泳衣",
+      "kw": "特雷森学院泳衣 / 赛马娘泳衣 / 马娘泳衣 / 特雷森竞赛泳衣 / 蓝色学校泳衣 / 特雷森校泳 / 特雷森学园泳装 / 泳装 / セパスク / 水着ウマ娘",
+      "count": 2569,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "unworn swimsuit",
+      "zh": "未穿的泳衣",
+      "desc": "画面中出现但无人穿着的泳衣",
+      "kw": "脱下的泳衣 / 闲置泳衣 / 无人穿泳衣 / 泳衣脱在一旁 / 未穿的泳装 / 泳装 / 道具 / swimsuit removed",
+      "count": 2369,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "assless swimsuit",
+      "zh": "露臀泳衣",
+      "desc": "遮住前面但露出臀部的泳装",
+      "kw": "露屁股泳装 / 露臀连体泳衣",
+      "count": 50,
+      "rating": "q",
+      "nsfw": true
+    },
+    {
+      "en": "backless swimsuit",
+      "zh": "露背泳衣",
+      "desc": "背部大面积裸露的泳衣",
+      "kw": "露背泳装 / 露背连体泳衣 / 露背连体泳装 / 大露背泳衣 / 泳装 / 泳衣变体",
+      "count": 1341,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "side-tie swimsuit",
+      "zh": "侧系带泳衣",
+      "desc": "带侧系带的连体或其他非比基尼泳衣。",
+      "kw": "侧绑式泳衣 / 侧边系带泳衣 / 侧系泳衣 / 系带泳衣（侧边） / 侧带泳衣 / 侧系带泳装 / 泳装 / 比基尼",
+      "count": 908,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "one-piece swimsuit",
+      "zh": "连体泳衣",
+      "desc": "上下连为一体的泳装，比基尼除外。",
+      "kw": "连体泳装 / 一件式泳衣 / 单件泳衣 / 连身泳衣 / 一体式泳装 / 泳衣 / 泳装 / one-piece / one piece swimsuit / ワンピース水着",
+      "count": 192778,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "polka dot swimsuit",
+      "zh": "波点泳衣",
+      "desc": "带圆点图案的泳衣",
+      "kw": "圆点泳衣 / 圆斑泳衣 / 斑点泳装 / 波点泳装 / 圆点花纹泳衣 / 泳装 / 图案泳衣 / polka-dot swimsuit",
+      "count": 1799,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "slingshot swimsuit",
+      "zh": "弹弓泳衣",
+      "desc": "从裆部延伸过肩、遮盖极少的V形泳装",
+      "kw": "弹弓式泳衣 / 弹弓比基尼 / 弹弓式比基尼 / 吊带泳衣 / V形泳装 / 巴西泳装 / 曼基尼 / 极简泳装 / slingbikini / sling bikini / sling swimsuit / 弹弓泳衣",
+      "count": 18403,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "impossible swimsuit",
+      "zh": "人体彩绘般的泳衣",
+      "desc": "像人体彩绘一样紧贴身体、不自然的泳衣。",
+      "kw": "人体彩绘泳衣 / 贴身泳衣 / 超紧身泳衣 / 不自然贴身泳衣 / 类人体彩绘泳衣 / 极简泳装 / 泳装 / 服装",
+      "count": 3136,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "new school swimsuit",
+      "zh": "新式死库水",
+      "desc": "1980年代后出现的新式学校泳衣，裆部无旧式衬布",
+      "kw": "新型死库水 / 新式学校泳衣 / 新式校园泳装 / 新型校园泳衣 / 新式学生泳衣 / 新式学生泳装 / 新式学校泳装 / 新型学校泳衣 / 新スク",
+      "count": 1983,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "old school swimsuit",
+      "zh": "旧式死库水",
+      "desc": "宽肩带、有裆布的旧式学校泳装",
+      "kw": "旧式学校泳装 / 旧式校园泳装 / 旧式学生泳装 / 老式死库水 / 传统死库水 / 旧型学校泳衣 / 泳衣 / 学校泳装 / kyuu scho / kyuukyuu scho / 旧スク / 旧々スク",
+      "count": 10078,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "competition swimsuit",
+      "zh": "竞速泳衣",
+      "desc": "游泳比赛中穿着的性能优化连体泳衣，多为工字背。",
+      "kw": "竞速泳装 / 竞赛泳装 / 比赛泳衣 / 竞泳泳衣 / 竞泳水着 / 竞技泳衣 / 竞赛泳衣 / 競泳水着",
+      "count": 39250,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "front zipper swimsuit",
+      "zh": "拉链在正面的泳衣",
+      "rating": "s",
+      "nsfw": false,
+      "isNew": true
+    },
+    {
+      "en": "casual one-piece swimsuit",
+      "zh": "休闲连体泳装",
+      "desc": "非学校或竞技款式的连体泳装",
+      "kw": "休闲连体泳衣 / 日常连体泳衣 / 非竞技连体泳装 / 休闲泳衣 / 普通连体泳衣 / 休闲连身泳装 / 泳装 / casual one piece swimsuit",
+      "count": 16016,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "o-ring one-piece swimsuit",
+      "zh": "O形环连体泳衣",
+      "desc": "带有O形环装饰的连体泳衣。",
+      "kw": "O环连体泳衣 / O型环连体泳衣 / 带O形环的连体泳衣 / 带O环连体泳衣 / O字环连体泳衣 / 金属环连体泳衣 / 圆圈环连体泳衣 / 圆环连体泳衣",
+      "count": 1259,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "o-ring slingshot swimsuit",
+      "zh": "O形环吊带泳衣",
+      "desc": "带O形环的细带泳装",
+      "kw": "O型环泳衣 / O环细带泳装 / 金属环吊带泳衣 / 圈环泳衣 / O型环弹弓式泳衣 / O形环比基尼 / 弹弓式泳装",
+      "count": 763,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "frilled one-piece swimsuit",
+      "zh": "荷叶边连体泳衣",
+      "desc": "带荷叶边的连体泳衣",
+      "kw": "荷叶边连体泳装 / 荷叶边连体衣 / 花边连体泳衣 / 荷叶边泳衣 / 褶边连体泳衣 / 荷叶边一件式泳衣 / 泳衣 / 连体泳装",
+      "count": 8525,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "highleg one-piece swimsuit",
+      "zh": "高开叉连体泳装",
+      "desc": "腿部开口极高的连体泳装，露出更多胯部。",
+      "kw": "高叉连体泳衣 / 高开叉连体泳衣 / 高叉连体泳装 / 高叉泳装 / 高开叉泳装 / 高叉泳衣 / 高开叉连体式泳衣 / 高衩连体泳装 / スーパーハイレグ",
+      "count": 27921,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "striped one-piece swimsuit",
+      "zh": "条纹连体泳衣",
+      "desc": "带条纹图案的连体泳衣。",
+      "kw": "条纹连体泳装 / 条纹泳衣 / 条纹泳装 / 条纹连身泳衣 / 横条连体泳衣 / 竖条连体泳衣 / 泳装 / 泳衣 / striped swimsuit",
+      "count": 1281,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "competition school swimsuit",
+      "zh": "竞泳死库水",
+      "desc": "细肩带、无明显接缝的竞泳用校园泳装",
+      "kw": "竞赛泳装 / 竞赛学校泳装 / 竞泳校园泳装 / 竞泳泳衣 / 比赛用学校泳装 / 细肩带死库水 / 竞赛式泳衣 / 泳装 / 競スク",
+      "count": 10578,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "sailor swimsuit (idolmaster)",
+      "zh": "水手泳装（偶像大师）",
+      "desc": "偶像大师中以水手服为设计的官方泳装",
+      "kw": "水手服泳装 / 偶像大师水手泳装 / 水手风泳装 / 水手泳装 (偶像大师) / 泳装 / 制服 / 水手服 / セーラーミズギ",
+      "count": 1109,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "hololive summer 2023 swimsuit",
+      "zh": "hololive 2023夏日泳装",
+      "desc": "hololive Summer 2023活动官方泳装",
+      "kw": "hololive Summer 2023泳装 / hololive夏日泳装2023 / hololive2023泳装 / Hololive Summer 2023 泳装 / 泳装 / Hololive / hololivesummer2023",
+      "count": 900,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "turtleneck one-piece swimsuit",
+      "zh": "高领连体泳衣",
+      "desc": "高领款式的连体泳衣",
+      "kw": "高领连体泳装 / 高领一件式泳衣 / 高领死库水 / 高领泳装连体 / 高领连身泳衣 / 泳装 / 连体泳衣",
+      "count": 325,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "front zipper swimsuit (realise)",
+      "zh": "前拉链泳衣（Realise）",
+      "desc": "带前拉链开口的竞赛连体泳衣（Realise款式）",
+      "kw": "前拉链连体泳衣 / 前开拉链泳衣 / 前拉链竞赛泳衣 / 拉链前开泳衣 / 前拉链式泳衣 / 前拉链泳衣 (Realise) / 泳装 / 连体泳衣",
+      "count": 702,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "trinity general school swimsuit",
+      "zh": "三一综合学园泳装",
+      "desc": "三一综合学园学生穿的深色连体校园泳装",
+      "kw": "三一学园泳装 / 三一泳衣 / 碧蓝档案三一泳装 / 三一综合学院泳装 / 泳装 / 学校泳装 / 碧蓝档案泳装",
+      "count": 1021,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "two-tone swimsuit",
+      "zh": "双色泳衣",
+      "desc": "恰好由两种颜色构成的泳装",
+      "kw": "两色调泳衣 / 两色泳衣 / 双色调泳衣 / 拼色泳衣 / 双色泳装 / 泳装",
+      "count": 6465,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "multicolored swimsuit",
+      "zh": "彩色泳衣",
+      "desc": "至少有两种颜色的泳装",
+      "kw": "多色泳衣 / 多色泳装 / 彩色泳装 / 拼色泳衣 / 拼色泳装 / 花泳衣 / 花泳装 / 双色泳衣",
+      "count": 5548,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "red one-piece swimsuit",
+      "zh": "红色连体泳衣",
+      "desc": "红色的连体泳衣。",
+      "kw": "红色连体泳装 / 红色一件式泳衣 / 红色连身泳衣 / 红色泳衣 / 红色死库水 / 连体泳衣 / 校泳装 / red swimsuit",
+      "count": 5087,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "red slingshot swimsuit",
+      "zh": "红色弹弓泳装",
+      "desc": "红色弹弓式细带泳装，暴露度较高。",
+      "kw": "红色弹弓泳衣 / 红色细带泳装 / 红色挂脖泳衣 / 红色吊带泳装 / 红色弹弓比基尼 / 红弹弓泳衣 / 泳装 / 比基尼",
+      "count": 2031,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "aqua one-piece swimsuit",
+      "zh": "水色连体泳衣",
+      "desc": "水色（蓝绿色）的连体泳衣。",
+      "kw": "水色一件式泳衣 / 浅蓝绿连体泳衣 / 水色连体泳装 / 泳装 / 连体泳衣 / aqua swimsuit",
+      "count": 676,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "blue one-piece swimsuit",
+      "zh": "蓝色连体泳装",
+      "desc": "蓝色的连体泳衣",
+      "kw": "蓝色连体泳衣 / 蓝连体泳装 / 蓝色泳衣 / 泳装 / 一体泳衣 / blue swimsuit",
+      "count": 46775,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "blue slingshot swimsuit",
+      "zh": "蓝色吊带泳衣",
+      "desc": "蓝色吊带式连体泳衣。",
+      "kw": "蓝色弹弓泳衣 / 蓝色Y字泳衣 / 蓝色连体比基尼 / 蓝色美国式泳衣 / 蓝色弹弓泳装 / 泳装",
+      "count": 697,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "grey one-piece swimsuit",
+      "zh": "灰色连体泳衣",
+      "desc": "颜色为灰色的连体泳衣。",
+      "kw": "灰色一件式泳衣 / 灰色连身泳衣 / 灰色泳装 / 灰连体泳衣 / 灰色紧身泳衣 / 灰色一件式泳装 / 泳装 / 连体 / grey swimsuit",
+      "count": 1141,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "pink one-piece swimsuit",
+      "zh": "粉色连体泳衣",
+      "desc": "粉色的连体泳衣",
+      "kw": "粉色一件式泳衣 / 粉色连体泳装 / 粉红连体泳衣 / 粉色泳衣 / 粉色死库水 / 泳装 / 连体泳衣 / pink swimsuit",
+      "count": 4410,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "black one-piece swimsuit",
+      "zh": "黑色连体泳装",
+      "desc": "黑色的连体泳装。",
+      "kw": "黑色连体泳衣 / 黑色一件式泳装 / 黑色一件式泳衣 / 黑色整件泳装 / 黑色连身泳装 / 黑色连身泳衣 / 黑色连体式泳装 / 泳衣 / black swimsuit",
+      "count": 35288,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "black slingshot swimsuit",
+      "zh": "黑色弹弓泳衣",
+      "desc": "细带绕过脖子连接下装的黑色高叉泳衣",
+      "kw": "黑色弹弓式泳衣 / 黑色高叉细带泳衣 / 黑色细带泳衣 / 黑色Y字泳衣 / 泳装 / 性感泳衣",
+      "count": 2784,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "green one-piece swimsuit",
+      "zh": "绿色连体泳衣",
+      "desc": "绿色的连体泳衣",
+      "kw": "绿色一件式泳衣 / 绿色一体式泳衣 / 绿色连身泳衣 / 绿色泳装 / 泳装 / 一体泳衣 / green swimsuit",
+      "count": 2081,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "white one-piece swimsuit",
+      "zh": "白色连体泳装",
+      "desc": "白色的连体式泳装。",
+      "kw": "白色连体泳衣 / 白连体泳装 / 白泳装 / 白色死库水 / 白色学校泳衣 / 白色体泳衣 / 泳装 / 连体泳衣 / white swimsuit / 白水着 / 白スク / 白スク水",
+      "count": 35906,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "white slingshot swimsuit",
+      "zh": "白色弹弓泳衣",
+      "desc": "白色的弹弓式泳装",
+      "kw": "白色弹弓式泳装 / 白色吊带泳衣 / 白色弹弓泳装 / 白色弹弓比基尼 / 白色吊带式泳衣 / 泳装 / 比基尼 / 泳衣",
+      "count": 1188,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "orange one-piece swimsuit",
+      "zh": "橙色连体泳衣",
+      "desc": "橙色的连体泳衣",
+      "kw": "橙色连体泳装 / 橙色一件式泳衣 / 橙色死库水 / 橙色泳装 / 橙色连身泳衣 / 泳装 / 连体泳衣 / orange swimsuit",
+      "count": 637,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "purple one-piece swimsuit",
+      "zh": "紫色连体泳衣",
+      "desc": "紫色的连体泳衣。",
+      "kw": "紫色连体泳装 / 紫色泳衣 / 紫色一件式泳衣 / 紫色连体式泳衣 / 泳衣 / 连体泳装 / purple swimsuit / 紫水着",
+      "count": 2592,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "purple slingshot swimsuit",
+      "zh": "紫色弹弓泳衣",
+      "desc": "紫色弹弓式泳衣",
+      "kw": "紫色弹弓泳装 / 紫色弹弓式泳衣 / 紫色细带泳衣 / 紫色系带泳衣 / 泳装 / 比基尼 / 紫色",
+      "count": 516,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "yellow one-piece swimsuit",
+      "zh": "黄色连体泳衣",
+      "desc": "黄色的连体泳衣",
+      "kw": "黄色连体泳装 / 黄色一件式泳衣 / 黄色一件式泳装 / 黄色泳装 / 黄色连体式泳衣 / 泳装 / 连体泳衣 / yellow swimsuit",
+      "count": 1379,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "yellow slingshot swimsuit",
+      "zh": "黄色弹弓泳衣",
+      "desc": "黄色的弹弓泳衣",
+      "kw": "黄色吊带泳衣 / 黄色弹弓式泳衣 / 黄色交叉肩带泳衣 / 黄色弹弓比基尼 / 泳衣 / 比基尼 / 黄色",
+      "count": 945,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "two-tone one-piece swimsuit",
+      "zh": "双色连体泳衣",
+      "desc": "由两种颜色构成的连体泳衣",
+      "kw": "双色连体泳装 / 两色连体泳衣 / 泳装 / 连体泳衣",
+      "count": 4085,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "multicolored one-piece swimsuit",
+      "zh": "多色连体泳衣",
+      "desc": "有两种以上颜色的连体泳衣",
+      "kw": "多色连体泳装 / 彩色连体泳衣 / 多色一体式泳衣 / 多色一件式泳衣 / 彩色连体泳装 / 连体泳衣 / 彩色泳衣",
+      "count": 545,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "bow bikini",
+      "zh": "蝴蝶结比基尼",
+      "desc": "带有蝴蝶结的比基尼",
+      "kw": "带蝴蝶结的比基尼 / 蝴蝶结款比基尼 / 系带蝴蝶结比基尼 / 蝴蝶结泳装 / 比基尼 / 泳装",
+      "count": 5348,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "fur bikini",
+      "zh": "毛皮比基尼",
+      "desc": "毛皮制成的比基尼",
+      "kw": "皮草比基尼 / 毛皮三点式 / 皮毛比基尼 / 毛皮比基尼泳衣 / 泳装 / 毛皮服装",
+      "count": 1297,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "leaf bikini",
+      "zh": "树叶比基尼",
+      "desc": "用叶子制成的比基尼",
+      "kw": "叶子比基尼 / 叶比基尼 / 草叶比基尼 / 植物叶片比基尼 / 服装 / 叶饰比基尼 / leafbikini",
+      "count": 467,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "maid bikini",
+      "zh": "女仆比基尼",
+      "desc": "带有女仆装元素的比基尼泳装。",
+      "kw": "女仆装比基尼 / 女仆风比基尼 / 女仆泳装 / 女仆三点式 / 女仆比基尼泳装 / 女仆式比基尼 / 女仆泳衣 / 比基尼 / メイドビキニ",
+      "count": 7279,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "loose bikini",
+      "zh": "松散的比基尼",
+      "desc": "松垮下滑、没有穿紧的比基尼",
+      "kw": "松垮的比基尼 / 宽松比基尼 / 没穿紧的比基尼 / 不合身比基尼 / 松掉比基尼 / 泳装 / 比基尼",
+      "count": 610,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "metal bikini",
+      "zh": "金属比基尼",
+      "desc": "用金属材料制成的比基尼",
+      "kw": "金属三点式 / 金属比基尼泳装 / 金属胸衣比基尼 / 铁比基尼 / 比基尼 / 泳装",
+      "count": 519,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "plaid bikini",
+      "zh": "格纹比基尼",
+      "desc": "带有格纹图案的比基尼泳装",
+      "kw": "格子比基尼 / 格纹泳衣 / 格子泳衣 / 格子花纹比基尼 / 格子呢比基尼 / 比基尼 / 泳装 / 格子 / plaid bikini top / plaid bikini bottom",
+      "count": 4295,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "print bikini",
+      "zh": "印花比基尼",
+      "desc": "带印花图案的比基尼，常见花卉、动物、旗帜图案。",
+      "kw": "花比基尼 / 图案比基尼 / 印花泳装 / 带图案比基尼 / 花卉比基尼 / 动物纹比基尼 / 比基尼 / 泳装",
+      "count": 39888,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "santa bikini",
+      "zh": "圣诞比基尼",
+      "desc": "模仿圣诞装的红白配色比基尼",
+      "kw": "圣诞风比基尼 / 圣诞泳装 / 圣诞比基尼泳装 / 圣诞主题比基尼 / 圣诞 / 比基尼",
+      "count": 4260,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "shell bikini",
+      "zh": "贝壳比基尼",
+      "desc": "用贝壳遮挡胸部和下体的比基尼泳装，常见于人鱼。",
+      "kw": "贝壳胸罩 / 贝壳内衣 / 贝壳文胸 / 海贝比基尼 / 贝壳三点式 / 贝壳泳衣 / 贝壳抹胸 / 泳装 / seashell bikini / shell bra / seashell bra / 貝殻ビキニ",
+      "count": 2394,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "thong bikini",
+      "zh": "丁字比基尼",
+      "desc": "下身为丁字裤的比基尼",
+      "kw": "丁字裤泳装 / 丁字泳装 / 丁字裤式比基尼 / 丁字内裤比基尼 / 丁字比基尼泳装 / 细带丁字比基尼 / 丁字细带比基尼",
+      "count": 10008,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "venus bikini",
+      "zh": "维纳斯比基尼",
+      "desc": "死或生极限沙滩排球中镶满宝石的昂贵微比基尼",
+      "kw": "金星比基尼 / 维纳斯泳装 / 泳装 / 比基尼",
+      "count": 143,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "lowleg bikini",
+      "zh": "低叉比基尼",
+      "desc": "腿口线比通常更低、横切过胯部的比基尼",
+      "kw": "低开叉比基尼 / 低腿线比基尼 / 低腰比基尼 / 低腰线比基尼 / 低衩比基尼 / 比基尼 / 泳装 / low-rise bikini",
+      "count": 6164,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "o-ring bikini",
+      "zh": "O形环比基尼",
+      "desc": "用O形环连接带子或罩杯的比基尼。",
+      "kw": "圆环比基尼 / 金属环比基尼 / O环比基尼 / 环扣比基尼 / 环型比基尼 / O型环比基尼 / 比基尼 / 泳装 / ring bikini / o ring bikini",
+      "count": 17843,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "ruffle bikini",
+      "zh": "褶皱边比基尼",
+      "desc": "上衣和泳裤由层叠荷叶边构成的比基尼",
+      "kw": "荷叶边比基尼 / 花边比基尼 / 褶边比基尼 / 皱边比基尼 / 波浪边比基尼 / 泡泡边比基尼 / 比基尼 / 泳装",
+      "count": 5935,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "sports bikini",
+      "zh": "运动比基尼",
+      "desc": "上身类似运动内衣的比基尼，常见于田径或沙滩排球。",
+      "kw": "运动型比基尼 / 运动内衣式比基尼 / 竞速比基尼 / 田径比基尼 / 沙滩排球比基尼 / 服装 / 运动胸罩比基尼 / レーシングブルマ / スポーツビキニ / セパレートユニフォーム",
+      "count": 3644,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "string bikini",
+      "zh": "系带比基尼",
+      "desc": "用细绳取代宽带的比基尼，注意与微型比基尼区分。",
+      "kw": "绳系比基尼 / 细带比基尼 / 绑带比基尼 / 绳子比基尼 / 细带三点式 / 比基尼 / 泳装 / 纽水着",
+      "count": 70101,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "unworn bikini",
+      "zh": "未穿的比基尼",
+      "desc": "画面中出现但无人穿着的比基尼",
+      "kw": "脱下的比基尼 / 没有穿上的比基尼 / 摆放的比基尼 / 未穿上的比基尼 / 泳装 / 内衣 / bikini removed",
+      "count": 1626,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "zipper bikini",
+      "zh": "拉链比基尼",
+      "desc": "设有拉链的比基尼。",
+      "kw": "带拉链的比基尼 / 拉链式比基尼 / 拉链三点式 / 泳装 / 比基尼",
+      "count": 686,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "cat ear bikini",
+      "zh": "猫耳比基尼",
+      "desc": "罩杯或泳裤带有猫耳状布片的比基尼",
+      "kw": "猫耳泳装 / 猫咪比基尼 / 猫耳三点式 / 猫耳比基尼泳衣 / 猫耳两件套 / 猫耳泳衣 / 泳装 / 比基尼",
+      "count": 171,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "frilled bikini",
+      "zh": "荷叶边比基尼",
+      "desc": "带荷叶边的比基尼。",
+      "kw": "褶边比基尼 / 花边比基尼 / 带荷叶边的比基尼 / 荷叶边泳衣 / 皱褶比基尼 / 荷叶边泳装 / 比基尼 / 泳装 / frilled bikini bottom / 带褶边的比基尼 / フレアビキニ",
+      "count": 54511,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "highleg bikini",
+      "zh": "高开叉比基尼",
+      "desc": "腿部开口极高的比基尼泳装。",
+      "kw": "高叉比基尼 / 高衩比基尼 / 高腿比基尼 / 高开衩比基尼 / 高叉泳装 / 比基尼 / 泳装",
+      "count": 24381,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "layered bikini",
+      "zh": "分层比基尼",
+      "desc": "有两层或以上可辨层次的比基尼",
+      "kw": "层叠比基尼 / 多层次比基尼 / 叠层比基尼 / 泳装 / レイヤードビキニ",
+      "count": 6759,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "rainbow bikini",
+      "zh": "彩虹比基尼",
+      "desc": "颜色呈彩虹渐变的比基尼",
+      "kw": "彩虹色比基尼 / 虹色比基尼 / 七彩比基尼 / 多色比基尼 / 比基尼 / 泳装 / 彩虹",
+      "count": 812,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "striped bikini",
+      "zh": "条纹比基尼",
+      "desc": "上下两部分均带条纹图案的比基尼。",
+      "kw": "条纹泳装 / 条纹三点式 / 条纹比基尼泳衣 / 条纹bra / 条纹泳衣 / 斑马纹比基尼 / 比基尼 / 泳装 / 縞ビキニ",
+      "count": 35669,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "eyepatch bikini",
+      "zh": "眼罩比基尼",
+      "desc": "上片形似医疗眼罩的无肩带比基尼",
+      "kw": "眼带比基尼 / 眼罩式比基尼 / 单眼罩泳装 / 医用眼罩比基尼 / 比基尼 / 泳装 / 眼帯ビキニ",
+      "count": 7215,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "side-tie bikini",
+      "zh": "侧边系带比基尼",
+      "desc": "两侧用绳子系结的比基尼下装。",
+      "kw": "侧边系带比基尼下装,侧系带比基尼裤,侧绑带比基尼下装,侧边绑带泳裤",
+      "count": 127243,
+      "rating": "s",
+      "nsfw": false,
+      "isNew": true
+    },
+    {
+      "en": "checkered bikini",
+      "zh": "方格比基尼",
+      "desc": "带方格图案的比基尼泳装",
+      "kw": "格子比基尼 / 格纹比基尼 / 棋盘格比基尼 / 格子花纹比基尼 / 方格花纹比基尼 / 方格泳装 / 格纹泳衣 / 泳装",
+      "count": 526,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "cow print bikini",
+      "zh": "奶牛纹比基尼",
+      "desc": "带有奶牛斑纹图案的比基尼",
+      "kw": "奶牛印花比基尼 / 奶牛斑纹比基尼 / 奶牛花纹比基尼 / 奶牛皮纹比基尼 / 乳牛纹比基尼 / 奶牛图纹比基尼 / 泳装 / 比基尼 / 牛柄ビキニ",
+      "count": 15723,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "front-tie bikini",
+      "zh": "从正面打结的比基尼",
+      "desc": "在胸前系带的比基尼上衣。",
+      "kw": "前系带比基尼,前绑带比基尼上衣,前系比基尼,胸前系带比基尼",
+      "count": 34560,
+      "rating": "s",
+      "nsfw": false,
+      "isNew": true
+    },
+    {
+      "en": "polka dot bikini",
+      "zh": "波点比基尼",
+      "desc": "带圆点图案的比基尼",
+      "kw": "圆点比基尼 / 圆斑比基尼 / 斑点比基尼 / 水玉比基尼 / 比基尼 / 泳装 / polka-dot bikini / 水玉ビキニ",
+      "count": 6249,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "camouflage bikini",
+      "zh": "迷彩比基尼",
+      "desc": "迷彩图案的比基尼泳装。",
+      "kw": "迷彩比基尼泳装 / 迷彩花纹比基尼 / 军迷彩比基尼 / 丛林迷彩比基尼 / 沙漠迷彩比基尼 / 比基尼 / 泳装 / 迷彩 / 迷彩ビキニ",
+      "count": 749,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "flag print bikini",
+      "zh": "国旗印花比基尼",
+      "desc": "采用国旗图案的印花比基尼",
+      "kw": "国旗图案比基尼 / 国旗比基尼 / 旗帜比基尼 / 星条旗比基尼 / 比基尼 / 泳装",
+      "count": 7002,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "mismatched bikini",
+      "zh": "不配套比基尼",
+      "desc": "上下两件颜色或图案不同的比基尼",
+      "kw": "混搭比基尼 / 双色比基尼 / 异色比基尼 / 上下不同色比基尼 / 错配比基尼 / 不搭比基尼 / 撞色比基尼 / 比基尼",
+      "count": 5395,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "star print bikini",
+      "zh": "星星印花比基尼",
+      "desc": "星星印花的比基尼",
+      "kw": "星星图案比基尼 / 星形印花比基尼 / 星印比基尼 / 星星比基尼 / 星星泳装 / 泳装 / 比基尼",
+      "count": 986,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "cross-laced bikini",
+      "zh": "交叉系带比基尼",
+      "desc": "上身用交叉细带系起的比基尼",
+      "kw": "交叉带比基尼 / 系带比基尼 / 绑带比基尼 / 交叉绑带比基尼 / 交叉系带泳衣 / 交叉带泳装 / 十字系带比基尼 / 泳装",
+      "count": 1443,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "fur-trimmed bikini",
+      "zh": "毛皮边比基尼",
+      "desc": "比基尼边缘带毛皮镶边",
+      "kw": "皮草边比基尼 / 毛皮镶边比基尼 / 皮草镶边比基尼 / 毛绒边比基尼 / 毛边比基尼 / 毛皮滚边比基尼 / 比基尼 / 泳装",
+      "count": 1338,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "german flag bikini",
+      "zh": "德国国旗比基尼",
+      "desc": "印有德国国旗图案的比基尼。",
+      "kw": "德国旗比基尼 / 德国国旗比基尼泳衣 / 德国国旗泳衣 / 德国国旗比基尼套装 / 德国三色比基尼 / 德国国旗比基尼装 / 泳装 / 比基尼",
+      "count": 910,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "miku collar bikini",
+      "zh": "初音项圈比基尼",
+      "desc": "初音未来穿比基尼并保留项圈领带的画作",
+      "kw": "初音比基尼项圈 / 初音未来项圈比基尼 / 初音泳装项圈 / 初音领带比基尼 / 初音项圈泳装 / 初音领饰比基尼 / 泳装 / 比基尼",
+      "count": 621,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "floral print bikini",
+      "zh": "花卉印花比基尼",
+      "desc": "带花卉印花的比基尼。",
+      "kw": "碎花比基尼 / 花比基尼 / 花朵印花比基尼 / 花图案比基尼 / 泳装 / 印花",
+      "count": 3326,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "lace-trimmed bikini",
+      "zh": "蕾丝边比基尼",
+      "desc": "带蕾丝装饰的比基尼",
+      "kw": "蕾丝比基尼 / 花边比基尼 / 蕾丝镶边比基尼 / 蕾丝装饰比基尼 / 蕾丝边泳衣 / 蕾丝比基尼泳装 / 泳装 / 比基尼",
+      "count": 620,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "american flag bikini",
+      "zh": "星条旗比基尼",
+      "desc": "印有美国国旗图案的比基尼",
+      "kw": "美国国旗比基尼 / 星条旗图案比基尼 / 美国国旗图案比基尼 / 米国旗比基尼 / 星条比基尼 / 比基尼 / 泳装 / 美国风格 / 星条旗ビキニ",
+      "count": 5375,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "leopard print bikini",
+      "zh": "豹纹比基尼",
+      "desc": "印有豹纹图案的比基尼泳装",
+      "kw": "豹纹三点式 / 豹纹比基尼泳装 / 豹纹泳衣 / 豹纹泳装 / 豹纹比坚尼 / 斑点比基尼 / 比基尼 / 泳装 / 豹柄ビキニ",
+      "count": 1611,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "multi-strapped bikini",
+      "zh": "细带款比基尼",
+      "rating": "s",
+      "nsfw": false,
+      "isNew": true
+    },
+    {
+      "en": "ribbon-trimmed bikini",
+      "zh": "缎带边比基尼",
+      "desc": "边缘带缎带镶边的比基尼",
+      "kw": "丝带边比基尼 / 缎带镶边比基尼 / 丝带镶边比基尼 / 丝带边饰比基尼 / 泳装 / 丝带",
+      "count": 1317,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "vertical-striped bikini",
+      "zh": "竖条纹比基尼",
+      "desc": "带竖条纹图案的比基尼",
+      "kw": "竖纹比基尼 / 竖向条纹比基尼 / 竖条比基尼 / 垂直条纹比基尼 / 纵条纹比基尼 / 比基尼 / 泳装 / 縦縞ビキニ",
+      "count": 1869,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "red bikini",
+      "zh": "红色比基尼",
+      "desc": "上下两件式的红色比基尼泳装。",
+      "kw": "红比基尼 / 红色比基尼泳装 / 红色三点式 / 红三点式 / 红色泳装 / 比基尼 / 泳装 / red bikini bottom / red bikini top / 赤ビキニ",
+      "count": 48397,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "aqua bikini",
+      "zh": "水色比基尼",
+      "desc": "水色（蓝绿色）的比基尼泳装。",
+      "kw": "水蓝比基尼 / 浅蓝比基尼 / 蓝绿色比基尼 / 水色泳装 / 水色三点式 / 水蓝色比基尼 / 水蓝泳装 / 泳衣",
+      "count": 5884,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "blue bikini",
+      "zh": "蓝色比基尼",
+      "desc": "上下两件式的蓝色比基尼泳装",
+      "kw": "蓝色比基尼泳装 / 蓝色三点式 / 蓝色泳衣 / 蓝比基尼 / 蓝色比基尼套装 / 蓝色分体泳装 / 泳装 / 比基尼 / blue bikini bottom / blue bikini top / 青ビキニ",
+      "count": 63285,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "gold bikini",
+      "zh": "金色比基尼",
+      "desc": "呈金色的比基尼泳装。",
+      "kw": "金比基尼 / 金色三点式 / 金色比基尼泳衣 / 金色比基尼装 / 黄金比基尼 / 金色比基尼泳装 / 金色比基尼套装 / 金色水着 / golden week bikini / 金水着 / 金色水着 / 金色ビキニ",
+      "count": 16864,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "grey bikini",
+      "zh": "灰色比基尼",
+      "desc": "灰色的比基尼泳装。",
+      "kw": "灰比基尼 / 灰色比基尼泳装 / 灰色三点式 / 灰色泳装比基尼 / 泳装 / 内衣 / gray bikini / grey bikini bottom / grey bikini top / 灰色ビキニ",
+      "count": 3290,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "pink bikini",
+      "zh": "粉色比基尼",
+      "desc": "两件式的粉色比基尼泳装",
+      "kw": "粉红比基尼 / 粉比基尼 / 桃色比基尼 / 粉红三点式 / 粉色三点式 / 泳装 / pink bikini bottom / pink bikini top / ピンクビキニ",
+      "count": 31370,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "black bikini",
+      "zh": "黑色比基尼",
+      "desc": "黑色的两件式比基尼泳装",
+      "kw": "黑比基尼 / 黑色三点式 / 黑色两件式泳装 / 黑色泳衣 / 比基尼 / 泳装 / black bikini bottom / black bikini top / 黒ビキニ / たくし上げ黒ビキニ",
+      "count": 169879,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "brown bikini",
+      "zh": "棕色比基尼",
+      "desc": "棕色比基尼，两件式泳装",
+      "kw": "茶色比基尼 / 咖啡色比基尼 / 棕色三点式 / 茶色三点式 / 泳装 / 茶色ビキニ",
+      "count": 2979,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "green bikini",
+      "zh": "绿色比基尼",
+      "desc": "呈绿色的比基尼套装。",
+      "kw": "绿色三点式 / 绿色比基尼泳衣 / 绿色比基尼泳装 / 绿比基尼 / 绿色比基尼套装 / 绿色比基尼上衣 / 绿色比基尼下装 / 比基尼 / green bikini bottom / green bikini top / 緑ビキニ",
+      "count": 20724,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "white bikini",
+      "zh": "白色比基尼",
+      "desc": "白色两件套比基尼泳装。",
+      "kw": "白比基尼 / 白色三点式 / 白色比基尼泳装 / 白基尼 / 白色比基尼套装 / 白色比基尼泳衣 / 白色比基尼下装 / 白色比基尼上装 / white bikini bottom / white bikini top / 白ビキニ",
+      "count": 141284,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "orange bikini",
+      "zh": "橙色比基尼",
+      "desc": "橙色的比基尼泳装",
+      "kw": "橘色比基尼 / 橙色三点式 / 橘色三点式泳装 / 橙色比基尼泳装 / 橙比基尼 / 泳装 / 比基尼 / orange bikini bottom / orange bikini top / オレンジビキニ",
+      "count": 10216,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "purple bikini",
+      "zh": "紫色比基尼",
+      "desc": "紫色的比基尼泳装。",
+      "kw": "紫比基尼 / 紫色比基尼泳衣 / 紫色比基尼泳装 / 紫色三点式 / 紫色比基尼套装 / 紫色比基尼内衣 / 泳装 / 内衣 / purple bikini bottom / purple bikini top / 紫水着 / 紫ビキニ",
+      "count": 23862,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "silver bikini",
+      "zh": "银色比基尼",
+      "desc": "银色的比基尼，带金属光泽的两件式泳装",
+      "kw": "银比基尼 / 银色两件式泳装 / 金属银比基尼 / 亮银比基尼 / 泳装 / 比基尼",
+      "count": 770,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "yellow bikini",
+      "zh": "黄色比基尼",
+      "desc": "黄色的两件式比基尼泳装",
+      "kw": "黄色比基尼泳装 / 黄比基尼 / 黄色三点式 / 黄色泳衣 / 黄色比基尼套装 / 泳装 / 比基尼 / yellow bikini bottom / yellow bikini top / 黄色ビキニ",
+      "count": 22513,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "two-tone bikini",
+      "zh": "两色调比基尼",
+      "desc": "恰好由两种颜色构成的比基尼",
+      "kw": "双色比基尼 / 两种颜色比基尼 / 拼色比基尼 / 两色比基尼 / 比基尼 / 泳装",
+      "count": 7452,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "multicolored bikini",
+      "zh": "多色比基尼",
+      "desc": "有两种以上颜色的比基尼",
+      "kw": "彩色比基尼 / 多色款比基尼 / 多色泳装 / 颜色多样的比基尼 / 多彩比基尼 / 拼色比基尼 / 比基尼 / 泳装",
+      "count": 11556,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "bikini top",
+      "zh": "只穿着比基尼上衣",
+      "desc": "只穿比基尼上装而未穿下装",
+      "kw": "仅比基尼上装,比基尼上装,只穿比基尼上衣,比基尼上衣",
+      "count": 44352,
+      "rating": "q",
+      "nsfw": true,
+      "isNew": true
+    },
+    {
+      "en": "sling bikini top",
+      "zh": "吊带比基尼上衣",
+      "desc": "两条斜带交叉遮住胸部的比基尼上衣",
+      "kw": "吊带比基尼 / 肩带比基尼上衣 / 交叉带比基尼上衣 / 斜肩比基尼 / 比基尼 / 泳装",
+      "count": 1708,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "unworn bikini top",
+      "zh": "脱下的比基尼上装",
+      "desc": "画面中有但没被穿上的比基尼上装。",
+      "kw": "未穿比基尼上衣 / 脱下的比基尼上衣 / 比基尼胸罩脱下 / 解开比基尼上衣 / 比基尼上装未穿 / 未穿的比基尼胸罩 / 没穿的比基尼上衣 / 比基尼 / bikini top removed",
+      "count": 3180,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "triangle bikini top",
+      "zh": "三角杯比基尼上衣",
+      "desc": "采用三角杯设计的比基尼上装",
+      "kw": "三角比基尼上衣 / 三角罩杯比基尼 / 三角形比基尼上衣 / 三角杯泳衣 / 三角比基尼文胸 / 三角泳装上装 / 泳衣上半",
+      "count": 6401,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "front-tie bikini top",
+      "zh": "前系带比基尼上衣",
+      "desc": "在胸前系带的比基尼上衣。",
+      "kw": "前系带比基尼 / 前绑带比基尼上衣 / 前系比基尼 / 胸前系带比基尼 / 前扣比基尼上衣 / 前绑比基尼 / 比基尼 / 上衣 / front-tie bikini / 前系比基尼上装",
+      "count": 34560,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "multi-strapped bikini top",
+      "zh": "多系带比基尼上装",
+      "desc": "带有多条肩带或系带的比基尼上装。",
+      "kw": "多肩带比基尼上衣 / 多条带比基尼上衣 / 多带比基尼胸衣 / 多系带比基尼文胸 / 多绑带比基尼上衣 / 多带式比基尼上衣 / 比基尼 / 泳装",
+      "count": 3150,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "swim trunks",
+      "zh": "泳裤",
+      "desc": "游泳时穿的带抽绳短裤",
+      "kw": "游泳裤 / 泳装短裤 / 泳装 / 泳衣 / swimming trunks / swimtrunks",
+      "count": 6389,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "blue swim trunks",
+      "zh": "蓝色泳裤",
+      "desc": "男性游泳穿的蓝色泳裤",
+      "kw": "蓝色游泳裤 / 蓝色男式泳裤 / 蓝色泳裤（男） / 蓝色沙滩泳裤 / 蓝色男泳裤 / 泳裤 / 泳装",
+      "count": 631,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "bikini skirt",
+      "zh": "比基尼裙",
+      "desc": "下装为裙状的比基尼，通常内含泳裤。",
+      "kw": "比基尼短裙 / 泳装裙 / 三点式裙 / 比基尼下装裙 / 比基尼裙摆 / 比基尼 / 泳装",
+      "count": 20184,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "swimsuit skirt",
+      "zh": "泳衣裙",
+      "desc": "带裙摆设计的一体式泳衣。",
+      "kw": "裙式泳衣 / 带裙泳衣 / 裙摆泳装 / 泳装裙 / 裙式泳装 / 带裙摆的泳衣 / 泳装 / 裙装",
+      "count": 1090,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "bikini under skirt",
+      "zh": "裙下比基尼",
+      "desc": "裙子里面穿着比基尼",
+      "kw": "比基尼在裙下 / 裙内比基尼 / 裙子里面穿比基尼 / 裙底比基尼 / 比基尼打底 / 内穿比基尼 / 比基尼隐藏裙下 / 裙子比基尼",
+      "count": 704,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "bikini bottom",
+      "zh": "比基尼泳裤",
+      "desc": "只穿比基尼下装，未穿上衣。",
+      "kw": "只穿比基尼泳裤,仅穿比基尼下装,比基尼下装单独,只穿泳裤",
+      "count": 12053,
+      "rating": "s",
+      "nsfw": false,
+      "isNew": true
+    },
+    {
+      "en": "unworn bikini bottom",
+      "zh": "未穿的比基尼下装",
+      "desc": "画面中有但没被穿上的比基尼下装",
+      "kw": "脱下的比基尼下装 / 未穿比基尼下装 / 比基尼下装未穿 / 比基尼下装脱下 / 掉落的比基尼下装 / 未穿的比基尼裤 / 比基尼 / 泳装 / bikini bottom removed",
+      "count": 1603,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "side-tie bikini bottom",
+      "zh": "侧系带比基尼下装",
+      "desc": "两侧用绳子系结的比基尼下装。",
+      "kw": "侧边系带比基尼下装 / 侧系带比基尼裤 / 侧绑带比基尼下装 / 侧边绑带泳裤 / 侧系带泳裤 / 侧边系带泳裤 / 泳装 / 比基尼 / side tie bikini / side-tie bikini / 紐ビキニ",
+      "count": 127243,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "multi-strapped bikini bottom",
+      "zh": "多系带比基尼泳裤",
+      "desc": "带多条系带的比基尼泳裤",
+      "kw": "多带比基尼泳裤 / 多系带比基尼下装 / 多条带比基尼内裤 / 多带式比基尼裤 / 比基尼 / 泳装 / 下装",
+      "count": 12574,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "bikini shorts",
+      "zh": "比基尼短裤",
+      "desc": "与比基尼上装配套的短裤",
+      "kw": "比基尼裤 / 比基尼下装 / 三点式短裤 / 比基尼热裤 / 泳装 / 短裤",
+      "count": 1492,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "bikini bottom under shorts",
+      "zh": "短裤内穿比基尼下装",
+      "desc": "在短裤里面穿着比基尼下装",
+      "kw": "短裤里穿比基尼内裤 / 短裤下比基尼泳裤 / 短裤内比基尼裤 / 短裤下的比基尼底裤 / 泳装 / 内裤 / 叠穿 / bikini under shorts",
+      "count": 2762,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "bikini top only",
+      "zh": "只穿比基尼上装",
+      "desc": "只穿比基尼上装而未穿下装",
+      "kw": "仅比基尼上装 / 比基尼上装 / 只穿比基尼上衣 / 比基尼上衣 / 裸穿比基尼上装 / 只穿比基尼胸衣 / 泳装 / bikini top / 裸ビキニトップ / ビキニトップ",
+      "count": 44352,
+      "rating": "q",
+      "nsfw": true
+    },
+    {
+      "en": "bikini bottom only",
+      "zh": "仅穿比基尼下装",
+      "desc": "只穿比基尼下装，未穿上衣。",
+      "kw": "只穿比基尼泳裤 / 比基尼下装单独 / 只穿泳裤 / 比基尼 / 下装 / bikini bottom / 仅限比基尼下装",
+      "count": 12053,
+      "rating": "q",
+      "nsfw": true
+    },
+    {
+      "en": "bikini under clothes",
+      "zh": "衣下比基尼",
+      "desc": "在衣服里面穿着比基尼。",
+      "kw": "衣服下的比基尼 / 内穿比基尼 / 比基尼打底 / 衣内比基尼 / 比基尼 / 泳装 / 内衣 / 服の下に水着 / 服の下にビキニ",
+      "count": 29554,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "swimsuit under clothes",
+      "zh": "泳装穿在衣服里",
+      "desc": "把一体式泳衣穿在其他衣服里面；比基尼用bikini under clothes",
+      "kw": "衣服里穿泳装 / 泳衣穿在里面 / 泳装内穿 / 泳衣打底 / 泳装内搭 / 泳装藏在衣服里 / 衣服下的泳装 / 内层泳装 / 服の下に水着 / セラスク",
+      "count": 19749,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "bikini visible through clothes",
+      "zh": "透过衣物可见比基尼",
+      "desc": "衣物下透出比基尼的轮廓",
+      "kw": "衣服透出比基尼 / 比基尼显现在衣服下 / 透出比基尼 / 比基尼轮廓透出 / 隐现比基尼 / 透视比基尼 / 透过衣服可见的比基尼 / 泳装",
+      "count": 521,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "red male swimwear",
+      "zh": "红色男性泳衣",
+      "desc": "红色的男性泳装",
+      "kw": "红色男泳衣 / 红色男式泳装 / 红色男性泳装 / 红色男泳裤 / 红色游泳裤 / 红色男式泳裤 / 红色男泳装 / 泳装",
+      "count": 700,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "blue male swimwear",
+      "zh": "蓝色男性泳衣",
+      "desc": "蓝色的男性泳装",
+      "kw": "蓝色男泳装 / 蓝色男性泳装 / 蓝色男式泳衣 / 蓝色男士泳衣 / 蓝色男泳衣 / 蓝色男士泳装 / 泳装 / 男装",
+      "count": 1275,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "black male swimwear",
+      "zh": "黑色男性泳装",
+      "desc": "黑色的男性泳装",
+      "kw": "黑色男泳装 / 黑色男泳衣 / 黑色男式泳装 / 黑色男用游泳衣 / 黑色男士泳装 / 泳衣 / 男装",
+      "count": 1813,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "white male swimwear",
+      "zh": "白色男性泳装",
+      "desc": "白色的男性泳装",
+      "kw": "白色男泳装 / 白色男士泳衣 / 白色男游泳裤 / 白色男泳裤 / 白色男子泳装 / 白色男式泳装 / 泳装 / 男装",
+      "count": 568,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "school swimsuit flap",
+      "zh": "学校泳装前襟",
+      "desc": "旧式学校泳装正面可掀起的前襟片",
+      "kw": "死库水前襟 / 学校泳装前开口 / 校服泳装前襟 / 旧式学校泳装前襟 / 水手服泳装前襟 / 死库水护裆布 / 泳衣配件 / 死库水 / sukumizu flap / 水抜き穴",
+      "count": 553,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "bikini top under shirt",
+      "zh": "衬衫下穿比基尼上装",
+      "desc": "衬衫里面穿着比基尼上装。",
+      "kw": "衬衫内穿比基尼 / 衬衫里比基尼上衣 / 比基尼上装穿在衬衫里 / 内穿比基尼上衣 / 衬衫下的比基尼上装 / 泳装 / 叠穿",
+      "count": 1357,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "swimsuit of perpetual summer",
+      "zh": "常夏的泳衣(fgo学妹灵衣)",
+      "desc": "《Fate/Grand Order》玛修的常夏泳装",
+      "kw": "常夏玛修,泳装玛修,盾娘泳装,玛修泳装",
+      "count": 834,
+      "rating": "s",
+      "nsfw": false,
+      "isNew": true
+    },
+    {
+      "en": "strapless one-piece swimsuit",
+      "zh": "无肩带连体泳衣",
+      "desc": "没有肩带的连体泳衣",
+      "kw": "无肩带连体泳装 / 无肩带一件式泳衣 / 无带连体泳衣 / 抹胸连体泳衣 / 无带连体泳装 / 泳衣 / 泳装 / strapless swimsuit",
+      "count": 1559,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "off-shoulder one-piece swimsuit",
+      "zh": "露肩连体泳衣",
+      "desc": "露出双肩、袖子落在手臂上的连体泳衣",
+      "kw": "一字领连体泳衣 / 露肩连体泳装 / 露肩泳衣 / 一字肩连体泳衣 / 露肩连体式泳装 / 露肩一件式泳衣 / 泳装 / 连体泳衣 / off-shoulder swimsuit",
+      "count": 2081,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "crotchless swimsuit",
+      "zh": "露裆泳衣",
+      "desc": "裆部被剪开、露出前部下体的泳衣",
+      "kw": "开裆泳装 / 裆部开口泳衣 / 开档泳装 / 前部暴露泳衣 / 泳装 / 暴露服装",
+      "count": 354,
+      "rating": "q",
+      "nsfw": true
+    },
+    {
+      "en": "bikini",
+      "zh": "比基尼",
+      "desc": "两件式女性泳装",
+      "kw": "比基尼泳装 / 三点式 / 泳装比基尼 / 胸部 / 服装 / 水 / ビキニ / ビキニ水着 / エロビキニ / 剥ぎ取りたいビキニ",
+      "count": 717912,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "hair bikini",
+      "zh": "发丝比基尼",
+      "count": 21,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "micro bikini",
+      "zh": "微型比基尼",
+      "desc": "仅勉强遮住私处和乳头的极小型比基尼",
+      "kw": "迷你比基尼 / 超小比基尼 / 微比基尼 / 小比基尼 / 极简比基尼 / 微型三点式 / 迷你三点式 / 超小三点式 / microbikini / マイクロビキニ",
+      "count": 61287,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "sailor bikini",
+      "zh": "水手比基尼",
+      "desc": "带有水手领设计的比基尼",
+      "kw": "水手领比基尼 / 水手服比基尼 / 水兵比基尼 / 海军风比基尼 / 水手风格比基尼 / 水手领泳装 / 比基尼 / セーラーミズギ",
+      "count": 4549,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "cupless bikini",
+      "zh": "无罩杯比基尼",
+      "desc": "没有罩杯、只由带子环绕胸部的比基尼上身",
+      "kw": "无杯比基尼 / 露乳比基尼 / 无罩杯泳装 / 无杯泳衣 / 无杯比基尼上衣 / 敞开比基尼 / 无罩杯胸衣 / 露乳头比基尼",
+      "count": 1161,
+      "rating": "q",
+      "nsfw": true
+    },
+    {
+      "en": "strapless bikini",
+      "zh": "无肩带比基尼",
+      "desc": "没有肩带或颈带的比基尼上衣",
+      "kw": "无带比基尼 / 抹胸比基尼 / 无肩带泳衣 / 无吊带比基尼 / 泳装 / 比基尼",
+      "count": 8464,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "off-shoulder bikini",
+      "zh": "露肩比基尼",
+      "desc": "袖子落在上臂的露肩比基尼上衣。",
+      "kw": "一字肩比基尼 / 平肩比基尼 / 落肩比基尼 / 露肩比基尼上衣 / 肩部 / 比基尼 / 泳装",
+      "count": 3280,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "wetsuit",
+      "zh": "潜水服",
+      "desc": "冲浪或潜水时穿着的连体潜水服",
+      "kw": "湿式潜水服 / 冲浪服 / 连体潜水服 / 潜水衣 / 服装 / 紧身衣 / 运动服 / ウェットスーツ",
+      "count": 2441,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "rash guard",
+      "zh": "防晒衣",
+      "desc": "冲浪等水上运动穿的紧身防晒衣，又称水母衣",
+      "kw": "水母衣 / 冲浪衣 / 防磨衣 / 防晒泳衣 / 泳衣上衣 / 水上运动防晒衣 / 防紫外线泳衣 / 服装 / swim shirt / ラッシュガード",
+      "count": 1392,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "swimsuit cover-up",
+      "zh": "泳装外搭",
+      "desc": "罩在泳装外面的轻薄外衣",
+      "kw": "泳装罩衫 / 泳衣罩衫 / 海滩罩衫 / 泳装披纱 / 泳装 / 罩衫 / 服装 / cover-up / 罩衫（泳衣）",
+      "count": 2187,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "jacket over swimsuit",
+      "zh": "泳装外套",
+      "desc": "在泳装外披一件敞开的轻薄外套",
+      "kw": "泳衣外套 / 泳装外披 / 泳衣外搭 / 泳装外穿外套 / 比基尼外披 / 泳装罩衫 / 泳装外穿夹克 / 服装",
+      "count": 2401,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "swim shorts",
+      "zh": "泳裤",
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "male swimwear",
+      "zh": "男性泳装",
+      "desc": "男性在游泳、沐浴和海滩活动中穿着的服装。",
+      "count": 13620,
+      "rating": "g",
+      "nsfw": false
+    }
+  ]
+}

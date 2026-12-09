@@ -4,7 +4,7 @@
 
 ### 现代化二次元 AI 绘画提示词编排、角色立绘库与本地同步工作台
 
-**零依赖 · 纯原生 · 极速离线 · Node / Python 双引擎 · 适配 WebUI / ComfyUI / Anima，如有问题请联系813143570@qq.com**
+**零依赖 · 纯原生 · 极速离线 · Node / Python 双引擎实时落盘 · 适配 WebUI / NovelAI / ComfyUI / Anima**
 
 [![Version](https://img.shields.io/badge/version-V1.1-blue.svg?style=flat-square)](update.md)
 [![Node](https://img.shields.io/badge/node-%3E%3D18.0.0-339933.svg?style=flat-square&logo=node.js)](https://nodejs.org/)
@@ -51,7 +51,7 @@
 
 ---
 
-## 🎲 随机抽卡引擎
+## 🎲 防撕裂随机抽卡引擎
 
 针对二次元 AI 绘图常见的画面逻辑冲突（裙装外叠长裤、多人词污染、角色外貌被随机词篡改、画风混抽失真等），工作台内建**四重防撕裂机制**：
 
@@ -180,6 +180,7 @@ python script/sync_loaders.py
 | :--- | :--- |
 | `/` | 聚焦顶部全局搜索框 |
 | `Ctrl + Enter` | 复制当前格式化提示词 |
+| `Ctrl + Z` / `Ctrl + Y` | 撤销 / 重做编辑操作 |
 | `Ctrl + A` | 全选当前已展开小分类内的标签 |
 | `Ctrl + I` | 反选当前视图标签 |
 | `Ctrl + D` | 取消全部批量选中 |

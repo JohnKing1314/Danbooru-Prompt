@@ -4,9 +4,9 @@
   "icon": "🎀",
   "parentId": "outfit_group",
   "level": 2,
-  "order": 12,
+  "order": 16,
   "file": "outfit_group/outfit_group_hipwear.json",
-  "updatedAt": "2026-12-02T06:01:47.854Z",
+  "updatedAt": "2026-12-09T04:42:33.149Z",
   "children": [],
   "tags": [
     {
@@ -673,29 +673,11 @@
       "nsfw": false
     },
     {
-      "en": "tassets",
-      "zh": "裙甲",
-      "desc": "从胸甲或腰甲垂下、保护大腿上部的板甲片。",
-      "kw": "腿甲 / 髋甲 / 护腿甲片 / 大腿甲 / 裙甲片 / 甲裙 / 裙式护甲 / 护腿裙甲",
-      "count": 561,
-      "rating": "g",
-      "nsfw": false
-    },
-    {
       "en": "belt bag",
       "zh": "腰包",
       "desc": "挂在腰带上的包",
       "kw": "腰带包 / 皮带包 / 裤腰包 / 挂腰包 / 小腰包 / 腰挂包 / 配饰 / 包类",
       "count": 1008,
-      "rating": "g",
-      "nsfw": false
-    },
-    {
-      "en": "kusazuri",
-      "zh": "草摺",
-      "desc": "日本传统甲胄腰部下方的裙状甲片。",
-      "kw": "草折 / 裙甲 / 甲裙 / 腰甲 / 日本甲胄裙状甲片 / 日本甲胄裙 / 武士裙甲 / 草摺裙",
-      "count": 2599,
       "rating": "g",
       "nsfw": false
     },
@@ -867,15 +849,6 @@
       "desc": "颜色为黄色的围裙。",
       "kw": "黄围裙 / 黄色围腰 / 黄色工作围裙 / 围裙 / 厨具",
       "count": 3682,
-      "rating": "g",
-      "nsfw": false
-    },
-    {
-      "en": "hip armor",
-      "zh": "臀部盔甲",
-      "desc": "护住臀部或胯部的盔甲。",
-      "kw": "胯甲 / 髋甲 / 裙甲 / 护臀甲 / 臀部护甲 / 腰胯护甲 / 胯部装甲 / 护甲",
-      "count": 1069,
       "rating": "g",
       "nsfw": false
     },

@@ -6,7 +6,7 @@
   "level": 2,
   "order": 1,
   "file": "character_base/character_base_base.json",
-  "updatedAt": "2026-12-02T06:01:47.821Z",
+  "updatedAt": "2026-12-09T04:35:48.718Z",
   "children": [],
   "tags": [
     {
@@ -379,6 +379,16 @@
       "nsfw": false
     },
     {
+      "en": "younger",
+      "zh": "幼儿化",
+      "desc": "角色被画得比平时更年幼",
+      "kw": "幼化,童年化,小孩化,萝莉化",
+      "count": 91322,
+      "rating": "g",
+      "nsfw": false,
+      "isNew": true
+    },
+    {
       "en": "6+others",
       "zh": "6名以上其他角色",
       "desc": "图中除主要角色外还有6个以上未标记的其他角色。",
@@ -730,6 +740,16 @@
       "nsfw": false
     },
     {
+      "en": "ambiguous gender",
+      "zh": "性别暧昧",
+      "desc": "无法判断性别的角色",
+      "kw": "性别暧昧,性别模糊,中性角色,性别未知",
+      "count": 10117,
+      "rating": "g",
+      "nsfw": false,
+      "isNew": true
+    },
+    {
       "en": "futa without pussy",
       "zh": "扶他（无阴道）",
       "desc": "只有男性器官、没有阴道的扶她。",
@@ -771,6 +791,22 @@
       "desc": "从男性向女性过渡/变性过程或状态。",
       "kw": "跨女 / 男变女 / 变性为女性 / 跨性别女性 / 男性转女性 / 性别重置男跨女 / 男身女心 / 性别转变 (男跨女)",
       "count": 329,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "mesugaki",
+      "zh": "雌小鬼",
+      "desc": "行为挑衅、带有性暗示的年轻女孩，常表现为傲慢表情和双马尾",
+      "count": 4773,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "toddler",
+      "zh": "幼儿",
+      "desc": "年龄约3至5岁的幼童，比婴儿大但未完全长大。",
+      "count": 747,
       "rating": "g",
       "nsfw": false
     }

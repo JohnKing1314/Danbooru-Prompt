@@ -31,13 +31,11 @@ ${serverBaseScript}
 <script src="tags/_characters_/chars-loader.js"></script>
 <script src="img/img-loader.js"></script>
 <script src="tags/_offline_db_/alias-loader.js"></script>
-<script src="tags/_offline_db_/cooc-loader.js"></script>
-<script src="tags/_offline_db_/artist-loader.js"></script>
+<script src="tags/_offline_db_/artist-loader.js" async></script>
 <script src="tags/_offline_db_/full-dict-loader.js"></script>
 <script src="js/help-loader.js"></script>
 <script src="js/changelog-loader.js"></script>
 <script src="materials/materials-loader.js"></script>
-<script src="materials/glass-fx.js"></script>
 <script src="libraries/libraries-loader.js"></script>
 <script src="js/user-data-loader.js"></script>
 <script src="js/tag-fs-data.js"></script>

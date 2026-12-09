@@ -4,9 +4,9 @@
   "icon": "🦵",
   "parentId": "character_base",
   "level": 2,
-  "order": 15,
+  "order": 17,
   "file": "character_base/character_base_legs.json",
-  "updatedAt": "2026-12-02T06:01:47.832Z",
+  "updatedAt": "2026-12-09T04:35:48.746Z",
   "children": [],
   "tags": [
     {
@@ -156,6 +156,16 @@
       "count": 165937,
       "rating": "g",
       "nsfw": false
+    },
+    {
+      "en": "mole on thigh",
+      "zh": "大腿上有痣",
+      "desc": "大腿皮肤上长的痣",
+      "kw": "大腿上有痣,大腿黑痣,大腿皮肤痣,腿痣",
+      "count": 9996,
+      "rating": "g",
+      "nsfw": false,
+      "isNew": true
     },
     {
       "en": "leg hair",

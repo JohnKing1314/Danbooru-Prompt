@@ -1,0 +1,520 @@
+{
+  "id": "makeup_nails",
+  "name": "妆容与美甲",
+  "icon": "💄",
+  "parentId": "character_base",
+  "level": 2,
+  "order": 13,
+  "file": "character_base/character_base_makeup_nails.json",
+  "updatedAt": "2026-12-09T04:35:48.735Z",
+  "children": [],
+  "tags": [
+    {
+      "en": "makeup",
+      "zh": "化妆",
+      "desc": "角色脸上的彩妆或化妆效果。",
+      "kw": "彩妆 / 妆容 / 浓妆 / 淡妆 / 化妆品 / 涂脂抹粉 / 美妆 / make up / make-up / 化粧 / メイク",
+      "count": 194979,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "gyaru makeup",
+      "zh": "辣妹妆",
+      "desc": "辣妹风的浓密睫毛与浅色眼妆",
+      "kw": "辣妹妆容 / 涩谷辣妹妆 / GAL妆 / 辣妹风妆容 / 日系辣妹妆 / 日本风格 / 妆容",
+      "count": 223,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "runny makeup",
+      "zh": "晕妆",
+      "desc": "因泪水、雨水等导致妆容晕开流淌。",
+      "kw": "哭花妆 / 妆花了 / 妆容晕开 / 哭花的妆 / 睫毛膏晕开 / 泪痕花妆 / 化妆 / ruined makeup / mascara smear",
+      "count": 3993,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "glitter makeup",
+      "zh": "闪粉妆",
+      "desc": "用亮片点缀的妆容。",
+      "kw": "亮片妆容 / 闪光妆 / 珠光妆 / 亮粉妆 / 闪片妆 / 妆容",
+      "count": 350,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "mascara",
+      "zh": "睫毛膏",
+      "desc": "使用或可见睫毛膏的浓密睫毛",
+      "kw": "睫毛液 / 睫毛膏妆 / 睫毛膏效果 / 刷睫毛膏 / 眼睛 / 化妆 / 美睫 / マスカラ / 마스카라",
+      "count": 5843,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "nail art",
+      "zh": "美甲",
+      "desc": "在指甲上绘制图案或装饰的美甲。",
+      "kw": "指甲彩绘 / 指甲艺术 / 花式美甲 / 指甲装饰 / 美容",
+      "count": 3659,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "eyeliner",
+      "zh": "眼线",
+      "desc": "沿睫毛线描绘的眼部妆容",
+      "kw": "眼线妆 / 眼线妆容 / 猫眼线 / 眼线描绘 / 化妆 / 眼妆 / アイライン / アイライナー / 眼線 / 아이라이너",
+      "count": 47311,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "red eyeliner",
+      "zh": "红色眼线",
+      "desc": "沿睫毛根部描画的红色眼线",
+      "kw": "红眼线 / 红色眼线笔 / 红色眼线液 / 红眼线妆 / 红色眼妆 / 红眼线描画 / 眼线 / 眼妆",
+      "count": 21374,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "blue eyeliner",
+      "zh": "蓝色眼线",
+      "desc": "沿眼缘描画的蓝色眼线",
+      "kw": "蓝眼线 / 蓝色眼线笔 / 蓝色眼线妆容 / 眼线 / 化妆品",
+      "count": 1046,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "pink eyeliner",
+      "zh": "粉色眼线",
+      "desc": "画在眼周的粉色眼线",
+      "kw": "粉红眼线 / 粉红色眼线 / 桃色眼线 / 化妆 / 眼妆",
+      "count": 855,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "black eyeliner",
+      "zh": "黑色眼线",
+      "desc": "描画在眼睑边缘的黑色眼线",
+      "kw": "黑色眼线笔 / 眼线 / 黑眼线 / 上挑眼线 / 黑色眼影线 / 化妆",
+      "count": 2576,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "orange eyeliner",
+      "zh": "橙色眼线",
+      "desc": "橙色眼线化妆品",
+      "kw": "橘色眼线 / 橙眼线 / 橘色眼线笔 / 眼线 / 眼妆 / 化妆品",
+      "count": 780,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "purple eyeliner",
+      "zh": "紫色眼线",
+      "desc": "画在眼周的紫色眼线",
+      "kw": "紫色眼线笔 / 紫眼线 / 紫色眼影线 / 紫色眼线妆 / 紫色眼线液 / 眼线 / 化妆",
+      "count": 505,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "lipgloss",
+      "zh": "唇彩",
+      "desc": "让嘴唇有光泽的唇彩。",
+      "kw": "唇蜜 / 唇釉 / 亮唇彩 / 光泽唇彩 / 润唇彩 / 唇部光泽 / 化妆 / 唇部 / リップグロス / 립글로스",
+      "count": 1716,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "lipstick",
+      "zh": "口红",
+      "desc": "涂在嘴唇上的口红",
+      "kw": "唇膏 / 唇彩 / 唇釉 / 唇蜜 / 口脂 / 化妆 / 唇妆 / 口红（颜色） / カラーリップ / 口紅 / 립스틱",
+      "count": 76888,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "smeared lipstick",
+      "zh": "晕开的口红",
+      "desc": "口红糊开蹭到脸上的状态。",
+      "kw": "口红晕开 / 口红糊了 / 口红蹭花 / 口红晕染 / 嘴唇口红糊开 / 花掉的口红 / 口红弄花 / 化妆品",
+      "count": 1094,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "eyeshadow",
+      "zh": "眼影",
+      "desc": "涂在眼皮上的粉末状眼妆",
+      "kw": "眼影粉 / 眼妆 / 眼影膏 / 彩色眼影 / 眼部化妆 / 化妆品 / eye shadow / アイシャドウ",
+      "count": 75658,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "smokey eyeshadow",
+      "zh": "烟熏眼影",
+      "desc": "用深色晕染出烟熏效果的眼影。",
+      "kw": "烟熏妆眼影 / 烟熏眼妆 / 烟熏色眼影 / 深邃眼影 / smokey eye",
+      "count": 91,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "mismatched eyeshadow",
+      "zh": "不对称眼影",
+      "count": 45,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "red eyeshadow",
+      "zh": "红色眼影",
+      "desc": "涂在上眼皮处的红色眼影",
+      "kw": "红眼影 / 红色眼妆 / 红色眼影妆 / 红色眼部彩妆 / 眼妆 / 化妆",
+      "count": 22171,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "aqua eyeshadow",
+      "zh": "水蓝色眼影",
+      "desc": "水色（蓝绿色）的眼影",
+      "kw": "蓝绿色眼影 / 水蓝眼影 / 浅蓝眼影 / 湖蓝眼影 / 眼影 / 化妆",
+      "count": 588,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "blue eyeshadow",
+      "zh": "蓝色眼影",
+      "desc": "涂在眼皮上的蓝色眼影",
+      "kw": "蓝眼影 / 蓝色眼影妆 / 蓝色彩妆眼影 / 天蓝色眼影 / 深蓝眼影 / 眼影 / 化妆品",
+      "count": 6234,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "grey eyeshadow",
+      "zh": "灰色眼影",
+      "desc": "眼影颜色为灰色",
+      "kw": "灰眼影 / 灰色眼妆 / 灰色眼影色 / 眼影 / 化妆品",
+      "count": 1146,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "pink eyeshadow",
+      "zh": "粉色眼影",
+      "desc": "涂在眼皮上的粉色眼影",
+      "kw": "粉红眼影 / 粉红色眼影 / 粉眼影 / 粉色眼妆 / 粉红色眼妆 / 眼影 / 化妆品",
+      "count": 6814,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "black eyeshadow",
+      "zh": "黑色眼影",
+      "desc": "涂在眼睑上的黑色眼影。",
+      "kw": "黑眼影 / 黑色眼妆 / 黑色眼影妆 / 黑色眼彩 / 黑眼影色 / 黑色眼影粉 / 化妆 / 眼妆",
+      "count": 3083,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "green eyeshadow",
+      "zh": "绿色眼影",
+      "desc": "涂在眼睑上的绿色眼影",
+      "kw": "绿眼影 / 绿色眼影膏 / 绿色眼妆 / 绿眼妆 / 绿色眼部化妆 / 眼影 / 化妆品",
+      "count": 1752,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "white eyeshadow",
+      "zh": "白色眼影",
+      "desc": "涂在眼睑上的白色眼影。",
+      "kw": "白眼影 / 白色眼影膏 / 银白眼影 / 白亮眼影 / 眼影 / 化妆",
+      "count": 207,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "orange eyeshadow",
+      "zh": "橙色眼影",
+      "desc": "涂在眼睑的橙色眼影。",
+      "kw": "橘色眼影 / 橙色眼妆 / 橘子色眼影 / 橙眼影 / 眼影 / 化妆",
+      "count": 873,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "purple eyeshadow",
+      "zh": "紫色眼影",
+      "desc": "涂在眼皮上的紫色眼影",
+      "kw": "紫眼影 / 紫色眼部化妆 / 紫色彩妆眼影 / 眼影 / 化妆品",
+      "count": 6089,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "yellow eyeshadow",
+      "zh": "黄色眼影",
+      "desc": "涂在眼睑上的黄色眼影",
+      "kw": "黄眼影 / 金色眼影 / 鹅黄眼影 / 明黄眼影 / 眼妆 / 化妆品",
+      "count": 680,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "gradient eyeshadow",
+      "zh": "渐变眼影",
+      "count": 14,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "two-tone eyeshadow",
+      "zh": "双色眼影",
+      "count": 36,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "multicolored eyeshadow",
+      "zh": "多色眼影",
+      "desc": "使用两种以上颜色的眼影。",
+      "kw": "多彩眼影 / 彩色眼影 / 多色眼影妆 / 混色眼影 / 渐层眼影 / 多种颜色眼影",
+      "count": 81,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "red nails",
+      "zh": "红色指甲",
+      "desc": "手指甲或脚趾甲为红色",
+      "kw": "红指甲 / 红色美甲 / 红美甲 / 红色手指甲 / 红指甲油 / 红色脚指甲 / 美甲 / red fingernails",
+      "count": 92455,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "aqua nails",
+      "zh": "水色指甲",
+      "desc": "水色（蓝绿色）的指甲。",
+      "kw": "蓝绿色指甲 / 水蓝色指甲 / 浅蓝绿色指甲 / 青绿色指甲 / 美甲 / 指甲油 / aqua fingernails",
+      "count": 23265,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "blue nails",
+      "zh": "蓝色指甲",
+      "desc": "涂成蓝色的手指甲或脚趾甲",
+      "kw": "蓝色美甲 / 蓝指甲 / 蓝色手指甲 / 蓝色脚趾甲 / 蓝甲 / 美甲 / blue fingernails",
+      "count": 78053,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "gold nails",
+      "zh": "金指甲",
+      "desc": "涂有金色指甲油的指甲",
+      "kw": "金色指甲 / 金色美甲 / 黄金指甲油 / 金色指甲油 / 金甲 / 美甲 / 指甲油 / 装饰 / gold fingernails",
+      "count": 719,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "grey nails",
+      "zh": "灰色指甲",
+      "desc": "指甲呈灰色，可为甲油或天生。",
+      "kw": "灰色甲油 / 灰指甲油 / 灰色手指甲 / 灰指甲 / 灰色趾甲 / 灰色美甲 / 美甲 / grey fingernails",
+      "count": 3455,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "pink nails",
+      "zh": "粉色指甲",
+      "desc": "粉色的手指甲或脚趾甲",
+      "kw": "粉指甲 / 粉色美甲 / 粉色手指甲 / 粉色脚趾甲 / 粉红指甲 / 粉红色指甲 / 指甲油 / 美甲 / pink fingernails / ピンクネイル",
+      "count": 77226,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "black nails",
+      "zh": "黑色指甲",
+      "desc": "涂成黑色的指甲。",
+      "kw": "黑指甲 / 黑色指甲油 / 黑美甲 / 黑色甲油 / 黑指甲色 / 指甲 / black fingernails",
+      "count": 126157,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "brown nails",
+      "zh": "棕色指甲",
+      "desc": "指甲涂成棕色，包括手指甲和脚趾甲。",
+      "kw": "棕色美甲 / 棕色指甲油 / 棕指甲 / 咖啡色指甲 / 深棕色指甲 / 棕色趾甲 / 棕色甲油 / 美甲 / brown fingernails",
+      "count": 2413,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "green nails",
+      "zh": "绿色指甲",
+      "desc": "手指甲或脚趾甲涂成绿色。",
+      "kw": "绿指甲 / 绿色美甲 / 绿色甲油 / 绿甲 / 绿色指甲油 / 绿色脚趾甲 / 指甲 / 美甲 / green fingernails",
+      "count": 23939,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "white nails",
+      "zh": "白色指甲",
+      "desc": "白色手指甲或脚趾甲，可能涂白指甲油。",
+      "kw": "白色指甲油 / 白指甲 / 白色甲色 / 白色美甲 / 白色手指甲 / 白色脚趾甲 / 美甲 / 指甲油 / white fingernails",
+      "count": 6613,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "orange nails",
+      "zh": "橙色指甲",
+      "desc": "涂成橙色的手指甲或脚趾甲",
+      "kw": "橙色手指甲 / 橙色脚趾甲 / 橙指甲 / 橘色指甲 / 橘色指甲油 / 指甲 / 美甲 / orange fingernails",
+      "count": 8991,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "purple nails",
+      "zh": "紫色指甲",
+      "desc": "涂成紫色的指甲",
+      "kw": "紫指甲 / 紫色美甲 / 紫指甲油 / 紫色手指甲 / 紫色脚指甲 / 指甲油 / 美甲 / purple fingernails / lavender nails",
+      "count": 44291,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "yellow nails",
+      "zh": "黄色指甲",
+      "desc": "涂成黄色的指甲或趾甲",
+      "kw": "黄指甲 / 黄色美甲 / 黄甲 / 美甲 / 指甲油 / yellow fingernails",
+      "count": 15967,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "gradient nails",
+      "zh": "渐变指甲",
+      "desc": "带渐变色的指甲。",
+      "kw": "渐变色指甲 / 指甲渐变 / 渐变美甲 / 渐变甲 / 渐层指甲 / 指甲渐变色 / 指甲 / 美甲 / gradient fingernails",
+      "count": 1078,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "two-tone nails",
+      "zh": "双色美甲",
+      "desc": "涂成两种颜色的指甲",
+      "kw": "双色指甲 / 两色美甲 / 双色指甲油 / 两色指甲 / 双色甲油 / 美甲 / 指甲",
+      "count": 1045,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "multicolored nails",
+      "zh": "多彩指甲",
+      "desc": "指甲涂成多种颜色",
+      "kw": "多色指甲 / 彩色指甲 / 五颜六色指甲 / 指甲涂多种颜色 / 杂色指甲油 / 彩虹指甲 / 彩色甲油 / 多色美甲 / multicolored nail polish / multicolored fingernails / mismatched nail polish",
+      "count": 14127,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "nail polish",
+      "zh": "指甲油",
+      "desc": "涂在指甲上的彩色漆或美甲。",
+      "kw": "美甲 / 指甲彩绘 / 涂指甲 / 甲油 / 彩甲 / 指甲油彩绘 / 化妆 / nail varnish / painted nails / colored nails / nailpolish",
+      "count": 353930,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "lipstick ring",
+      "zh": "口红圈",
+      "desc": "口交在阴茎上留下的口红环",
+      "kw": "口红环 / 红唇印 / 唇印 / 口交唇印 / 口红印记 / 唇膏圈 / 唇膏戒指 / 首饰 / ルージュリング",
+      "count": 1457,
+      "rating": "q",
+      "nsfw": true
+    },
+    {
+      "en": "fake eyelashes",
+      "zh": "假睫毛",
+      "desc": "贴在真睫毛上以增强外观的化妆品",
+      "kw": "人造睫毛 / 假眼睫毛 / 粘贴睫毛 / 舞台睫毛 / 假睫毛片 / 假睫毛条",
+      "count": 85,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "rouge (makeup)",
+      "zh": "腮红",
+      "desc": "涂在脸颊上的化妆品，区别于自然脸红",
+      "kw": "胭脂 / 腮红化妆品 / 面部腮红 / 涂胭脂 / 颊红 / 腮红粉 / 化妆腮红 / 化妆 / blush (makeup) / 頬红 / 頬紅 / 블러셔",
+      "count": 529,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "toenail polish",
+      "zh": "脚趾甲油",
+      "desc": "涂在脚趾甲上的指甲油。",
+      "kw": "趾甲油 / 脚指甲油 / 脚趾甲彩绘 / 足部美甲 / 美甲 / ペディキュア",
+      "count": 41034,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "lipstick writing",
+      "zh": "口红字",
+      "desc": "用口红写出的文字",
+      "kw": "用口红写字 / 口红涂写 / 口红书写的文字 / 口红字迹 / 口红 / 文字",
+      "count": 104,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "eyeshadow under eye",
+      "zh": "下眼影",
+      "desc": "下眼睑处明显的眼影",
+      "kw": "下眼睑眼影 / 眼下画眼影 / 眼下彩妆 / 下眼角眼影 / 卧蚕眼影 / 眼妆 / 化妆品",
+      "count": 290,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "highlighter (makeup)",
+      "zh": "高光（化妆）",
+      "desc": "打在面颊、鼻梁等高处的白色高光",
+      "kw": "高光粉 / 提亮 / 打亮 / 亮粉 / 修容高光 / 化妆 / 面部高光",
+      "count": 106,
+      "rating": "g",
+      "nsfw": false
+    }
+  ]
+}

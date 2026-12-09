@@ -37,6 +37,7 @@ if SCRIPT_DIR not in sys.path:
 
 from app_shell import build_app_entry_html
 from anima_tag_optimizer import format_anima_tag
+from offline_rec_engine import create_offline_rec_engine
 
 TAGS_DIR = os.path.join(ROOT_DIR, "tags")
 CHARS_DIR = os.path.join(TAGS_DIR, "_characters_")
@@ -68,15 +69,34 @@ MIME_MAP = {
     ".svg": "image/svg+xml",
 }
 
+WINDOWS_RESERVED_RE = re.compile(r"^(con|prn|aux|nul|com[1-9]|lpt[1-9])$", re.I)
+LOCAL_HOST_RE = re.compile(r"^(127\.0\.0\.1|localhost|\[::1\])(:\d+)?$", re.I)
+LOCAL_ORIGIN_RE = re.compile(r"^https?://(127\.0\.0\.1|localhost|\[::1\])(:\d+)?$", re.I)
+ALLOWED_STATIC_ROOT_FILES = {
+    "favicon.ico", "logo.ico", "logo_chibi.ico", "logo_dp.ico",
+    "help.md", "update.md", "layout-order.json",
+}
+ALLOWED_STATIC_DIRS = {"js", "materials", "tags", "img", "libraries", "characters"}
+BLOCKED_STATIC_EXTS = {".sqlite", ".sqlite3", ".db", ".mjs", ".py", ".pyc", ".bat", ".cmd", ".sh", ".bak", ".tmp"}
+
+def is_windows_reserved_name(name):
+    base = str(name or "").strip().split(".")[0].strip()
+    return bool(base and WINDOWS_RESERVED_RE.match(base))
+
 def safe_id(val):
-    return re.sub(r"[^a-zA-Z0-9_-]", "_", str(val or "").strip())
+    cleaned = re.sub(r"[^a-zA-Z0-9_-]", "_", str(val or "").strip())
+    if not cleaned or is_windows_reserved_name(cleaned):
+        return ""
+    return cleaned
 
 def clean_sub_short_id(mid, sid):
     m = safe_id(mid)
     s = safe_id(sid)
     if s != m and s.startswith(m + "_"):
         s = s[len(m) + 1:]
-    return s or "base"
+    if not s or is_windows_reserved_name(s):
+        return "base"
+    return s
 
 def get_sub_file_name(mid, sid):
     m = safe_id(mid)
@@ -92,7 +112,41 @@ def safe_img_base_name(name):
     s = re.sub(r"\.\.+", "_", s)
     s = re.sub(r'[\\/:*?"<>|\x00-\x1f]+', " ", s)
     s = re.sub(r"\s+", " ", s).strip()
+    if not s or s in (".", "..") or is_windows_reserved_name(s):
+        return ""
     return s
+
+def detect_raster_image_ext(buf):
+    if not isinstance(buf, (bytes, bytearray)) or len(buf) < 12:
+        return ""
+    if buf[:8] == b"\x89PNG\r\n\x1a\n":
+        return ".png"
+    if buf[:3] == b"\xff\xd8\xff":
+        return ".jpg"
+    if buf[:4] == b"RIFF" and buf[8:12] == b"WEBP":
+        return ".webp"
+    if buf[:6] in (b"GIF87a", b"GIF89a"):
+        return ".gif"
+    return ""
+
+def is_allowed_static_path(pathname):
+    raw = str(pathname or "").lstrip("/")
+    if not raw or "\\" in raw or "\x00" in raw:
+        return False
+    segments = [seg for seg in raw.split("/") if seg]
+    if not segments:
+        return False
+    for seg in segments:
+        if seg in (".", "..") or seg.startswith(".") or is_windows_reserved_name(seg):
+            return False
+    if len(segments) == 1:
+        return segments[0].lower() in ALLOWED_STATIC_ROOT_FILES
+    if segments[0].lower() not in ALLOWED_STATIC_DIRS:
+        return False
+    ext = os.path.splitext(segments[-1])[1].lower()
+    if ext in BLOCKED_STATIC_EXTS:
+        return False
+    return True
 
 def is_inside_dir(base_dir, target_path):
     try:
@@ -184,7 +238,7 @@ def scan_char_images():
 
 def is_reserved_tag_dir(name):
     s = safe_id(name)
-    return (not s) or s == "_characters_" or s == "characters" or s.startswith("_")
+    return (not s) or s in ("_characters_", "characters", "index", "manifest") or s.startswith("_")
 
 def cleanup_redundant_tag_folders(valid_major_ids_opt=None):
     os.makedirs(TAGS_DIR, exist_ok=True)
@@ -441,7 +495,13 @@ def reconcile_all_tag_files(majors):
     os.makedirs(TAGS_DIR, exist_ok=True)
     with WRITE_LOCK:
         valid_majors = [m for m in (majors or []) if isinstance(m, dict) and not is_reserved_tag_dir(m.get("id"))]
+        if not valid_majors:
+            raise ValueError("Refusing sync_all with empty majors list")
         active_ids = {safe_id(m.get("id")) for m in valid_majors}
+        for idx, m in enumerate(valid_majors):
+            m_copy = dict(m)
+            m_copy["order"] = m.get("order") or idx + 1
+            write_major_file(m_copy, True)
         for name in os.listdir(TAGS_DIR):
             if is_reserved_tag_dir(name):
                 continue
@@ -453,10 +513,6 @@ def reconcile_all_tag_files(majors):
                     os.remove(full)
                 except Exception:
                     pass
-        for idx, m in enumerate(valid_majors):
-            m_copy = dict(m)
-            m_copy["order"] = m.get("order") or idx + 1
-            write_major_file(m_copy, True)
         scanned = scan_tag_tree()
         sync_manifest(scanned)
         return scanned
@@ -473,11 +529,14 @@ def scan_char_tree():
         m_data = read_json_safe(m_path)
         if not m_data or not m_data.get("id"):
             continue
-        mid = m_data["id"]
-        sub_rel = m_data.get("subDir") or mid
+        mid = safe_id(m_data["id"])
+        if not mid or mid.startswith("_"):
+            continue
+        raw_sub_rel = safe_id(m_data.get("subDir") or mid)
+        sub_rel = raw_sub_rel if (raw_sub_rel and not raw_sub_rel.startswith("_")) else mid
         sub_dir = os.path.join(CHARS_DIR, sub_rel)
         children = []
-        if os.path.isdir(sub_dir):
+        if is_inside_dir(CHARS_DIR, sub_dir) and os.path.isdir(sub_dir):
             for sfn in sorted(os.listdir(sub_dir)):
                 if not sfn.endswith(".json"):
                     continue
@@ -520,17 +579,22 @@ def scan_char_tree():
 
 def write_char_tree_all(majors):
     os.makedirs(CHARS_DIR, exist_ok=True)
+    valid_input = [
+        m for m in (majors or [])
+        if isinstance(m, dict)
+        and safe_id(m.get("id"))
+        and not safe_id(m.get("id")).startswith("_")
+        and safe_id(m.get("id")) not in ("index", "manifest")
+    ]
+    if not valid_input:
+        raise ValueError("Refusing chars sync_all with empty majors list")
     now_iso = datetime.now(timezone.utc).isoformat()
     with WRITE_LOCK:
         manifest_majors = []
         manifest_v2_majors = []
         active_mids = set()
-        for idx, m in enumerate(majors or []):
-            if not isinstance(m, dict):
-                continue
+        for idx, m in enumerate(valid_input):
             mid = safe_id(m.get("id"))
-            if not mid or mid.startswith("_") or mid in ("index", "manifest"):
-                continue
             active_mids.add(mid)
             sub_dir = os.path.join(CHARS_DIR, mid)
             os.makedirs(sub_dir, exist_ok=True)
@@ -632,7 +696,10 @@ LIBRARIES_DIR = os.path.join(ROOT_DIR, "libraries")
 VALID_LIB_KINDS = {"random_schemes", "templates", "presets"}
 
 def safe_lib_file_id(raw_id):
-    return re.sub(r"[^a-zA-Z0-9_-]+", "_", str(raw_id or "")).strip("_")
+    cleaned = re.sub(r"[^a-zA-Z0-9_-]+", "_", str(raw_id or "")).strip("_")
+    if not cleaned or cleaned.lower() == "index" or is_windows_reserved_name(cleaned):
+        return ""
+    return cleaned
 
 def sync_libraries_loader():
     with WRITE_LOCK:
@@ -680,11 +747,14 @@ def save_library_item(kind, item):
         raise ValueError("Invalid item payload")
     fid = safe_lib_file_id(item.get("id") or item.get("key"))
     if not fid:
-        raise ValueError("Missing item id/key")
+        raise ValueError("Invalid or reserved item id/key")
     with WRITE_LOCK:
         sub_dir = os.path.join(LIBRARIES_DIR, kind)
         os.makedirs(sub_dir, exist_ok=True)
-        write_json_pretty(os.path.join(sub_dir, fid + ".json"), item)
+        fp = os.path.join(sub_dir, fid + ".json")
+        if not is_inside_dir(sub_dir, fp):
+            raise ValueError("Invalid item path")
+        write_json_pretty(fp, item)
         return sync_libraries_loader()
 
 def delete_library_item(kind, raw_id):
@@ -692,9 +762,12 @@ def delete_library_item(kind, raw_id):
         raise ValueError(f"Invalid library kind: {kind}")
     fid = safe_lib_file_id(raw_id)
     if not fid:
-        raise ValueError("Missing item id/key")
+        raise ValueError("Invalid or reserved item id/key")
     with WRITE_LOCK:
-        fp = os.path.join(LIBRARIES_DIR, kind, fid + ".json")
+        sub_dir = os.path.join(LIBRARIES_DIR, kind)
+        fp = os.path.join(sub_dir, fid + ".json")
+        if not is_inside_dir(sub_dir, fp):
+            raise ValueError("Invalid item path")
         if os.path.exists(fp):
             os.remove(fp)
         return sync_libraries_loader()
@@ -736,22 +809,85 @@ def get_offline_cooc_map():
 def get_offline_artist_db():
     return _load_js_global_json("tags/_offline_db_/artist-loader.js", "artist") or {"profiles": {}, "artists": {}, "tagToArtists": {}}
 
+_FALLBACK_TAG_META_CACHE = None
+_FALLBACK_TAG_META_MTIME = 0.0
+
+def get_fallback_tag_meta_map():
+    global _FALLBACK_TAG_META_CACHE, _FALLBACK_TAG_META_MTIME
+    tag_idx = os.path.join(TAGS_DIR, "index.json")
+    char_idx = os.path.join(CHARS_DIR, "index.json")
+    mtime = (os.path.getmtime(tag_idx) if os.path.isfile(tag_idx) else 0.0) + (
+        os.path.getmtime(char_idx) if os.path.isfile(char_idx) else 0.0
+    )
+    if _FALLBACK_TAG_META_CACHE is not None and _FALLBACK_TAG_META_MTIME == mtime:
+        return _FALLBACK_TAG_META_CACHE
+    meta = {}
+    try:
+        for m in scan_tag_tree():
+            for s in (m.get("children") or []):
+                sid = str(s.get("id") or "")
+                is_artist = (sid == "artist" or sid.endswith("_artist"))
+                for t in (s.get("tags") or []):
+                    if not isinstance(t, dict):
+                        continue
+                    en = re.sub(r"\s+", " ", str(t.get("en") or "").strip().lower().lstrip("@").replace("_", " ")).strip()
+                    if not en:
+                        continue
+                    nsfw = bool(t.get("nsfw") or t.get("rating") in ("q", "e"))
+                    meta[en] = {
+                        "cn": str(t.get("zh") or ""),
+                        "category": "Artist" if is_artist else "General",
+                        "nsfw": nsfw,
+                    }
+    except Exception:
+        pass
+    try:
+        for m in scan_char_tree():
+            for s in (m.get("children") or []):
+                for c in (s.get("characters") or []):
+                    if not isinstance(c, dict):
+                        continue
+                    ct = re.sub(r"\s+", " ", str(c.get("tag") or "").strip().lower().replace("_", " ")).strip()
+                    if not ct:
+                        continue
+                    meta[ct] = {
+                        "cn": str(c.get("name") or c.get("charZh") or ""),
+                        "category": "Character",
+                        "nsfw": False,
+                    }
+    except Exception:
+        pass
+    _FALLBACK_TAG_META_CACHE = meta
+    _FALLBACK_TAG_META_MTIME = mtime
+    return meta
+
+OFFLINE_REC_ENGINE = create_offline_rec_engine(ROOT_DIR, alias_getter=get_offline_alias_map)
+
 class TagServerHandler(BaseHTTPRequestHandler):
     def log_message(self, format_str, *args):
         pass
 
-    def _get_cors_origin(self):
-        origin = self.headers.get("Origin") or ""
+    def _is_allowed_host(self):
+        host = (self.headers.get("Host") or "").strip()
+        return (not host) or bool(LOCAL_HOST_RE.match(host))
+
+    def _is_allowed_origin(self):
+        origin = (self.headers.get("Origin") or "").strip()
         if not origin:
-            return "*"
-        if re.match(r"^https?://(127\.0\.0\.1|localhost)(:\d+)?$", origin):
+            return True
+        return bool(LOCAL_ORIGIN_RE.match(origin))
+
+    def _get_cors_origin(self):
+        origin = (self.headers.get("Origin") or "").strip()
+        if origin and LOCAL_ORIGIN_RE.match(origin):
             return origin
-        if origin == "null":
-            return "null"
-        return "http://127.0.0.1"
+        return ""
 
     def _send_cors_headers(self):
-        self.send_header("Access-Control-Allow-Origin", self._get_cors_origin())
+        allow = self._get_cors_origin()
+        if allow:
+            self.send_header("Access-Control-Allow-Origin", allow)
+            self.send_header("Vary", "Origin")
         self.send_header("Access-Control-Allow-Methods", "GET, POST, PUT, DELETE, OPTIONS")
         self.send_header("Access-Control-Allow-Headers", "Content-Type")
 
@@ -787,11 +923,62 @@ class TagServerHandler(BaseHTTPRequestHandler):
         return data
 
     def do_OPTIONS(self):
+        if not self._is_allowed_host():
+            return self._send_json(403, {"ok": False, "error": "Forbidden host"})
+        if not self._is_allowed_origin():
+            self.send_response(403)
+            self.send_header("Content-Type", "text/plain; charset=utf-8")
+            self.end_headers()
+            self.wfile.write(b"Forbidden origin")
+            return
         self.send_response(204)
         self._send_cors_headers()
         self.end_headers()
 
+    def do_HEAD(self):
+        if not self._is_allowed_host():
+            self.send_response(403)
+            self.end_headers()
+            return
+        try:
+            parsed = urllib.parse.urlparse(self.path)
+            pathname = urllib.parse.unquote(parsed.path)
+        except Exception:
+            self.send_response(400)
+            self.end_headers()
+            return
+        if pathname in ("/", "/index.html", "/danbooru_prompt.html"):
+            html_bytes = build_app_entry_html(ACTIVE_PORT).encode("utf-8")
+            self.send_response(200)
+            self.send_header("Content-Type", "text/html; charset=utf-8")
+            self._send_cors_headers()
+            self.send_header("Cache-Control", "no-store")
+            self.send_header("Content-Length", str(len(html_bytes)))
+            self.end_headers()
+            return
+        if not is_allowed_static_path(pathname):
+            self.send_response(403)
+            self.end_headers()
+            return
+        rel = pathname.lstrip("/")
+        if rel.startswith("characters/"):
+            rel = "tags/_characters_/" + rel[len("characters/"):]
+        file_path = os.path.normpath(os.path.join(ROOT_DIR, rel))
+        if not is_inside_dir(ROOT_DIR, file_path) or not os.path.isfile(file_path):
+            self.send_response(404)
+            self.end_headers()
+            return
+        ext = os.path.splitext(file_path)[1].lower()
+        self.send_response(200)
+        self.send_header("Content-Type", MIME_MAP.get(ext, "application/octet-stream"))
+        self._send_cors_headers()
+        self.send_header("Cache-Control", "no-store")
+        self.send_header("Content-Length", str(os.path.getsize(file_path)))
+        self.end_headers()
+
     def do_GET(self):
+        if not self._is_allowed_host():
+            return self._send_json(403, {"ok": False, "error": "Forbidden host"})
         try:
             parsed = urllib.parse.urlparse(self.path)
             pathname = urllib.parse.unquote(parsed.path)
@@ -814,7 +1001,18 @@ class TagServerHandler(BaseHTTPRequestHandler):
 
         if pathname == "/api/offline/meta":
             meta = read_json_safe(os.path.join(TAGS_DIR, "_offline_db_", "offline-meta.json")) or {}
-            return self._send_json(200, {"ok": True, "version": "1.1", "meta": meta})
+            return self._send_json(200, {"ok": True, "version": "1.1", "meta": meta, "recEngine": OFFLINE_REC_ENGINE.get_status()})
+
+        if pathname == "/api/offline/status":
+            st = OFFLINE_REC_ENGINE.get_status()
+            return self._send_json(200, {"ok": True, **st})
+
+        if pathname == "/api/offline/artist-profile":
+            qs = urllib.parse.parse_qs(parsed.query)
+            name = (qs.get("name") or [""])[0].strip()
+            show_nsfw = (qs.get("showNsfw") or ["1"])[0].lower() not in ("0", "false")
+            prof = OFFLINE_REC_ENGINE.get_artist_profile(name, show_nsfw=show_nsfw)
+            return self._send_json(200, {"ok": bool(prof), "profile": prof})
 
         if pathname == "/api/tags/tree":
             cleaned = cleanup_redundant_tag_folders()
@@ -862,7 +1060,10 @@ class TagServerHandler(BaseHTTPRequestHandler):
                         pass
             return self._send_json(200, {"ok": True, "md": md})
 
-        if pathname in ("/", "/index.html") or pathname.endswith(".html"):
+        if pathname.startswith("/api/"):
+            return self._send_json(404, {"ok": False, "error": "Unknown API endpoint"})
+
+        if pathname in ("/", "/index.html", "/danbooru_prompt.html"):
             html_bytes = build_app_entry_html(ACTIVE_PORT).encode("utf-8")
             self.send_response(200)
             self.send_header("Content-Type", "text/html; charset=utf-8")
@@ -873,13 +1074,16 @@ class TagServerHandler(BaseHTTPRequestHandler):
             self.wfile.write(html_bytes)
             return
 
+        if not is_allowed_static_path(pathname):
+            return self._send_json(403, {"ok": False, "error": "Forbidden"})
+
         # Serve static files from ROOT_DIR (also redirecting legacy /characters/ requests to /tags/_characters_/)
         rel = pathname.lstrip("/")
         if rel.startswith("characters/"):
             rel = "tags/_characters_/" + rel[len("characters/"):]
         file_path = os.path.normpath(os.path.join(ROOT_DIR, rel))
         if not is_inside_dir(ROOT_DIR, file_path):
-            return self._send_json(404, {"ok": False, "error": "Not found"})
+            return self._send_json(403, {"ok": False, "error": "Forbidden"})
         if not os.path.isfile(file_path):
             return self._send_json(404, {"ok": False, "error": "Not found"})
 
@@ -896,11 +1100,22 @@ class TagServerHandler(BaseHTTPRequestHandler):
         self.wfile.write(data)
 
     def do_POST(self):
+        if not self._is_allowed_host():
+            return self._send_json(403, {"ok": False, "error": "Forbidden host"})
+        if not self._is_allowed_origin():
+            return self._send_json(403, {"ok": False, "error": "Forbidden origin"})
         try:
             parsed = urllib.parse.urlparse(self.path)
             pathname = urllib.parse.unquote(parsed.path)
         except Exception:
             return self._send_json(400, {"ok": False, "error": "Invalid URL"})
+        if not pathname.startswith("/api/"):
+            self.send_response(405)
+            self.send_header("Allow", "GET, HEAD, OPTIONS")
+            self.send_header("Content-Type", "text/plain; charset=utf-8")
+            self.end_headers()
+            self.wfile.write(b"Method Not Allowed")
+            return
         try:
             body = self._read_body_json()
         except Exception as e:
@@ -1039,11 +1254,12 @@ class TagServerHandler(BaseHTTPRequestHandler):
                         if is_reserved_tag_dir(mid) or not isinstance(sub, dict) or not safe_id(sub.get("id")):
                             return self._send_json(400, {"ok": False, "error": "Missing or invalid majorId or sub.id"})
                         n_sid = safe_id(sub.get("id"))
+                        write_sub_file(mid, sub)
                         if o_sid and o_sid != n_sid:
                             old_path = os.path.join(TAGS_DIR, mid, get_sub_file_name(mid, o_sid))
-                            if os.path.exists(old_path):
+                            new_path = os.path.join(TAGS_DIR, mid, get_sub_file_name(mid, n_sid))
+                            if old_path != new_path and os.path.exists(old_path):
                                 os.remove(old_path)
-                        write_sub_file(mid, sub)
                         if isinstance(major, dict) and not is_reserved_tag_dir(major.get("id")):
                             write_major_file(major, False)
                         majors = scan_tag_tree()
@@ -1066,53 +1282,61 @@ class TagServerHandler(BaseHTTPRequestHandler):
                         from_mid = safe_id(body.get("fromMajorId"))
                         to_mid = safe_id(body.get("toMajorId"))
                         sid = safe_id(body.get("subId"))
+                        sub_obj = body.get("sub")
                         if is_reserved_tag_dir(from_mid) or is_reserved_tag_dir(to_mid) or not sid:
                             return self._send_json(400, {"ok": False, "error": "Missing or invalid move_sub parameters"})
+                        if not isinstance(sub_obj, dict) or not safe_id(sub_obj.get("id")):
+                            return self._send_json(400, {"ok": False, "error": "Missing or invalid target sub payload"})
                         old_sub_path = os.path.join(TAGS_DIR, from_mid, get_sub_file_name(from_mid, sid))
-                        if os.path.exists(old_sub_path):
+                        new_sub_path = os.path.join(TAGS_DIR, to_mid, get_sub_file_name(to_mid, sub_obj.get("id")))
+                        write_sub_file(to_mid, sub_obj)
+                        if isinstance(body.get("toMajor"), dict) and not is_reserved_tag_dir(body["toMajor"].get("id")):
+                            write_major_file(body["toMajor"], False)
+                        if old_sub_path != new_sub_path and os.path.exists(old_sub_path):
                             os.remove(old_sub_path)
                         if isinstance(body.get("fromMajor"), dict) and not is_reserved_tag_dir(body["fromMajor"].get("id")):
                             write_major_file(body["fromMajor"], False)
-                        if isinstance(body.get("sub"), dict):
-                            write_sub_file(to_mid, body["sub"])
-                        if isinstance(body.get("toMajor"), dict) and not is_reserved_tag_dir(body["toMajor"].get("id")):
-                            write_major_file(body["toMajor"], False)
                         majors = scan_tag_tree()
                         sync_manifest(majors)
                         return self._send_json(200, {"ok": True, "majors": majors})
                     if action == "promote_sub_to_major":
                         old_mid = safe_id(body.get("oldMajorId"))
                         sid = safe_id(body.get("subId"))
+                        new_major = body.get("newMajor")
+                        if not isinstance(new_major, dict) or is_reserved_tag_dir(new_major.get("id")):
+                            return self._send_json(400, {"ok": False, "error": "Invalid newMajor.id"})
+                        write_major_file(new_major, True)
                         if old_mid and sid and not is_reserved_tag_dir(old_mid):
                             old_sub_path = os.path.join(TAGS_DIR, old_mid, get_sub_file_name(old_mid, sid))
                             if os.path.exists(old_sub_path):
                                 os.remove(old_sub_path)
                         if isinstance(body.get("updatedOldMajor"), dict) and not is_reserved_tag_dir(body["updatedOldMajor"].get("id")):
                             write_major_file(body["updatedOldMajor"], False)
-                        if isinstance(body.get("newMajor"), dict):
-                            if is_reserved_tag_dir(body["newMajor"].get("id")):
-                                return self._send_json(400, {"ok": False, "error": "Invalid newMajor.id"})
-                            write_major_file(body["newMajor"], True)
                         majors = scan_tag_tree()
                         sync_manifest(majors)
                         return self._send_json(200, {"ok": True, "majors": majors})
                     if action == "demote_major_to_sub":
                         o_mid = safe_id(body.get("oldMajorId"))
+                        target_major = body.get("targetMajor")
                         if is_reserved_tag_dir(o_mid):
                             return self._send_json(400, {"ok": False, "error": "Invalid or reserved oldMajorId"})
+                        if not isinstance(target_major, dict) or is_reserved_tag_dir(target_major.get("id")) or safe_id(target_major.get("id")) == o_mid:
+                            return self._send_json(400, {"ok": False, "error": "Missing or invalid targetMajor"})
+                        write_major_file(target_major, True)
+                        old_legacy = os.path.join(TAGS_DIR, f"{o_mid}.json")
+                        if os.path.exists(old_legacy):
+                            os.remove(old_legacy)
                         shutil.rmtree(os.path.join(TAGS_DIR, o_mid), ignore_errors=True)
-                        if isinstance(body.get("targetMajor"), dict) and not is_reserved_tag_dir(body["targetMajor"].get("id")):
-                            write_major_file(body["targetMajor"], True)
                         majors = scan_tag_tree()
                         sync_manifest(majors)
                         return self._send_json(200, {"ok": True, "majors": majors})
                     if action == "move_tag":
                         f_mid = safe_id(body.get("fromMajorId"))
                         t_mid = safe_id(body.get("toMajorId"))
-                        if f_mid and not is_reserved_tag_dir(f_mid) and isinstance(body.get("fromSub"), dict):
-                            write_sub_file(f_mid, body["fromSub"])
                         if t_mid and not is_reserved_tag_dir(t_mid) and isinstance(body.get("toSub"), dict):
                             write_sub_file(t_mid, body["toSub"])
+                        if f_mid and not is_reserved_tag_dir(f_mid) and isinstance(body.get("fromSub"), dict):
+                            write_sub_file(f_mid, body["fromSub"])
                         majors = scan_tag_tree()
                         sync_manifest(majors)
                         return self._send_json(200, {"ok": True, "majors": majors})
@@ -1134,8 +1358,12 @@ class TagServerHandler(BaseHTTPRequestHandler):
                 return self._send_json(500, {"ok": False, "error": str(exc)})
 
         if pathname == "/api/chars/op":
-            if isinstance(body.get("majors"), list):
+            if not isinstance(body.get("majors"), list) or not body["majors"]:
+                return self._send_json(400, {"ok": False, "error": "majors 必须是非空数组"})
+            try:
                 write_char_tree_all(body["majors"])
+            except ValueError as ve:
+                return self._send_json(400, {"ok": False, "error": str(ve)})
             return self._send_json(200, {"ok": True, "majors": scan_char_tree()})
 
         if pathname == "/api/layout":
@@ -1222,40 +1450,51 @@ class TagServerHandler(BaseHTTPRequestHandler):
             base_name = safe_img_base_name(body.get("baseName"))
             if not base_name:
                 return self._send_json(400, {"ok": False, "error": "Missing baseName"})
+            if act == "delete":
+                with WRITE_LOCK:
+                    for rdir, _, files in os.walk(IMG_DIR):
+                        for fn in list(files):
+                            b, ext = os.path.splitext(fn)
+                            if ext.lower() in valid_img_exts and b.lower() == base_name.lower():
+                                try:
+                                    os.remove(os.path.join(rdir, fn))
+                                except Exception:
+                                    pass
+                    return self._send_json(200, {"ok": True, "deleted": True, "map": scan_char_images()})
+            data_url = str(body.get("dataUrl") or "")
+            m = re.match(r"^data:image/([a-zA-Z0-9+.-]+);base64,(.+)$", data_url, re.S)
+            if not m:
+                return self._send_json(400, {"ok": False, "error": "Invalid dataUrl"})
+            subtype = m.group(1).lower()
+            if subtype not in ("png", "jpeg", "jpg", "webp", "gif"):
+                return self._send_json(400, {"ok": False, "error": "Only PNG/JPG/WebP/GIF raster images are allowed"})
+            try:
+                raw_bytes = base64.b64decode(m.group(2), validate=True)
+            except Exception:
+                return self._send_json(400, {"ok": False, "error": "Invalid base64 image payload"})
+            detected_ext = detect_raster_image_ext(raw_bytes)
+            if not detected_ext:
+                return self._send_json(400, {"ok": False, "error": "Invalid raster image content"})
+            ext = ".png" if (body.get("preferPng") and detected_ext == ".png") else detected_ext
+            sub_rel = get_img_subdir_rel(base_name)
+            tdir = os.path.join(IMG_DIR, sub_rel)
+            out_path = os.path.join(tdir, f"{base_name}{ext}")
+            if not is_inside_dir(IMG_DIR, out_path):
+                return self._send_json(400, {"ok": False, "error": "Invalid target path"})
             with WRITE_LOCK:
+                os.makedirs(tdir, exist_ok=True)
+                atomic_write_bytes(out_path, raw_bytes)
+                real_out = os.path.realpath(out_path)
                 for rdir, _, files in os.walk(IMG_DIR):
                     for fn in list(files):
-                        b, ext = os.path.splitext(fn)
-                        if ext.lower() in valid_img_exts and b.lower() == base_name.lower():
+                        b, oext = os.path.splitext(fn)
+                        full = os.path.join(rdir, fn)
+                        if oext.lower() in valid_img_exts and b.lower() == base_name.lower() and os.path.realpath(full) != real_out:
                             try:
-                                os.remove(os.path.join(rdir, fn))
+                                os.remove(full)
                             except Exception:
                                 pass
-                if act == "delete":
-                    return self._send_json(200, {"ok": True, "deleted": True, "map": scan_char_images()})
-                data_url = str(body.get("dataUrl") or "")
-                m = re.match(r"^data:image/([a-zA-Z0-9+.-]+);base64,(.+)$", data_url, re.S)
-                if not m:
-                    return self._send_json(400, {"ok": False, "error": "Invalid dataUrl"})
-                subtype = m.group(1).lower()
-                if body.get("preferPng"):
-                    ext = "png"
-                elif subtype in ("jpeg", "jpg"):
-                    ext = "jpg"
-                elif subtype == "webp":
-                    ext = "webp"
-                elif subtype == "gif":
-                    ext = "gif"
-                else:
-                    ext = "png"
-                sub_rel = get_img_subdir_rel(base_name)
-                tdir = os.path.join(IMG_DIR, sub_rel)
-                out_path = os.path.join(tdir, f"{base_name}.{ext}")
-                if not is_inside_dir(IMG_DIR, out_path):
-                    return self._send_json(400, {"ok": False, "error": "Invalid target path"})
-                os.makedirs(tdir, exist_ok=True)
-                atomic_write_bytes(out_path, base64.b64decode(m.group(2)))
-                rel_posix = sub_rel.replace(os.sep, "/") + f"/{base_name}.{ext}"
+                rel_posix = sub_rel.replace(os.sep, "/") + f"/{base_name}{ext}"
                 return self._send_json(200, {"ok": True, "path": f"img/{rel_posix}", "baseName": base_name, "map": scan_char_images()})
         if pathname == "/api/char-img/upload":
             base_name = safe_img_base_name(body.get("baseName"))
@@ -1263,9 +1502,14 @@ class TagServerHandler(BaseHTTPRequestHandler):
             m = re.match(r"^data:image/(png|jpeg|jpg|webp|gif);base64,(.+)$", data_url, re.I | re.S)
             if not base_name or not m:
                 return self._send_json(400, {"ok": False, "error": "Invalid image payload"})
-            subtype = m.group(1).lower()
-            ext = ".png" if body.get("preferPng") else (".jpg" if subtype == "jpeg" else f".{subtype}")
-            raw_bytes = base64.b64decode(m.group(2))
+            try:
+                raw_bytes = base64.b64decode(m.group(2), validate=True)
+            except Exception:
+                return self._send_json(400, {"ok": False, "error": "Invalid base64 image payload"})
+            detected_ext = detect_raster_image_ext(raw_bytes)
+            if not detected_ext:
+                return self._send_json(400, {"ok": False, "error": "Invalid raster image content"})
+            ext = ".png" if (body.get("preferPng") and detected_ext == ".png") else detected_ext
             sub_rel = get_img_subdir_rel(base_name)
             tdir = os.path.join(IMG_DIR, sub_rel)
             out_file = os.path.join(tdir, base_name + ext)
@@ -1273,16 +1517,18 @@ class TagServerHandler(BaseHTTPRequestHandler):
                 return self._send_json(400, {"ok": False, "error": "Invalid target path"})
             valid_img_exts = {".png", ".jpg", ".jpeg", ".webp", ".gif"}
             with WRITE_LOCK:
+                os.makedirs(tdir, exist_ok=True)
+                atomic_write_bytes(out_file, raw_bytes)
+                real_out = os.path.realpath(out_file)
                 for rdir, _, files in os.walk(IMG_DIR):
                     for fn in list(files):
                         b, oext = os.path.splitext(fn)
-                        if oext.lower() in valid_img_exts and b.lower() == base_name.lower():
+                        full = os.path.join(rdir, fn)
+                        if oext.lower() in valid_img_exts and b.lower() == base_name.lower() and os.path.realpath(full) != real_out:
                             try:
-                                os.remove(os.path.join(rdir, fn))
+                                os.remove(full)
                             except Exception:
                                 pass
-                os.makedirs(tdir, exist_ok=True)
-                atomic_write_bytes(out_file, raw_bytes)
                 img_map = scan_char_images()
                 rel_posix = sub_rel.replace(os.sep, "/") + f"/{base_name}{ext}"
                 return self._send_json(200, {"ok": True, "path": f"img/{rel_posix}", "baseName": base_name, "map": img_map})
@@ -1316,13 +1562,31 @@ class TagServerHandler(BaseHTTPRequestHandler):
             return self._send_json(200, {"ok": True, "results": results})
 
         if pathname == "/api/offline/recommend":
-            cooc = get_offline_cooc_map()
             seeds = body.get("tags") if isinstance(body.get("tags"), list) else []
-            top_k = min(50, max(1, _safe_int(body.get("topK"), 12)))
-            seed_space_set = {
-                re.sub(r"\s+", " ", str(s or "").strip().lower().replace("_", " ")).strip()
-                for s in seeds if str(s or "").strip()
-            }
+            top_k = min(120, max(1, _safe_int(body.get("topK"), 50)))
+            show_nsfw = body.get("showNsfw") is not False
+            categories = body.get("categories") if isinstance(body.get("categories"), list) else None
+            include_groups = body.get("includeGroups") is not False
+
+            sqlite_res = OFFLINE_REC_ENGINE.recommend_related(
+                tags=seeds,
+                top_k=top_k,
+                show_nsfw=show_nsfw,
+                categories=categories,
+                include_groups=include_groups,
+            )
+            if sqlite_res is not None:
+                return self._send_json(200, sqlite_res)
+
+            cooc = get_offline_cooc_map()
+            cat_set = {str(c).strip() for c in categories if str(c).strip()} if isinstance(categories, list) and categories else None
+            meta_map = get_fallback_tag_meta_map()
+            seed_space_set = set()
+            for s in seeds:
+                raw = s.get("tag") if isinstance(s, dict) else s
+                sp = re.sub(r"\s+", " ", str(raw or "").strip().lower().lstrip("@").replace("_", " ")).strip()
+                if sp:
+                    seed_space_set.add(sp)
             scores = {}
             for s_sp in seed_space_set:
                 s_us = s_sp.replace(" ", "_")
@@ -1331,65 +1595,145 @@ class TagServerHandler(BaseHTTPRequestHandler):
                     if not isinstance(pair, list) or len(pair) < 2:
                         continue
                     nb_raw, npmi = pair[0], float(pair[1] or 0)
+                    cnt_raw = int(pair[2]) if len(pair) >= 3 and pair[2] else 0
                     nb_sp = re.sub(r"\s+", " ", str(nb_raw).strip().lower().replace("_", " ")).strip()
                     if not nb_sp or nb_sp in seed_space_set:
                         continue
                     rec = scores.get(nb_sp)
                     if rec is None:
-                        rec = {"tag": nb_sp, "raw": 0.0, "hits": 0, "sources": []}
+                        rec = {"tag": nb_sp, "raw": 0.0, "coocCount": 0, "hits": 0, "sources": []}
                         scores[nb_sp] = rec
                     rec["raw"] += npmi
+                    rec["coocCount"] += cnt_raw
                     rec["hits"] += 1
                     if len(rec["sources"]) < 4 and s_sp not in rec["sources"]:
                         rec["sources"].append(s_sp)
-            recs = [
-                {"tag": x["tag"], "score": round(x["raw"] * (1 + 0.25 * (x["hits"] - 1)), 4), "hits": x["hits"], "sources": x["sources"]}
+            ranked = [
+                (x["raw"] * (1 + 0.25 * (x["hits"] - 1)), x)
                 for x in scores.values()
             ]
-            recs.sort(key=lambda x: x["score"], reverse=True)
-            return self._send_json(200, {"ok": True, "recommendations": recs[:top_k]})
+            ranked.sort(key=lambda pair: pair[0], reverse=True)
+            category_counts = {"General": 0, "Character": 0, "Copyright": 0}
+            scan_cap = min(len(ranked), 400)
+            recs = []
+            max_sc = 0.0
+            for i, (sc, x) in enumerate(ranked):
+                need_more = len(recs) < top_k
+                if not need_more and i >= scan_cap:
+                    break
+                meta = meta_map.get(x["tag"]) or {"cn": "", "category": "General", "nsfw": False}
+                if not show_nsfw and meta["nsfw"]:
+                    continue
+                if i < scan_cap and meta["category"] in category_counts:
+                    category_counts[meta["category"]] += 1
+                if not need_more:
+                    continue
+                if cat_set is not None and meta["category"] not in cat_set:
+                    continue
+                if max_sc <= 0.0:
+                    max_sc = sc or 0.45
+                denom = max(max_sc, 0.45)
+                recs.append({
+                    "tag": x["tag"],
+                    "cn": meta["cn"],
+                    "category": meta["category"],
+                    "nsfw": meta["nsfw"],
+                    "score": round(sc, 4),
+                    "normScore": round(min(1.0, sc / denom), 4),
+                    "coocCount": x["coocCount"],
+                    "postCount": 0,
+                    "hits": x["hits"],
+                    "sources": x["sources"],
+                    "wiki": "",
+                })
+            return self._send_json(200, {"ok": True, "engine": "js-fallback", "totalCandidates": len(ranked), "categoryCounts": category_counts, "recommendations": recs, "groups": []})
 
         if pathname == "/api/offline/recommend-artists":
-            adb = get_offline_artist_db()
             seeds = body.get("tags") if isinstance(body.get("tags"), list) else []
-            top_k = min(30, max(1, _safe_int(body.get("topK"), 12)))
+            top_k = min(100, max(1, _safe_int(body.get("topK"), 60)))
+            min_cooc = min(100, max(1, _safe_int(body.get("minCooc"), 3)))
+            show_nsfw = body.get("showNsfw") is not False
+
+            sqlite_res = OFFLINE_REC_ENGINE.recommend_artists(
+                tags=seeds,
+                top_k=top_k,
+                min_cooc=min_cooc,
+                show_nsfw=show_nsfw,
+            )
+            if sqlite_res is not None:
+                return self._send_json(200, sqlite_res)
+
+            adb = get_offline_artist_db()
             t2a = adb.get("tagToArtists") or {}
             profiles = adb.get("profiles") or adb.get("artists") or {}
             am = {}
-            for raw in seeds:
-                tk_sp = re.sub(r"\s+", " ", str(raw or "").strip().lower().replace("_", " ")).strip()
-                if not tk_sp:
+            seen_seed = set()
+            for item in seeds:
+                raw = item.get("tag") if isinstance(item, dict) else item
+                try:
+                    w = float(item.get("weight") or 1.0) if isinstance(item, dict) else 1.0
+                except Exception:
+                    w = 1.0
+                if not raw or str(raw).strip().startswith("@"):
                     continue
+                tk_sp = re.sub(r"\s+", " ", str(raw or "").strip().lower().replace("_", " ")).strip()
+                if not tk_sp or tk_sp in seen_seed:
+                    continue
+                seen_seed.add(tk_sp)
                 tk_us = tk_sp.replace(" ", "_")
                 cands = t2a.get(tk_sp) or t2a.get(tk_us) or []
                 for pair in cands:
                     if not isinstance(pair, list) or len(pair) < 2:
                         continue
                     aname, sc = str(pair[0]), float(pair[1] or 0)
+                    cooc_cnt = int(pair[2]) if len(pair) >= 3 and pair[2] else 0
+                    if cooc_cnt > 0 and cooc_cnt < min_cooc:
+                        continue
                     aname_sp = aname.replace("_", " ").strip()
                     prev = am.get(aname_sp)
                     if prev is None:
-                        prev = {"rawKey": aname, "artist": "@" + aname_sp, "raw": 0.0, "hits": 0, "matchedTags": []}
+                        prev = {"rawKey": aname, "artist": "@" + aname_sp, "raw": 0.0, "coocCount": 0, "hits": 0, "matchedTags": []}
                         am[aname_sp] = prev
-                    prev["raw"] += sc
-                    prev["hits"] += 1
+                    prev["raw"] += sc * w
+                    prev["coocCount"] += cooc_cnt
                     if tk_sp not in prev["matchedTags"]:
+                        prev["hits"] += 1
                         prev["matchedTags"].append(tk_sp)
+            ranked = [
+                (r["raw"] * (1 + 0.3 * max(0, r["hits"] - 1)), aname_sp, r)
+                for aname_sp, r in am.items()
+            ]
+            ranked.sort(key=lambda x: x[0], reverse=True)
             out = []
-            for aname_sp, r in am.items():
+            max_art_sc = max(ranked[0][0], 0.45) if ranked else 0.45
+            for final_sc, aname_sp, r in ranked[:top_k]:
                 key_us = aname_sp.replace(" ", "_")
                 prof = profiles.get(r["rawKey"]) or profiles.get(aname_sp) or profiles.get(key_us) or {}
+                raw_top = prof.get("topTags") if isinstance(prof.get("topTags"), list) else (prof.get("top") if isinstance(prof.get("top"), list) else [])
+                top_tags = []
+                for x in raw_top:
+                    if isinstance(x, list) and len(x) >= 1:
+                        if not show_nsfw and len(x) >= 3 and int(x[2] or 0) == 1:
+                            continue
+                        top_tags.append({"en": str(x[0] or ""), "zh": str(x[1] or "") if len(x) >= 2 else ""})
+                    elif isinstance(x, dict):
+                        if not show_nsfw and x.get("nsfw"):
+                            continue
+                        top_tags.append({"en": str(x.get("en") or ""), "zh": str(x.get("zh") or "")})
+                    elif x:
+                        top_tags.append({"en": str(x), "zh": ""})
                 out.append({
                     "artist": r["artist"],
                     "zh": prof.get("zh", ""),
                     "posts": prof.get("count", prof.get("posts", 0)),
-                    "topTags": prof.get("topTags", prof.get("top", [])),
-                    "score": round(r["raw"] * (1 + 0.3 * (r["hits"] - 1)), 2),
+                    "coocCount": r["coocCount"],
+                    "topTags": top_tags,
+                    "score": round(final_sc, 4),
+                    "pct": round(min(1.0, final_sc / max_art_sc), 4),
                     "hits": r["hits"],
                     "matchedTags": r["matchedTags"],
                 })
-            out.sort(key=lambda x: x["score"], reverse=True)
-            return self._send_json(200, {"ok": True, "artists": out[:top_k]})
+            return self._send_json(200, {"ok": True, "engine": "js-fallback", "totalArtists": len(ranked), "artists": out})
 
         if pathname == "/api/libraries/save":
             try:
@@ -1445,14 +1789,22 @@ def main():
     ACTIVE_PORT = find_available_port(p_min, p_max, pref)
 
     try:
-        with open(os.path.join(ROOT_DIR, "js", "server-port.js"), "w", encoding="utf-8") as f:
-            f.write(f'window.__ACTIVE_SERVER_BASE__ = "http://127.0.0.1:{ACTIVE_PORT}";\n')
+        atomic_write_text(
+            os.path.join(ROOT_DIR, "js", "server-port.js"),
+            f'window.__ACTIVE_SERVER_BASE__ = "http://127.0.0.1:{ACTIVE_PORT}";\n'
+        )
     except Exception:
         pass
 
     server = ThreadingHTTPServer(("127.0.0.1", ACTIVE_PORT), TagServerHandler)
     url = f"http://127.0.0.1:{ACTIVE_PORT}/"
     print(f"[Danbooru Prompt V1.1 Python 本地模块化服务] 已启动: {url}")
+    rec_st = OFFLINE_REC_ENGINE.get_status()
+    if rec_st.get("sqliteAvailable"):
+        sts = rec_st.get("stats") or {}
+        print(f"[离线推荐引擎]: SQLite 全量库 ({sts.get('tag_count', 0)} 标签 / {sts.get('artist_count', 0)} 画师 / {sts.get('group_count', 0)} 分组)")
+    else:
+        print("[离线推荐引擎]: JS 轻量兜底库")
     if os.environ.get("AUTO_OPEN_BROWSER") == "1":
         try:
             webbrowser.open(url)

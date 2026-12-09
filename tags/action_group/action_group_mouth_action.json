@@ -6,7 +6,7 @@
   "level": 2,
   "order": 3,
   "file": "action_group/action_group_mouth_action.json",
-  "updatedAt": "2026-12-02T06:01:47.866Z",
+  "updatedAt": "2026-12-08T12:55:07.544Z",
   "children": [],
   "tags": [
     {
@@ -56,6 +56,16 @@
       "count": 5579,
       "rating": "g",
       "nsfw": false
+    },
+    {
+      "en": "forehead kiss",
+      "zh": "亲吻额头",
+      "desc": "亲吻额头，多表示疼爱",
+      "kw": "亲额头,吻额头,亲吻前额,额头吻",
+      "count": 3263,
+      "rating": "g",
+      "nsfw": false,
+      "isNew": true
     },
     {
       "en": "imminent kiss",
@@ -715,6 +725,16 @@
       "count": 5886,
       "rating": "g",
       "nsfw": false
+    },
+    {
+      "en": "spit take",
+      "zh": "惊讶或无语到喷了",
+      "desc": "角色因惊讶把刚入口的东西喷出来。",
+      "kw": "喷饭,喷水,喷茶,喷了",
+      "count": 1764,
+      "rating": "g",
+      "nsfw": false,
+      "isNew": true
     },
     {
       "en": "whistling",

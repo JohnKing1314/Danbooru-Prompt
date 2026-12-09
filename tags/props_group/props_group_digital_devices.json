@@ -1,0 +1,898 @@
+{
+  "id": "digital_devices",
+  "name": "数码与电子",
+  "icon": "📱",
+  "parentId": "props_group",
+  "level": 2,
+  "order": 4,
+  "file": "props_group/props_group_digital_devices.json",
+  "updatedAt": "2026-12-08T12:55:07.560Z",
+  "children": [],
+  "tags": [
+    {
+      "en": "usb",
+      "zh": "USB",
+      "desc": "连接设备传输数据或供电的标准接口",
+      "kw": "USB接口 / USB连接线 / 通用串行总线 / U盘 / 电子设备 / 接口 / ユニバーサル・シリアル・バス",
+      "count": 1002,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "ipod",
+      "zh": "iPod",
+      "desc": "苹果公司的便携音乐播放器",
+      "kw": "苹果音乐播放器 / 苹果随身听 / iPod播放器 / 苹果播放器 / 音乐播放器 / 电子产品",
+      "count": 1518,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "cable",
+      "zh": "线缆",
+      "desc": "电子设备使用的各类线缆。",
+      "kw": "电缆 / 电线 / 连接线 / 数据线 / 电源线 / 线材 / 机械 / electric cable / cables / cord / cords",
+      "count": 29871,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "game link cable",
+      "zh": "游戏联机线",
+      "desc": "连接两台 Game Boy 等掌机进行联机对战的线缆",
+      "kw": "联机线 / 连接线 / GB联机线 / Game Boy联机线 / 宝可梦联机线 / 对战线 / 游戏链接电缆 / game boy配件",
+      "count": 106,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "phone",
+      "zh": "电话",
+      "desc": "远距离通话设备，含手机与座机。",
+      "kw": "电话机 / 座机 / 固定电话 / 有线电话 / 移动电话 / 手机 / 手机电话 / 无线电话 / telephone / 電話",
+      "count": 157430,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "flip phone",
+      "zh": "翻盖手机",
+      "desc": "可上下翻开的翻盖式手机",
+      "kw": "翻盖机 / 折叠手机 / 翻盖电话 / 翻盖式手机 / 手机 / 电子设备",
+      "count": 10037,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "corded phone",
+      "zh": "有线电话",
+      "desc": "话筒带线的有线电话",
+      "kw": "座机 / 固定电话 / 有线座机 / 带线电话 / 有绳电话 / 座机电话 / 复古电话",
+      "count": 5382,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "rotary phone",
+      "zh": "转盘电话",
+      "desc": "通过旋转拨号盘拨号的旧式电话机",
+      "kw": "拨盘电话 / 旋转拨号电话 / 老式转盘电话 / 黑电话 / 老式电话机 / 转盘式电话 / 拨号电话 / 复古电话 / 黒電話 / 回転ダイヤル式電話機",
+      "count": 2356,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "antique phone",
+      "zh": "古董电话",
+      "desc": "拨号盘式的古董电话",
+      "kw": "老式电话 / 复古电话 / 转盘电话 / 拨号盘电话 / 老电话 / 旧式电话 / 复古 / 电话机 / antique telephone",
+      "count": 3020,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "feature phone",
+      "zh": "功能手机",
+      "desc": "智能手机之前的传统手机",
+      "kw": "功能机 / 非智能手机 / 传统手机 / 按键手机 / 老人机 / 老式手机 / 翻盖手机",
+      "count": 602,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "cordless phone",
+      "zh": "无绳电话",
+      "desc": "话筒与座机无线连接的电话",
+      "kw": "无线电话 / 数字无绳电话 / 子母机电话 / 电话 / 电子产品",
+      "count": 340,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "shoulder phone",
+      "zh": "肩背式电话",
+      "count": 20,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "camera",
+      "zh": "相机",
+      "desc": "拍摄静态照片的相机",
+      "kw": "照相机 / 摄影机 / 数码相机 / 单反 / 傻瓜相机 / 摄影设备 / カメラ",
+      "count": 32953,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "video camera",
+      "zh": "摄像机",
+      "desc": "可拍摄视频的摄像机，含家用与专业机型。",
+      "kw": "录影机 / 摄影机 / 视频摄像机 / 家用摄像机 / 数码摄像机 / 摄影设备 / ビデオカメラ",
+      "count": 3693,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "iphone",
+      "zh": "iPhone",
+      "desc": "苹果公司的智能手机系列",
+      "kw": "苹果手机 / 爱疯 / 苹果智能手机 / 手机 / 电子产品",
+      "count": 2525,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "laptop",
+      "zh": "笔记本电脑",
+      "desc": "便于携带的个人电脑。",
+      "kw": "笔记本 / 手提电脑 / 笔电 / 便携电脑 / 膝上电脑 / 电脑 / 电子产品 / ノートパソコン / ラップトップ",
+      "count": 11926,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "screen",
+      "zh": "屏幕",
+      "desc": "显示影像或信息的屏幕，含投影幕与电子显示面。",
+      "kw": "显示屏 / 荧幕 / 大屏幕 / 投影幕 / 显示屏幕 / 电子屏幕 / 电子设备 / 画面",
+      "count": 3640,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "floating screen",
+      "zh": "浮动屏幕",
+      "desc": "悬浮在空中的屏幕或显示器",
+      "kw": "悬浮屏 / 漂浮屏幕 / 浮空屏幕 / 悬浮屏幕 / 科幻 / 显示器 / 界面",
+      "count": 165,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "stylus",
+      "zh": "触控笔",
+      "desc": "在数码设备上绘画写字用的笔状输入工具",
+      "kw": "数位笔 / 数绘笔 / 手写笔 / 笔型输入工具 / 笔 / 文具 / tablet pen / スタイラス",
+      "count": 6421,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "boombox",
+      "zh": "手提音响",
+      "desc": "带提手可播放磁带或电台的便携音响",
+      "kw": "手提录音机 / 手提收录机 / 便携音响 / 大喇叭音响 / 拎式音响 / 双卡录音机 / 手提音箱 / 音箱 / ラジカセ / ラジオカセットレコーダー",
+      "count": 836,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "earbuds",
+      "zh": "耳塞式耳机",
+      "desc": "塞在耳道外的小型耳机。",
+      "kw": "耳塞 / 平头塞 / 耳塞耳机 / 平头耳塞 / 入耳式耳机 / 耳机 / 电子产品 / 配饰",
+      "count": 5793,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "gamepad",
+      "zh": "游戏手柄",
+      "desc": "经典的游戏控制器，可双手握持，提供开始、选择、方向导航等功能",
+      "kw": "控制器 / 游戏配件",
+      "count": 2305,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "wii u gamepad",
+      "zh": "Wii U游戏手柄",
+      "desc": "Wii U的主要手柄，自带屏幕。",
+      "kw": "Wii U手柄 / Wii U GamePad / Wii U平板手柄 / Wii U控制器 / Wii U平板控制器 / Wii U 手柄 / 游戏手柄 / 控制器",
+      "count": 131,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "speaker",
+      "zh": "扬声器",
+      "desc": "把电信号转换为声音的声音输出设备",
+      "kw": "音箱 / 喇叭 / 扬声器喇叭 / 音响 / 扩音器 / 电子设备 / speakers / loudspeaker / スピーカー",
+      "count": 5856,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "walkman",
+      "zh": "随身听",
+      "desc": "索尼在70年代推出的便携式音频播放器，含后续卡带机型",
+      "kw": "便携式磁带播放器 / 卡带随身听 / 索尼随身听 / 音乐播放器 / 电子产品 / ウォークマン",
+      "count": 573,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "digital walkman",
+      "zh": "数字随身听",
+      "desc": "索尼推出的数字音乐随身听系列。",
+      "kw": "随身听 / 索尼随身听 / 数字随身听播放器 / 便携数字播放器 / MP3随身听 / 音乐播放器 / 电子设备",
+      "count": 841,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "xbox 360",
+      "zh": "Xbox 360",
+      "desc": "微软推出的第二代Xbox游戏机。",
+      "kw": "微软Xbox 360 / Xbox360 / XBOX360 / 360游戏机 / 微软360 / 游戏机 / 电子设备 / xbox360",
+      "count": 294,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "game boy",
+      "zh": "Game Boy掌机",
+      "desc": "任天堂的掌上游戏机系列",
+      "kw": "任天堂掌机 / GB掌机 / 游戏男孩掌机 / 任天堂Game Boy / 任天堂GB / 掌上游戏机 / Game Boy / 任天堂 / gameboy / ゲームボーイ",
+      "count": 1602,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "computer",
+      "zh": "电脑",
+      "desc": "按指令处理数据的电子计算机",
+      "kw": "计算机 / 个人电脑 / 台式机 / 台式电脑 / 笔记本 / 笔记本电脑 / 微机 / 电子计算机 / コンピューター / コンピュータ / パソコン",
+      "count": 20867,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "joystick",
+      "zh": "操纵杆",
+      "desc": "带握杆和按键的游戏控制器，常见于街机",
+      "kw": "摇杆 / 游戏摇杆 / 控制杆 / 飞行摇杆 / 街机摇杆 / 手柄摇杆 / 控制器 / 游戏设备 / ジョイスティック",
+      "count": 1200,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "cellphone",
+      "zh": "手机",
+      "desc": "可随身携带的小型移动电话。",
+      "kw": "移动电话 / 行动电话 / 手提电话 / 电话 / 便携式电话 / 智能手机 / 手机电话 / 掌上电话 / cell phone / mobile phone / keitai / 携帯电话",
+      "count": 139034,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "floppy disk",
+      "zh": "软盘",
+      "desc": "封在塑料壳内的磁性存储软盘",
+      "kw": "软磁盘 / 磁盘 / 3.5英寸软盘 / 磁碟 / 软碟 / 电脑软盘 / 塑料磁盘 / 存储设备 / フロッピーディスク / ディスケット",
+      "count": 504,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "electric fan",
+      "zh": "电风扇",
+      "desc": "用电动叶片送风",
+      "kw": "电扇 / 风扇 / 电动风扇 / 台扇 / 落地扇 / 吊扇 / 家电 / fan (electric) / 扇风机 / 扇風機",
+      "count": 6357,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "handheld electric fan",
+      "zh": "手持电风扇",
+      "desc": "个人使用的小型手持电动风扇",
+      "kw": "手持风扇 / 便携电风扇 / 手持小电扇 / 便携小风扇 / 小手拿风扇 / 电器 / 道具 / handheld fan",
+      "count": 529,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "tablet pc",
+      "zh": "平板电脑",
+      "desc": "带触摸屏、无内置键盘的平板电脑",
+      "kw": "平板 / 平板机 / 触屏平板 / 平板设备 / 电子产品 / タブレットpc",
+      "count": 9646,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "cd player",
+      "zh": "CD播放机",
+      "desc": "播放音频CD的电子设备。",
+      "kw": "CD机 / CD播放器 / 激光唱机 / 光碟播放器 / CD音响 / CD播放设备 / 音响设备 / 电子产品",
+      "count": 392,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "mp3 player",
+      "zh": "MP3播放器",
+      "desc": "便携式数字音频播放器。",
+      "kw": "MP3 / MP3随身听 / 便携式音乐播放器 / 数字音乐播放器 / 随身听 / 电子产品 / 音乐播放器",
+      "count": 5814,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "cassette player",
+      "zh": "卡带机",
+      "desc": "播放录音磁带的设备",
+      "kw": "卡式磁带播放器 / 卡带播放器 / 磁带播放机 / 卡带录音机 / 卡式录音机 / 磁带播放器 / 电器 / 复古 / カセットプレーヤー",
+      "count": 846,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "projector",
+      "zh": "投影仪",
+      "desc": "将图像投射到屏幕的显示设备",
+      "kw": "投影机 / 放映机 / 幻灯机 / 电子设备 / 映写机 / プロジェクタ / 映写機",
+      "count": 322,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "arcade stick",
+      "zh": "街机摇杆",
+      "desc": "还原街机柜摇杆与按键布局的游戏控制器",
+      "kw": "摇杆 / 街机控制器 / 格斗摇杆 / 大摇杆 / 游戏配件 / アーケードコントローラー / アケコン",
+      "count": 517,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "phonograph",
+      "zh": "留声机",
+      "desc": "用唱针读取唱片纹路放音的装置。",
+      "kw": "唱片机 / 电唱机 / 留声器 / 唱机 / 手摇留声机 / 唱片播放器 / 老式留声机 / 蜡筒留声机 / record player / record machine / gramophone / victrola",
+      "count": 3031,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "smartphone",
+      "zh": "智能手机",
+      "desc": "以触摸屏为主的掌上智能设备",
+      "kw": "手机 / 智能机 / 智慧型手机 / 触屏手机 / 电子产品 / smart phone / スマートフォン / スマホ",
+      "count": 120302,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "smartphone case",
+      "zh": "手机壳",
+      "desc": "套在智能手机外面的保护壳。",
+      "kw": "手机保护壳 / 手机套 / 手机保护套 / 智能机壳 / 电话壳 / 手机配件 / 配饰",
+      "count": 1295,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "field radio",
+      "zh": "野战无线电",
+      "desc": "可背负的军用无线电设备",
+      "kw": "野战电台 / 军用无线电 / 背负式电台 / 战场无线电 / 军用电台 / 战地无线电 / 通讯设备 / 军事装备",
+      "count": 186,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "nintendo 3ds",
+      "zh": "任天堂3DS",
+      "desc": "任天堂2011年发售的具备裸眼3D功能的掌上游戏机。",
+      "kw": "3DS掌机 / 任天堂3DS掌机 / 3DS游戏机 / 任天堂3DS游戏机 / 裸眼3D掌机 / N3DS / 任天堂3DS主机 / 游戏机 / nintendo3ds / ニンテンドー3ds",
+      "count": 1197,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "game console",
+      "zh": "游戏机",
+      "desc": "连接电视使用的家用游戏主机",
+      "kw": "游戏主机 / 家用游戏机 / 电视游戏机 / 电子设备 / 娱乐 / video game console / ゲーム機",
+      "count": 6016,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "mixing console",
+      "zh": "调音台",
+      "desc": "用于混合并调节麦克风、乐器等音频信号的设备",
+      "kw": "混音台 / 调音控制台 / 混音控制台 / 音频混合台 / 音响调音台 / 音乐设备 / mixing table / mixer (console)",
+      "count": 354,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "handheld game console",
+      "zh": "掌上游戏机",
+      "desc": "便于携带的掌上游戏机",
+      "kw": "掌机 / 便携游戏机 / 手持游戏机 / 便携式游戏机 / 游戏设备 / 电子产品 / handheld / 携帯ゲーム機",
+      "count": 15985,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "playstation 1",
+      "zh": "PlayStation 1",
+      "desc": "索尼1994年推出的初代PlayStation主机",
+      "kw": "PS1 / 初代PlayStation / 索尼PlayStation / PSX / PS一代 / PlayStation初代 / 索尼PS1 / 游戏机 / ps1 / psx / プレイステーション",
+      "count": 268,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "playstation 2",
+      "zh": "PS2",
+      "desc": "索尼2000年推出的游戏主机。",
+      "kw": "PS2游戏机 / PlayStation 2主机 / 索尼PS2 / PlayStation 2 / 游戏机 / 电子产品 / ps2 / プレイステーション2",
+      "count": 337,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "playstation 3",
+      "zh": "PS3",
+      "desc": "索尼2006年推出的游戏主机",
+      "kw": "PS3主机 / 索尼PS3 / PS3游戏机 / PS3家用机 / PlayStation 3 / 游戏机 / 电子产品 / ps3 / プレイステーション3",
+      "count": 226,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "playstation 4",
+      "zh": "PS4",
+      "desc": "索尼2013年推出的PlayStation 4主机",
+      "kw": "PS4主机 / PlayStation 4游戏机 / 索尼PS4 / 第四代PlayStation / 游戏机 / 索尼 / 主机 / ps4 / プレイステーション4",
+      "count": 413,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "playstation 5",
+      "zh": "PS5",
+      "desc": "索尼2020年推出的PlayStation 5主机",
+      "kw": "索尼PS5 / PS5主机 / PS五代 / 索尼PS5主机 / PlayStation 5 / 游戏机 / 主机 / ps5 / プレイステーション5",
+      "count": 461,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "radio antenna",
+      "zh": "无线电天线",
+      "desc": "用于接收无线电信号的杆状天线。",
+      "kw": "天线 / 无线电接收天线 / 金属天线 / 信号天线 / 电台天线 / 通讯设备 / 电子 / アンテナ",
+      "count": 11351,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "circuit board",
+      "zh": "电路板",
+      "desc": "电脑或电子设备的印刷电路板",
+      "kw": "线路板 / 印刷电路板 / PCB板 / 电路板纹理 / 电子电路板 / 电脑主板 / 电路板背景 / 电子元件 / circuitboard",
+      "count": 512,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "computer chip",
+      "zh": "电脑芯片",
+      "desc": "硅晶片制成的电脑芯片。",
+      "kw": "芯片 / 计算机芯片 / 集成电路芯片 / 晶片 / 电脑晶片 / 微芯片 / IC芯片 / 电子元件",
+      "count": 355,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "digital clock",
+      "zh": "数字时钟",
+      "desc": "用数字显示时间的时钟。",
+      "kw": "数码时钟 / 数字钟 / 电子钟 / 数码钟 / 时钟",
+      "count": 1273,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "walkie-talkie",
+      "zh": "对讲机",
+      "desc": "手持式无线电收发设备",
+      "kw": "步话机 / 无线电对讲机 / 手持对讲机 / 双向无线电 / 通讯工具 / walkie talkie / トランシーバー",
+      "count": 4388,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "arcade cabinet",
+      "zh": "街机柜",
+      "desc": "投币游玩的街机机体或框体",
+      "kw": "街机机台 / 街机框体 / 电玩机台 / 投币游戏机 / 游戏机台 / 街机机体 / 大型电玩机台 / 游戏机 / アーケードゲーム筐体",
+      "count": 1320,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "computer mouse",
+      "zh": "鼠标",
+      "desc": "用于控制光标指针的鼠标。",
+      "kw": "光电鼠标 / 无线鼠标 / 电脑配件 / 电子产品 / mouse (computer) / マウス",
+      "count": 5816,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "drawing tablet",
+      "zh": "数位板",
+      "desc": "连接电脑作画用的数位板，也称手绘板",
+      "kw": "手绘板 / 绘画板 / 绘图板 / 数位绘图板 / 板子 / 电绘板 / 数位屏 / 数字画板 / ペンタブレット / ペンタブ / 液晶ペンタブレット / 液晶タブレット",
+      "count": 3889,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "computer tower",
+      "zh": "电脑主机箱",
+      "desc": "容纳电脑主要部件的机箱",
+      "kw": "电脑主机 / 主机箱 / 机箱 / 塔式机箱 / 台式机主机 / 电脑塔 / 电子设备 / 电脑配件 / desktop tower",
+      "count": 808,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "game controller",
+      "zh": "游戏手柄",
+      "desc": "与主机分离、用于操作游戏的手柄",
+      "kw": "手柄 / 游戏控制器 / 游戏机手柄 / 电玩手柄 / 主机手柄 / 摇杆手柄 / 游戏配件 / 控制器 / gamepad / コントローラー",
+      "count": 19067,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "xbox controller",
+      "zh": "Xbox控制器",
+      "desc": "Xbox系列游戏机配套的手柄。",
+      "kw": "Xbox手柄 / Xbox手把 / Xbox游戏手柄 / Xbox遥控器 / 游戏手柄 / 控制器",
+      "count": 212,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "famicom controller",
+      "zh": "红白机手柄",
+      "desc": "红白机的有线手柄，二号手柄带麦克风",
+      "kw": "FC手柄 / 红白机控制器 / 任天堂红白机手柄 / Famicom手柄 / 游戏手柄 / 道具 / 复古 / famicom gamepad",
+      "count": 198,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "gamecube controller",
+      "zh": "GameCube手柄",
+      "desc": "任天堂GameCube游戏机专用手柄。",
+      "kw": "NGC手柄 / GameCube控制器 / 任天堂GameCube手柄 / GC手柄 / GameCube 控制器 / 游戏手柄 / 配件",
+      "count": 232,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "nintendo 64 controller",
+      "zh": "Nintendo 64控制器",
+      "desc": "任天堂N64主机的三叉式手柄，中央有摇杆",
+      "kw": "N64手柄 / 任天堂64控制器 / N64控制器 / 任天堂64手柄 / N64游戏手柄 / 游戏手柄 / 任天堂配件",
+      "count": 210,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "playstation controller",
+      "zh": "PS手柄",
+      "desc": "用于PlayStation系列游戏机的手柄",
+      "kw": "PS控制器 / PS游戏手柄 / 索尼手柄 / PlayStation手柄 / PlayStation控制器 / 游戏手柄 / 电子配件",
+      "count": 2331,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "super famicom controller",
+      "zh": "超级红白机手柄",
+      "desc": "超级红白机的手柄，首次引入肩键",
+      "kw": "超任手柄 / SFC手柄 / 超级任天堂手柄 / 超级红白机控制器 / 超任控制器 / SFC控制器 / 超级任天堂控制器 / 游戏手柄 / super famicom gamepad",
+      "count": 265,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "nintendo switch pro controller",
+      "zh": "Nintendo Switch Pro控制器",
+      "desc": "Switch的传统造型手柄Pro手柄",
+      "kw": "Switch Pro手柄 / NS Pro手柄 / Switch Pro控制器 / 任天堂Switch Pro手柄 / 任天堂 Switch Pro 控制器 / 游戏手柄 / 控制器 / プロコン",
+      "count": 187,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "barcode scanner",
+      "zh": "条码扫描器",
+      "desc": "读取条形码并传输数据的扫描设备",
+      "kw": "条码扫描仪 / 扫码枪 / 条码枪 / 条码扫描枪 / 扫描枪 / 条码读取器 / 条码扫描机 / 条形码扫描枪",
+      "count": 874,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "nintendo switch",
+      "zh": "任天堂Switch",
+      "desc": "任天堂2017年发售的混合型主机",
+      "kw": "任天堂混合主机 / 任天堂游戏机 / 任天堂掌上主机 / 游戏机 / nintendoswitch / ニンテンドースイッチ / ニンテンドーswitch",
+      "count": 9337,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "game boy advance",
+      "zh": "GBA掌机",
+      "desc": "任天堂2001年发售的32位掌机。",
+      "kw": "GBA / 游戏男孩Advance / 任天堂GBA掌机 / GBA游戏机 / 游戏机 / 掌机 / gameboy advance / ゲームボーイアドバンス",
+      "count": 545,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "walkman nw-s203f",
+      "zh": "Walkman NW-S203F",
+      "desc": "圆柱形机身配长条屏幕的Walkman数字播放器，曾在女神异闻录3中出现",
+      "kw": "索尼Walkman NW-S203F / NW-S203F播放器 / 索尼随身听NW-S203F / 播放器 / 电子设备",
+      "count": 571,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "playstation vita",
+      "zh": "PlayStation Vita",
+      "desc": "索尼2011年推出的掌机 PlayStation Vita。",
+      "kw": "PS Vita / PSV / PSVita / 索尼PSV / PS Vita掌机 / 游戏机 / 掌机 / ps vita / psvita",
+      "count": 438,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "unworn headphones",
+      "zh": "未戴的耳机",
+      "desc": "画面中有但没戴在头上的耳机。",
+      "kw": "没戴耳机 / 摘下耳机 / 挂脖耳机 / 未佩戴耳机 / 耳机未戴 / 没戴上的耳机 / 耳机 / 配件",
+      "count": 1228,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "computer keyboard",
+      "zh": "电脑键盘",
+      "desc": "向电脑输入字符的键盘",
+      "kw": "键盘 / 计算机键盘 / 电脑键盘设备 / PC键盘 / 键盘外设 / 打字键盘 / 键鼠套装键盘 / 机械键盘 / keyboard (computer) / キーボード",
+      "count": 9861,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holographic keyboard",
+      "zh": "全息键盘",
+      "desc": "投影在空中的全息键盘",
+      "kw": "全息投影键盘 / 虚拟键盘 / 投影键盘 / 激光键盘 / 激光投影键盘 / 全息界面 / 科幻键盘 / 虚拟设备",
+      "count": 111,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holographic monitor",
+      "zh": "全息显示器",
+      "desc": "由全息影像构成的显示器。",
+      "kw": "全息显示屏 / 全息屏幕 / 全息投影屏 / 立体显示器 / 全息监视器 / 科技 / holographic screen / holographic display",
+      "count": 1218,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "earphones removed",
+      "zh": "摘下的耳机",
+      "desc": "耳机被摘下，未佩戴",
+      "kw": "耳机摘下 / 取下耳机 / 耳机卸下 / 未佩戴耳机 / 耳机脱下 / 摘掉耳机 / 耳机 / 动作",
+      "count": 896,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "wireless earphones",
+      "zh": "无线耳机",
+      "desc": "通过蓝牙等无线连接的耳机。",
+      "kw": "无线耳塞 / 蓝牙耳机 / 无线入耳式耳机 / 真无线耳机 / 无线耳麦 / 耳机 / 配饰",
+      "count": 1139,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "camera around neck",
+      "zh": "脖子上挂相机",
+      "desc": "挂在脖子上的相机",
+      "kw": "挂脖相机 / 颈挂相机 / 相机挂在脖子上 / 挂颈相机 / 颈上相机 / 挂在脖子上的相机 / 相机 / 摄影 / camera on neck / camera hanging from neck",
+      "count": 1199,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "game boy advance sp",
+      "zh": "Game Boy Advance SP",
+      "desc": "可折叠翻盖设计的Game Boy Advance SP",
+      "kw": "GBA SP / GBASP / GBA折叠机 / 游戏机 / 掌机 / gameboy advance sp / ゲームボーイアドバンスsp",
+      "count": 207,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "playstation portable",
+      "zh": "索尼PSP掌机",
+      "desc": "索尼2004年推出的便携式游戏机。",
+      "kw": "PSP掌机 / PSP游戏机 / 索尼PSP / PSP便携游戏机 / PlayStation Portable掌机 / PSP机 / PSP / 游戏机 / psp / プレイステーション・ポータブル",
+      "count": 1754,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holographic touchscreen",
+      "zh": "全息触摸屏",
+      "desc": "可触控的全息屏幕",
+      "kw": "全息触屏 / 全息触控屏 / 投影触摸屏 / 全息交互屏 / 科幻 / 设备",
+      "count": 226,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "cd",
+      "zh": "光盘",
+      "desc": "存储数字数据的压缩光盘",
+      "kw": "光碟 / CD光盘 / 激光唱片 / 光盘碟片 / 压缩光盘 / 碟片 / 唱片 / CD碟 / vcd",
+      "count": 2162,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "cassette tape",
+      "zh": "磁带",
+      "desc": "卷绕磁性磁带的小型塑料盒",
+      "kw": "卡带 / 录音带 / 盒式磁带 / 磁带盒 / 录音磁带 / 复古 / カセットテープ",
+      "count": 841,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "radio",
+      "zh": "收音机",
+      "desc": "接收无线电广播的收音机",
+      "kw": "无线电收音机 / 收音盒 / 半导体收音机 / 矿石收音机 / 无线广播接收机 / 电器 / 电子产品 / ラジオ",
+      "count": 2439,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "battery",
+      "zh": "电池",
+      "desc": "通过化学反应供电的电池",
+      "kw": "蓄电池 / 干电池 / 电芯 / 物品 / 电子产品 / batteries / 電池",
+      "count": 718,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "cd case",
+      "zh": "CD盒",
+      "desc": "存放光盘的盒子",
+      "kw": "光盘盒 / 碟片盒 / CD盒套 / 唱片盒 / 存储盒 / jewel case",
+      "count": 923,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "monitor",
+      "zh": "显示器",
+      "desc": "电脑等设备的显示屏幕",
+      "kw": "电脑显示器 / 电脑屏幕 / 显示屏 / 显示器屏幕 / 计算机显示器 / 荧幕 / 屏幕 / 电脑 / computer monitor / computer screen",
+      "count": 18928,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "keyboard",
+      "zh": "键盘",
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "controller",
+      "zh": "游戏手柄",
+      "desc": "操纵游戏机或机器的控制器",
+      "kw": "手把 / 手柄控制器 / 游戏控制器 / 控制器 / 配件",
+      "count": 26615,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "television",
+      "zh": "电视",
+      "desc": "接收电视信号并在屏幕上播放节目的设备",
+      "kw": "电视机 / 电视屏幕 / 电视荧幕 / 家电 / 电器 / tv / television screen / テレビ",
+      "count": 16223,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "vinyl record",
+      "zh": "黑胶唱片",
+      "desc": "带连续纹路的黑色胶木唱片。",
+      "kw": "黑胶 / 胶木唱片 / 密纹唱片 / LP唱片 / 黑胶盘 / 唱片 / 音乐 / records / vinyl disc / lp record",
+      "count": 1679,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "cellphone charm",
+      "zh": "手机挂饰",
+      "desc": "挂在手机上的小装饰品。",
+      "kw": "手机挂件 / 手机链 / 手机吊饰 / 手机装饰 / 电话挂饰 / 手机挂绳 / 手机吊坠 / 配饰 / phone charm",
+      "count": 1869,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "mousepad (object)",
+      "zh": "鼠标垫",
+      "desc": "使用电脑鼠标时垫在下面的垫子",
+      "kw": "滑鼠垫 / 鼠标垫子 / 鼠垫 / 电脑鼠标垫 / 电脑配件 / 办公用品",
+      "count": 811,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "breast mousepad",
+      "zh": "胸部鼠标垫",
+      "desc": "腕托做成乳房形状的鼠标垫",
+      "kw": "欧派鼠标垫 / 胸垫鼠标垫 / 奶鼠标垫 / 乳房腕托鼠标垫 / 鼠标垫 / 周边 / 胸部 / おっぱいマウスパッド / 雄っぱいマウスパッド",
+      "count": 559,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "nintendo ds",
+      "zh": "任天堂DS",
+      "desc": "任天堂的双屏手持游戏机，配备触摸屏和WiFi功能。",
+      "count": 1637,
+      "rating": "g",
+      "nsfw": false
+    }
+  ]
+}

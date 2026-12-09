@@ -1,0 +1,582 @@
+{
+  "id": "armor",
+  "name": "盔甲与护具",
+  "icon": "🛡️",
+  "parentId": "outfit_group",
+  "level": 2,
+  "order": 6,
+  "file": "outfit_group/outfit_group_armor.json",
+  "updatedAt": "2026-12-09T04:42:33.131Z",
+  "children": [],
+  "tags": [
+    {
+      "en": "armor",
+      "zh": "盔甲",
+      "desc": "保护穿戴者的甲胄，多用金属等硬质材料。",
+      "kw": "铠甲 / 甲胄 / 护甲 / 装甲 / 防具 / 装备 / armour / 鎧 / 甲冑",
+      "count": 314413,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "no armor",
+      "zh": "无盔甲",
+      "desc": "常穿盔甲的角色脱去盔甲只穿平时衣服。",
+      "kw": "没有盔甲 / 脱掉盔甲 / 不穿盔甲 / 卸甲状态 / 没穿盔甲 / 脱盔甲 / 无铠甲 / 无装备",
+      "count": 686,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "body armor",
+      "zh": "身体护具",
+      "desc": "穿在身上防刺防弹的现代护具",
+      "kw": "防弹衣 / 护甲 / 防弹背心 / 战术背心 / 防刺服 / 身体装甲 / 盔甲 / 护具 / ボディーアーマー",
+      "count": 2411,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "full armor",
+      "zh": "全身铠甲",
+      "desc": "角色从头到脚覆盖完整铠甲，区别于部分护甲。",
+      "kw": "全身盔甲 / 全套盔甲 / 全副盔甲 / 全甲 / 重甲 / 全身甲胄 / 全装铠甲 / 完整铠甲",
+      "count": 11408,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "plate armor",
+      "zh": "板甲",
+      "desc": "由整块金属板制成的铠甲",
+      "kw": "板金甲 / 全身板甲 / 板甲护甲 / 板甲胸甲 / 金属板甲 / 板甲铠甲 / 盔甲 / 重甲",
+      "count": 3762,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "power armor",
+      "zh": "动力装甲",
+      "desc": "科幻中增强体能并提供防护的全覆盖装甲",
+      "kw": "动力盔甲 / 动力铠甲 / 能量装甲 / 机械装甲 / 全覆盖动力装甲 / 科幻 / 机甲 / powered armor / power armour / powered armour / パワードスーツ",
+      "count": 8966,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "scale armor",
+      "zh": "鳞甲",
+      "desc": "小片甲叶叠缝在布或皮革上的盔甲。",
+      "kw": "鳞片甲 / 鱼鳞甲 / 鳞片铠甲 / 鱼鳞铠甲 / 盔甲 / 护甲 / 幻想 / スケイルアーマー",
+      "count": 1402,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "broken armor",
+      "zh": "破损盔甲",
+      "desc": "盔甲出现破损、碎裂或战损痕迹",
+      "kw": "破甲 / 盔甲破损 / 损坏的盔甲 / 破碎的铠甲 / 铠甲破损 / 战损盔甲 / 碎裂盔甲 / 破裂盔甲 / torn armor",
+      "count": 1512,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "ornate armor",
+      "zh": "华丽盔甲",
+      "desc": "装饰华丽繁复的盔甲。",
+      "kw": "华丽铠甲 / 华美盔甲 / 繁复盔甲 / 雕饰盔甲 / 精美盔甲 / 装饰性盔甲 / 豪华盔甲 / 金碧辉煌盔甲",
+      "count": 941,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "saiyan armor",
+      "zh": "赛亚人战斗服",
+      "desc": "《龙珠》中赛亚人和弗利萨军团穿着的弹性战斗铠甲。",
+      "kw": "赛亚人盔甲 / 赛亚人铠甲 / 赛亚人战甲 / 龙珠战斗服 / 弗利萨军战斗服 / 弗利萨军团战斗服 / 赛亚人护甲 / 贝吉塔战斗服 / 戦闘ジャケット",
+      "count": 2051,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "spiked armor",
+      "zh": "尖刺盔甲",
+      "desc": "布满尖刺的盔甲",
+      "kw": "尖刺的盔甲 / 带刺铠甲 / 荆棘盔甲 / 尖刺铠甲 / 刺甲 / 盔甲 / 铠甲",
+      "count": 1209,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "chinese armor",
+      "zh": "中国盔甲",
+      "desc": "中国古代传统铠甲",
+      "kw": "中式盔甲 / 中国甲胄 / 中华铠甲 / 古代中国铠甲 / 中式铠甲 / 中国铠甲 / 中国风 / 盔甲",
+      "count": 635,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "leather armor",
+      "zh": "皮革盔甲",
+      "desc": "以轻便灵活为优先的皮革铠甲",
+      "kw": "皮甲 / 皮制盔甲 / 皮革铠甲 / 皮铠甲 / 轻皮甲 / 皮质盔甲 / 盔甲 / 奇幻",
+      "count": 2081,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "japanese armor",
+      "zh": "日式铠甲",
+      "desc": "武士等穿着的日本传统甲胄。",
+      "kw": "日本铠甲 / 日式盔甲 / 武士铠甲 / 武士盔甲 / 日本甲胄 / 日式甲胄 / 具足 / 大铠 / samurai armor / japanese armour / 胴丸铠 / 铠兜",
+      "count": 27499,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "fur-trimmed armor",
+      "zh": "毛皮装甲",
+      "desc": "带毛皮镶边的盔甲",
+      "kw": "毛皮镶边装甲 / 毛皮盔甲 / 毛皮装饰盔甲 / 毛皮边盔甲 / 带毛皮的盔甲 / 毛边盔甲 / 盔甲 / 护甲",
+      "count": 563,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "asymmetrical armor",
+      "zh": "不对称装甲",
+      "desc": "左右不对称的盔甲",
+      "kw": "不对称盔甲 / 非对称装甲 / 左右不对称盔甲 / 不对称甲胄 / 不对称铠甲 / 铠甲 / 装备",
+      "count": 813,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "red armor",
+      "zh": "红色盔甲",
+      "desc": "红色的盔甲或铠甲。",
+      "kw": "红盔甲 / 红色铠甲 / 红铠甲 / 红色甲胄 / 红甲胄 / 红色装甲 / 红装甲 / 红色护甲",
+      "count": 7908,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "blue armor",
+      "zh": "蓝色盔甲",
+      "desc": "蓝色涂装或材质的护身盔甲",
+      "kw": "蓝盔甲 / 蓝色铠甲 / 蓝甲 / 蓝色护甲 / 蓝色装甲 / 蓝色防具 / 盔甲 / 护甲",
+      "count": 6032,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "gold armor",
+      "zh": "金色盔甲",
+      "desc": "呈金色外观的盔甲",
+      "kw": "黄金盔甲 / 金色铠甲 / 黄金铠甲 / 金甲 / 金色甲胄 / 黄金甲胄 / 金色护甲 / 金色装甲",
+      "count": 5632,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "grey armor",
+      "zh": "灰色盔甲",
+      "desc": "颜色为灰色的盔甲",
+      "kw": "灰色铠甲 / 灰甲 / 银灰盔甲 / 铠甲 / 护甲",
+      "count": 1904,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "pink armor",
+      "zh": "粉色盔甲",
+      "desc": "保护身体的粉色整套盔甲",
+      "kw": "粉红色盔甲 / 粉红盔甲 / 粉色铠甲 / 粉红色铠甲 / 粉色甲胄 / 粉甲 / 盔甲 / 装备",
+      "count": 760,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "black armor",
+      "zh": "黑色盔甲",
+      "desc": "整体呈黑色的盔甲，常见于黑骑士形象。",
+      "kw": "黑色铠甲 / 黑甲 / 黑色甲胄 / 黑盔甲 / 黑色装甲 / 黑色护甲 / 护甲 / 盔甲",
+      "count": 11999,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "brown armor",
+      "zh": "棕色盔甲",
+      "desc": "棕色护甲，多见于皮质或古铜色铠甲",
+      "kw": "棕色护甲 / 棕色铠甲 / 棕甲 / 古铜色盔甲 / 护甲 / 装备",
+      "count": 681,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "green armor",
+      "zh": "绿色盔甲",
+      "desc": "呈绿色外观的盔甲。",
+      "kw": "绿甲 / 绿色铠甲 / 绿色护甲 / 绿盔甲 / 盔甲 / 护甲",
+      "count": 2218,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "white armor",
+      "zh": "白色盔甲",
+      "desc": "整体漆成白色的盔甲。",
+      "kw": "白甲 / 白色铠甲 / 白色装甲 / 白盔甲 / 铠甲 / 护甲",
+      "count": 5908,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "purple armor",
+      "zh": "紫色盔甲",
+      "desc": "紫色的盔甲或铠甲。",
+      "kw": "紫色铠甲 / 紫盔甲 / 紫色护甲 / 紫色甲胄 / 紫色装甲 / 铠甲 / 护甲",
+      "count": 1940,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "yellow armor",
+      "zh": "黄色盔甲",
+      "desc": "黄色或金色的盔甲",
+      "kw": "金色盔甲 / 黄金甲 / 黄色铠甲 / 金甲 / 黄色装甲 / 装甲 / 装备 / golden armor",
+      "count": 1349,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "multicolored armor",
+      "zh": "多色盔甲",
+      "desc": "具有多种颜色的盔甲",
+      "kw": "彩色盔甲 / 多色铠甲 / 彩色铠甲 / 五彩盔甲 / 多颜色盔甲 / 铠甲 / 护甲 / 彩色",
+      "count": 1093,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "chainmail",
+      "zh": "锁子甲",
+      "desc": "小金属环编成的铠甲",
+      "kw": "锁子铠 / 连环甲 / 链甲 / 锁帷子 / 铁丝甲 / 环甲 / 盔甲 / 护甲 / mail armor",
+      "count": 4272,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "kirin (armor)",
+      "zh": "麒麟装",
+      "desc": "《怪物猎人》中以麒麟素材制成的装备",
+      "kw": "麒麟套装 / 怪物猎人麒麟装 / 麒麟装备 / 麒麟护甲 / 中国风 / 盔甲 / キリン装備",
+      "count": 1605,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "cuirass",
+      "zh": "躯干甲",
+      "desc": "同时覆盖前胸与后背的躯干甲",
+      "kw": "胸甲 / 躯干护甲 / 前后甲 / 板甲躯干 / 护胸甲 / 盔甲 / 护甲",
+      "count": 1937,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "muneate",
+      "zh": "弓道护胸",
+      "desc": "弓道女性练习者保护胸部免受弓弦击打的护具",
+      "kw": "护胸 / 胸当 / 弓道胸甲 / 女性弓道护胸 / 弓道胸护 / 胸护具 / 弓道护具 / 胸部护板 / 胸当て",
+      "count": 13964,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "breastplate",
+      "zh": "胸甲",
+      "desc": "覆盖躯干正面的护身胸甲。",
+      "kw": "胸铠 / 护胸甲 / 胸甲板 / 胸部护甲 / 胸部装甲 / 盔甲 / breast plate / chestplate / chest plate / 胸当て",
+      "count": 42061,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "bikini armor",
+      "zh": "比基尼铠甲",
+      "desc": "暴露度高的比基尼式铠甲。",
+      "kw": "比基尼盔甲 / 比基尼甲 / 比基尼战甲 / 三点式铠甲 / 性感铠甲 / 服装 / 暴露铠甲 / chainmail bikini / ビキニアーマー",
+      "count": 24143,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "armored gloves",
+      "zh": "装甲手套",
+      "desc": "带有金属或装甲保护的手套。",
+      "kw": "手套 / 护甲",
+      "count": 3517,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "arm armor",
+      "zh": "手臂护甲",
+      "desc": "覆盖手臂的盔甲或护具。",
+      "kw": "臂甲 / 手臂盔甲 / 护臂 / 臂铠 / 手甲 / 前臂护甲 / 上臂护甲 / 护甲",
+      "count": 4489,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "gauntlets",
+      "zh": "护手",
+      "desc": "连到前臂的金属护手，属于铠甲部件。",
+      "kw": "手甲 / 金属手套 / 铁手套 / 笼手 / 装甲手套 / 护腕 / 铠甲 / gauntlet / 籠手 / ガントレット",
+      "count": 70350,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "clawed gauntlets",
+      "zh": "带爪护手",
+      "desc": "指尖带假爪的手部护具",
+      "kw": "爪手套 / 爪护手 / 利爪手套 / 爪甲护手 / 带爪手套 / 爪形手套 / 利爪护手 / 护手",
+      "count": 3567,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "spiked gauntlets",
+      "zh": "尖刺护手",
+      "desc": "表面带尖刺的护手",
+      "kw": "尖刺手套 / 尖刺手甲 / 带刺护手 / 钉刺护手 / 刺护手 / 尖刺护腕 / 护腕 / 武器",
+      "count": 875,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "black gauntlets",
+      "zh": "黑色长手套",
+      "desc": "护住手掌与小臂的黑色长手套",
+      "kw": "黑长手套 / 黑色护臂手套 / 黑色臂铠手套 / 黑色防护手套 / 黑色露指长手套 / 黑色战斗手套 / 黑色护手 / 黑色护腕",
+      "count": 543,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "vambraces",
+      "zh": "前臂甲",
+      "desc": "佩戴在前臂上的长护甲。",
+      "kw": "护臂 / 臂甲 / 小臂甲 / 前臂护甲 / 前臂铠 / 护具 / 铠甲 / vambrace / ヴァンブレイス",
+      "count": 24361,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "single vambrace",
+      "zh": "单侧护臂甲",
+      "desc": "只戴在一只手臂上的护臂甲。",
+      "kw": "单臂护甲 / 单边护臂 / 只戴一只的护臂甲 / 单护臂 / 单侧护臂 / 护臂 / 盔甲",
+      "count": 728,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "faulds",
+      "zh": "腹甲",
+      "desc": "挂在胸甲下方、保护腰胯的层叠甲片",
+      "kw": "裙甲,护腰甲,甲裙,护腰",
+      "count": 10516,
+      "rating": "g",
+      "nsfw": false,
+      "isNew": true
+    },
+    {
+      "en": "tassets",
+      "zh": "裙甲",
+      "desc": "从胸甲或腰甲垂下、保护大腿上部的板甲片。",
+      "kw": "腿甲 / 髋甲 / 护腿甲片 / 大腿甲 / 裙甲片 / 甲裙 / 裙式护甲 / 护腿裙甲",
+      "count": 561,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "kusazuri",
+      "zh": "草摺",
+      "desc": "日本传统甲胄腰部下方的裙状甲片。",
+      "kw": "草折 / 裙甲 / 甲裙 / 腰甲 / 日本甲胄裙状甲片 / 日本甲胄裙 / 武士裙甲 / 草摺裙",
+      "count": 2599,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "hip armor",
+      "zh": "臀部盔甲",
+      "desc": "护住臀部或胯部的盔甲。",
+      "kw": "胯甲 / 髋甲 / 裙甲 / 护臀甲 / 臀部护甲 / 腰胯护甲 / 胯部装甲 / 护甲",
+      "count": 1069,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "greaves",
+      "zh": "胫甲",
+      "desc": "保护小腿的护甲",
+      "kw": "腿甲,护腿,小腿甲,护腿甲",
+      "count": 14182,
+      "rating": "g",
+      "nsfw": false,
+      "isNew": true
+    },
+    {
+      "en": "leg armor",
+      "zh": "腿部装甲",
+      "desc": "保护腿部的甲具",
+      "kw": "腿甲 / 护腿甲 / 腿部护甲 / 腿铠 / 腿部盔甲 / 腿甲片 / 护腿铠甲 / 盔甲",
+      "count": 3934,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "knee armor",
+      "zh": "膝甲",
+      "desc": "覆盖膝盖的护甲部件",
+      "kw": "膝盖护甲 / 护膝甲 / 膝部护甲 / 膝盖甲 / 护膝装甲 / 铠甲护膝 / 护甲 / 盔甲",
+      "count": 634,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "armored legwear",
+      "zh": "铠甲护腿",
+      "desc": "带装甲的过膝袜式腿甲",
+      "kw": "装甲过膝袜 / 装甲腿甲 / 装甲袜 / 铠甲腿饰 / 装甲腿部 / 铠甲 / 护腿",
+      "count": 595,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "shin guards",
+      "zh": "护胫",
+      "desc": "保护小腿胫骨的运动护具。",
+      "kw": "护腿板 / 护小腿 / 小腿护具 / 护胫甲 / 胫骨护具 / 足球护腿板 / 护腿 / 护腿保护 / leg guards / すね当て",
+      "count": 2838,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "pauldrons",
+      "zh": "肩甲",
+      "desc": "覆盖肩部、通常金属制的护甲。",
+      "kw": "护肩 / 肩铠 / 肩部护甲 / 肩部装甲 / 肩护甲 / 肩盔 / 金属护肩 / 盔甲 / pauldron / spaulders / ポールドロン",
+      "count": 54734,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "spiked pauldrons",
+      "zh": "尖刺护肩",
+      "desc": "表面带尖刺的肩甲",
+      "kw": "尖刺肩甲 / 刺肩甲 / 尖刺肩铠 / 带刺护肩 / 尖刺护肩甲 / 刺护肩 / 尖刺肩部装甲 / 刺尖护肩",
+      "count": 1851,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "shoulder armor",
+      "zh": "肩甲",
+      "desc": "保护肩部的小块护甲",
+      "kw": "肩部护甲 / 护肩 / 肩部装甲 / 肩铠甲 / 肩部铠甲 / 肩甲片 / 肩铠 / shoulder armour / 肩当 / 肩当て / 肩パッド",
+      "count": 107490,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "armored boots",
+      "zh": "铠甲靴",
+      "desc": "金属制成的铠甲靴，常为盔甲的一部分",
+      "kw": "金属靴 / 甲靴 / 重靴 / 板甲靴 / 钢铁靴 / 盔甲靴 / 靴子 / metal boots",
+      "count": 25659,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "sabaton",
+      "zh": "脚甲",
+      "desc": "中世纪骑士铠甲中覆盖足部的部分",
+      "kw": "足甲 / 护足甲 / 甲靴 / 铁靴 / 骑士靴甲 / 金属战靴 / 盔甲 / 靴子 / サバトン",
+      "count": 1525,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "gorget",
+      "zh": "护喉",
+      "desc": "保护喉部的护颈甲，后来也有装饰作用。",
+      "kw": "护颈甲 / 颈甲 / 护颈 / 喉甲 / 护喉铠甲 / 护颈铠甲 / 盔甲",
+      "count": 4474,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "visor (armor)",
+      "zh": "面甲（盔甲）",
+      "desc": "头盔上可抬起、遮护面部的面甲",
+      "kw": "头盔面甲 / 面部护甲 / 面罩（盔甲） / 护面甲 / 面铠 / 面甲 / 盔甲面罩 / 护面",
+      "count": 2420,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "armored skirt",
+      "zh": "装甲裙",
+      "desc": "带装甲片或全金属的裙子",
+      "kw": "盔甲裙 / 金属裙 / 装甲片裙 / 铠甲裙 / 护甲裙 / 带甲裙 / 服装 / 盔甲",
+      "count": 1130,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "armored dress",
+      "zh": "铠甲裙",
+      "desc": "饰有盔甲或整体做成裙型的铠甲装",
+      "kw": "盔甲连衣裙 / 装甲连衣裙 / 骑士连衣裙 / 甲胄裙 / 盔甲裙 / 战甲连衣裙 / 护甲裙 / armoured dress",
+      "count": 18104,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "armored leotard",
+      "zh": "装甲紧身衣",
+      "desc": "带装甲片的紧身连衣裤",
+      "kw": "装甲紧身连衣裤 / 带甲紧身衣 / 护甲紧身衣 / 装甲体操服 / 铠甲紧身衣 / 铠甲 / 战斗服",
+      "count": 1595,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "armored bodysuit",
+      "zh": "装甲连体衣",
+      "desc": "加装装甲的连体紧身衣",
+      "kw": "装甲紧身衣 / 带装甲连体衣 / 装甲连身衣 / 铠甲连体衣 / 科幻 / 紧身衣 / 装甲服",
+      "count": 1594,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "reverse bikini armor",
+      "zh": "反向比基尼铠甲",
+      "desc": "只遮住胸和裆部、其余全露的反向铠甲",
+      "kw": "反比基尼装甲 / 逆向比基尼装甲 / 反比基尼甲",
+      "count": 71,
+      "rating": "s",
+      "nsfw": false
+    }
+  ]
+}

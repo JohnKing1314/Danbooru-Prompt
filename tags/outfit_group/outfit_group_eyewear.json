@@ -4,9 +4,9 @@
   "icon": "👓",
   "parentId": "outfit_group",
   "level": 2,
-  "order": 8,
+  "order": 12,
   "file": "outfit_group/outfit_group_eyewear.json",
-  "updatedAt": "2026-12-02T06:01:47.850Z",
+  "updatedAt": "2026-12-09T04:42:33.140Z",
   "children": [],
   "tags": [
     {
@@ -393,15 +393,6 @@
       "desc": "标签含义模糊，指多种眼部防护或显示装置",
       "kw": "护目镜 / 眼镜 / 配件",
       "count": 2178,
-      "rating": "g",
-      "nsfw": false
-    },
-    {
-      "en": "visor (armor)",
-      "zh": "面甲（盔甲）",
-      "desc": "头盔上可抬起、遮护面部的面甲",
-      "kw": "头盔面甲 / 面部护甲 / 面罩（盔甲） / 护面甲 / 面铠 / 面甲 / 盔甲面罩 / 护面",
-      "count": 2420,
       "rating": "g",
       "nsfw": false
     },
@@ -1379,6 +1370,16 @@
       "count": 9503,
       "rating": "g",
       "nsfw": false
+    },
+    {
+      "en": "head mounted display",
+      "zh": "戴着头戴显示设备",
+      "desc": "完全遮眼的头戴显示设备，常指VR头显。",
+      "kw": "头戴显示器,头显,VR眼镜,虚拟现实头显",
+      "count": 6701,
+      "rating": "g",
+      "nsfw": false,
+      "isNew": true
     },
     {
       "en": "head-mounted display",

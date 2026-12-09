@@ -1,12 +1,12 @@
 {
   "id": "chestwear",
   "name": "胸衣",
-  "icon": "👙",
+  "icon": "👚",
   "parentId": "outfit_group",
   "level": 2,
-  "order": 5,
+  "order": 8,
   "file": "outfit_group/outfit_group_chestwear.json",
-  "updatedAt": "2026-12-02T06:01:47.847Z",
+  "updatedAt": "2026-12-09T04:42:33.134Z",
   "children": [],
   "tags": [
     {
@@ -512,47 +512,14 @@
       "nsfw": false
     },
     {
-      "en": "bikini",
-      "zh": "比基尼",
-      "desc": "两件式女性泳装",
-      "kw": "比基尼泳装 / 三点式 / 泳装比基尼 / 胸部 / 服装 / 水 / ビキニ / ビキニ水着 / エロビキニ / 剥ぎ取りたいビキニ",
-      "count": 717912,
+      "en": "dudou",
+      "zh": "肚兜",
+      "desc": "中国传统肚兜内衣",
+      "kw": "兜肚,裹肚,肚兜儿,中国传统肚兜",
+      "count": 1560,
       "rating": "s",
-      "nsfw": false
-    },
-    {
-      "en": "hair bikini",
-      "zh": "发丝比基尼",
-      "count": 21,
-      "rating": "s",
-      "nsfw": false
-    },
-    {
-      "en": "micro bikini",
-      "zh": "微型比基尼",
-      "desc": "仅勉强遮住私处和乳头的极小型比基尼",
-      "kw": "迷你比基尼 / 超小比基尼 / 微比基尼 / 小比基尼 / 极简比基尼 / 微型三点式 / 迷你三点式 / 超小三点式 / microbikini / マイクロビキニ",
-      "count": 61287,
-      "rating": "s",
-      "nsfw": false
-    },
-    {
-      "en": "sailor bikini",
-      "zh": "水手比基尼",
-      "desc": "带有水手领设计的比基尼",
-      "kw": "水手领比基尼 / 水手服比基尼 / 水兵比基尼 / 海军风比基尼 / 水手风格比基尼 / 水手领泳装 / 比基尼 / セーラーミズギ",
-      "count": 4549,
-      "rating": "s",
-      "nsfw": false
-    },
-    {
-      "en": "cupless bikini",
-      "zh": "无罩杯比基尼",
-      "desc": "没有罩杯、只由带子环绕胸部的比基尼上身",
-      "kw": "无杯比基尼 / 露乳比基尼 / 无罩杯泳装 / 无杯泳衣 / 无杯比基尼上衣 / 敞开比基尼 / 无罩杯胸衣 / 露乳头比基尼",
-      "count": 1161,
-      "rating": "q",
-      "nsfw": true
+      "nsfw": false,
+      "isNew": true
     },
     {
       "en": "bra on",
@@ -615,6 +582,16 @@
       "nsfw": false
     },
     {
+      "en": "beltbra",
+      "zh": "皮带束胸",
+      "desc": "绕胸当胸罩用的腰带，可能有扣。",
+      "kw": "皮带胸罩,腰带式胸罩,皮带文胸,腰带文胸",
+      "count": 2823,
+      "rating": "s",
+      "nsfw": false,
+      "isNew": true
+    },
+    {
       "en": "bustier",
       "zh": "胸衣",
       "desc": "上托胸部、延伸至腰部的紧身内衣",
@@ -630,24 +607,6 @@
       "kw": "黑色紧身胸衣 / 黑色束胸衣 / 黑色巴斯克 / 黑色抹胸式胸衣 / 紧身胸衣 / 内衣 / 黑色",
       "count": 1302,
       "rating": "s",
-      "nsfw": false
-    },
-    {
-      "en": "cuirass",
-      "zh": "躯干甲",
-      "desc": "同时覆盖前胸与后背的躯干甲",
-      "kw": "胸甲 / 躯干护甲 / 前后甲 / 板甲躯干 / 护胸甲 / 盔甲 / 护甲",
-      "count": 1937,
-      "rating": "g",
-      "nsfw": false
-    },
-    {
-      "en": "muneate",
-      "zh": "弓道护胸",
-      "desc": "弓道女性练习者保护胸部免受弓弦击打的护具",
-      "kw": "护胸 / 胸当 / 弓道胸甲 / 女性弓道护胸 / 弓道胸护 / 胸护具 / 弓道护具 / 胸部护板 / 胸当て",
-      "count": 13964,
-      "rating": "g",
       "nsfw": false
     },
     {
@@ -714,6 +673,16 @@
       "nsfw": false
     },
     {
+      "en": "tubetop",
+      "zh": "直筒式抹胸",
+      "desc": "包裹躯干的无肩带紧身抹胸上衣",
+      "kw": "抹胸上衣,裹胸,无肩带上衣,筒状上衣",
+      "count": 28368,
+      "rating": "g",
+      "nsfw": false,
+      "isNew": true
+    },
+    {
       "en": "bralines",
       "zh": "胸罩勒痕",
       "desc": "衣服上勒出的胸罩轮廓。",
@@ -775,6 +744,16 @@
       "count": 4672,
       "rating": "g",
       "nsfw": false
+    },
+    {
+      "en": "strap gap",
+      "zh": "泛指覆盖面少的吊带胸罩",
+      "desc": "胸部与上衣肩带之间出现明显空隙。",
+      "kw": "肩带空隙,背带缝隙,胸罩带缝隙,吊带缝隙",
+      "count": 16620,
+      "rating": "s",
+      "nsfw": false,
+      "isNew": true
     },
     {
       "en": "chest rig",
@@ -936,15 +915,6 @@
       "nsfw": true
     },
     {
-      "en": "breastplate",
-      "zh": "胸甲",
-      "desc": "覆盖躯干正面的护身胸甲。",
-      "kw": "胸铠 / 护胸甲 / 胸甲板 / 胸部护甲 / 胸部装甲 / 盔甲 / breast plate / chestplate / chest plate / 胸当て",
-      "count": 42061,
-      "rating": "g",
-      "nsfw": false
-    },
-    {
       "en": "chest guard",
       "zh": "护胸",
       "desc": "只护住上胸的护甲。",
@@ -977,15 +947,6 @@
       "desc": "以日式绳缚为设计灵感的比基尼。",
       "kw": "绳缚泳装 / 日式绑缚比基尼 / 捆绑比基尼 / 龟甲缚比基尼",
       "count": 78,
-      "rating": "s",
-      "nsfw": false
-    },
-    {
-      "en": "bikini armor",
-      "zh": "比基尼铠甲",
-      "desc": "暴露度高的比基尼式铠甲。",
-      "kw": "比基尼盔甲 / 比基尼甲 / 比基尼战甲 / 三点式铠甲 / 性感铠甲 / 服装 / 暴露铠甲 / chainmail bikini / ビキニアーマー",
-      "count": 24143,
       "rating": "s",
       "nsfw": false
     },
@@ -1154,24 +1115,6 @@
       "desc": "无肩带、靠加宽带身固定的胸罩，适合露肩穿着。",
       "kw": "无带胸罩 / 无带文胸 / 无肩带内衣 / 无带内衣 / 无肩带奶罩 / 肩部 / 胸罩 / ストラップレスブラ",
       "count": 3850,
-      "rating": "s",
-      "nsfw": false
-    },
-    {
-      "en": "strapless bikini",
-      "zh": "无肩带比基尼",
-      "desc": "没有肩带或颈带的比基尼上衣",
-      "kw": "无带比基尼 / 抹胸比基尼 / 无肩带泳衣 / 无吊带比基尼 / 泳装 / 比基尼",
-      "count": 8464,
-      "rating": "s",
-      "nsfw": false
-    },
-    {
-      "en": "off-shoulder bikini",
-      "zh": "露肩比基尼",
-      "desc": "袖子落在上臂的露肩比基尼上衣。",
-      "kw": "一字肩比基尼 / 平肩比基尼 / 落肩比基尼 / 露肩比基尼上衣 / 肩部 / 比基尼 / 泳装",
-      "count": 3280,
       "rating": "s",
       "nsfw": false
     },

@@ -1,12 +1,12 @@
 {
   "id": "indoor",
-  "name": "室内与设施",
+  "name": "室内场所",
   "icon": "🏠",
   "parentId": "scene_group",
   "level": 2,
   "order": 1,
   "file": "scene_group/scene_group_indoor.json",
-  "updatedAt": "2026-12-02T06:01:47.902Z",
+  "updatedAt": "2026-12-08T12:55:07.570Z",
   "children": [],
   "tags": [
     {
@@ -42,15 +42,6 @@
       "desc": "供旅人投宿的客栈",
       "kw": "旅店 / 宿屋 / 民宿 / 客店 / 旅舍 / 驿站 / 招待所",
       "count": 86,
-      "rating": "g",
-      "nsfw": false
-    },
-    {
-      "en": "rug",
-      "zh": "小地毯",
-      "desc": "可移动的小块地毯，与满铺地毯不同。",
-      "kw": "小块地毯 / 垫毯 / 地垫 / 客厅地毯 / 装饰地毯 / 地毯 / 家居 / 地板覆盖 / 地毯（小）",
-      "count": 5600,
       "rating": "g",
       "nsfw": false
     },
@@ -271,105 +262,6 @@
       "nsfw": false
     },
     {
-      "en": "chair",
-      "zh": "椅子",
-      "desc": "供单人坐、有靠背的椅子。",
-      "kw": "座椅 / 靠背椅 / 单人椅 / 扶手椅 / 餐椅 / 木椅 / 椅子类 / 家具 / chairs",
-      "count": 151771,
-      "rating": "g",
-      "nsfw": false
-    },
-    {
-      "en": "easy chair",
-      "zh": "安乐椅",
-      "desc": "宽大舒适的安乐椅",
-      "kw": "休闲椅 / 舒适椅 / 靠背椅 / 软椅 / 沙发椅 / 躺椅 / 家具 / 椅子 / 休闲扶手椅",
-      "count": 568,
-      "rating": "g",
-      "nsfw": false
-    },
-    {
-      "en": "gaming chair",
-      "zh": "电竞椅",
-      "desc": "为游戏设计的旋转椅，通常带靠枕和侧支撑",
-      "kw": "游戏椅 / 游戏专用椅 / 电竞座椅 / 电脑游戏椅 / 人体工学电竞椅 / 座椅 / 家具 / 电竞风格 / gamer chair / ゲーミングチェア",
-      "count": 2672,
-      "rating": "g",
-      "nsfw": false
-    },
-    {
-      "en": "lounge chair",
-      "zh": "户外躺椅",
-      "desc": "可后仰躺卧的户外椅，多在海滩泳池边日光浴",
-      "kw": "日光浴躺椅 / 沙滩躺椅 / 休闲躺椅 / 折叠躺椅 / 躺椅 / 家具 / 座椅 / sun lounger / sunlounger",
-      "count": 5281,
-      "rating": "g",
-      "nsfw": false
-    },
-    {
-      "en": "office chair",
-      "zh": "办公椅",
-      "desc": "带轮可旋转、有扶手和靠背的办公椅",
-      "kw": "电脑椅 / 办公座椅 / 转椅 / 老板椅 / 办公转椅 / 椅子 / 家具 / computer chair / オフィスチェア",
-      "count": 8636,
-      "rating": "g",
-      "nsfw": false
-    },
-    {
-      "en": "school chair",
-      "zh": "课椅",
-      "desc": "教室中学生使用的椅子",
-      "kw": "学校椅子 / 教室椅子 / 学生椅 / 课桌椅 / 课堂椅 / 学校课椅 / 家具 / 学校用品 / 椅子",
-      "count": 11781,
-      "rating": "g",
-      "nsfw": false
-    },
-    {
-      "en": "swivel chair",
-      "zh": "旋转椅",
-      "desc": "底部带轮子且可旋转的椅子。",
-      "kw": "转椅 / 旋转办公椅 / 回转椅 / 活动转椅 / 带轮转椅 / 可旋转椅子 / 家具 / 椅子 / 回転椅子",
-      "count": 13015,
-      "rating": "g",
-      "nsfw": false
-    },
-    {
-      "en": "wooden chair",
-      "zh": "木椅",
-      "desc": "木头制成的椅子，通常无扶手",
-      "kw": "木制椅子 / 木头椅子 / 实木椅 / 木制座椅 / 木椅（无扶手） / 家具 / 椅子",
-      "count": 2893,
-      "rating": "g",
-      "nsfw": false
-    },
-    {
-      "en": "folding chair",
-      "zh": "折叠椅",
-      "desc": "可折叠收纳的轻便椅子。",
-      "kw": "折椅 / 折叠椅子 / 便携折叠椅 / 折凳 / 折叠座椅 / 椅子 / 家具 / パイプ椅子",
-      "count": 3841,
-      "rating": "g",
-      "nsfw": false
-    },
-    {
-      "en": "bean bag chair",
-      "zh": "豆袋椅",
-      "desc": "内填颗粒、可随意坐躺的懒人沙发",
-      "kw": "懒人沙发 / 懒人豆袋 / 豆袋沙发 / 懒骨头沙发 / 填充豆袋椅 / 懒人椅 / 家具 / 休闲椅 / beanbag chair",
-      "count": 1822,
-      "rating": "g",
-      "nsfw": false
-    },
-    {
-      "en": "couch",
-      "zh": "沙发",
-      "desc": "可供数人坐的软垫长沙发",
-      "kw": "长沙发 / 沙发椅 / 软沙发 / 皮质沙发 / 沙发床 / 家具 / sofa / settee / ソファー / ソファ",
-      "count": 79183,
-      "rating": "g",
-      "nsfw": false
-    },
-    {
       "en": "diner",
       "zh": "美式快餐店",
       "desc": "供应简餐的美式小餐馆",
@@ -460,15 +352,6 @@
       "nsfw": false
     },
     {
-      "en": "futon",
-      "zh": "日式被褥",
-      "desc": "铺在榻榻米或地板上的日式被褥或床垫。",
-      "kw": "布团 / 地铺 / 日式床垫 / 被褥 / 睡垫 / 日式地铺 / 日式 / 床铺 / 布団 / ふとん",
-      "count": 11881,
-      "rating": "g",
-      "nsfw": false
-    },
-    {
       "en": "onsen",
       "zh": "温泉浴场",
       "desc": "日式温泉，分室内与露天、男汤与女汤",
@@ -494,47 +377,11 @@
       "nsfw": false
     },
     {
-      "en": "shelf",
-      "zh": "架子",
-      "desc": "固定在墙上或家具中用于放置物品的平板。",
-      "kw": "搁板 / 书架 / 置物架 / 隔板 / 壁架 / 层架 / 收纳架 / 家具 / shelves / 棚 / たな / 선반",
-      "count": 13208,
-      "rating": "g",
-      "nsfw": false
-    },
-    {
       "en": "stage",
       "zh": "舞台",
       "desc": "供人公开表演或讲话的平台",
       "kw": "戏台 / 讲台 / 表演台 / 表演 / 场所",
       "count": 9725,
-      "rating": "g",
-      "nsfw": false
-    },
-    {
-      "en": "stool",
-      "zh": "凳子",
-      "desc": "没有靠背和扶手的坐具",
-      "kw": "圆凳 / 方凳 / 高脚凳 / 板凳 / 家具 / 座位 / 无靠背椅子",
-      "count": 17140,
-      "rating": "g",
-      "nsfw": false
-    },
-    {
-      "en": "bar stool",
-      "zh": "吧台凳",
-      "desc": "吧台前使用的无靠背高脚凳",
-      "kw": "酒吧椅 / 吧台椅 / 高脚凳 / 吧凳 / 酒吧高脚凳 / 吧台高脚凳 / 凳子 / 家具",
-      "count": 2760,
-      "rating": "g",
-      "nsfw": false
-    },
-    {
-      "en": "bath stool",
-      "zh": "浴凳",
-      "desc": "日式浴室中使用的小凳子。",
-      "kw": "浴室凳 / 洗澡凳 / 泡澡凳 / 浴室小凳 / 浴用小凳 / 浴室用品 / 家具",
-      "count": 1296,
       "rating": "g",
       "nsfw": false
     },
@@ -575,24 +422,6 @@
       "nsfw": false
     },
     {
-      "en": "carpet",
-      "zh": "地毯",
-      "desc": "满铺到墙边的厚织地毯",
-      "kw": "地毡 / 满铺地毯 / 厚地毯 / 家居 / 地面装饰 / カーペット",
-      "count": 5354,
-      "rating": "g",
-      "nsfw": false
-    },
-    {
-      "en": "red carpet",
-      "zh": "红毯",
-      "desc": "常用于颁奖典礼、首映等场合",
-      "kw": "红地毯 / 红色地毯 / 红地毡 / 红毯子 / 地毯 / 活动道具 / 欢迎仪式",
-      "count": 1514,
-      "rating": "g",
-      "nsfw": false
-    },
-    {
       "en": "casino",
       "zh": "赌场",
       "desc": "提供扑克、轮盘等赌博游戏的场所。",
@@ -617,42 +446,6 @@
       "nsfw": false
     },
     {
-      "en": "drawer",
-      "zh": "抽屉",
-      "desc": "在柜子中抽拉的储物抽屉",
-      "kw": "抽屜 / 抽斗 / 柜斗 / 柜桶 / 抽屉格 / 绘师 / 画师 / drawers / 서랍 / 引き出し / 引出し",
-      "count": 4197,
-      "rating": "g",
-      "nsfw": false
-    },
-    {
-      "en": "chest of drawers",
-      "zh": "五斗柜",
-      "desc": "带多个抽屉的衣物收纳柜",
-      "kw": "抽屉柜 / 衣柜 / 多屉柜 / 斗柜 / 家具 / dresser / 箪笥 / たんす",
-      "count": 2673,
-      "rating": "g",
-      "nsfw": false
-    },
-    {
-      "en": "faucet",
-      "zh": "水龙头",
-      "desc": "厨房浴室中放水的固定龙头",
-      "kw": "龙头 / 水嘴 / 水管头 / 自来水龙头 / 旋塞龙头 / 水龙头开关 / 卫浴 / 蛇口",
-      "count": 3934,
-      "rating": "g",
-      "nsfw": false
-    },
-    {
-      "en": "fusuma",
-      "zh": "襖",
-      "desc": "日式建筑中不透明的纸糊拉门",
-      "kw": "日式拉门 / 和式拉门 / 纸拉门 / 袄 / 隔扇 / 障子 / 家具 / 和风 / ふすま",
-      "count": 1106,
-      "rating": "g",
-      "nsfw": false
-    },
-    {
       "en": "genkan",
       "zh": "玄关",
       "desc": "日式住宅进门脱鞋的玄关",
@@ -667,15 +460,6 @@
       "desc": "存放维修飞行器的大型库房",
       "kw": "格纳库 / 停机库 / 维修库 / 飞机库 / 建筑 / 场景",
       "count": 960,
-      "rating": "g",
-      "nsfw": false
-    },
-    {
-      "en": "locker",
-      "zh": "储物柜",
-      "desc": "带锁的储物柜，用于存放衣物或装备",
-      "kw": "置物柜 / 更衣柜 / 寄存柜 / 储物箱 / 带锁柜 / 铁柜 / 柜子 / 家具 / lockers / ロッカー / 사물함 / 儲物櫃",
-      "count": 9138,
       "rating": "g",
       "nsfw": false
     },
@@ -783,47 +567,11 @@
       "nsfw": false
     },
     {
-      "en": "tatami",
-      "zh": "榻榻米",
-      "desc": "日本住宅中常见的草席",
-      "kw": "草席 / 和式地板 / 榻榻米地板 / 日式草席 / 叠席 / 日本风 / 日式地板 / 家居",
-      "count": 21453,
-      "rating": "g",
-      "nsfw": false
-    },
-    {
       "en": "tavern",
       "zh": "酒馆",
       "desc": "供人喝酒吃饭的中世纪风格酒馆，常见于奇幻题材",
       "kw": "小酒馆 / 酒肆 / 酒栈 / 旅店酒馆 / 中世纪酒馆 / 建筑 / 场景 / 中世纪 / 酒场 / 酒場 / さかば",
       "count": 844,
-      "rating": "g",
-      "nsfw": false
-    },
-    {
-      "en": "throne",
-      "zh": "宝座",
-      "desc": "统治者所坐的华丽高背座椅",
-      "kw": "王座 / 御座 / 皇座 / 帝王座 / 御椅 / 家具 / 玉座",
-      "count": 9432,
-      "rating": "g",
-      "nsfw": false
-    },
-    {
-      "en": "toilet",
-      "zh": "马桶",
-      "desc": "用于排泄的马桶等卫浴器具",
-      "kw": "厕所 / 抽水马桶 / 坐便器 / 便器 / 卫浴器具 / 冲水马桶 / 卫生间 / 洋式 / トイレ / 洋式トイレ",
-      "count": 8229,
-      "rating": "g",
-      "nsfw": false
-    },
-    {
-      "en": "squat toilet",
-      "zh": "蹲式厕所",
-      "desc": "需要蹲着使用的厕所。",
-      "kw": "蹲便器 / 蹲坑 / 蹲厕 / 和式厕所 / 和式便器 / 日式蹲厕 / 厕所 / 卫生设施 / 和式 / 和式便所 / 和式トイレ",
-      "count": 925,
       "rating": "g",
       "nsfw": false
     },
@@ -888,24 +636,6 @@
       "nsfw": false
     },
     {
-      "en": "bathtub",
-      "zh": "浴缸",
-      "desc": "浴室中供泡澡使用的西式浴缸",
-      "kw": "浴盆 / 澡盆 / 西式浴缸 / 泡澡缸 / 浴槽 / 浴室用品 / 家具 / bath tub / 汤船 / 湯船 / バスタブ",
-      "count": 13283,
-      "rating": "g",
-      "nsfw": false
-    },
-    {
-      "en": "claw foot bathtub",
-      "zh": "爪脚浴缸",
-      "desc": "底部有兽爪形脚的可移动浴缸",
-      "kw": "猫脚浴缸 / 兽爪浴缸 / 爪足浴缸 / 古典浴缸 / 欧式浴缸 / 浴缸 / 家具 / 猫足バスタブ",
-      "count": 819,
-      "rating": "g",
-      "nsfw": false
-    },
-    {
       "en": "bedroom",
       "zh": "卧室",
       "desc": "画面场景设定在卧室，需能看到床以外的房间元素",
@@ -920,15 +650,6 @@
       "desc": "Fate/Grand Order中主角的My Room",
       "kw": "迦勒底卧室 / 迦勒底个人房间 / FGO房间 / Fate房间 / 御主房间 / 我的房间（FGO） / FGO卧室 / my room (chaldea) (fate)",
       "count": 1217,
-      "rating": "g",
-      "nsfw": false
-    },
-    {
-      "en": "cabinet",
-      "zh": "柜子",
-      "desc": "带门和抽屉的储物柜",
-      "kw": "橱柜 / 储物柜 / 柜橱 / 壁柜 / 收纳柜 / 文件柜 / 家具 / 室内 / キャビネット",
-      "count": 4174,
       "rating": "g",
       "nsfw": false
     },
@@ -1016,15 +737,6 @@
     {
       "en": "school hallway",
       "zh": "学校走廊",
-      "rating": "g",
-      "nsfw": false
-    },
-    {
-      "en": "hammock",
-      "zh": "吊床",
-      "desc": "悬吊在两点之间供躺卧的吊床",
-      "kw": "吊椅 / 吊网床 / 悬吊床 / 家具 / 户外 / ハンモック",
-      "count": 1797,
       "rating": "g",
       "nsfw": false
     },
@@ -1128,15 +840,6 @@
       "nsfw": false
     },
     {
-      "en": "armchair",
-      "zh": "扶手椅",
-      "desc": "两侧带扶手的椅子",
-      "kw": "扶手座椅 / 单人沙发 / 带扶手椅子 / 靠背扶手椅 / 单人沙发椅 / 家具 / 沙发",
-      "count": 8858,
-      "rating": "g",
-      "nsfw": false
-    },
-    {
       "en": "ballroom",
       "zh": "宴会厅",
       "desc": "用于舞会与宴会的宽敞厅堂。",
@@ -1164,33 +867,6 @@
       "nsfw": false
     },
     {
-      "en": "bunk bed",
-      "zh": "双层床",
-      "desc": "上下叠放的双层床架",
-      "kw": "上下床 / 上下铺 / 高低床 / 双层床铺 / 双层上下床 / 床 / 家具 / 二段ベッド",
-      "count": 562,
-      "rating": "g",
-      "nsfw": false
-    },
-    {
-      "en": "canopy bed",
-      "zh": "四柱床",
-      "desc": "四角立柱可挂帐的床",
-      "kw": "四柱卧床 / 带帐床 / 柱床 / 挂帐床 / 四角柱床 / 天篷床 / 华盖床 / 家具 / four-poster bed",
-      "count": 1465,
-      "rating": "g",
-      "nsfw": false
-    },
-    {
-      "en": "hospital bed",
-      "zh": "病床",
-      "desc": "可调节靠背、带护栏和滚轮的病床。",
-      "kw": "医院病床 / 医用床 / 住院床 / 医疗床 / 护理床 / 可调节床 / 家具",
-      "count": 2863,
-      "rating": "g",
-      "nsfw": false
-    },
-    {
       "en": "chabudai",
       "zh": "矮脚桌",
       "desc": "日式传统房屋里的矮腿桌。",
@@ -1209,33 +885,6 @@
       "nsfw": false
     },
     {
-      "en": "cupboard",
-      "zh": "橱柜",
-      "desc": "存放餐具、食物的柜子",
-      "kw": "碗柜 / 餐具柜 / 食器柜 / 厨房橱柜 / 家具 / 储物柜",
-      "count": 1141,
-      "rating": "g",
-      "nsfw": false
-    },
-    {
-      "en": "curtains",
-      "zh": "窗帘",
-      "desc": "挂在窗上遮光与保隐私的布帘",
-      "kw": "窗布 / 帷帘 / 布帘 / 遮光帘 / 窗幔 / 家居 / 遮光布 / curtain / drapes / カーテン",
-      "count": 94712,
-      "rating": "g",
-      "nsfw": false
-    },
-    {
-      "en": "shower curtain",
-      "zh": "浴帘",
-      "desc": "防止水溅出淋浴区的防水帘",
-      "kw": "淋浴帘 / 浴室帘 / 洗澡帘 / 浴帘布 / 浴室 / 帘子",
-      "count": 571,
-      "rating": "g",
-      "nsfw": false
-    },
-    {
       "en": "stage curtains",
       "zh": "舞台幕布",
       "desc": "舞台上使用的幕布",
@@ -1250,15 +899,6 @@
       "desc": "像被风吹起般飘动的窗帘",
       "kw": "飘起的窗帘 / 窗帘飘动 / 窗帘漂浮 / 窗帘飞扬 / 被风吹起的窗帘 / 漂浮窗帘 / 窗帘 / 动态布料",
       "count": 803,
-      "rating": "g",
-      "nsfw": false
-    },
-    {
-      "en": "see-through curtains",
-      "zh": "透视窗帘",
-      "desc": "能透过看清后方人或物的半透明窗帘。",
-      "kw": "透明窗帘 / 薄纱窗帘 / 半透明窗帘 / 能看穿的窗帘 / 纱帘 / 窗帘 / transparent curtains / sheer curtains / translucent curtains",
-      "count": 1395,
       "rating": "g",
       "nsfw": false
     },
@@ -1304,15 +944,6 @@
       "desc": "医生和护士为病人提供治疗的医院",
       "kw": "病院 / 医疗机构 / 诊所 / 医院大楼 / 医院场景 / 建筑 / 场景 / 医疗 / 병원 / 醫院",
       "count": 1768,
-      "rating": "g",
-      "nsfw": false
-    },
-    {
-      "en": "mattress",
-      "zh": "床垫",
-      "desc": "铺在床上供人躺卧的厚软垫",
-      "kw": "床褥 / 床垫子 / 席梦思 / 厚床垫 / 弹簧床垫 / 软床垫 / 家具 / 床上用品 / マットレス",
-      "count": 604,
       "rating": "g",
       "nsfw": false
     },
@@ -1409,15 +1040,6 @@
       "desc": "住宅中用于休息和社交的房间",
       "kw": "起居室 / 客厅间 / 会客厅 / 休息室 / 堂屋 / 起居间 / 室内 / 家居",
       "count": 1383,
-      "rating": "g",
-      "nsfw": false
-    },
-    {
-      "en": "locker room",
-      "zh": "更衣室",
-      "desc": "设有大量储物柜、供人换衣的房间",
-      "kw": "带锁柜的更衣室 / 带储物柜的更衣室 / 锁柜间 / 更衣室（带储物柜） / 储物间更衣室 / 室内 / 场景 / ロッカールーム / 更衣室",
-      "count": 5426,
       "rating": "g",
       "nsfw": false
     },
@@ -1538,15 +1160,6 @@
       "nsfw": false
     },
     {
-      "en": "wardrobe",
-      "zh": "衣柜",
-      "desc": "存放衣物的可移动家具",
-      "kw": "衣橱 / 大衣柜 / 衣柜子 / 橱柜 / 储物柜 / 衣柜家具 / 衣橱柜 / 家具",
-      "count": 510,
-      "rating": "g",
-      "nsfw": false
-    },
-    {
       "en": "workshop",
       "zh": "工坊",
       "desc": "住宅内用于缝纫、绘画等手工活动的房间。",
@@ -1643,24 +1256,6 @@
       "nsfw": false
     },
     {
-      "en": "fireplace",
-      "zh": "壁炉",
-      "desc": "室内生火取暖的壁炉",
-      "kw": "火炉 / 暖炉 / 壁炉火 / 壁炉旁 / 家具 / 室内",
-      "count": 2936,
-      "rating": "g",
-      "nsfw": false
-    },
-    {
-      "en": "bed frame",
-      "zh": "床架",
-      "desc": "支撑床板的床架结构",
-      "kw": "床框 / 床骨架 / 床架结构 / 家具 / 床具",
-      "count": 741,
-      "rating": "g",
-      "nsfw": false
-    },
-    {
       "en": "moon gate",
       "zh": "月洞门",
       "desc": "中国、日本等地建筑中的圆形门洞",
@@ -1709,15 +1304,6 @@
       "kw": "夜总会 / 夜店俱乐部 / 夜总会夜店 / 迪厅 / 夜店酒吧 / 夜场 / 娱乐场所 / 夜生活 / club",
       "count": 359,
       "rating": "s",
-      "nsfw": false
-    },
-    {
-      "en": "bed sheet",
-      "zh": "床单",
-      "desc": "铺在床上的床单。",
-      "kw": "被单 / 床罩 / 床褥单 / 铺床单 / 床单布 / 床用布单 / 床单被单 / 床上用品 / sheet / bed sheets / bedsheet / bedsheets",
-      "count": 126600,
-      "rating": "g",
       "nsfw": false
     },
     {
@@ -1790,15 +1376,6 @@
       "nsfw": false
     },
     {
-      "en": "nightstand",
-      "zh": "床头柜",
-      "desc": "放在床边的小柜或小桌",
-      "kw": "床边柜 / 床头桌 / 床柜 / 夜桌 / 家具 / 室内 / night table / bedside table / ナイトテーブル",
-      "count": 1124,
-      "rating": "g",
-      "nsfw": false
-    },
-    {
       "en": "restaurant",
       "zh": "餐馆",
       "desc": "可以看菜单点单用餐的餐馆",
@@ -1811,87 +1388,6 @@
       "en": "hot spring",
       "zh": "温泉",
       "rating": "s",
-      "nsfw": false
-    },
-    {
-      "en": "pool table",
-      "zh": "台球桌",
-      "desc": "用于打台球或斯诺克的桌子，边缘有多个球袋供球杆击球后落入",
-      "kw": "家具 / 游戏桌",
-      "count": 932,
-      "rating": "g",
-      "nsfw": false
-    },
-    {
-      "en": "glass table",
-      "zh": "玻璃桌",
-      "desc": "桌面为玻璃、桌腿为金属或木料的桌子",
-      "kw": "玻璃桌子 / 玻璃茶几 / 玻璃台面桌 / 透明玻璃桌 / 玻璃台 / 家具 / 桌",
-      "count": 1012,
-      "rating": "g",
-      "nsfw": false
-    },
-    {
-      "en": "poker table",
-      "zh": "扑克桌",
-      "desc": "专门用于玩扑克的桌子。",
-      "kw": "赌桌 / 牌桌 / 扑克牌桌 / 家具",
-      "count": 1286,
-      "rating": "g",
-      "nsfw": false
-    },
-    {
-      "en": "round table",
-      "zh": "圆桌",
-      "desc": "桌面呈圆形的桌子",
-      "kw": "圆形桌子 / 圆台桌 / 环形桌 / 圆形餐桌 / 桌子 / 家具",
-      "count": 3068,
-      "rating": "g",
-      "nsfw": false
-    },
-    {
-      "en": "coffee table",
-      "zh": "茶几",
-      "desc": "摆在沙发前的矮桌茶几",
-      "kw": "咖啡桌 / 矮桌 / 沙发桌 / 客厅茶几 / 家具 / 桌类",
-      "count": 953,
-      "rating": "g",
-      "nsfw": false
-    },
-    {
-      "en": "wooden table",
-      "zh": "木桌",
-      "desc": "木头制成的桌子。",
-      "kw": "木桌子 / 木头桌子 / 木制桌子 / 原木桌 / 实木桌 / 木质桌 / 桌子 / 家具",
-      "count": 5119,
-      "rating": "g",
-      "nsfw": false
-    },
-    {
-      "en": "billiard table",
-      "zh": "台球桌",
-      "desc": "打台球用的球桌。",
-      "kw": "桌球台 / 撞球桌 / 台球台 / 桌球桌 / 花式台球桌 / 运动 / 球桌 / 台球用具 / billiards table / pool table / snooker table",
-      "count": 1087,
-      "rating": "g",
-      "nsfw": false
-    },
-    {
-      "en": "roulette table",
-      "zh": "轮盘赌桌",
-      "desc": "台面装有轮盘的赌桌",
-      "kw": "轮盘桌 / 轮盘赌台 / 轮盘赌桌子 / 轮盘台 / 赌场轮盘桌 / 转盘赌桌 / 赌场 / 赌博",
-      "count": 549,
-      "rating": "g",
-      "nsfw": false
-    },
-    {
-      "en": "casino card table",
-      "zh": "赌场牌桌",
-      "desc": "赌场中铺绿绒的牌桌，用于赌博游戏。",
-      "kw": "赌桌 / 牌桌 / 赌场赌桌 / 赌台 / 赌场赌台 / 绿绒赌桌 / 赌场 / 赌博道具",
-      "count": 668,
-      "rating": "g",
       "nsfw": false
     },
     {
@@ -1909,15 +1405,6 @@
       "desc": "窗户底部的水平窗台",
       "kw": "窗沿 / 窗台板 / 窗户台 / 飘窗台 / 窗边台 / 窗下台 / 窗框底边 / 建筑 / window sill / 窗辺 / 窓辺",
       "count": 1646,
-      "rating": "g",
-      "nsfw": false
-    },
-    {
-      "en": "piano bench",
-      "zh": "钢琴长凳",
-      "desc": "弹钢琴时坐的长凳。",
-      "kw": "琴凳 / 钢琴凳 / 钢琴长椅 / 演奏凳 / 家具 / 座椅",
-      "count": 864,
       "rating": "g",
       "nsfw": false
     },
@@ -1945,24 +1432,6 @@
       "desc": "监狱或警局内关押囚犯的房间",
       "kw": "监狱牢房 / 囚室 / 监室 / 拘留室 / 牢狱 / 监狱 / 室内 / jail cell / 独居房",
       "count": 1358,
-      "rating": "g",
-      "nsfw": false
-    },
-    {
-      "en": "school desk",
-      "zh": "课桌",
-      "desc": "学生在教室使用的书桌",
-      "kw": "学校课桌 / 学生课桌 / 书桌 / 教室课桌 / 学习桌 / 学生书桌 / 家具 / 学校机 / 机（学校） / 生徒用机 / 机(学校)",
-      "count": 26107,
-      "rating": "g",
-      "nsfw": false
-    },
-    {
-      "en": "ceiling fan",
-      "zh": "吊扇",
-      "desc": "悬挂在天花板上的电扇",
-      "kw": "吊顶风扇 / 天花板风扇 / 顶扇 / 悬挂式电扇 / 吊式风扇 / 家电 / 室内 / 天井扇 / シーリングファン",
-      "count": 521,
       "rating": "g",
       "nsfw": false
     },
@@ -1996,15 +1465,6 @@
       "desc": "拉动或推动的杠杆式长柄门把手。",
       "kw": "门把手 / 门柄 / 长柄门把手 / 杠杆式门把手 / 门把 / 门拉柄 / 门配件 / 五金",
       "count": 839,
-      "rating": "g",
-      "nsfw": false
-    },
-    {
-      "en": "shower head",
-      "zh": "淋浴喷头",
-      "desc": "淋浴用喷水装置",
-      "kw": "花洒 / 淋浴头 / 莲蓬头 / 喷淋头 / 淋浴花洒 / 淋浴莲蓬头 / 浴室喷头 / 卫浴用品",
-      "count": 5136,
       "rating": "g",
       "nsfw": false
     },
@@ -2211,29 +1671,11 @@
       "nsfw": true
     },
     {
-      "en": "toilet stall",
-      "zh": "厕所隔间",
-      "desc": "公共厕所中隔出单马桶的小隔间",
-      "kw": "卫生间隔间 / 洗手间隔间 / 公共厕所隔间 / 厕所单间 / 卫生间单间 / 厕所小隔间 / 厕所 / 场景 / restroom stall / stall (toilet) / トイレセックス",
-      "count": 1949,
-      "rating": "g",
-      "nsfw": false
-    },
-    {
       "en": "bowling alley",
       "zh": "保龄球馆",
       "desc": "设有球道的保龄球馆。",
       "kw": "保龄球场 / 保龄球场馆 / 保龄球室 / 保龄球厅 / 保龄球道 / 保龄球中心 / 娱乐场所 / 体育",
       "count": 145,
-      "rating": "g",
-      "nsfw": false
-    },
-    {
-      "en": "window blinds",
-      "zh": "百叶窗",
-      "desc": "由横向叶片组成的遮光百叶窗。",
-      "kw": "百叶窗帘 / 窗帘 / 百叶窗板 / 遮光百叶 / 窗百叶 / 家居 / blinds / ブラインド",
-      "count": 4052,
       "rating": "g",
       "nsfw": false
     },
@@ -2252,15 +1694,6 @@
       "desc": "竹制的屏风或窗帘",
       "kw": "竹帘 / 竹屏 / 竹制屏风 / 竹隔断 / 竹门帘 / 中国风 / 家具 / 屏风",
       "count": 560,
-      "rating": "g",
-      "nsfw": false
-    },
-    {
-      "en": "folding screen",
-      "zh": "折叠屏风",
-      "desc": "多扇铰链连接的折叠屏风",
-      "kw": "屏风 / 日式屏风 / 折屏 / 折叠式屏风 / 折叠屏风门 / 家具 / 中国风 / 古风 / japanese movable partition / 屏風",
-      "count": 735,
       "rating": "g",
       "nsfw": false
     },
@@ -2297,15 +1730,6 @@
       "desc": "水槽或浴室中排水的下水口",
       "kw": "下水口 / 下水道口 / 地漏 / 排水孔 / 排水沟口 / 水槽排水口 / 设施",
       "count": 818,
-      "rating": "g",
-      "nsfw": false
-    },
-    {
-      "en": "washing machine",
-      "zh": "洗衣机",
-      "desc": "用水和洗涤剂清洗衣物的家电",
-      "kw": "家电 / 家用电器 / 洗濯机 / 洗濯機 / 세탁기 / 洗衣機",
-      "count": 2543,
       "rating": "g",
       "nsfw": false
     },

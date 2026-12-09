@@ -6,7 +6,7 @@
   "level": 2,
   "order": 3,
   "file": "concept_meta_group/concept_meta_group_effect_element.json",
-  "updatedAt": "2026-12-02T06:01:47.914Z",
+  "updatedAt": "2026-12-08T12:55:07.580Z",
   "children": [],
   "tags": [
     {
@@ -143,6 +143,16 @@
       "count": 4102,
       "rating": "g",
       "nsfw": false
+    },
+    {
+      "en": "foam",
+      "zh": "泡沫",
+      "desc": "嘴边或饮料表面聚集的细密气泡",
+      "kw": "沫子,泡泡,气泡,效果",
+      "count": 1621,
+      "rating": "g",
+      "nsfw": false,
+      "isNew": true
     },
     {
       "en": "fume",
@@ -736,6 +746,16 @@
       "nsfw": false
     },
     {
+      "en": "digital dissolve",
+      "zh": "化成数据般消失",
+      "desc": "身体化成数据般方块消散的效果",
+      "kw": "数字化消散,数字溶解,数据溶解,数据化消失",
+      "count": 1165,
+      "rating": "g",
+      "nsfw": false,
+      "isNew": true
+    },
+    {
       "en": "falling feathers",
       "zh": "飘落的羽毛",
       "desc": "空中飘落的羽毛",
@@ -822,6 +842,14 @@
       "desc": "夜间沼泽附近出现的无源蓝绿色鬼火",
       "kw": "磷火 / 狐火 / 怪火 / 鬼火神话 / 鬼火传说 / 幽灵火 / 神秘 / 传说",
       "count": 694,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "swirl",
+      "zh": "漩涡特效",
+      "desc": "漩涡状图案或动态效果，常用于背景或眼睛。",
+      "count": 1395,
       "rating": "g",
       "nsfw": false
     }

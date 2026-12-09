@@ -1,0 +1,926 @@
+{
+  "id": "tableware",
+  "name": "餐具与器皿",
+  "icon": "🍽️",
+  "parentId": "props_group",
+  "level": 2,
+  "order": 2,
+  "file": "props_group/props_group_tableware.json",
+  "updatedAt": "2026-12-08T12:55:07.557Z",
+  "children": [],
+  "tags": [
+    {
+      "en": "can",
+      "zh": "罐",
+      "desc": "装饮料或罐头的圆柱形金属容器。",
+      "kw": "易拉罐 / 罐头 / 罐子 / 饮料罐 / 马口铁罐 / 容器 / 日常物品 / cans / 缶",
+      "count": 40543,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "soda can",
+      "zh": "汽水罐",
+      "desc": "装汽水或能量饮料的铝制或钢制罐",
+      "kw": "易拉罐 / 苏打水罐 / 汽水易拉罐 / 铝罐 / 饮料罐 / 饮料 / pop can",
+      "count": 6437,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "cup",
+      "zh": "杯子",
+      "desc": "饮用用容器。",
+      "kw": "水杯 / 茶杯 / 马克杯 / 咖啡杯 / 玻璃杯 / 饮料杯 / 饮具 / 容器 / cups / drinking cup / コップ / カップ",
+      "count": 272629,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "wine cup",
+      "zh": "酒杯",
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "coconut cup",
+      "zh": "椰子杯",
+      "desc": "用椰子壳当杯子或碗。",
+      "kw": "椰壳杯 / 椰子壳杯 / 椰子碗 / 椰壳碗 / 椰子容器 / 饮具 / 杯子",
+      "count": 594,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "fruit as cup",
+      "zh": "水果容器",
+      "desc": "掏空后当杯子或碗用的水果。",
+      "kw": "水果当容器 / 果壳杯 / 水果碗 / 水果杯 / 用水果做杯子 / 果皮杯 / 饮用容器 / 食物碗",
+      "count": 1293,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "steaming cup",
+      "zh": "冒热气的杯子",
+      "desc": "杯子冒出热气，表示内容物很烫。",
+      "kw": "热气腾腾的杯子 / 冒蒸汽的杯子 / 带热气的杯子 / 热饮杯 / 冒白气的杯子 / 饮料 / 热饮",
+      "count": 1352,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "disposable cup",
+      "zh": "一次性杯子",
+      "desc": "纸或塑料制的一次性杯子",
+      "kw": "一次性杯 / 纸杯 / 塑料杯 / 一次性水杯 / 抛弃式杯子 / 杯子 / 饮具 / paper cup / soda cup / plastic cup / 紙コップ",
+      "count": 26718,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "disposable coffee cup",
+      "zh": "一次性咖啡杯",
+      "desc": "带盖与隔热套的一次性咖啡杯",
+      "kw": "外带咖啡杯 / 纸咖啡杯 / 带盖咖啡杯 / 咖啡外带杯 / 一次性纸杯 / 隔热套咖啡杯 / 咖啡杯 / 杯子 / coffee cup",
+      "count": 6367,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "disposable ice cream cup",
+      "zh": "一次性冰淇淋杯",
+      "desc": "盛冰淇淋的一次性小杯",
+      "kw": "一次性雪糕杯 / 一次性冰激凌杯 / 一次性冰淇淋纸杯 / 一次性冰淇淋盒 / 一次性雪糕盒 / 一次性冰品杯 / 一次性冷饮杯 / 餐具",
+      "count": 682,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "jar",
+      "zh": "罐子",
+      "desc": "广口玻璃或陶制容器",
+      "kw": "玻璃罐 / 广口瓶 / 储存罐 / 密封罐 / 糖果罐 / 容器 / 物品",
+      "count": 8641,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "mug",
+      "zh": "马克杯（通用）",
+      "desc": "带柄的圆柱形高身杯，用来喝咖啡或啤酒。",
+      "kw": "带柄杯 / 圆筒杯 / 大杯 / 咖啡杯 / 啤酒杯 / 杯子 / 饮具 / マグカップ",
+      "count": 42800,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "beer mug",
+      "zh": "啤酒杯",
+      "desc": "有把手的大号啤酒杯",
+      "kw": "扎啤杯 / 带把手啤酒杯 / 大号啤酒杯 / 杯子 / 酒具 / ジョッキ",
+      "count": 10605,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "print mug",
+      "zh": "印花马克杯",
+      "desc": "印有图案的马克杯",
+      "kw": "图案马克杯 / 印刷马克杯 / 马克杯 / 印花杯 / 家居",
+      "count": 881,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "coffee mug",
+      "zh": "咖啡马克杯",
+      "desc": "装咖啡等热饮的带柄马克杯",
+      "kw": "咖啡杯 / 马克杯 / 带柄咖啡杯 / 咖啡陶瓷杯 / 咖啡杯具 / 热饮马克杯 / 杯子 / 饮具 / コーヒーカップ",
+      "count": 11490,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "bowl",
+      "zh": "饭碗",
+      "desc": "盛放食物或汤的凹形餐具",
+      "kw": "碗具 / 汤碗 / 大碗 / 食碗 / 圆碗 / 餐具 / 容器 / bowls / お椀 / 椀 / 丼",
+      "count": 44499,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "pet bowl",
+      "zh": "宠物碗",
+      "desc": "盛放宠物食物或水的碗。",
+      "kw": "宠物食盆 / 宠物饭碗 / 宠物食碗 / 宠物餐盘 / 宠物用品 / 碗 / dog bowl / food bowl / 饵皿",
+      "count": 2134,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "rice bowl",
+      "zh": "饭碗",
+      "desc": "盛单人份米饭的小碗",
+      "kw": "米饭碗 / 盛饭的碗 / 茶碗 / 汤饭碗 / 白饭碗 / 餐具 / 碗 / ricebowl / rice bowls / 茶わん / ちゃわん",
+      "count": 4228,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "fruit bowl",
+      "zh": "果盘",
+      "desc": "盛放多种水果的果盘",
+      "kw": "水果盘 / 水果碗 / 水果拼盘 / 什锦水果碗 / 水果钵 / 水果盆 / 餐具 / 水果",
+      "count": 449,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "sugar bowl",
+      "zh": "糖罐",
+      "desc": "配茶具存放砂糖或方糖的带盖小碗",
+      "kw": "砂糖罐 / 方糖罐 / 糖缸 / 带盖糖碗 / 糖盅 / 食物 / 容器 / 厨房用品",
+      "count": 289,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "fork",
+      "zh": "叉子",
+      "desc": "带齿的进食餐具叉子。",
+      "kw": "餐叉 / 叉 / 饭叉 / 西餐叉 / 食用叉 / 钢叉 / 餐具 / フォーク / 포크",
+      "count": 36506,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "menu",
+      "zh": "菜单",
+      "desc": "餐厅列出菜品和价格的菜单纸页",
+      "kw": "餐单 / 点菜单 / 菜单纸 / 价目表 / 菜单页 / 餐饮菜单 / 界面元素 / メニュー",
+      "count": 3921,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "tray",
+      "zh": "托盘",
+      "desc": "用于端送食物或物品的浅盘。",
+      "kw": "浅盘 / 端盘 / 餐盘 / 盘子 / 送餐托盘 / 器皿 / serving tray / platter / お盆",
+      "count": 53136,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "tiered tray",
+      "zh": "多层托盘",
+      "desc": "多层用于陈列和供应食物的托盘架",
+      "kw": "分层托盘 / 层叠托盘 / 下午茶托盘架 / 蛋糕架 / 托盘 / 餐具",
+      "count": 3091,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "glass",
+      "zh": "玻璃",
+      "desc": "以硅砂熔制、可做窗与器皿的材料",
+      "kw": "玻璃制品 / 玻璃材质 / 玻璃器皿 / 材质 / ガラス",
+      "count": 26325,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "shot glass",
+      "zh": "一口杯",
+      "desc": "用于盛放烈酒的小酒杯",
+      "kw": "小酒杯 / 烈酒杯 / 小酒盅 / 食物 / 酒杯 / 酒具 / 酒杯（小号）",
+      "count": 916,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "wine glass",
+      "zh": "高脚杯",
+      "desc": "带杯脚和圆杯身，用于喝葡萄酒的高脚杯",
+      "kw": "红酒杯 / 品酒杯 / 酒杯 / 葡萄酒高脚杯 / 酒用高脚杯 / 玻璃杯 / 酒具 / wineglass / ワイングラス",
+      "count": 22484,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "cocktail glass",
+      "zh": "鸡尾酒杯",
+      "desc": "长脚宽口锥形杯，常用于鸡尾酒。",
+      "kw": "马天尼杯 / 三角鸡尾酒杯 / 锥形鸡尾酒杯 / 高脚鸡尾酒杯 / V形杯 / 调酒杯 / 酒杯 / martini glass",
+      "count": 5107,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "drinking glass",
+      "zh": "玻璃杯",
+      "desc": "用于喝冷饮的玻璃杯",
+      "kw": "水杯 / 玻璃水杯 / 透明玻璃杯 / 冷水杯 / 饮料杯 / 杯子 / 饮具 / 玻璃器皿 / グラス",
+      "count": 59787,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "hurricane glass",
+      "zh": "飓风杯",
+      "desc": "高脚花瓶形、常用于调制鸡尾酒的酒杯。",
+      "kw": "高脚杯 / 鸡尾酒杯 / 飓风形玻璃杯 / 酒杯 / 调酒器具",
+      "count": 442,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "plate",
+      "zh": "盘子",
+      "desc": "盛放非流质食物的扁平餐具，多为圆形。",
+      "kw": "碟子 / 碟 / 盘 / 餐盘 / 菜盘 / 平盘 / 浅盘 / 圆盘 / plates / dish / 皿 / 접시",
+      "count": 69554,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "empty plate",
+      "zh": "空盘子",
+      "desc": "被吃空、没有食物的盘子",
+      "kw": "空盘 / 空碟子 / 空餐盘 / 盘子空了 / 餐具 / 盘子",
+      "count": 582,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "spoon",
+      "zh": "勺子",
+      "desc": "一端圆凹的进食餐具。",
+      "kw": "汤匙 / 调羹 / 匙子 / 汤勺 / 餐勺 / 饭勺 / 小勺 / 勺 / spoons / スプーン / 숟가락 / 匙",
+      "count": 36655,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "wooden spoon",
+      "zh": "木勺",
+      "desc": "木制的勺子，常用于备餐或一次性使用。",
+      "kw": "木勺子 / 木制勺子 / 木汤勺 / 木制汤匙 / 木汤匙 / 木制汤勺 / 厨具 / 工具",
+      "count": 823,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "ice cream spoon",
+      "zh": "冰淇淋勺",
+      "desc": "吃冰淇淋或圣代用的小勺",
+      "kw": "冰激凌勺 / 冰淇淋匙 / 吃冰淇淋的小勺 / 圣代勺 / 冰品勺 / 餐具 / 勺子",
+      "count": 723,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "bottle",
+      "zh": "玻璃瓶",
+      "desc": "细颈的瓶类容器。",
+      "kw": "瓶 / 水瓶 / 饮料瓶 / 塑料瓶 / 瓶罐 / 瓶装容器 / 容器 / bottles / ペットボトル",
+      "count": 103792,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "baby bottle",
+      "zh": "奶瓶",
+      "desc": "给婴儿喂奶用的瓶子。",
+      "kw": "宝宝奶瓶 / 新生儿奶瓶 / 婴儿哺乳瓶 / 奶壶 / 喂奶瓶 / 婴儿用品 / 容器 / 哺乳瓶 / ほにゅうびん",
+      "count": 1965,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "beer bottle",
+      "zh": "啤酒瓶",
+      "desc": "装啤酒的玻璃瓶",
+      "kw": "啤酒瓶子 / 玻璃啤酒瓶 / 酒瓶 / 玻璃瓶 / 饮品容器",
+      "count": 1649,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "milk bottle",
+      "zh": "牛奶瓶",
+      "desc": "用于装运牛奶的瓶子。",
+      "kw": "牛乳瓶 / 奶瓶 / 装奶瓶 / 鲜奶瓶 / 牛奶玻璃瓶 / 瓶子 / 饮料 / 牛乳ビン",
+      "count": 5261,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "pill bottle",
+      "zh": "药丸瓶",
+      "desc": "装药丸的小瓶，瓶口宽便于取用",
+      "kw": "药瓶 / 装药丸的瓶子 / 药片瓶 / 药瓶（药丸） / 药丸罐 / 药品容器 / 医疗用品 / 錠剤ビン",
+      "count": 777,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "sake bottle",
+      "zh": "清酒瓶",
+      "desc": "瓶颈较长的玻璃清酒瓶，区别于陶制德利",
+      "kw": "日本酒瓶 / 清酒玻璃瓶 / 一升瓶 / 日本清酒瓶 / 长颈清酒瓶 / 清酒壶 / 酒瓶 / 日本酒 / 酒瓶",
+      "count": 5458,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "soap bottle",
+      "zh": "皂液瓶",
+      "desc": "带按压泵头、装洗手液或洗发水等的瓶子",
+      "kw": "洗手液瓶 / 按压瓶 / 泵头瓶 / 沐浴露瓶 / 洗发水瓶 / 肥皂液瓶 / 洗手液瓶子 / 肥皂瓶",
+      "count": 1434,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "soda bottle",
+      "zh": "汽水瓶",
+      "desc": "装汽水的玻璃或塑料瓶，瓶颈细长",
+      "kw": "苏打水瓶 / 可乐瓶 / 玻璃汽水瓶 / 塑料汽水瓶 / 饮料瓶 / 容器 / coke bottle",
+      "count": 2476,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "wine bottle",
+      "zh": "葡萄酒瓶",
+      "desc": "盛装葡萄酒的玻璃瓶",
+      "kw": "红酒瓶 / 酒瓶 / 葡萄酒容器 / 容器 / 酒具",
+      "count": 9416,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "glass bottle",
+      "zh": "玻璃瓶",
+      "desc": "玻璃制成的瓶子",
+      "kw": "玻璃瓶子 / 玻璃罐 / 透明玻璃瓶 / 玻璃容器 / 容器 / 瓶子",
+      "count": 2577,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "water bottle",
+      "zh": "水瓶",
+      "desc": "看起来装有水的瓶子",
+      "kw": "水壶 / 水杯 / 饮用水瓶 / 便携水壶 / 瓶子 / 容器 / 水筒 / ウォーターボトル",
+      "count": 15950,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "corked bottle",
+      "zh": "软木塞瓶",
+      "desc": "塞着软木塞的瓶子",
+      "kw": "软木塞瓶子 / 木塞瓶 / 塞软木塞的瓶子 / 软木塞封口瓶 / 带软木塞的瓶 / 软木塞玻璃瓶 / 容器 / 瓶子",
+      "count": 531,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "lotion bottle",
+      "zh": "乳液瓶",
+      "desc": "装着乳液的瓶子",
+      "kw": "乳液瓶子 / 润肤露瓶 / 身体乳瓶 / 瓶子 / 化妆品",
+      "count": 3107,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "perfume bottle",
+      "zh": "香水瓶",
+      "desc": "装香水的小型喷雾瓶。",
+      "kw": "香水罐 / 香水喷雾瓶 / 香氛瓶 / 香精瓶 / 香水玻璃瓶 / 瓶子 / 化妆品 / 香水",
+      "count": 1945,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "plastic bottle",
+      "zh": "塑料瓶",
+      "desc": "塑料制成的瓶子",
+      "kw": "塑料瓶子 / 宝特瓶 / PET瓶 / 塑料罐 / 透明塑料瓶 / 瓶子 / 容器 / ペットボトル",
+      "count": 2287,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "shampoo bottle",
+      "zh": "洗发水瓶",
+      "desc": "装洗发水的瓶子",
+      "kw": "洗发精瓶 / 洗发露瓶 / 香波瓶 / 洗发水瓶子 / 日用品 / 瓶子 / 洗浴用品",
+      "count": 1184,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "squeeze bottle",
+      "zh": "挤压瓶",
+      "desc": "可挤压取用内容物的软塑料瓶。",
+      "kw": "挤压式瓶子 / 软塑料挤压瓶 / 挤瓶 / 挤压式塑料瓶 / 软瓶 / 挤压容器 / 手捏瓶 / 瓶子",
+      "count": 352,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "nail polish bottle",
+      "zh": "指甲油瓶",
+      "desc": "装指甲油的瓶子",
+      "kw": "指甲油瓶子 / 美甲瓶 / 甲油瓶 / 指彩瓶 / 指甲油瓶装 / 化妆品 / 瓶子",
+      "count": 989,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "dishes",
+      "zh": "餐具",
+      "desc": "碗、盘、杯等餐具的总称",
+      "kw": "碗盘 / 盘碗 / 碗碟 / 杯盘 / 器皿 / 餐具盘碗 / 盘子 / 厨具",
+      "count": 490,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "kettle",
+      "zh": "水壶",
+      "desc": "烧水用的金属壶，带盖、壶嘴和提手",
+      "kw": "开水壶 / 煮水壶 / 烧水用壶 / 壶 / 厨具 / 薬缶 / ヤカン / ケトル",
+      "count": 3351,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "napkin",
+      "zh": "餐巾",
+      "desc": "吃饭时用来擦手擦嘴的布或纸",
+      "kw": "餐巾纸 / 餐巾布 / 擦嘴巾 / 口布 / 餐具 / 生活用品",
+      "count": 2251,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "saucer",
+      "zh": "茶托",
+      "desc": "垫在茶杯下的小碟，可接住溢出的液体",
+      "kw": "茶杯碟 / 小碟 / 咖啡碟 / 杯碟 / 垫杯碟 / 杯托 / 茶盘",
+      "count": 14030,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "teacup",
+      "zh": "茶杯",
+      "desc": "带柄、用于喝茶的陶瓷杯",
+      "kw": "茶碗 / 带柄茶杯 / 瓷茶杯 / 茶盏 / 茶盅 / 喝茶杯 / 西式茶杯 / 杯子 / tea cup / teacups / ティーカップ",
+      "count": 45538,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "teapot",
+      "zh": "茶壶",
+      "desc": "有盖、壶嘴和把手，用于冲泡茶叶的容器",
+      "kw": "泡茶壶 / 紫砂壶 / 陶瓷茶壶 / 玻璃茶壶 / 小茶壶 / 食物 / 茶具 / 泡茶器 / tea pot / 急须 / ティーポット / 急須",
+      "count": 20867,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "long spout teapot",
+      "zh": "长嘴茶壶",
+      "count": 34,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "side handle teapot",
+      "zh": "侧把茶壶",
+      "desc": "把手在侧面与壶嘴成直角的茶壶",
+      "kw": "横柄茶壶 / 侧手柄茶壶 / 侧提茶壶 / 侧握茶壶 / 横把茶壶 / 茶具 / 中国风",
+      "count": 150,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "canteen",
+      "zh": "军用水壶",
+      "desc": "士兵或露营者携带的水壶",
+      "kw": "水壶 / 行军水壶 / 野外水壶 / 金属水壶 / 军用水瓶 / 容器 / 户外用品 / 饮水工具 / 军用水筒 / 水筒 / 軍用水筒",
+      "count": 1041,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "chalice",
+      "zh": "圣杯",
+      "desc": "带高足和杯座的精美酒杯，常用于宗教或仪式场合。",
+      "kw": "高脚杯 / 圣餐杯 / 金杯 / 银杯 / 仪式杯 / 带座酒杯 / 圣爵 / 杯子 / goblet / grail",
+      "count": 2064,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "thermos",
+      "zh": "保温瓶",
+      "desc": "能长时间保持液体温度的保温容器",
+      "kw": "保温杯 / 热水瓶 / 暖水瓶 / 保温壶 / 暖瓶 / 保温水壶 / 容器 / 日常用品 / 魔法瓶 / 魔法びん",
+      "count": 1740,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "menu board",
+      "zh": "菜单板",
+      "desc": "立在店门口的菜单招牌",
+      "kw": "菜单招牌 / 菜单看板 / 菜单立牌 / 黑板菜单 / 手写菜单板 / 餐牌 / 菜单牌 / 招牌",
+      "count": 1552,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "lunchbox",
+      "zh": "便当盒",
+      "desc": "装午餐食物的小盒子，与日式便当略有不同。",
+      "kw": "饭盒 / 餐盒 / 午餐便当盒 / 盒饭盒 / 便当箱子 / 容器 / 食物 / lunch box / 弁当箱",
+      "count": 689,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "chopsticks",
+      "zh": "筷子",
+      "desc": "亚洲常用的两根成对的进食工具。",
+      "kw": "筷 / 筷子一双 / 竹筷 / 木筷 / 筷子餐具 / 餐具 / 亚洲文化 / chopstick / 箸",
+      "count": 34522,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "coffee pot",
+      "zh": "咖啡壶",
+      "desc": "用于盛装或倒出咖啡的咖啡壶",
+      "kw": "咖啡水壶 / 咖啡冲泡壶 / 咖啡器皿 / 咖啡罐 / 咖啡壶具 / 咖啡壶子 / 厨具 / 容器 / コーヒーポット",
+      "count": 1379,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "plate stack",
+      "zh": "叠放的盘子",
+      "desc": "多个空盘子叠放在一起的一摞",
+      "kw": "盘子叠放 / 一摞盘子 / 叠盘子 / 盘子摞 / 盘子堆叠 / 餐盘堆 / 一叠盘子 / 盘子叠",
+      "count": 698,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "choko (cup)",
+      "zh": "猪口杯",
+      "desc": "喝清酒用的小杯。",
+      "kw": "猪口 / 清酒杯 / 日本酒杯 / 小清酒杯 / 日式小酒杯 / 酒杯 / 杯具 / sake cup",
+      "count": 3618,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "salt shaker",
+      "zh": "盐罐",
+      "desc": "用来撒盐的调味瓶",
+      "kw": "撒盐器 / 盐调味瓶 / 食盐瓶 / 撒盐瓶 / 调料盐瓶 / 厨具 / 调味品",
+      "count": 702,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "pepper shaker",
+      "zh": "胡椒瓶",
+      "desc": "撒胡椒粉用的带孔调味瓶",
+      "kw": "胡椒罐 / 胡椒调料瓶 / 胡椒粉瓶 / 黑胡椒瓶 / 胡椒撒粉瓶 / 胡椒摇瓶 / 厨具 / 调味",
+      "count": 350,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "drinking straw",
+      "zh": "吸管",
+      "desc": "用于吸取饮料的细管",
+      "kw": "饮料吸管 / 喝饮料吸管 / 吸管杯 / 细吸管 / 饮用工具 / straw (drinking) / ストロー",
+      "count": 44949,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "jug (bottle)",
+      "zh": "窄口水罐",
+      "desc": "窄口、用于倒饮料的大壶；区别于乳房标签",
+      "kw": "壶 / 水壶 / 窄口壶 / 带柄壶 / 大肚壶 / 大水罐 / 容器 / 瓶子 / jug",
+      "count": 1146,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "coffee maker",
+      "zh": "咖啡机",
+      "desc": "用于冲泡咖啡的机器",
+      "kw": "咖啡壶 / 咖啡冲煮器 / 煮咖啡机 / 滴滤咖啡机 / 咖啡泡制器 / 家电 / 厨房用品 / coffee maker (object) / コーヒーメーカー / コーヒーサイフォン / パーコレータ",
+      "count": 808,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "tea strainer",
+      "zh": "茶滤",
+      "count": 27,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "teapot warmer",
+      "zh": "茶壶保温罩",
+      "count": 18,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "champagne flute",
+      "zh": "香槟杯",
+      "desc": "细长杯身的香槟杯",
+      "kw": "香槟酒杯 / 细长香槟杯 / 笛形香槟杯 / 香槟水晶杯 / 细高脚杯 / 香槟笛 / 香槟高脚杯 / 酒杯",
+      "count": 5186,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "pitcher (container)",
+      "zh": "水罐",
+      "desc": "带把手和大开口、用于倒出饮品的水罐",
+      "kw": "水壶 / 大水罐 / 带柄水罐 / 饮料罐 / 倒水罐 / 水差 / 容器 / 厨具 / pitcher / 水差し",
+      "count": 1364,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "pot",
+      "zh": "汤锅",
+      "desc": "模糊标签，建议使用更具体的标签如烹饪锅或花盆。",
+      "kw": "锅 / 厨具 / 容器",
+      "count": 3305,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "cooking pot",
+      "zh": "烹饪锅",
+      "desc": "用于煮炖的深锅",
+      "kw": "煮锅 / 炖锅 / 汤锅 / 深锅 / 锅 / 厨具 / 炊具 / 烹饪用具 / pot (cooking) / 鍋",
+      "count": 4934,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "wok",
+      "zh": "炒锅",
+      "desc": "圆底的中式炒锅，用于翻炒烹饪。",
+      "kw": "中华锅 / 中式炒锅 / 镬 / 铁锅 / 圆底锅 / 炒菜锅 / 广东镬 / 厨具 / 鑊 / 炒鍋 / 中華鍋",
+      "count": 1146,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "ladle",
+      "zh": "长柄勺",
+      "desc": "舀取液体的长柄勺",
+      "kw": "汤勺 / 舀勺 / 大汤勺 / 杓子 / 汤瓢 / 厨具 / おたま",
+      "count": 8570,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "tongs",
+      "zh": "夹子",
+      "desc": "两根长臂相连的夹取工具，如食品夹、火钳",
+      "kw": "钳子 / 长柄钳 / 火钳 / 食品夹 / 烧烤夹 / 火夹 / 食物夹 / トング / 火ばさみ",
+      "count": 1992,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "whisk",
+      "zh": "打蛋器",
+      "desc": "由金属丝圈制成的厨房打蛋工具。",
+      "kw": "蛋抽 / 搅拌器 / 手动打蛋器 / 钢丝打蛋器 / 打蛋帚 / 搅蛋器 / 厨具 / 厨房用品 / eggbeater / ホイッパー / 泡立て器",
+      "count": 4467,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "spatula",
+      "zh": "锅铲",
+      "desc": "用于翻面或盛取食物的平头厨房用具。",
+      "kw": "锅铲子 / 煎铲 / 平头铲 / 炒菜铲 / 铲子 / 厨具 / 厨房用品 / へら / フライ返し",
+      "count": 5058,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "serving spatula",
+      "zh": "蛋糕铲",
+      "count": 15,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "toaster",
+      "zh": "烤面包机",
+      "desc": "烤面包片用的小型电器。",
+      "kw": "面包机 / 吐司机 / 多士炉 / 烤土司机 / 面包烘烤器 / 厨房电器 / 家电 / トースター",
+      "count": 396,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "cauldron",
+      "zh": "大釜",
+      "desc": "架在火上加热的大金属锅",
+      "kw": "大铁锅 / 坩埚 / 巫婆锅 / 魔法锅 / 煮锅 / 厨具 / 大鍋",
+      "count": 1546,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "frying pan",
+      "zh": "平底锅",
+      "desc": "平底用于煎炒食物的锅",
+      "kw": "煎锅 / 煎盘 / 平底煎锅 / 平底炒锅 / 煎锅子 / 厨具 / 炊具 / cooking pan / skillet / フライパン / 프라이팬",
+      "count": 6800,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "microwave",
+      "zh": "微波炉",
+      "desc": "利用微波加热食物的电器",
+      "kw": "微波烤箱 / 微波加热器 / 家电 / 厨房用品 / 電子レンジ",
+      "count": 1352,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "hot plate",
+      "zh": "电热盘",
+      "desc": "小型便携电热板，可加热食物或烧水。",
+      "kw": "电炉 / 电热炉 / 便携电炉 / 加热板 / 小型电炉",
+      "count": 59,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "sizzler plate",
+      "zh": "铁板烧盘",
+      "desc": "上桌前加热的铸铁铁板烧餐盘，常配木托",
+      "kw": "铁板餐盘 / 滋滋盘 / 热铁板盘 / 铁板托盘 / 铁板烧餐盘 / 铸铁铁板烧盘",
+      "count": 83,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "rolling pin",
+      "zh": "擀面杖",
+      "desc": "把面团擀平的圆柱形擀面杖",
+      "kw": "擀面棍 / 擀面棒 / 面棍 / 面杖 / 擀面柱 / 撖面杖 / 厨具 / 工具 / 面棒 / 麺棒 / めんぼう / 밀방망이",
+      "count": 500,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "mixing bowl",
+      "zh": "搅拌碗",
+      "desc": "烹饪时用于搅拌食材的碗",
+      "kw": "拌料盆 / 料理碗 / 混合碗 / 搅拌盆 / 打蛋盆 / 调拌碗 / 厨具 / 容器",
+      "count": 2854,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "rice cooker",
+      "zh": "电饭煲",
+      "desc": "能自动煮饭的电饭锅",
+      "kw": "电锅 / 饭锅 / 煮饭锅 / 电锅子 / 电子锅 / 厨具 / 家电 / 炊饭器 / 炊飯器",
+      "count": 652,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "butter knife",
+      "zh": "黄油刀",
+      "desc": "用于涂抹黄油的钝刃刀。",
+      "kw": "奶油刀 / 抹黄油刀 / 涂黄油刀 / 餐刀 / 厨具 / 刀具",
+      "count": 441,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "utensil rack",
+      "zh": "厨具架",
+      "desc": "挂放汤勺锅铲等厨具的壁挂架。",
+      "kw": "厨房器具架 / 锅铲架 / 挂厨具架 / 壁挂厨具架 / 厨具挂架 / 餐具架 / 厨房用具",
+      "count": 104,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "cutting board",
+      "zh": "砧板",
+      "desc": "切食材用的砧板",
+      "kw": "菜板 / 案板 / 切菜板 / 厨具 / 厨房 / chopping board / まな板",
+      "count": 2528,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "measuring cup",
+      "zh": "量杯",
+      "desc": "侧面印有刻度、用于准确量取食材或液体的杯子。",
+      "kw": "计量杯 / 刻度量杯 / 量米杯 / 测量杯 / 厨房量杯 / 带刻度的杯子 / 厨具 / 容器 / 計量カップ",
+      "count": 222,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "chinese spoon",
+      "zh": "散莲花",
+      "desc": "短柄深勺的中式汤匙，又称调羹",
+      "kw": "中国汤匙 / 调羹 / 汤勺 / 中式勺子 / 中国勺子 / 瓷汤匙 / 短柄汤匙 / 散莲华 / 散蓮華 / 調羹 / レンゲ(食器)",
+      "count": 259,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "mandoline (utensil)",
+      "zh": "切片刨丝器",
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "ice cream scoop (utensil)",
+      "zh": "冰淇淋勺",
+      "desc": "挖取冰淇淋球用的半球形勺具",
+      "kw": "冰淇淋挖勺 / 冰激凌勺 / 雪糕勺 / 挖冰淇淋勺 / 冰淇淋球勺 / 冰激凌挖球器 / 冰淇淋杓 / 冰淇淋勺(器具) / ice cream scoop",
+      "count": 111,
+      "rating": "g",
+      "nsfw": false
+    }
+  ]
+}

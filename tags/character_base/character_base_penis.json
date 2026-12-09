@@ -1,12 +1,12 @@
 {
   "id": "penis",
-  "name": "男性私密部位",
+  "name": "雄性私密部位",
   "icon": "🍆",
   "parentId": "character_base",
   "level": 2,
-  "order": 20,
+  "order": 22,
   "file": "character_base/character_base_penis.json",
-  "updatedAt": "2026-12-02T06:01:47.836Z",
+  "updatedAt": "2026-12-09T04:35:48.758Z",
   "children": [],
   "tags": [
     {

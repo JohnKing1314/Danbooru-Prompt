@@ -1,0 +1,2379 @@
+{
+  "id": "hats",
+  "name": "帽子与头盔",
+  "icon": "🎩",
+  "parentId": "outfit_group",
+  "level": 2,
+  "order": 10,
+  "file": "outfit_group/outfit_group_hats.json",
+  "updatedAt": "2026-12-09T04:42:33.136Z",
+  "children": [],
+  "tags": [
+    {
+      "en": "cap",
+      "zh": "鸭舌帽",
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "mao cap",
+      "zh": "解放帽",
+      "count": 32,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "mob cap",
+      "zh": "女仆帽",
+      "desc": "18-19世纪已婚女性室内戴的圆形褶边软帽",
+      "kw": "莫布帽 / 褶边软帽 / 室内软帽 / 荷叶边帽 / 布软帽 / 女式软帽 / 褶边女帽 / 暴民帽 / pillowhat / pillow hat / 睡帽 / モブキャップ",
+      "count": 110795,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "flat cap",
+      "zh": "鸭舌帽",
+      "desc": "帽顶扁平、帽檐短硬的软帽",
+      "kw": "平顶鸭舌帽 / 猎帽 / 报童帽 / 司机帽 / 八角帽 / 帽子 / 头饰",
+      "count": 16010,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "swim cap",
+      "zh": "泳帽",
+      "desc": "游泳时戴在头上保持头发干燥并减少阻力的帽子。",
+      "kw": "游泳帽 / 防水泳帽 / 硅胶泳帽 / 布泳帽 / 泳池帽 / 水泳帽 / 防水帽 / swimming cap / swimcap / 水泳帽 / スイムキャップ",
+      "count": 1696,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "dunce cap",
+      "zh": "笨蛋帽",
+      "count": 32,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "field cap",
+      "zh": "野战帽",
+      "desc": "带硬帽檐、帽顶平的军用巡逻帽",
+      "kw": "巡逻帽 / 军用巡逻帽 / 作训帽 / 平顶军帽 / 帽子 / 军帽 / patrol cap / パトロールキャップ",
+      "count": 521,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "nurse cap",
+      "zh": "护士帽",
+      "desc": "女护士佩戴的帽子，有时带十字标记。",
+      "kw": "护士帽子 / 护理帽 / 护士头饰 / 白衣天使帽 / 护士帽饰 / 医护帽 / 帽子 / 医护 / nurse hat / ナースキャップ",
+      "count": 36034,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "shako cap",
+      "zh": "高筒军帽",
+      "desc": "带帽檐的高筒圆筒军帽",
+      "kw": "高顶军帽 / 高筒帽 / 沙科帽 / 沙克帽 / 夏科帽 / 高顶圆筒军帽 / 高筒军礼帽 / 长筒军帽 / 军帽（高顶） / シャコー帽",
+      "count": 5597,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "visor cap",
+      "zh": "遮阳帽",
+      "desc": "仅由帽檐和头带组成的无顶遮阳帽。",
+      "kw": "帽檐帽 / 太阳帽 / 空顶帽 / 遮阳帽舌 / 帽子 / サンバイザー",
+      "count": 40255,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "jester cap",
+      "zh": "小丑帽",
+      "desc": "带多个尖角和小铃铛的小丑帽",
+      "kw": "弄臣帽 / 小丑帽子 / 滑稽帽 / 带铃铛的尖角帽 / 帽子 / 服饰 / jester hat",
+      "count": 12425,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "peaked cap",
+      "zh": "大檐帽",
+      "desc": "军警等制服搭配的带檐帽",
+      "kw": "大盖帽 / 军帽 / 警帽 / 制服帽 / 带檐帽 / 官帽 / 军官帽 / 大檐军帽 / 军警帽 / かんぼう",
+      "count": 62014,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "shower cap",
+      "zh": "浴帽",
+      "desc": "洗澡时防止头发淋湿的帽子。",
+      "kw": "沐浴帽 / 防水浴帽 / 洗发浴帽 / 塑料浴帽 / 淋浴帽 / 洗澡帽",
+      "count": 59,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "aviator cap",
+      "zh": "飞行员帽",
+      "desc": "飞行员/车手戴的带耳罩皮帽",
+      "kw": "飞行帽 / 航空帽 / 皮飞行帽 / 带耳罩皮帽 / 飞行员皮帽 / 飞行皮帽 / 航空皮帽 / 护耳皮帽 / 飛行帽",
+      "count": 1442,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "newsboy cap",
+      "zh": "报童帽",
+      "desc": "前面有短硬帽檐、顶部圆鼓的报童帽，别与贝雷帽混淆",
+      "kw": "八角帽 / 司机帽 / 出租司机帽 / 的士帽 / 报童八角帽 / 帽子 / 头饰 / cabbie hat",
+      "count": 29002,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "baseball cap",
+      "zh": "棒球帽",
+      "desc": "带长帽檐、后部可调节的棒球帽",
+      "kw": "鸭舌帽 / 棒球鸭舌帽 / 弯檐棒球帽 / 平檐棒球帽 / 运动棒球帽 / 棒球遮阳帽 / 帽子 / 头饰 / 野球帽",
+      "count": 73633,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "bearskin cap",
+      "zh": "熊皮帽",
+      "desc": "仪仗队戴的高筒熊皮帽。",
+      "kw": "熊皮高帽 / 高筒熊皮帽 / 皇家卫队熊皮帽 / 礼仪熊皮帽",
+      "count": 58,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "garrison cap",
+      "zh": "船形帽",
+      "desc": "两侧直、顶部向后斜折的折叠式军帽，形似船。",
+      "kw": "军便帽 / 军营帽 / 侧边帽 / 折叠军帽 / 船型帽 / 船形军帽 / 军帽 / 帽子 / pilotka / ギャリソンキャップ",
+      "count": 15145,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "phrygian cap",
+      "zh": "弗里吉亚帽",
+      "desc": "顶部向前垂的软质无檐弗里吉亚帽",
+      "kw": "自由帽 / 弗里吉亚软帽 / 弗吉尼亚帽 / 红帽子 / 帽子 / 历史服饰 / 自由象征",
+      "count": 1197,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "m43 field cap",
+      "zh": "M43野战帽",
+      "desc": "二战德军使用的M43型野战帽。",
+      "kw": "M43军帽 / 德军M43帽 / M43野战便帽 / M43战斗帽 / M43山地帽 / M43制式帽",
+      "count": 66,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "mini shako cap",
+      "zh": "迷你军帽",
+      "desc": "形状像筒形军帽Shako的迷你帽子",
+      "kw": "迷你筒形军帽 / 迷你沙科帽 / 迷你高筒军帽 / 小Shako帽 / 迷你shako帽 / 帽子 / 军帽",
+      "count": 284,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "female service cap",
+      "zh": "女性大檐帽",
+      "desc": "组织配发的女性制服帽，常为无檐或翻边样式。",
+      "kw": "女式服务帽 / 女用制帽 / 女兵帽 / 无檐女帽 / 乘务员帽 / 帽子 / 军帽",
+      "count": 1291,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "red visor cap",
+      "zh": "红色大檐帽",
+      "desc": "颜色为红色的大檐帽",
+      "kw": "红色遮阳帽 / 红大檐帽 / 红色鸭舌帽 / 红鸭舌帽 / 帽子 / 头饰",
+      "count": 1077,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "yellow visor cap",
+      "zh": "黄色遮阳帽",
+      "desc": "带帽檐和额前遮板的黄色遮阳帽",
+      "kw": "黄色空顶帽 / 黄色太阳帽 / 黄色运动遮阳帽 / 黄色帽檐帽 / 遮阳帽",
+      "count": 1549,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "hat",
+      "zh": "帽子",
+      "desc": "戴在头上的帽子类服饰",
+      "kw": "帽 / 帽子类 / 戴帽 / 帽饰 / 帽具 / 帽类 / 头上帽 / 头饰 / 头饰 / 裸帽子",
+      "count": 1741557,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "cat hat",
+      "zh": "猫耳帽",
+      "desc": "带猫耳或整只猫造型的帽子。",
+      "kw": "猫咪帽子 / 猫造型帽子 / 带猫耳的帽子 / 猫耳 / 帽子 / cathat",
+      "count": 6655,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "dog hat",
+      "zh": "狗头帽",
+      "desc": "做成狗头造型的帽子",
+      "kw": "狗帽 / 狗狗帽 / 狗头造型帽 / 小狗帽子 / 动物帽子 / 头饰",
+      "count": 197,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "eel hat",
+      "zh": "鳗鱼帽",
+      "desc": "一顶蓬松的帽子，外观酷似鳗鱼的脸部，音街蜜娜总是戴着它。",
+      "kw": "帽子 / 头饰",
+      "count": 618,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "fez hat",
+      "zh": "土耳其毯帽",
+      "desc": "圆筒形带流苏的无檐帽，常见为红色。",
+      "kw": "菲斯帽 / 土耳其帽 / 非斯帽 / 带流苏圆帽 / 帽子 / 中东风",
+      "count": 245,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "fox hat",
+      "zh": "狐狸帽",
+      "desc": "狐狸造型的动物帽",
+      "kw": "狐狸耳朵帽 / 狐狸造型帽 / 狐耳帽子 / 狐狸动物帽 / 狐帽 / 帽子 / 动物帽",
+      "count": 560,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "fur hat",
+      "zh": "皮草帽",
+      "desc": "整体由毛皮制成的帽子，常关联俄罗斯风格。",
+      "kw": "毛皮帽子 / 皮帽 / 裘皮帽 / 毛绒帽 / 帽子 / 毛帽",
+      "count": 9343,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "sun hat",
+      "zh": "遮阳帽",
+      "desc": "宽檐帽，用于遮挡阳光",
+      "kw": "太阳帽 / 宽檐帽 / 遮阳草帽 / 防晒帽 / 大檐帽 / 遮阳礼帽 / 帽子 / 头饰 / sunhat / 锷広帽 / 锷広帽子",
+      "count": 43662,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "top hat",
+      "zh": "高礼帽",
+      "desc": "维多利亚时代流行的高顶礼帽，常见于上流社会或魔术师。",
+      "kw": "礼帽 / 高帽 / 大礼帽 / 魔术帽 / 高顶帽 / 帽子 / 西方风 / tophat / magician hat / シルクハット",
+      "count": 49035,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "ayam hat",
+      "zh": "额掩",
+      "count": 10,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "bear hat",
+      "zh": "熊帽",
+      "desc": "熊造型的帽子",
+      "kw": "熊帽子 / 小熊帽 / 熊造型帽子 / 熊耳帽 / 帽子 / 动物帽",
+      "count": 541,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "bowl hat",
+      "zh": "碗帽",
+      "desc": "把碗扣在头上当帽子，常见于少名针妙丸",
+      "kw": "碗帽子 / 碗扣头 / 头顶碗 / 用碗当帽子 / 倒扣的碗帽子 / 圆顶帽 / 帽子",
+      "count": 2906,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "chef hat",
+      "zh": "厨师帽",
+      "desc": "厨师戴的白色高帽。",
+      "kw": "厨帽 / 主厨帽 / 厨师高帽 / 白色高帽 / 料理帽 / 帽子 / 厨师 / コック帽",
+      "count": 7776,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "guan hat",
+      "zh": "冠帽",
+      "desc": "汉服及中式古风头饰中的冠",
+      "kw": "头冠 / 发冠 / 中式冠 / 汉服冠 / 古风头冠 / 冠饰 / 束发冠 / 官帽 / 冠",
+      "count": 527,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "hard hat",
+      "zh": "安全帽",
+      "desc": "工地使用的强化塑料安全帽，常见黄色带绿条纹。",
+      "kw": "工程帽 / 施工安全帽 / 建筑安全帽 / 工地帽 / 防护帽 / 硬质安全帽 / 安全头盔 / 帽子 / construction helmet / safety helmet / hardhat / ハードハット",
+      "count": 2195,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "knit hat",
+      "zh": "针织帽",
+      "desc": "羊毛织成的保暖针织帽。",
+      "kw": "毛线帽 / 编织帽 / 针织便帽 / 保暖针织帽 / 羊毛帽 / 毛线针织帽 / 帽子 / 头饰 / ニット帽 / 비니",
+      "count": 1097,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "mini hat",
+      "zh": "迷你帽",
+      "desc": "尺寸过小、主要作为发饰佩戴的帽子。",
+      "kw": "微型帽 / 小号帽子 / 迷你小帽 / 袖珍帽 / 小帽子 / 装饰小帽 / 发饰帽 / 迷你帽子 / tiny hat / minihat",
+      "count": 39726,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "rice hat",
+      "zh": "斗笠",
+      "desc": "亚洲稻农传统戴的圆锥形草帽。",
+      "kw": "草帽 / 竹笠 / 雨笠 / 稻草木帽 / 尖顶草帽 / 菅笠 / 帽子 / 亚洲风",
+      "count": 1614,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "wolf hat",
+      "zh": "狼帽",
+      "desc": "外形像狼的帽子",
+      "kw": "狼形帽 / 狼造型帽子 / 狼耳帽 / 灰狼帽 / 头饰 / 帽子 / 动物帽",
+      "count": 167,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "large hat",
+      "zh": "大帽子",
+      "desc": "明显大于头部的帽子",
+      "kw": "大帽 / 超大帽子 / 巨型帽子 / 大号帽子 / 帽子 / 头饰 / big hat",
+      "count": 8419,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "party hat",
+      "zh": "派对帽",
+      "desc": "生日聚会常戴的小圆锥形帽子。",
+      "kw": "生日帽 / 聚会帽 / 派对帽子 / 生日派对帽 / 尖顶帽 / 圆锥纸帽 / 彩帽 / 帽子 / party hats / birthday hat",
+      "count": 5711,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "plaid hat",
+      "zh": "格子帽",
+      "desc": "带格纹图案的帽子",
+      "kw": "格子花纹帽 / 格纹帽 / 苏格兰格帽 / 花格帽 / 方格帽 / 帽子 / 格纹",
+      "count": 4301,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "print hat",
+      "zh": "印花帽子",
+      "desc": "带有特定印花图案的帽子。",
+      "kw": "印花帽 / 图案帽子 / 花帽子 / 印花头饰 / 花帽 / 图案帽 / 帽子",
+      "count": 1175,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "santa hat",
+      "zh": "圣诞帽",
+      "desc": "红色白毛边尖顶帽，顶端有白色绒球。",
+      "kw": "圣诞帽子 / 圣诞老人帽 / 圣诞节帽 / 红色圣诞帽 / 圣诞红帽 / 圣诞 / 节日 / 帽子 / stocking cap / christmas hat / サンタ帽",
+      "count": 49191,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "straw hat",
+      "zh": "草帽",
+      "desc": "完全用稻草编成的帽子。",
+      "kw": "稻草帽 / 麦秆帽 / 麦草帽 / 草编帽 / 草笠 / 草帽子 / 帽子 / 乡村 / 麦わら帽子",
+      "count": 34941,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "tokin hat",
+      "zh": "头襟帽",
+      "desc": "山伏或天狗戴在额头上的小箱形帽",
+      "kw": "头襟 / 顶巾 / 小帽 / 山伏头帽 / 头巾帽 / 头饰 / 帽子 / tokin / 頭襟 / ときん",
+      "count": 47824,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "tulip hat",
+      "zh": "郁金香帽",
+      "desc": "形似郁金香的无檐帽，由竖条拼接而成。",
+      "kw": "郁金香帽子 / 郁金香形帽 / 郁金香无檐帽 / 帽子 / 头饰",
+      "count": 1839,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "whale hat",
+      "zh": "鲸鱼帽",
+      "desc": "鲸鱼造型的动物帽。",
+      "kw": "鲸鱼造型帽子 / 鲸鱼头套 / 鲸鱼帽子 / 帽子 / 头饰 / 动物帽",
+      "count": 845,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "witch hat",
+      "zh": "女巫帽",
+      "desc": "女巫常戴的尖顶宽檐帽，多为黑色。",
+      "kw": "魔女帽 / 魔法帽 / 尖顶帽 / 大尖帽 / 黑色尖顶帽 / 巫婆帽 / 小魔女帽 / witches hat / witchhat / brimmed wizard hat / 巫女帽",
+      "count": 140741,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "animal hat",
+      "zh": "动物帽",
+      "desc": "形似动物头部的帽子，如猫帽、兔帽。",
+      "kw": "动物帽子 / 兽耳帽 / 动物头帽 / 仿动物帽 / 动物头套帽 / 动物造型帽子 / 帽子 / 头饰",
+      "count": 20278,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "boater hat",
+      "zh": "平顶草帽",
+      "desc": "平顶平檐、帽冠系缎带的硬草帽",
+      "kw": "划船帽 / 康康帽 / 平顶硬草帽 / 船工帽 / 水手草帽 / 平顶草编帽 / 硬草帽 / 帽子 / カンカン帽",
+      "count": 2444,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "boonie hat",
+      "zh": "奔尼帽",
+      "desc": "热带军用宽檐帽，类似渔夫帽但帽檐更硬。",
+      "kw": "丛林帽 / 圆边帽 / 宽檐军帽 / 布尼帽 / 波尼帽 / 热带军帽 / 帽子 / 军帽 / ブーニーハット",
+      "count": 303,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "bowler hat",
+      "zh": "圆顶硬礼帽",
+      "desc": "圆顶卷边硬礼帽，19世纪起源于英国。",
+      "kw": "圆顶礼帽 / 波乐帽 / 保龄帽 / 卷边圆顶礼帽 / 山高帽 / 礼帽 / 帽子",
+      "count": 1957,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "bucket hat",
+      "zh": "渔夫帽",
+      "desc": "宽而下垂帽檐的软棉帽，常用于钓鱼",
+      "kw": "水桶帽 / 盆帽 / 桶帽 / 垂檐帽 / 宽檐渔夫帽 / 钓鱼帽 / 帽子 / 头饰",
+      "count": 3957,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "cloche hat",
+      "zh": "钟形帽",
+      "desc": "20世纪20年代流行的钟形紧贴帽。",
+      "kw": "钟型帽 / 克洛什帽 / 贴身钟帽 / 复古钟形帽 / 1920年代钟形帽 / 帽子 / 复古帽",
+      "count": 125,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "cowboy hat",
+      "zh": "牛仔帽",
+      "desc": "牛仔戴的宽檐帽",
+      "kw": "西部帽 / 牛仔宽檐帽 / 德州帽 / 十加仑帽 / 牛仔礼帽 / 宽檐牛仔帽 / 头饰 / 帽子 / テンガロンハット",
+      "count": 14066,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "horned hat",
+      "zh": "角帽",
+      "desc": "设计上带角的帽子。",
+      "kw": "带角帽子 / 带角的帽子 / 有角帽 / 带角帽 / 角饰帽 / 帽子带角 / 有角帽子 / 帽子 / hat horns",
+      "count": 1435,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "pirate hat",
+      "zh": "海盗帽",
+      "desc": "海盗常戴、正面带骷髅标志的双角或三角帽",
+      "kw": "海贼帽 / 海盗船长帽 / 海贼帽子 / 海盗三角帽 / 海盗 / 帽子 / 海賊帽子",
+      "count": 8542,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "pointy hat",
+      "zh": "尖顶帽",
+      "desc": "泛指各种顶部尖锐的帽子，如女巫帽、小丑帽等。",
+      "kw": "帽子 / 魔幻",
+      "count": 559,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "police hat",
+      "zh": "警帽",
+      "desc": "警察戴的帽子，通常为带警徽的蓝色大檐帽",
+      "kw": "警察帽子 / 警官帽 / 大檐帽 / 警察大檐帽 / 警便帽 / 警察帽 / 帽子 / 警服配件",
+      "count": 6863,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "rabbit hat",
+      "zh": "兔耳帽",
+      "desc": "兔子造型的动物帽子。",
+      "kw": "兔子帽子 / 兔帽 / 兔子造型帽 / 小兔帽 / 帽子 / 头饰 / 动物主题 / bunny hat",
+      "count": 1677,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "sailor hat",
+      "zh": "水手帽",
+      "desc": "海军水手戴的无檐平顶帽，常带舰名飘带。",
+      "kw": "水兵帽 / 海军帽 / 平顶水手帽 / 海员帽 / 水手无檐帽 / 帽子 / 海军 / sailor cap",
+      "count": 22899,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "school hat",
+      "zh": "通学帽",
+      "desc": "日本学童上下学戴的帽子，通常为黄色。",
+      "kw": "学童帽 / 小学生帽 / 幼稚园帽 / 幼儿园帽 / 黄色安全帽 / 学生帽 / 帽子 / 校服 / kindergarten hat",
+      "count": 4471,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "unworn hat",
+      "zh": "未佩戴的帽子",
+      "desc": "画面中有帽子但当前没有被角色戴着。",
+      "kw": "摘下的帽子 / 没戴的帽子 / 脱下的帽子 / 拿在手里的帽子 / 不戴的帽子 / 没戴着的帽子 / 帽子 / 道具 / hat off / hat removed",
+      "count": 36913,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "winged hat",
+      "zh": "有翼帽",
+      "desc": "附有翅膀的帽子",
+      "kw": "带翅膀的帽子 / 翅膀帽子 / 翼帽 / 长翅膀的帽子 / 带翼帽 / 飞翼帽 / 翅膀帽 / 有翼帽子",
+      "count": 4551,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "wizard hat",
+      "zh": "巫师帽",
+      "desc": "无檐细长锥形的魔法师帽子",
+      "kw": "魔法师帽 / 无檐巫师帽 / 尖顶法师帽 / 法帽 / 帽子 / 魔法 / 奇幻 / brimless witch hat",
+      "count": 7663,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "zhuang hat",
+      "zh": "壮族头饰",
+      "desc": "中国壮族传统的布制头饰，有拱形、三角等样式。",
+      "kw": "壮帽 / 壮族帽子 / 壮族传统头饰 / 壮家头饰 / 壮族布帽 / 中国风 / 民族风 / 头饰",
+      "count": 211,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "conical hat",
+      "zh": "圆锥形尖帽",
+      "desc": "无檐的圆锥形尖帽",
+      "kw": "圆锥帽 / 尖顶帽 / 锥形帽 / 斗笠 / 圆锥形帽子 / 亚洲风 / 帽子",
+      "count": 898,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "frilled hat",
+      "zh": "荷叶边帽子",
+      "desc": "带有荷叶边或褶边装饰的帽子。",
+      "kw": "花边帽 / 荷叶边帽 / 褶边帽 / 花边帽子 / 带荷叶边的帽子 / 褶边装饰帽 / 帽子 / 头饰",
+      "count": 12101,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "penguin hat",
+      "zh": "企鹅帽",
+      "desc": "企鹅造型的帽子",
+      "kw": "企鹅帽子 / 企鹅造型帽 / 企鹅头套 / 企鹅头帽 / 企鹅帽兜 / 企鹅帽饰 / 帽子 / 动物帽",
+      "count": 380,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "picture hat",
+      "zh": "宽边仕女帽",
+      "desc": "装饰华丽、宽檐的女式帽子",
+      "kw": "宽檐女帽 / 华丽宽檐帽 / 花式宽檐帽 / 装饰宽檐帽 / 宽檐装饰帽 / 帽子 / 头饰 / 宽檐帽 / gainsborough hat",
+      "count": 417,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "pillbox hat",
+      "zh": "药盒帽",
+      "desc": "平顶、无帽檐的圆形小帽，多为女性佩戴。",
+      "kw": "药盒帽子 / 药盒型小帽 / 平顶无檐帽 / 无檐圆帽 / 平顶小圆帽 / 帽子 / 复古帽 / ピルボックス帽",
+      "count": 5400,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "porkpie hat",
+      "zh": "平顶圆帽",
+      "desc": "平顶、帽檐微微上卷的猪肉派帽",
+      "kw": "猪肉派帽 / 猪扒帽 / 平顶卷边帽 / 卷边平顶帽 / 爵士帽 / 平顶帽 / 帽子 / 复古",
+      "count": 4310,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "pumpkin hat",
+      "zh": "南瓜帽",
+      "desc": "仿南瓜造型的帽子，也可为南瓜头套",
+      "kw": "南瓜帽子 / 南瓜头套 / 南瓜头盔 / 南瓜造型帽 / 杰克南瓜帽 / 帽子 / 万圣节",
+      "count": 1307,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "shampoo hat",
+      "zh": "洗发帽",
+      "desc": "洗澡时戴的挡水挡洗发水的带檐帽",
+      "kw": "洗发水帽 / 洗发挡帽 / 儿童洗头帽 / 洗头保护帽 / 洗头挡水帽 / 洗头浴帽 / 洗发护耳帽 / シャンプーハット",
+      "count": 245,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "striped hat",
+      "zh": "条纹帽",
+      "desc": "带条纹图案的帽子",
+      "kw": "条纹帽子 / 横纹帽 / 条子帽 / 帽子 / 条纹 / 头饰",
+      "count": 1387,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "campaign hat",
+      "zh": "宽檐平顶军帽",
+      "desc": "帽冠四角对称捏褶的宽檐毡帽",
+      "kw": "宽边毡帽 / 蒙大拿帽 / 骑警帽 / 游骑兵帽 / 护林员帽 / 四角凹顶帽",
+      "count": 72,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "cavalier hat",
+      "zh": "骑士帽",
+      "desc": "带大羽毛、可折边的宽檐帽",
+      "kw": "火枪手帽 / 火枪手宽檐帽 / 羽毛宽檐帽 / 骑士宽檐帽 / 17世纪骑士帽 / 帽子 / 头饰 / 骑士风格",
+      "count": 551,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "eggshell hat",
+      "zh": "蛋壳帽",
+      "desc": "蛋壳造型的帽子",
+      "kw": "蛋壳造型帽 / 蛋壳头饰 / 帽子 / 头饰",
+      "count": 220,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "military hat",
+      "zh": "军帽",
+      "desc": "军服配套的帽子，不含头盔",
+      "kw": "军用帽子 / 军人帽 / 军事帽 / 部队帽 / 帽子 / 军事 / military cap / 軍帽",
+      "count": 33564,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "mini top hat",
+      "zh": "迷你礼帽",
+      "desc": "尺寸小巧的高顶礼帽，常见于洛丽塔等风格。",
+      "kw": "小礼帽 / 小高帽 / 微型高顶帽 / 迷你高帽 / 小顶帽 / 迷你大礼帽 / 袖珍高顶帽 / mini tophat / tiny top hat",
+      "count": 15196,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "mushroom hat",
+      "zh": "蘑菇帽",
+      "desc": "仿照蘑菇伞盖造型的帽子",
+      "kw": "蘑菇帽子 / 蘑菇造型帽 / 蘑菇头帽 / 菌菇帽 / 帽子 / 奇幻",
+      "count": 589,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "sideways hat",
+      "zh": "侧戴帽子",
+      "desc": "将帽子转向侧面佩戴，区别于帽子戴在头侧边。",
+      "kw": "帽子侧戴 / 斜戴帽子 / 歪戴帽 / 侧戴帽 / 帽子歪戴 / 偏戴帽子 / 斜帽 / 歪戴帽子",
+      "count": 1973,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "backwards hat",
+      "zh": "反戴帽子",
+      "desc": "反着戴的帽子，多为棒球帽",
+      "kw": "反扣帽子 / 帽子反戴 / 反扣帽 / 后戴帽 / 棒球帽反戴 / 反戴棒球帽 / 帽子朝后戴 / 帽子 / cap backwards / hat backwards",
+      "count": 9169,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "checkered hat",
+      "zh": "棋盘格帽子",
+      "desc": "带棋盘格图案的帽子",
+      "kw": "格子帽 / 棋盘格帽 / 方格帽 / 花格帽 / 格纹帽子 / 棋盘图案帽子",
+      "count": 601,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "deviruchi hat",
+      "zh": "恶魔波利帽",
+      "desc": "《仙境传说》中带两只高耳的深色豆帽",
+      "kw": "小恶魔帽 / 恶魔帽 / RO小恶魔帽子 / 仙境传说小恶魔帽子 / 小恶魔头饰 / 恶魔小帽 / 德维露奇帽子 / 帽子",
+      "count": 184,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "dixie cup hat",
+      "zh": "水兵帽",
+      "desc": "美国海军水兵戴的白色翻边帽。",
+      "kw": "水手帽 / 海军帽 / 白色水兵帽 / 翻边水兵帽 / 帽子 / 军帽 / 海军",
+      "count": 3113,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "mini chef hat",
+      "zh": "迷你厨师帽",
+      "desc": "尺寸较小的厨师帽",
+      "kw": "小厨师帽 / 迷你厨帽 / 小型厨师帽 / 厨师小帽 / 短厨师帽 / 儿童厨师帽 / 帽子 / 厨师帽",
+      "count": 1155,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "multiple hats",
+      "zh": "多顶帽子",
+      "desc": "角色同时戴多顶帽子或帽子与其他头饰叠加。",
+      "kw": "多重帽子 / 叠戴帽子 / 戴多顶帽 / 帽子叠戴 / 多顶头饰 / 戴好几顶帽子 / 帽子加头饰 / 双层帽子",
+      "count": 1188,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "camouflage hat",
+      "zh": "迷彩帽",
+      "desc": "迷彩图案的帽子。",
+      "kw": "迷彩帽子 / 迷彩鸭舌帽 / 迷彩军帽 / 迷彩渔夫帽 / 丛林迷彩帽 / 迷彩头帽 / 迷彩棒球帽 / 迷彩图案帽",
+      "count": 1066,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "mini santa hat",
+      "zh": "迷你圣诞帽",
+      "desc": "尺寸较小的圣诞帽",
+      "kw": "小圣诞帽 / 迷你圣诞老人帽 / 小型圣诞帽 / 圣诞小帽 / 圣诞帽 / 节日 / tiny santa hat",
+      "count": 429,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "mini witch hat",
+      "zh": "迷你魔女帽",
+      "desc": "形状像女巫帽的迷你帽子",
+      "kw": "小女巫帽 / 迷你巫婆帽 / 女巫小帽 / 迷你巫师帽 / 小型女巫帽 / 魔女帽 / 帽子",
+      "count": 991,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "food-themed hat",
+      "zh": "食物造型帽子",
+      "desc": "外形像食物的帽子，如汉堡帽、蛋糕帽",
+      "kw": "食品帽子 / 食物主题帽子 / 美食帽子 / 食物形状帽子 / 食品造型帽子 / 食物造型帽 / 食品主题帽 / 食物帽",
+      "count": 599,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "flat top chef hat",
+      "zh": "平顶厨师帽",
+      "desc": "顶部被压平的厨师帽",
+      "kw": "平顶厨帽 / 平顶主厨帽 / 扁顶厨师帽 / 方顶厨师帽 / 平顶白色厨师帽 / 平顶高帽 / 厨师帽 / 帽子",
+      "count": 436,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "flight attendant hat",
+      "zh": "空乘帽",
+      "desc": "女性空乘佩戴的圆顶折檐制服帽",
+      "kw": "空乘制服帽 / 空姐制服帽 / 航空服务员帽 / 飞行服务员帽 / 客舱乘务员帽 / 空乘人员帽 / 头饰",
+      "count": 115,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "donald duck sailor hat",
+      "zh": "唐老鸭水手帽",
+      "desc": "美国海军水手戴的扁平帽，因唐老鸭常戴而得名",
+      "kw": "唐老鸭海军帽 / 美式水手帽 / 唐老鸭帽 / 美式水兵帽 / 美国海军水手帽",
+      "count": 50,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "nontraditional witch hat",
+      "zh": "非传统巫师帽",
+      "desc": "外形怪异的巫师帽，如蜡烛形或活体帽",
+      "kw": "异形巫师帽 / 怪异巫师帽 / 特殊巫师帽 / 另类巫师帽 / 非传统魔女帽 / 非标准女巫帽",
+      "count": 864,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "penguin hat (mawaru penguindrum)",
+      "zh": "企鹅帽（回转企鹅罐）",
+      "desc": "出自《回转企鹅罐》的企鹅帽",
+      "kw": "企鹅帽 / 回转企鹅罐企鹅帽 / 企鹅帽子 / 回转企鹅罐 / 水晶公主",
+      "count": 546,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "red hat",
+      "zh": "红帽子",
+      "desc": "戴在头上的红色帽子",
+      "kw": "红帽 / 红色礼帽 / 红色帽饰 / 红色鸭舌帽 / 帽子 / 头饰",
+      "count": 91164,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "aqua hat",
+      "zh": "水蓝色帽子",
+      "desc": "水色（蓝绿色）的帽子",
+      "kw": "水色帽 / 蓝绿色帽子 / 水绿色帽子 / 浅蓝绿色帽子 / 浅青色帽子 / 碧色帽子 / 青绿色帽子 / 水色系帽子",
+      "count": 3260,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "blue hat",
+      "zh": "蓝色帽子",
+      "desc": "颜色为蓝色的帽子。",
+      "kw": "蓝帽子 / 蓝帽 / 蓝色帽 / 帽子 / 头饰",
+      "count": 84369,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "grey hat",
+      "zh": "灰帽子",
+      "desc": "颜色为灰色的帽子",
+      "kw": "灰色帽 / 灰帽 / 帽子 / 头饰",
+      "count": 17569,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "pink hat",
+      "zh": "粉色帽子",
+      "desc": "戴在头上的粉色帽子",
+      "kw": "粉红帽子 / 粉帽 / 粉色帽 / 粉红帽 / 粉红色帽子 / 帽子 / 头饰",
+      "count": 31223,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "black hat",
+      "zh": "黑帽",
+      "desc": "黑色的帽子。",
+      "kw": "黑色帽子 / 黑色帽 / 帽子 / 头饰",
+      "count": 262106,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "brown hat",
+      "zh": "棕色帽子",
+      "desc": "棕色帽子，各种款式的统称",
+      "kw": "棕帽 / 棕色帽 / 咖啡色帽 / 茶色帽 / 褐色帽子 / 帽子 / 头饰",
+      "count": 48368,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "green hat",
+      "zh": "绿色帽子",
+      "desc": "呈绿色的帽子。",
+      "kw": "绿帽子 / 绿帽 / 绿色帽 / 绿色头帽 / 帽子 / 头饰",
+      "count": 43221,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "white hat",
+      "zh": "白帽子",
+      "desc": "颜色为白色的帽子",
+      "kw": "白帽 / 白色帽 / 白色鸭舌帽 / 帽子 / 头饰",
+      "count": 180262,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "orange hat",
+      "zh": "橙色帽子",
+      "desc": "颜色为橙色的帽子",
+      "kw": "橘色帽子 / 橙色的帽子 / 橙色帽 / 橘色帽 / 帽子",
+      "count": 8389,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "purple hat",
+      "zh": "紫色帽子",
+      "desc": "紫色帽子，泛指戴在头上的各类帽型",
+      "kw": "紫帽 / 紫色帽 / 紫帽子 / 帽子 / 头饰",
+      "count": 26272,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "yellow hat",
+      "zh": "黄色帽子",
+      "desc": "各种款式的黄色帽子。",
+      "kw": "黄帽 / 黄色帽 / 黄颜色帽 / 黄色遮阳帽 / 黄色鸭舌帽 / 黄帽子 / 帽子 / 黄色",
+      "count": 13117,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "two-tone hat",
+      "zh": "双色帽子",
+      "desc": "由两种基本颜色构成的帽子。",
+      "kw": "两色帽子 / 双色调帽子 / 二色帽子 / 双色帽 / 帽子 / 头饰",
+      "count": 2962,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "multicolored hat",
+      "zh": "多色帽子",
+      "desc": "有多种颜色的帽子。",
+      "kw": "多色帽 / 彩色帽子 / 杂色帽子 / 多彩帽 / 帽子 / 头饰",
+      "count": 2792,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "coif",
+      "zh": "紧贴帽",
+      "desc": "中世纪男女皆戴的紧贴头帽",
+      "kw": "贴头帽 / 软帽 / 科伊夫帽 / 中世纪软帽 / 紧身头巾 / 头饰 / 中世纪",
+      "count": 3746,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "cowl",
+      "zh": "连帽斗篷",
+      "desc": "带兜帽的斗篷或披风",
+      "kw": "风帽 / 兜帽披风 / 连帽披肩 / 僧侣兜帽 / 领巾兜帽 / 兜帽 / 服装",
+      "count": 848,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "helm",
+      "zh": "全罩式头盔",
+      "desc": "中世纪完全包裹头部的骑士头盔",
+      "kw": "中世纪全盔 / 骑士头盔 / 桶盔 / 全封闭头盔 / 全盔 / 舵 / 船舵 / 航海设备 / 兜 / ヘルム / フルフェイスヘルム",
+      "count": 4886,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "kettle helm",
+      "zh": "锅盔头盔",
+      "desc": "带帽檐的锅形铁盔。",
+      "kw": "壶盔 / 锅形盔 / 战争帽盔 / 宽檐盔 / 水壶铁盔 / 锅盔 / 头盔 / 盔甲",
+      "count": 191,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "hood",
+      "zh": "兜帽",
+      "desc": "覆盖头颈的兜帽，可连接或独立",
+      "kw": "帽兜 / 头罩 / 连帽 / 风帽 / 帽子兜 / 兜头帽 / 套头帽 / 帽子 / 头巾 / 頭巾 / 후드 / フード",
+      "count": 455875,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "cat hood",
+      "zh": "猫耳兜帽",
+      "desc": "带有猫耳装饰的兜帽。",
+      "kw": "猫耳帽 / 猫耳连帽 / 猫耳卫衣帽 / 猫耳帽衫 / 猫耳头罩 / 带猫耳的兜帽 / 猫咪兜帽 / 猫耳连帽衫 / cathood / 猫耳パーカー / 猫耳フード / 猫フード",
+      "count": 7974,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "dog hood",
+      "zh": "狗耳兜帽",
+      "desc": "带假狗耳的兜帽",
+      "kw": "狗兜帽 / 犬耳兜帽 / 狗连帽 / 狗耳帽子 / 狗头兜帽 / 兜帽 / 头饰 / 动物",
+      "count": 565,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "bear hood",
+      "zh": "熊兜帽",
+      "desc": "带有熊耳造型的动物兜帽。",
+      "kw": "熊耳兜帽 / 熊帽子 / 熊造型兜帽 / 熊头帽 / 兜帽 / 头饰 / 动物",
+      "count": 1365,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "orca hood",
+      "zh": "虎鲸头套",
+      "desc": "仿照虎鲸头部造型的兜帽",
+      "kw": "虎鲸兜帽 / 虎鲸帽子 / 逆戟鲸头套 / 杀人鲸头套 / 帽子 / 头饰 / 动物主题",
+      "count": 1019,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "wolf hood",
+      "zh": "狼耳兜帽",
+      "desc": "带假狼耳的动物兜帽",
+      "kw": "狼耳帽 / 狼兜帽 / 狼耳连帽衫 / 狼造型兜帽 / 狼头兜帽 / 兜帽 / 头饰 / 动物",
+      "count": 582,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "panda hood",
+      "zh": "熊猫兜帽",
+      "desc": "带有熊猫耳朵或熊猫脸部特征的兜帽。",
+      "kw": "熊猫头套 / 熊猫帽 / 熊猫连帽衫 / 熊猫帽子 / 熊猫造型兜帽 / 熊猫耳兜帽 / 熊猫外套帽 / 熊猫连帽卫衣帽",
+      "count": 1190,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "shark hood",
+      "zh": "鲨鱼连帽",
+      "desc": "做成鲨鱼样子的连帽。",
+      "kw": "鲨鱼帽 / 鲨鱼头套 / 鲨鱼兜帽 / 鲨鱼造型帽 / 兜帽 / 帽子",
+      "count": 3441,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "animal hood",
+      "zh": "动物兜帽",
+      "desc": "模仿动物的兜帽。",
+      "kw": "动物连帽 / 动物连帽衫 / 动物帽子 / 兽耳兜帽 / 动物样式兜帽 / 动物风帽 / 兜帽 / 帽子 / 动物的兜帽",
+      "count": 34563,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "horned hood",
+      "zh": "带角兜帽",
+      "desc": "帽顶带角的兜帽",
+      "kw": "角兜帽 / 有角兜帽 / 长角兜帽 / 恶魔角兜帽 / 角帽 / 兽角兜帽 / 角罩 / 兜帽",
+      "count": 1300,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "rabbit hood",
+      "zh": "兔子兜帽",
+      "desc": "带假兔耳的动物兜帽。",
+      "kw": "兔耳兜帽 / 兔耳帽 / 兔儿兜帽 / 兔子帽子 / 兔耳连帽衫 / 兔耳连帽 / 毛绒兔耳帽 / 兜帽 / bunny hood / rabbit-ear hood / bunny-ear hood",
+      "count": 5685,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "bondage hood",
+      "zh": "束缚头罩",
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "penguin hood",
+      "zh": "企鹅兜帽",
+      "desc": "模仿企鹅的动物兜帽",
+      "kw": "企鹅帽子 / 企鹅头套 / 企鹅连帽 / 企鹅造型兜帽 / 企鹅帽 / 头饰 / 动物主题",
+      "count": 1434,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "detached hood",
+      "zh": "独立兜帽",
+      "desc": "不与衣身相连、独立存在的兜帽。",
+      "kw": "分离兜帽 / 单独兜帽 / 可拆卸兜帽 / 独立帽兜 / 无衣身兜帽 / 单独头套 / 脱卸式兜帽 / 服装",
+      "count": 1371,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "character hood",
+      "zh": "角色兜帽",
+      "desc": "模仿其他角色造型的兜帽",
+      "kw": "角色造型兜帽 / 角色连帽 / 卡通角色兜帽 / 动漫角色兜帽 / 角色帽兜 / 服装附件 / 角色模仿 / 兜帽造型",
+      "count": 1019,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "animal ear hood",
+      "zh": "兽耳兜帽",
+      "desc": "带假兽耳的兜帽",
+      "kw": "动物耳帽子 / 兽耳连帽衫 / 兽耳帽 / 兽耳头套 / 兜帽 / 兽耳",
+      "count": 4122,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "fur-trimmed hood",
+      "zh": "毛皮镶边兜帽",
+      "desc": "边缘带有毛皮装饰的兜帽。",
+      "kw": "毛边兜帽 / 毛皮滚边兜帽 / 毛领兜帽 / 毛绒边兜帽 / 饰毛兜帽 / 毛皮饰边风帽 / 毛边风帽 / 皮草边兜帽",
+      "count": 7309,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "horns through hood",
+      "zh": "角穿过兜帽",
+      "desc": "戴着兜帽时角穿过兜帽",
+      "kw": "角穿过头套 / 角穿出头套 / 角从兜帽穿出 / 兜帽顶角 / 角顶破兜帽 / 穿过兜帽的角 / 幻想 / 兜帽 / antlers through hood",
+      "count": 548,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "red hood",
+      "zh": "红色兜帽",
+      "desc": "红色兜帽，常与衣服分离或异色",
+      "kw": "红帽 / 红色连帽 / 红色帽兜 / 红斗篷 / 童话 / 服装 / 斗篷",
+      "count": 4934,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "blue hood",
+      "zh": "蓝色兜帽",
+      "desc": "罩住头部的蓝色兜帽。",
+      "kw": "蓝色头套 / 蓝色帽子兜帽 / 蓝兜帽 / 蓝色连帽 / 蓝色帽兜 / 兜帽 / 头饰 / 服装",
+      "count": 2897,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "grey hood",
+      "zh": "灰色兜帽",
+      "desc": "灰色兜帽，常指衣物上的帽子。",
+      "kw": "灰色头套 / 灰色连帽 / 灰兜帽 / 灰色风帽 / 兜帽 / 头饰",
+      "count": 679,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "pink hood",
+      "zh": "粉色兜帽",
+      "desc": "连在衣上的粉色兜帽",
+      "kw": "粉红兜帽 / 粉色头兜 / 粉色连衣帽 / 粉红帽 / 粉色帽子 / 粉色头套 / 粉红头兜 / 兜帽",
+      "count": 745,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "black hood",
+      "zh": "黑色头套",
+      "desc": "罩住头部的黑色兜帽或头套",
+      "kw": "黑色兜帽 / 黑兜帽 / 黑色头罩 / 黑头罩 / 黑头套 / 兜帽 / 头饰",
+      "count": 5022,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "brown hood",
+      "zh": "棕色兜帽",
+      "desc": "连在衣领上罩住头的棕色兜帽。",
+      "kw": "棕色头罩 / 棕色连衣帽 / 棕色风帽 / 兜帽 / 服装 / 棕色",
+      "count": 676,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "green hood",
+      "zh": "绿色兜帽",
+      "desc": "呈绿色的兜帽，可能覆盖头部。",
+      "kw": "绿兜帽 / 绿色头套 / 绿色帽兜 / 绿色连帽 / 绿帽衫兜帽 / 绿色兜头帽 / 绿色风帽 / 头饰",
+      "count": 1343,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "white hood",
+      "zh": "白色兜帽",
+      "desc": "白色的罩住头部的兜帽或头套。",
+      "kw": "白兜帽 / 白色头套 / 白头套 / 白色头罩 / 白头罩 / 白色连帽 / 兜帽 / 头饰",
+      "count": 4580,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "purple hood",
+      "zh": "紫色兜帽",
+      "desc": "罩住头部的紫色兜帽或风帽。",
+      "kw": "紫色头套 / 紫色风帽 / 紫兜帽 / 紫色连帽 / 紫色帽兜 / 紫头套 / 紫色连衣帽 / 服装",
+      "count": 1088,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "yellow hood",
+      "zh": "黄色兜帽",
+      "desc": "连在衣物上、可罩住头部的黄色兜帽",
+      "kw": "黄兜帽 / 黄色帽兜 / 黄色连帽 / 黄色风帽 / 黄色头罩 / 兜帽 / 帽子 / 头饰",
+      "count": 838,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "kepi",
+      "zh": "平顶军帽",
+      "desc": "带帽檐的平顶圆筒军帽，常见于法国军队",
+      "kw": "法式军帽 / 平顶圆筒军帽 / 法国军帽 / 凯皮 / 圆筒军帽 / 军帽 / 帽子 / ケピ帽 / ケピ",
+      "count": 3142,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "beret",
+      "zh": "贝雷帽",
+      "desc": "扁平圆顶无帽檐的软帽。",
+      "kw": "贝雷 / 画家帽 / 法兰西帽 / 扁帽 / 军帽 / 帽子 / 头饰 / ベレー",
+      "count": 154700,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "futou",
+      "zh": "幞头",
+      "desc": "中国古代带两翅的黑色官帽幞头。",
+      "kw": "幞头帽 / 折上巾 / 展脚幞头 / 幞头巾 / 唐幞头 / 中国风 / 古装 / 头饰",
+      "count": 209,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "hijab",
+      "zh": "希贾布",
+      "desc": "伊斯兰女性遮盖头发的头巾，不遮面部。",
+      "kw": "穆斯林头巾 / 回教头巾 / 盖头 / 头巾 / 希贾伯 / 希贾布 (穆斯林头巾) / 伊斯兰风格 / ヒジャーブ / ヒジャブ",
+      "count": 861,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "mitre",
+      "zh": "主教冠",
+      "desc": "基督教主教、枢机等佩戴的高尖礼帽",
+      "kw": "主教帽 / 司教冠 / 高尖礼帽 / 天主教主教帽 / 帽子 / 宗教服饰 / ミトラ(冠)",
+      "count": 1800,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "beanie",
+      "zh": "毛线帽",
+      "desc": "贴合头部的无檐针织帽，常见翻边款式。",
+      "kw": "冷帽 / 绒线帽 / 无檐帽 / 无檐针织帽 / 毛线便帽 / 包头帽 / 保暖帽 / tuque / toque",
+      "count": 37040,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "earflap beanie",
+      "zh": "护耳针织帽",
+      "desc": "两侧带护耳片的毛线帽",
+      "kw": "护耳帽 / 带护耳帽 / 耳片毛线帽 / 耳罩帽 / 毛线护耳帽 / 帽子 / 冬季帽",
+      "count": 785,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "pom pom beanie",
+      "zh": "绒球毛线帽",
+      "desc": "顶部带绒球的毛线帽",
+      "kw": "毛球帽 / 毛线球帽 / 顶部带绒球的帽子 / 绒球帽 / 毛球针织帽 / 球球帽 / 针织帽 / 冬季帽 / bobblehat",
+      "count": 2390,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "bonnet",
+      "zh": "系带软帽",
+      "desc": "无檐、以系带固定在下巴的软帽",
+      "kw": "婴儿帽 / 软帽 / 波奈特 / 无檐软帽 / 娃娃帽 / 童帽 / 遮阳软帽 / ボンネット",
+      "count": 21095,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "frilled bonnet",
+      "zh": "褶皱软帽",
+      "desc": "带荷叶边的系带软帽",
+      "kw": "荷叶边软帽 / 花边软帽 / 褶边软帽 / 蕾丝软帽 / 褶皱系带帽 / 软帽 / 头饰 / ruffled bonnet",
+      "count": 1270,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "red bonnet",
+      "zh": "红色软帽",
+      "desc": "红色的系带软帽。",
+      "kw": "红色系带软帽 / 红邦尼帽 / 红色系带帽 / 红软帽 / 软帽 / 帽子 / 头饰",
+      "count": 979,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "black bonnet",
+      "zh": "黑色软帽",
+      "desc": "用系带固定在下巴的黑色软帽",
+      "kw": "黑色系带软帽 / 黑色软边帽 / 黑色娃娃帽 / 黑色邦妮帽 / 软帽 / 帽子 / 配饰",
+      "count": 1839,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "green bonnet",
+      "zh": "绿色软帽",
+      "desc": "绿色的系带软帽",
+      "kw": "绿色系带软帽 / 绿色婴儿帽 / 绿色童帽 / 绿色遮阳帽 / 绿色无边软帽 / 帽子 / 头饰",
+      "count": 1038,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "white bonnet",
+      "zh": "白色软帽",
+      "desc": "系带于下颌的白色软帽",
+      "kw": "白色系带帽 / 白色童帽 / 白色娃娃帽 / 白色布帽 / 白色婴儿帽 / 白色系带软帽 / 帽子 / 头饰",
+      "count": 2557,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "fedora",
+      "zh": "软呢帽",
+      "desc": "帽顶有纵向折痕、前侧捏褶的软呢帽。",
+      "kw": "呢帽 / 毛呢帽 / 爵士帽 / 费多拉帽 / 浅顶软呢帽 / 帽子 / 复古风 / ソフト帽",
+      "count": 10457,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "helmet",
+      "zh": "头盔",
+      "desc": "保护头部免受伤害的护具",
+      "kw": "盔 / 安全帽 / 钢盔 / 防护头盔 / 盔帽 / 防护装备 / 头饰 / ヘルメット / フルフェイス",
+      "count": 117178,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "m1 helmet",
+      "zh": "M1钢盔",
+      "desc": "圆顶造型的美军M1钢盔，二战至1985年使用。",
+      "kw": "美军M1头盔 / M1制式头盔 / M1战斗头盔 / M1盔 / M1钢盔帽 / 美式M1头盔 / M1 钢盔 / m1ヘルメット",
+      "count": 241,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "cat helmet",
+      "zh": "猫耳头盔",
+      "desc": "装有猫耳装饰的头盔。",
+      "kw": "猫头盔 / 猫耳盔 / 猫耳造型头盔 / 猫咪头盔 / 猫猫头盔 / 猫耳装饰头盔 / 带猫耳的头盔 / 头盔 / cat ear helmet",
+      "count": 234,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "pith helmet",
+      "zh": "木髓帽",
+      "desc": "用软木或木髓制成的轻便遮阳头盔",
+      "kw": "木髓盔 / 探险帽 / 殖民帽 / 软木遮阳帽 / 凉盔 / 热带头盔 / 探险头盔 / 遮阳帽 / safari hat",
+      "count": 3341,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "tank helmet",
+      "zh": "坦克乘员帽",
+      "desc": "坦克乘员佩戴的防撞击头盔，如苏制TSh-4",
+      "kw": "坦克兵头盔 / 战车帽 / 装甲兵头盔 / 乘员防撞头盔 / 坦克帽 / 头盔 / 军事装备 / 戦车帽 / 戦車帽",
+      "count": 629,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "altyn helmet",
+      "zh": "阿尔金头盔",
+      "desc": "苏联带金属面罩的钛合金头盔",
+      "kw": "阿尔金钢盔 / 阿尔金防弹头盔 / 苏联阿尔金头盔 / 头盔 / 防护装备 / altyn",
+      "count": 379,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "pilot helmet",
+      "zh": "飞行员头盔",
+      "desc": "飞行员或机组人员佩戴的现代飞行头盔",
+      "kw": "飞行头盔 / 航空头盔 / 驾驶员头盔 / 飞机员头盔 / 头盔 / 航空",
+      "count": 876,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "space helmet",
+      "zh": "宇航头盔",
+      "desc": "宇航员使用的带透明面罩的圆形头盔",
+      "kw": "宇航员头盔 / 航天头盔 / 太空头罩 / 宇宙头盔 / 太空服头盔 / 透明面罩头盔 / 头盔 / astronaut helmet",
+      "count": 5201,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "adrian helmet",
+      "zh": "亚德里安头盔",
+      "desc": "一战法国军队首先使用的阿德里安头盔，带防弹脊",
+      "kw": "法国钢盔 / M15阿德里安头盔 / 阿德里安钢盔 / 一战法军钢盔",
+      "count": 53,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "animal helmet",
+      "zh": "动物头盔",
+      "desc": "动物造型或带动物耳朵的头盔",
+      "kw": "动物造型头盔 / 兽耳头盔 / 动物头套头盔 / 头盔 / 动物造型 / 帽子",
+      "count": 1643,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "brodie helmet",
+      "zh": "布罗迪头盔",
+      "desc": "一战英军使用的宽边钢盔，也称为汤米头盔",
+      "kw": "布洛迪头盔 / 汤米头盔 / 一战英军钢盔 / 碟形头盔 / 英军钢盔 / 宽边钢盔 / 头饰 / 帽子 / ブロディヘルメット",
+      "count": 468,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "combat helmet",
+      "zh": "战斗头盔",
+      "desc": "防弹片与子弹的现代战斗头盔",
+      "kw": "战术头盔 / 军用头盔 / 防弹头盔 / 钢盔 / 作战头盔 / 军盔 / 头盔 / 军事装备 / military helmet / 鉄帽 / 戦闘用ヘルメット",
+      "count": 5400,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "diving helmet",
+      "zh": "潜水头盔",
+      "desc": "配合潜水服使用的头盔，旧式铜制潜水头盔见 standard diving dress。",
+      "kw": "潜水盔 / 潜水头罩 / 潜水帽 / 铜制潜水头盔 / 头盔 / 装备 / ダイビングヘルメット",
+      "count": 315,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "horned helmet",
+      "zh": "角盔",
+      "desc": "设计上带有角的头盔",
+      "kw": "有角头盔 / 带角盔 / 角状头盔 / 双角头盔 / 带角的头盔 / 牛角盔 / 头盔",
+      "count": 6895,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "spiked helmet",
+      "zh": "尖刺头盔",
+      "desc": "带尖刺的头盔，如德式尖顶盔",
+      "kw": "钉盔 / 尖顶头盔 / 带刺头盔 / 钉饰头盔 / 尖刺盔 / 德式尖顶盔 / 头盔 / 防护装备",
+      "count": 974,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "unworn helmet",
+      "zh": "未佩戴的头盔",
+      "desc": "头盔被取下但仍出现在画面中",
+      "kw": "未戴的头盔 / 脱下的头盔 / 取下的头盔 / 摘掉的头盔 / 拿在手上的头盔 / 未佩戴头盔 / 头盔 / 放置物 / helmet off / helmet removed",
+      "count": 8368,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "winged helmet",
+      "zh": "翼盔",
+      "desc": "两侧装饰有翅膀的头盔",
+      "kw": "羽翼头盔 / 有翼头盔 / 翅膀头盔 / 头饰 / wing helmet / 羽兜 / 羽根兜",
+      "count": 4877,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "bicycle helmet",
+      "zh": "自行车头盔",
+      "desc": "骑自行车时保护头部的头盔",
+      "kw": "单车头盔 / 脚踏车头盔 / 骑行头盔 / 自行车安全帽 / 骑车头盔 / 头盔 / 防护装备",
+      "count": 494,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "dragoon helmet",
+      "zh": "龙骑兵头盔",
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "baseball helmet",
+      "zh": "棒球头盔",
+      "desc": "棒球击球员为保护头部戴的头盔",
+      "kw": "棒球打者头盔 / 棒球击球员头盔 / 棒球防护头盔 / 棒球护盔 / 头饰 / 帽子 / 运动头盔 / 防护帽 / batting helmet",
+      "count": 938,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "fishbowl helmet",
+      "zh": "鱼缸头盔",
+      "desc": "类似鱼缸或气泡的球形头盔。",
+      "kw": "球形头盔 / 泡泡头盔 / 玻璃球头盔 / 圆形头盔 / 太空头盔 / 头盔 / 科幻",
+      "count": 1315,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "checkered helmet",
+      "zh": "棋盘格头盔",
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "animal ear helmet",
+      "zh": "兽耳头盔",
+      "desc": "带假兽耳的头盔，常为容纳真兽耳",
+      "kw": "动物耳头盔 / 兽耳盔 / 兽耳帽子 / 带耳头盔 / 头盔 / 兽耳",
+      "count": 979,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "camouflage helmet",
+      "zh": "迷彩头盔",
+      "desc": "带迷彩图案的头盔。",
+      "kw": "迷彩钢盔 / 迷彩军盔 / 迷彩图案头盔 / 军用头盔 / 伪装装备 / 战术装备",
+      "count": 393,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "motorcycle helmet",
+      "zh": "摩托车头盔",
+      "desc": "骑摩托车时保护头部的头盔",
+      "kw": "摩托头盔 / 机车头盔 / 摩托安全帽 / 摩托车安全帽 / 骑行头盔 / 全盔 / 半盔 / 头盔",
+      "count": 2580,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "american football helmet",
+      "zh": "美式橄榄球头盔",
+      "desc": "美式橄榄球头盔，一般带金属面罩。",
+      "kw": "美式足球头盔 / 橄榄球头盔 / 美式橄榄球盔 / 美式足球盔 / NFL头盔 / 美式橄榄球防护头盔 / 美式足球防护头盔 / 美式橄榄球头套",
+      "count": 242,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "red helmet",
+      "zh": "红色头盔",
+      "desc": "保护头部的红色头盔。",
+      "kw": "红头盔 / 红色安全帽 / 红安全帽 / 红色盔 / 头盔 / 防护具",
+      "count": 4086,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "blue helmet",
+      "zh": "蓝色头盔",
+      "desc": "保护头部的蓝色头盔",
+      "kw": "蓝头盔 / 蓝色安全帽 / 蓝色钢盔 / 蓝色盔甲头 / 头盔 / 护具",
+      "count": 4388,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "gold helmet",
+      "zh": "金色头盔",
+      "desc": "呈金色的护头盔具",
+      "kw": "金头盔 / 黄金头盔 / 金色盔 / 金盔 / 金色头甲 / 金色护盔 / 黄金盔 / 头盔",
+      "count": 504,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "grey helmet",
+      "zh": "灰色头盔",
+      "desc": "颜色为灰色的头盔",
+      "kw": "灰头盔 / 灰色盔 / 银灰头盔 / 头盔 / 防护装备",
+      "count": 1554,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "pink helmet",
+      "zh": "粉色头盔",
+      "desc": "保护头部的粉色头盔",
+      "kw": "粉红色头盔 / 粉头盔 / 粉色安全帽 / 头盔 / 装备",
+      "count": 909,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "black helmet",
+      "zh": "黑色头盔",
+      "desc": "保护头部的黑色头盔。",
+      "kw": "黑头盔 / 黑色安全帽 / 黑色头冠 / 黑色钢盔 / 黑色防护头盔 / 头盔 / 护具",
+      "count": 4111,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "brown helmet",
+      "zh": "棕色头盔",
+      "desc": "棕色的保护性硬质帽子",
+      "kw": "棕色安全帽 / 棕盔 / 褐色头盔 / 茶色头盔 / 头盔 / 防护装备",
+      "count": 790,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "green helmet",
+      "zh": "绿色头盔",
+      "desc": "呈绿色的护头盔具",
+      "kw": "绿头盔 / 绿色盔 / 绿色安全帽 / 绿安全帽 / 头盔 / 头饰 / 装备",
+      "count": 1574,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "white helmet",
+      "zh": "白色头盔",
+      "desc": "颜色为白色的头盔",
+      "kw": "白头盔 / 白色安全帽 / 白安全帽 / 白色防护盔 / 头盔 / 防护装备",
+      "count": 2684,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "purple helmet",
+      "zh": "紫色头盔",
+      "desc": "紫色保护头部的硬质护具",
+      "kw": "紫头盔 / 紫色战盔 / 头盔 / 护具",
+      "count": 631,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "yellow helmet",
+      "zh": "黄色头盔",
+      "desc": "保护头部的黄色头盔",
+      "kw": "黄头盔 / 黄色安全帽 / 黄帽 / 黄色盔 / 头盔 / 防护装备",
+      "count": 817,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "multicolored helmet",
+      "zh": "多色头盔",
+      "desc": "有两种以上颜色的头盔。",
+      "kw": "多彩头盔 / 彩色头盔 / 杂色头盔 / 拼色头盔 / 多色盔 / 头盔",
+      "count": 106,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "kippah",
+      "zh": "小圆帽",
+      "count": 17,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "turban",
+      "zh": "缠头巾",
+      "desc": "以布缠绕头部的头巾，锡克教徒常戴",
+      "kw": "头巾 / 缠绕头巾 / 包头巾 / 裹头布 / 缠头布 / 锡克头巾 / 塔班 / 头饰 / 頭巾 / ターバン",
+      "count": 4629,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "wimple",
+      "zh": "修女头巾",
+      "desc": "包裹头部和下颌、露出面部的修女头巾。",
+      "kw": "修女包头巾 / 中世纪头巾 / 蒙头巾 / 温帕尔 / 温帕头巾 / 頉巾 / 头巾 / 宗教服饰",
+      "count": 554,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "bicorne",
+      "zh": "双角帽",
+      "desc": "帽檐向上翻成两个角的双角帽",
+      "kw": "二角帽 / 两角帽 / 双角礼帽 / 拿破仑帽 / 海军双角帽 / 翻角帽 / 二角帽子 / 双角军帽 / bicorne hat",
+      "count": 2129,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "hat bow",
+      "zh": "帽子蝴蝶结",
+      "desc": "装饰在帽子上的蝴蝶结。",
+      "kw": "帽上蝴蝶结 / 帽子上蝴蝶结 / 帽结 / 帽饰蝴蝶结 / 蝴蝶结帽饰 / 帽子装饰蝴蝶结 / 帽蝴蝶结 / 帽子装饰",
+      "count": 90479,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "multiple hat bows",
+      "zh": "多个帽子蝴蝶结",
+      "desc": "帽子上附有三个以上蝴蝶结",
+      "kw": "帽子多个蝴蝶结 / 多蝴蝶结帽子 / 帽子多蝴蝶结 / 帽子多结 / 多结帽 / 多蝴蝶结帽 / 帽子上面多个蝴蝶结 / 帽饰多个蝴蝶结",
+      "count": 692,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "jingasa",
+      "zh": "阵笠",
+      "desc": "日本士兵戴的宽檐圆锥形阵笠",
+      "kw": "日本兵笠 / 阵笠帽 / 日式阵笠 / 日本战笠 / 日本风 / 头饰 / 陣笠",
+      "count": 7000,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "hat pin",
+      "zh": "帽子别针",
+      "desc": "固定在帽子上的别针装饰。",
+      "kw": "帽针 / 帽饰别针 / 帽子装饰针 / 帽饰针 / 帽饰 / 配饰",
+      "count": 954,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "hood up",
+      "zh": "戴上兜帽",
+      "desc": "把兜帽戴在头上",
+      "kw": "戴兜帽 / 兜帽戴上 / 兜帽遮头 / 兜帽盖头 / 连帽戴起 / 帽子戴起 / 戴着兜帽 / 兜帽",
+      "count": 83415,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "ushanka",
+      "zh": "雷锋帽",
+      "desc": "带护耳的俄罗斯皮帽",
+      "kw": "苏联帽 / 俄式皮毛帽 / 护耳冬帽 / 乌香卡 / 哥萨克帽 / 俄罗斯帽 / 护耳皮帽 / ロシア帽 / ウシャンカ",
+      "count": 3710,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "hat bell",
+      "zh": "帽子铃",
+      "desc": "挂在帽子上的铃铛",
+      "kw": "帽铃 / 帽子铃铛 / 帽上铃铛 / 帽子上的铃铛 / 帽子装饰 / 铃铛",
+      "count": 1276,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "hat belt",
+      "zh": "帽子皮带",
+      "desc": "作为装饰环在帽子上的皮带",
+      "kw": "帽带 / 帽饰皮带 / 帽子装饰带 / 帽圈皮带 / 帽子带 / 帽子配件 / 配饰",
+      "count": 2081,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "hat loss",
+      "zh": "帽子脱落",
+      "desc": "帽子因风或动作不慎掉落",
+      "kw": "帽子掉了 / 掉帽 / 帽子飞走 / 帽子被吹走 / 帽落 / 帽子",
+      "count": 614,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "nightcap",
+      "zh": "睡帽",
+      "desc": "睡觉时戴的布帽，类似圣诞帽",
+      "kw": "睡眠帽 / 睡觉帽 / 寝帽 / 眠帽 / 帽子 / sleeping cap / sleeping hat",
+      "count": 5928,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "sombrero",
+      "zh": "墨西哥宽边帽",
+      "desc": "墨西哥宽檐帽，常为草编并上翘",
+      "kw": "墨西哥宽檐帽 / 墨西哥草帽 / 宽边帽 / 大檐帽 / 墨西哥帽 / 草编帽 / 墨西哥大草帽 / 墨西哥乐队帽",
+      "count": 692,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "tricorne",
+      "zh": "三角帽",
+      "desc": "帽檐向上翻成三个角的帽子",
+      "kw": "海盗帽 / 翻边三角帽 / 三尖帽 / 三角礼帽 / 帽子 / 海盗 / tricorne hat",
+      "count": 4244,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "balaclava",
+      "zh": "巴拉克拉法帽",
+      "desc": "一种包住整个头部，只露出眼睛或口鼻的头套，常被罪犯或特警使用。",
+      "kw": "蒙面头套 / 飞虎队头套 / 劫匪头套 / 滑雪面罩 / 只露眼头套 / 全包头套 / 露眼头罩 / 面罩式头套 / バラクラバ / 目出し帽 / 안면마스크",
+      "count": 1197,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "gat (hat)",
+      "zh": "笠帽（韩式）",
+      "desc": "朝鲜传统宽檐圆柱形黑帽，旧时贵族所戴",
+      "kw": "朝鲜黑笠 / 韩式笠帽 / 朝鲜族笠帽 / 黑笠 / 朝鲜传统帽 / 韩式黑笠 / 笠 / 帽子 / gat",
+      "count": 509,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "headscarf",
+      "zh": "头巾",
+      "desc": "包在头上的围巾",
+      "kw": "头巾式围巾 / 包头巾 / 头巾围巾 / 方巾包头 / 头裹巾 / 头饰 / 围巾 / 配饰 / head scarf",
+      "count": 19717,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "red headscarf",
+      "zh": "红色包头巾",
+      "desc": "包住头部并在颌下打结的红色头巾",
+      "kw": "红头巾 / 红色头巾 / 红色围头巾 / 头饰 / 配饰",
+      "count": 835,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "blue headscarf",
+      "zh": "蓝色包头巾",
+      "desc": "包住头部的蓝色头巾",
+      "kw": "蓝色头巾 / 蓝头巾 / 蓝色包发巾 / 头巾 / 头饰",
+      "count": 811,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "black headscarf",
+      "zh": "黑色包头巾",
+      "desc": "包裹住头部的黑色包头巾",
+      "kw": "黑色头巾 / 黑色包头布 / 黑色头裹布 / 黑头巾 / 头饰 / 配饰",
+      "count": 627,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "green headscarf",
+      "zh": "绿色包头巾",
+      "desc": "绿色的包头巾或头巾",
+      "kw": "绿色头巾 / 绿头巾 / 绿色包头布 / 绿包头巾 / 绿色头帕 / 绿头帕 / 绿色头巾布 / 绿包头布",
+      "count": 2016,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "white headscarf",
+      "zh": "白色包头巾",
+      "desc": "包裹头部的白色头巾",
+      "kw": "白色头巾 / 白色头布 / 白包发巾 / 白色裹头布 / 头巾 / 头饰 / 配饰",
+      "count": 7203,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "yellow headscarf",
+      "zh": "黄色包头巾",
+      "desc": "包裹头部的黄色头巾",
+      "kw": "黄色头巾 / 黄色包头 / 黄头巾 / 头巾 / 头饰",
+      "count": 1027,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "stahlhelm",
+      "zh": "德式钢盔",
+      "desc": "一战二战德军使用的钢盔",
+      "kw": "德国钢盔 / 德军钢盔 / 德式头盔 / 二战德军钢盔 / 一战德军钢盔 / 钢盔 / 军帽 / 德国风格 / シュタールヘルム",
+      "count": 1014,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "warbonnet",
+      "zh": "羽饰头冠",
+      "desc": "北美原住民以羽毛制成的头饰",
+      "kw": "印第安羽毛头饰 / 羽毛头冠 / 鹰羽冠 / 原住民战帽 / 羽冠 / 羽毛冠 / 印第安战帽",
+      "count": 57,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "hat basket",
+      "zh": "帽子当篮子",
+      "desc": "把帽子当作容器使用",
+      "kw": "帽子篮 / 帽子筐 / 用帽子装东西 / 帽子容器 / 帽兜 / 篮帽 / 帽子 / 头饰",
+      "count": 258,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "hat flower",
+      "zh": "帽花",
+      "desc": "装饰在帽子上的花。",
+      "kw": "帽上花朵 / 帽子花 / 帽上花 / 帽子花饰 / 帽花装饰 / 帽饰花 / 帽上缀花 / 帽子上的花",
+      "count": 39775,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "hat ribbon",
+      "zh": "帽子丝带",
+      "desc": "系或装饰在帽子上的缎带，常与蝴蝶结同时出现。",
+      "kw": "帽上缎带 / 帽子上缎带 / 帽带 / 帽饰丝带 / 缎带帽饰 / 系帽缎带 / 帽饰缎带 / hat ribbons / hatband",
+      "count": 88836,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "hat tassel",
+      "zh": "帽穗",
+      "desc": "挂在帽子上的流苏或穗子",
+      "kw": "帽流苏 / 帽子穗子 / 帽饰流苏 / 帽顶穗 / 帽边穗 / 帽子饰穗 / 帽穗子 / 帽子流苏 / tassel hat ornament",
+      "count": 1995,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "hat on back",
+      "zh": "背在背后的帽子",
+      "desc": "被系在背后的帽子",
+      "kw": "帽子背在身后 / 帽子挂在背后 / 背后挂帽 / 帽子系在背后 / 背后的帽子 / 帽子 / 头饰 / hat behind back / hat around neck",
+      "count": 2303,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "deerstalker",
+      "zh": "猎鹿帽",
+      "desc": "带前后帽檐和可系耳罩的猎鹿帽",
+      "kw": "猎帽 / 福尔摩斯帽 / 侦探帽 / 双檐帽 / 帽子 / 配饰 / 鹿撃ち帽",
+      "count": 4714,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "hat feather",
+      "zh": "帽饰羽毛",
+      "desc": "插在帽子上装饰的羽毛",
+      "kw": "帽子上的羽毛 / 羽毛帽饰 / 帽羽 / 帽子羽毛 / 帽子插羽毛 / 帽上插羽 / 帽饰羽 / feather hat ornament / feather in hat / feathered hat / 羽帽子",
+      "count": 20158,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "mortarboard",
+      "zh": "学士帽",
+      "desc": "毕业典礼上戴的方形学士帽，顶部有流苏。",
+      "kw": "学位帽 / 毕业帽 / 四方帽 / 博士帽 / 学士方帽 / 毕业方帽 / 流苏方帽 / 帽子 / graduation cap / graduate cap / 角帽 / モルタルボード",
+      "count": 1078,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "hat with ears",
+      "zh": "带耳朵的帽子",
+      "desc": "自带假兽耳的帽子",
+      "kw": "带兽耳的帽子 / 兽耳帽 / 耳朵帽 / 有耳帽子 / 有耳朵的帽子 / 帽子 / 头饰 / 动漫风 / hat ears",
+      "count": 2216,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "hat ornament",
+      "zh": "帽子装饰",
+      "desc": "装饰在帽子上的饰品",
+      "kw": "帽饰件 / 帽上饰物 / 帽子饰品 / 帽装 / 配饰 / 帽子配件",
+      "count": 47146,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "bird hat ornament",
+      "zh": "鸟形帽饰",
+      "desc": "鸟形状的帽子装饰物。",
+      "kw": "鸟形帽子装饰 / 帽子上的鸟饰 / 鸟类帽饰 / 鸟帽饰 / 鸟形帽花 / 帽子饰品 / 鸟形饰品",
+      "count": 1096,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "gear hat ornament",
+      "zh": "齿轮帽饰",
+      "desc": "齿轮形状的帽子装饰",
+      "kw": "齿轮帽子装饰 / 齿轮形帽饰 / 齿轮装饰帽 / 齿轮帽徽 / 齿轮头饰 / 齿轮帽顶装饰 / 帽上齿轮饰 / 帽饰",
+      "count": 142,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "leaf hat ornament",
+      "zh": "叶子帽饰",
+      "desc": "叶子形状的帽子装饰",
+      "kw": "叶形帽饰 / 帽子叶子装饰 / 叶帽装饰 / 叶片帽饰 / 叶状帽饰 / 帽饰 / 植物饰品 / 叶子 / hat leaf",
+      "count": 1982,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "star hat ornament",
+      "zh": "星形帽饰",
+      "desc": "星形的帽子装饰品",
+      "kw": "星星帽子装饰 / 星形帽子装饰 / 帽子星星装饰 / 星形帽徽 / 星星帽徽 / 星饰帽 / 星形帽扣",
+      "count": 14230,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "fruit hat ornament",
+      "zh": "水果帽饰",
+      "desc": "帽子上装饰有水果造型饰品",
+      "kw": "水果帽子装饰 / 帽子水果饰物 / 帽饰水果 / 头饰 / 水果主题 / 异域风",
+      "count": 1613,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "grape hat ornament",
+      "zh": "葡萄帽子饰品",
+      "desc": "葡萄形状的帽子装饰",
+      "kw": "葡萄形状帽饰 / 葡萄帽子装饰 / 葡萄帽上装饰 / 配饰 / 帽子饰品",
+      "count": 995,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "heart hat ornament",
+      "zh": "爱心帽饰",
+      "desc": "帽子上的心形装饰。",
+      "kw": "心形帽子装饰 / 帽子上心形饰 / 心型帽饰 / 爱心帽子装饰 / 帽子饰品 / 配饰",
+      "count": 1392,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "holly hat ornament",
+      "zh": "冬青帽饰",
+      "desc": "冬青形状的帽子装饰",
+      "kw": "冬青帽子装饰 / 冬青叶帽饰 / 圣诞冬青帽饰 / 冬青帽上装饰 / 冬青叶帽子装饰 / 帽饰 / 圣诞装饰 / 配饰",
+      "count": 341,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "skull hat ornament",
+      "zh": "骷髅帽饰",
+      "desc": "骷髅或骷髅交叉骨造型的帽子装饰",
+      "kw": "骷髅帽子装饰 / 骷髅头饰 / 骷髅帽徽 / 骷髅帽子饰品 / 饰品 / 骷髅",
+      "count": 1043,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "anchor hat ornament",
+      "zh": "锚形帽饰",
+      "desc": "帽子上装饰用的锚形饰物",
+      "kw": "帽子锚饰 / 帽上锚装饰 / 船锚帽饰 / 帽锚 / 帽饰 / 配饰",
+      "count": 553,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "dolphin hat ornament",
+      "zh": "海豚帽饰",
+      "count": 21,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "palette hat ornament",
+      "zh": "调色盘帽饰",
+      "count": 15,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "pom pom hat ornament",
+      "zh": "毛球帽饰",
+      "desc": "帽子上带绒球装饰",
+      "kw": "帽子绒球装饰 / 毛球装饰帽 / 帽顶毛球 / 绒球帽饰 / 球球帽饰 / 帽饰 / 配饰",
+      "count": 776,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "pumpkin hat ornament",
+      "zh": "南瓜帽饰",
+      "desc": "南瓜形状的帽子装饰",
+      "kw": "南瓜帽子装饰 / 南瓜帽饰品 / 南瓜帽子挂饰 / 南瓜形帽饰",
+      "count": 99,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "crescent hat ornament",
+      "zh": "月牙帽饰",
+      "desc": "新月形状的帽子饰件",
+      "kw": "新月帽饰 / 新月形帽子装饰 / 月牙帽子装饰 / 帽子上的月牙 / 月牙饰物 / 新月饰品 / 帽饰",
+      "count": 14920,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "butterfly hat ornament",
+      "zh": "蝴蝶帽饰",
+      "desc": "蝴蝶形状的帽子装饰物",
+      "kw": "蝴蝶帽子装饰 / 蝴蝶形帽子装饰 / 蝴蝶帽子饰品 / 蝴蝶帽花 / 帽饰 / 配饰",
+      "count": 1070,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "character hat ornament",
+      "zh": "角色造型帽饰",
+      "desc": "特定角色造型的帽饰",
+      "kw": "角色帽子装饰 / 帽子上的角色装饰 / 人物帽饰 / 帽子角色饰品 / 头饰 / 帽子装饰",
+      "count": 333,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "horseshoe hat ornament",
+      "zh": "马蹄铁帽饰",
+      "desc": "马蹄铁形状的帽子装饰",
+      "kw": "马蹄形帽饰 / 马蹄帽饰 / 马蹄铁帽子装饰 / U形帽饰 / 帽子饰品 / 配饰",
+      "count": 1236,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "food-themed hat ornament",
+      "zh": "食物主题发饰",
+      "desc": "形状像食物的帽子装饰物。",
+      "kw": "食物造型帽饰 / 食品帽子装饰 / 食物帽子饰品 / 食物主题帽饰 / 食品造型帽子饰物 / 帽子上的食物装饰 / 食帽饰 / 食物帽饰",
+      "count": 300,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "jack-o'-lantern hat ornament",
+      "zh": "南瓜灯帽饰",
+      "desc": "南瓜灯造型的帽子装饰",
+      "kw": "杰克灯笼帽饰 / 南瓜帽饰 / 南瓜头帽饰 / 万圣节 / 帽子饰品 / 节日装饰",
+      "count": 563,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "peach hat ornament",
+      "zh": "桃子形帽饰",
+      "desc": "桃子形状的帽子装饰",
+      "kw": "桃子帽子装饰 / 桃形帽子装饰 / 帽上桃子装饰 / 桃饰帽子 / 水蜜桃帽饰 / 桃形帽饰 / 帽子饰品 / 配饰",
+      "count": 2329,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "tengai (hat)",
+      "zh": "笼状编织竹帽",
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "hat over eyes",
+      "zh": "帽子遮眼",
+      "desc": "帽子拉下来遮住双眼。",
+      "kw": "帽子盖住眼睛 / 帽子遮住双眼 / 帽子挡住眼睛 / 帽檐遮眼 / 帽子拉下遮眼 / 帽子 / 遮挡",
+      "count": 1310,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "helmet over eyes",
+      "zh": "头盔遮眼",
+      "desc": "头盔戴得低，遮住眼睛但露出其他面部。",
+      "kw": "头盔遮住眼睛 / 头盔盖眼 / 头盔挡眼 / 头盔蒙眼 / 头盔遮目 / 头盔 / 遮挡 / 眼部遮挡",
+      "count": 1677,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "kabuto (helmet)",
+      "zh": "兜（头盔）",
+      "desc": "日本武士戴的传统头盔兜",
+      "kw": "日本头盔 / 武士头盔 / 日式头盔 / 兜盔 / 武士兜 / 兜 (头盔) / 头盔 / 武士盔 / samurai helmet / kabuto / 冑",
+      "count": 1714,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "hat over one eye",
+      "zh": "帽子遮单眼",
+      "desc": "帽子遮住其中一只眼睛。",
+      "kw": "帽子遮眼 / 帽子盖住一只眼 / 帽子挡住一只眼睛 / 帽子 / 遮眼",
+      "count": 2130,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "torn hat",
+      "zh": "破损的帽子",
+      "desc": "明显磨损撕破或损坏的头饰。",
+      "kw": "撕裂的帽子 / 破帽子 / 烂帽子 / 破损帽子 / 破旧帽子 / 带破洞的帽子 / 帽子 / 破损",
+      "count": 1076,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "fur-trimmed headwear",
+      "zh": "毛边头饰",
+      "desc": "边缘带有毛皮装饰的头饰，常与圣诞帽相关",
+      "count": 13571,
+      "rating": "g",
+      "nsfw": false
+    }
+  ]
+}

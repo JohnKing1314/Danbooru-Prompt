@@ -4,9 +4,9 @@
   "icon": "🧥",
   "parentId": "outfit_group",
   "level": 2,
-  "order": 10,
+  "order": 14,
   "file": "outfit_group/outfit_group_shoulderwear.json",
-  "updatedAt": "2026-12-02T06:01:47.851Z",
+  "updatedAt": "2026-12-09T04:42:33.146Z",
   "children": [],
   "tags": [
     {
@@ -793,24 +793,6 @@
       "nsfw": false
     },
     {
-      "en": "pauldrons",
-      "zh": "肩甲",
-      "desc": "覆盖肩部、通常金属制的护甲。",
-      "kw": "护肩 / 肩铠 / 肩部护甲 / 肩部装甲 / 肩护甲 / 肩盔 / 金属护肩 / 盔甲 / pauldron / spaulders / ポールドロン",
-      "count": 54734,
-      "rating": "g",
-      "nsfw": false
-    },
-    {
-      "en": "spiked pauldrons",
-      "zh": "尖刺护肩",
-      "desc": "表面带尖刺的肩甲",
-      "kw": "尖刺肩甲 / 刺肩甲 / 尖刺肩铠 / 带刺护肩 / 尖刺护肩甲 / 刺护肩 / 尖刺肩部装甲 / 刺尖护肩",
-      "count": 1851,
-      "rating": "g",
-      "nsfw": false
-    },
-    {
       "en": "shrug (clothing)",
       "zh": "短款罩衫",
       "desc": "只有袖子相连、无衣身的披肩式上衣，常作为内衣或外搭。",
@@ -1032,15 +1014,6 @@
       "desc": "从一肩斜跨到对侧腰胯的饰带",
       "kw": "斜肩带 / 肩斜带 / 斜挂带 / 勋章带 / 背带 / 斜跨带 / 肩带 / 斜挎带 / 斜肩挂幅",
       "count": 3997,
-      "rating": "g",
-      "nsfw": false
-    },
-    {
-      "en": "shoulder armor",
-      "zh": "肩甲",
-      "desc": "保护肩部的小块护甲",
-      "kw": "肩部护甲 / 护肩 / 肩部装甲 / 肩铠甲 / 肩部铠甲 / 肩甲片 / 肩铠 / shoulder armour / 肩当 / 肩当て / 肩パッド",
-      "count": 107490,
       "rating": "g",
       "nsfw": false
     },

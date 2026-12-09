@@ -4,9 +4,9 @@
   "icon": "👁",
   "parentId": "character_base",
   "level": 2,
-  "order": 9,
+  "order": 10,
   "file": "character_base/character_base_eyes.json",
-  "updatedAt": "2026-12-02T06:01:47.827Z",
+  "updatedAt": "2026-12-09T04:35:48.730Z",
   "children": [],
   "tags": [
     {

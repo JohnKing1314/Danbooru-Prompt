@@ -4,11 +4,18 @@
   "icon": "🦊",
   "parentId": "character_base",
   "level": 2,
-  "order": 8,
+  "order": 9,
   "file": "character_base/character_base_ears.json",
-  "updatedAt": "2026-12-02T06:01:47.827Z",
+  "updatedAt": "2026-12-09T04:35:48.729Z",
   "children": [],
   "tags": [
+    {
+      "en": "ears",
+      "zh": "多双耳朵",
+      "rating": "g",
+      "nsfw": false,
+      "isNew": true
+    },
     {
       "en": "bat ears",
       "zh": "蝙蝠耳",
@@ -571,281 +578,20 @@
       "nsfw": false
     },
     {
-      "en": "ears down",
-      "zh": "耳朵下垂",
-      "desc": "通常竖立的兽耳因情绪而垂下",
-      "kw": "垂耳 / 耷拉耳朵 / 耳朵耷拉 / 兽耳下垂 / 动物耳朵下垂 / 垂耳状态 / 耳朵向下 / 耳朵低下",
-      "count": 9977,
+      "en": "horns",
+      "zh": "犄角",
+      "desc": "头上的角状突起",
+      "kw": "兽角 / 头角 / 角状突起 / 有角人 / 角娘 / 角っ子 / 角っ娘",
+      "count": 712276,
       "rating": "g",
       "nsfw": false
     },
     {
-      "en": "one ear down",
-      "zh": "折耳",
-      "desc": "兽耳一侧竖起另一侧下垂。",
-      "kw": "单耳耷拉 / 一只耳朵下垂 / 单耳垂落 / 兽耳一侧下垂 / 不对称兽耳 / 耳朵 / 动物特征 / single ear down / unaligned ears",
-      "count": 1860,
-      "rating": "g",
-      "nsfw": false
-    },
-    {
-      "en": "notched ear",
-      "zh": "缺口耳",
-      "desc": "耳朵因旧伤出现缺口，常见于流浪猫",
-      "kw": "耳朵缺口 / 耳朵有缺口 / 耳缘缺口 / 耳朵破损 / 耳朵撕裂 / 缺耳角 / 耳朵 / 动物特征 / torn ear / chipped ear / broken ear",
-      "count": 7440,
-      "rating": "g",
-      "nsfw": false
-    },
-    {
-      "en": "animal ear fluff",
-      "zh": "兽耳绒毛",
-      "desc": "兽耳内侧突出的绒毛",
-      "kw": "兽耳毛 / 兽耳内绒毛 / 耳朵绒毛 / 兽耳毛绒 / 动物耳朵绒毛 / 耳内绒毛 / 毛茸茸",
-      "count": 379662,
-      "rating": "g",
-      "nsfw": false
-    },
-    {
-      "en": "ears through hood",
-      "zh": "耳朵穿出兜帽",
-      "desc": "兽耳从兜帽中穿出",
-      "kw": "兜帽挖洞露耳 / 耳朵从兜帽穿出 / 兽耳穿出帽子 / 帽子露耳 / 兜帽露出耳朵 / 兜帽开洞耳朵 / 帽子外露耳朵 / 耳朵穿过兜帽",
-      "count": 1509,
-      "rating": "g",
-      "nsfw": false
-    },
-    {
-      "en": "ears under headwear",
-      "zh": "头饰下的耳朵",
-      "desc": "兽耳被头饰部分或完全遮住",
-      "kw": "帽子压耳 / 头饰压住兽耳 / 被头饰遮住的耳朵 / 耳朵 / 头饰",
-      "count": 450,
-      "rating": "g",
-      "nsfw": false
-    },
-    {
-      "en": "ears through headwear",
-      "zh": "耳穿头饰",
-      "desc": "兽耳从帽子等头饰中穿出",
-      "kw": "兽耳穿过帽子 / 耳朵从头饰穿出 / 动物耳穿头饰 / 耳朵穿孔头饰 / 耳朵穿过头饰 / 头饰特征",
-      "count": 21807,
-      "rating": "g",
-      "nsfw": false
-    },
-    {
-      "en": "ears visible through hair",
-      "zh": "耳朵透过头发可见",
-      "desc": "耳朵透过头发隐约可见",
-      "kw": "发间露耳 / 耳朵透发 / 透过头发看到耳朵 / 发下耳朵 / 头发间露出耳朵 / 耳廓可见 / 耳朵 / 发型特征",
-      "count": 1500,
-      "rating": "g",
-      "nsfw": false
-    },
-    {
-      "en": "mismatched animal ear colors",
-      "zh": "不匹配的兽耳颜色",
-      "desc": "角色两侧兽耳颜色不同。",
-      "kw": "不同色兽耳 / 异色兽耳 / 两侧兽耳颜色不同 / 不对称兽耳",
-      "count": 660,
-      "rating": "g",
-      "nsfw": false
-    },
-    {
-      "en": "skin-covered horns",
-      "zh": "皮肤覆盖的角",
-      "desc": "颜色与角色肤色相同、像被皮肤覆盖的角",
-      "kw": "肤色角 / 肌肤覆盖的角 / 皮角 / 肤角质 / 鬼角 / 角 / 身体部位 / 肌角",
-      "count": 21647,
-      "rating": "g",
-      "nsfw": false
-    },
-    {
-      "en": "eastern dragon horns",
-      "zh": "东方龙角",
-      "desc": "东方龙头上形似鹿角的角",
-      "kw": "中国龙角 / 龙角(东方龙) / 神龙角 / 东方龙角(鹿角状) / 龙角 / 中国风 / 龙角",
-      "count": 6674,
-      "rating": "g",
-      "nsfw": false
-    },
-    {
-      "en": "forward-facing horns",
-      "zh": "朝前角",
-      "desc": "朝头前方生长的角",
-      "kw": "前向角 / 朝前生长的角 / 前伸角 / 向前角 / 向前长的角 / 角 / 动物特征 / forward facing horns / front-facing horns",
-      "count": 926,
-      "rating": "g",
-      "nsfw": false
-    },
-    {
-      "en": "red horns",
-      "zh": "红色角",
-      "desc": "头部红色的角",
-      "kw": "红角 / 红色犄角 / 红犄角 / 角 / 幻想",
-      "count": 28125,
-      "rating": "g",
-      "nsfw": false
-    },
-    {
-      "en": "aqua horns",
-      "zh": "水色角",
-      "desc": "水色（蓝绿色）的角",
-      "kw": "水蓝色角 / 浅蓝色角 / 蓝绿色角 / 青绿色角 / 水色之角 / 角 / 饰品",
-      "count": 1021,
-      "rating": "g",
-      "nsfw": false
-    },
-    {
-      "en": "blue horns",
-      "zh": "蓝色的角",
-      "desc": "角色头上长有蓝色的角",
-      "kw": "蓝角 / 蓝色犄角 / 蓝犄角 / 蓝色角 / 角 / 幻想特征",
-      "count": 6972,
-      "rating": "g",
-      "nsfw": false
-    },
-    {
-      "en": "gold horns",
-      "zh": "金色角",
-      "desc": "呈金色的角或犄角",
-      "kw": "金角 / 金色犄角 / 金色兽角 / 金色恶魔角 / 金犄角 / 金色角状物 / 头饰 / 角状物",
-      "count": 748,
-      "rating": "g",
-      "nsfw": false
-    },
-    {
-      "en": "grey horns",
-      "zh": "灰角",
-      "desc": "颜色为灰色的角",
-      "kw": "灰色角 / 灰色犄角 / 灰犄角 / 灰色牛角 / 灰色魔角 / 角 / grey horn",
-      "count": 5991,
-      "rating": "g",
-      "nsfw": false
-    },
-    {
-      "en": "pink horns",
-      "zh": "粉红色的角",
-      "desc": "角色头上粉色的角",
-      "kw": "粉色角 / 粉角 / 粉红角 / 粉色犄角 / 粉红色犄角 / 粉红牛角 / 角 / 幻想特征",
-      "count": 3938,
-      "rating": "g",
-      "nsfw": false
-    },
-    {
-      "en": "black horns",
-      "zh": "黑色角",
-      "desc": "长在头上的黑色犄角。",
-      "kw": "黑角 / 黑色犄角 / 黑犄角 / 黑色牛角 / 角 / 幻想",
-      "count": 71418,
-      "rating": "g",
-      "nsfw": false
-    },
-    {
-      "en": "brown horns",
-      "zh": "棕色角",
-      "desc": "棕色的角，长在头上或头侧",
-      "kw": "棕色犄角 / 褐色角 / 褐色犄角 / 咖啡色角 / 茶色角 / 棕角 / 角 / 兽角",
-      "count": 9154,
-      "rating": "g",
-      "nsfw": false
-    },
-    {
-      "en": "green horns",
-      "zh": "绿角",
-      "desc": "头顶长出的绿色犄角。",
-      "kw": "绿色的角 / 绿犄角 / 绿色犄角 / 绿色角 / 角",
-      "count": 2693,
-      "rating": "g",
-      "nsfw": false
-    },
-    {
-      "en": "white horns",
-      "zh": "白角",
-      "desc": "生长在头部的白色角",
-      "kw": "白色角 / 白色兽角 / 白兽角 / 角 / 幻想角",
-      "count": 11115,
-      "rating": "g",
-      "nsfw": false
-    },
-    {
-      "en": "orange horns",
-      "zh": "橙色角",
-      "desc": "角色头上长出的橙色角",
-      "kw": "橙色的角 / 橘色角 / 橙色犄角 / 橘色犄角 / 橙角 / 角 / 饰品 / 橙色",
-      "count": 1535,
-      "rating": "g",
-      "nsfw": false
-    },
-    {
-      "en": "purple horns",
-      "zh": "紫色的角",
-      "desc": "长在头上的紫色兽角或恶魔角",
-      "kw": "紫色兽角 / 紫色恶魔角 / 紫角 / 紫色龙角 / 紫色头角 / 紫色角 / 角 / 幻想",
-      "count": 5932,
-      "rating": "g",
-      "nsfw": false
-    },
-    {
-      "en": "yellow horns",
-      "zh": "黄角",
-      "desc": "呈黄色的角，多长在头部。",
-      "kw": "黄色角 / 黄色犄角 / 黄色牛角 / 角",
-      "count": 7996,
-      "rating": "g",
-      "nsfw": false
-    },
-    {
-      "en": "gradient horns",
-      "zh": "渐变角",
-      "desc": "颜色呈渐变的角",
-      "kw": "渐变色角 / 渐变色的角 / 彩色渐变角 / 角 / 恶魔角",
-      "count": 2467,
-      "rating": "g",
-      "nsfw": false
-    },
-    {
-      "en": "two-tone horns",
-      "zh": "双色角",
-      "desc": "由两种明显不同颜色构成的角",
-      "kw": "两色角 / 异色角 / 双色犄角 / 两种颜色角 / 角 / 特征",
-      "count": 3407,
-      "rating": "g",
-      "nsfw": false
-    },
-    {
-      "en": "multicolored horns",
-      "zh": "彩色角",
-      "desc": "角上有多种颜色，多长在头部。",
-      "kw": "多色角 / 五彩角 / 花色角 / 混色角 / 彩色犄角 / 多色犄角 / 幻想",
-      "count": 8022,
-      "rating": "g",
-      "nsfw": false
-    },
-    {
-      "en": "goatee",
-      "zh": "山羊胡",
-      "desc": "仅下巴处留的一撮胡须",
-      "kw": "山羊须 / 山羊胡子 / 颏须 / 下巴胡 / 胡须 / 面部毛发 / 山羊鬚",
-      "count": 31431,
-      "rating": "g",
-      "nsfw": false
-    },
-    {
-      "en": "antlers",
-      "zh": "鹿角",
-      "desc": "鹿科动物的骨质角",
-      "kw": "枝角 / 骨质角 / 兽角 / 角 / 动物特征",
-      "count": 32889,
-      "rating": "g",
-      "nsfw": false
-    },
-    {
-      "en": "deer antlers",
-      "zh": "鹿角",
-      "desc": "鹿娘或鹿男头上的鹿角。",
-      "kw": "鹿犄角 / 鹿角头饰 / 鹿角装饰 / 鹿茸 / 鹿角状 / 头饰 / 动物角",
-      "count": 6909,
+      "en": "no horns",
+      "zh": "没有角",
+      "desc": "本有角的角色没有画角",
+      "kw": "无角 / 没角 / no horn",
+      "count": 468,
       "rating": "g",
       "nsfw": false
     },
@@ -1084,20 +830,209 @@
       "nsfw": false
     },
     {
-      "en": "no horns",
-      "zh": "没有角",
-      "desc": "本有角的角色没有画角",
-      "kw": "无角 / 没角 / no horn",
-      "count": 468,
+      "en": "skin-covered horns",
+      "zh": "皮肤覆盖的角",
+      "desc": "颜色与角色肤色相同、像被皮肤覆盖的角",
+      "kw": "肤色角 / 肌肤覆盖的角 / 皮角 / 肤角质 / 鬼角 / 角 / 身体部位 / 肌角",
+      "count": 21647,
       "rating": "g",
       "nsfw": false
     },
     {
-      "en": "horns",
-      "zh": "犄角",
-      "desc": "头上的角状突起",
-      "kw": "兽角 / 头角 / 角状突起 / 有角人 / 角娘 / 角っ子 / 角っ娘",
-      "count": 712276,
+      "en": "eastern dragon horns",
+      "zh": "东方龙角",
+      "desc": "东方龙头上形似鹿角的角",
+      "kw": "中国龙角 / 龙角(东方龙) / 神龙角 / 东方龙角(鹿角状) / 龙角 / 中国风 / 龙角",
+      "count": 6674,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "forward-facing horns",
+      "zh": "朝前角",
+      "desc": "朝头前方生长的角",
+      "kw": "前向角 / 朝前生长的角 / 前伸角 / 向前角 / 向前长的角 / 角 / 动物特征 / forward facing horns / front-facing horns",
+      "count": 926,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "red horns",
+      "zh": "红色角",
+      "desc": "头部红色的角",
+      "kw": "红角 / 红色犄角 / 红犄角 / 角 / 幻想",
+      "count": 28125,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "aqua horns",
+      "zh": "水色角",
+      "desc": "水色（蓝绿色）的角",
+      "kw": "水蓝色角 / 浅蓝色角 / 蓝绿色角 / 青绿色角 / 水色之角 / 角 / 饰品",
+      "count": 1021,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "blue horns",
+      "zh": "蓝色的角",
+      "desc": "角色头上长有蓝色的角",
+      "kw": "蓝角 / 蓝色犄角 / 蓝犄角 / 蓝色角 / 角 / 幻想特征",
+      "count": 6972,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "gold horns",
+      "zh": "金色角",
+      "desc": "呈金色的角或犄角",
+      "kw": "金角 / 金色犄角 / 金色兽角 / 金色恶魔角 / 金犄角 / 金色角状物 / 头饰 / 角状物",
+      "count": 748,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "grey horns",
+      "zh": "灰角",
+      "desc": "颜色为灰色的角",
+      "kw": "灰色角 / 灰色犄角 / 灰犄角 / 灰色牛角 / 灰色魔角 / 角 / grey horn",
+      "count": 5991,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "pink horns",
+      "zh": "粉红色的角",
+      "desc": "角色头上粉色的角",
+      "kw": "粉色角 / 粉角 / 粉红角 / 粉色犄角 / 粉红色犄角 / 粉红牛角 / 角 / 幻想特征",
+      "count": 3938,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "black horns",
+      "zh": "黑色角",
+      "desc": "长在头上的黑色犄角。",
+      "kw": "黑角 / 黑色犄角 / 黑犄角 / 黑色牛角 / 角 / 幻想",
+      "count": 71418,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "brown horns",
+      "zh": "棕色角",
+      "desc": "棕色的角，长在头上或头侧",
+      "kw": "棕色犄角 / 褐色角 / 褐色犄角 / 咖啡色角 / 茶色角 / 棕角 / 角 / 兽角",
+      "count": 9154,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "green horns",
+      "zh": "绿角",
+      "desc": "头顶长出的绿色犄角。",
+      "kw": "绿色的角 / 绿犄角 / 绿色犄角 / 绿色角 / 角",
+      "count": 2693,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "white horns",
+      "zh": "白角",
+      "desc": "生长在头部的白色角",
+      "kw": "白色角 / 白色兽角 / 白兽角 / 角 / 幻想角",
+      "count": 11115,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "orange horns",
+      "zh": "橙色角",
+      "desc": "角色头上长出的橙色角",
+      "kw": "橙色的角 / 橘色角 / 橙色犄角 / 橘色犄角 / 橙角 / 角 / 饰品 / 橙色",
+      "count": 1535,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "purple horns",
+      "zh": "紫色的角",
+      "desc": "长在头上的紫色兽角或恶魔角",
+      "kw": "紫色兽角 / 紫色恶魔角 / 紫角 / 紫色龙角 / 紫色头角 / 紫色角 / 角 / 幻想",
+      "count": 5932,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "yellow horns",
+      "zh": "黄角",
+      "desc": "呈黄色的角，多长在头部。",
+      "kw": "黄色角 / 黄色犄角 / 黄色牛角 / 角",
+      "count": 7996,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "gradient horns",
+      "zh": "渐变角",
+      "desc": "颜色呈渐变的角",
+      "kw": "渐变色角 / 渐变色的角 / 彩色渐变角 / 角 / 恶魔角",
+      "count": 2467,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "two-tone horns",
+      "zh": "双色角",
+      "desc": "由两种明显不同颜色构成的角",
+      "kw": "两色角 / 异色角 / 双色犄角 / 两种颜色角 / 角 / 特征",
+      "count": 3407,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "multicolored horns",
+      "zh": "彩色角",
+      "desc": "角上有多种颜色，多长在头部。",
+      "kw": "多色角 / 五彩角 / 花色角 / 混色角 / 彩色犄角 / 多色犄角 / 幻想",
+      "count": 8022,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "goatee",
+      "zh": "山羊胡",
+      "desc": "仅下巴处留的一撮胡须",
+      "kw": "山羊须 / 山羊胡子 / 颏须 / 下巴胡 / 胡须 / 面部毛发 / 山羊鬚",
+      "count": 31431,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "antlers",
+      "zh": "鹿角",
+      "desc": "鹿科动物的骨质角",
+      "kw": "枝角 / 骨质角 / 兽角 / 角 / 动物特征",
+      "count": 32889,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "deer antlers",
+      "zh": "鹿角",
+      "desc": "鹿娘或鹿男头上的鹿角。",
+      "kw": "鹿犄角 / 鹿角头饰 / 鹿角装饰 / 鹿茸 / 鹿角状 / 头饰 / 动物角",
+      "count": 6909,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "antennae",
+      "zh": "触角",
+      "desc": "昆虫等头部的触角。",
+      "kw": "触须 / 昆虫触角 / 昆虫触须 / 虫角 / 头须 / 天线 / antenna / ヽノ",
+      "count": 29946,
       "rating": "g",
       "nsfw": false
     },
@@ -1111,11 +1046,83 @@
       "nsfw": false
     },
     {
-      "en": "antennae",
-      "zh": "触角",
-      "desc": "昆虫等头部的触角。",
-      "kw": "触须 / 昆虫触角 / 昆虫触须 / 虫角 / 头须 / 天线 / antenna / ヽノ",
-      "count": 29946,
+      "en": "ears down",
+      "zh": "耳朵下垂",
+      "desc": "通常竖立的兽耳因情绪而垂下",
+      "kw": "垂耳 / 耷拉耳朵 / 耳朵耷拉 / 兽耳下垂 / 动物耳朵下垂 / 垂耳状态 / 耳朵向下 / 耳朵低下",
+      "count": 9977,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "one ear down",
+      "zh": "折耳",
+      "desc": "兽耳一侧竖起另一侧下垂。",
+      "kw": "单耳耷拉 / 一只耳朵下垂 / 单耳垂落 / 兽耳一侧下垂 / 不对称兽耳 / 耳朵 / 动物特征 / single ear down / unaligned ears",
+      "count": 1860,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "notched ear",
+      "zh": "缺口耳",
+      "desc": "耳朵因旧伤出现缺口，常见于流浪猫",
+      "kw": "耳朵缺口 / 耳朵有缺口 / 耳缘缺口 / 耳朵破损 / 耳朵撕裂 / 缺耳角 / 耳朵 / 动物特征 / torn ear / chipped ear / broken ear",
+      "count": 7440,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "animal ear fluff",
+      "zh": "兽耳绒毛",
+      "desc": "兽耳内侧突出的绒毛",
+      "kw": "兽耳毛 / 兽耳内绒毛 / 耳朵绒毛 / 兽耳毛绒 / 动物耳朵绒毛 / 耳内绒毛 / 毛茸茸",
+      "count": 379662,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "ears through hood",
+      "zh": "耳朵穿出兜帽",
+      "desc": "兽耳从兜帽中穿出",
+      "kw": "兜帽挖洞露耳 / 耳朵从兜帽穿出 / 兽耳穿出帽子 / 帽子露耳 / 兜帽露出耳朵 / 兜帽开洞耳朵 / 帽子外露耳朵 / 耳朵穿过兜帽",
+      "count": 1509,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "ears under headwear",
+      "zh": "头饰下的耳朵",
+      "desc": "兽耳被头饰部分或完全遮住",
+      "kw": "帽子压耳 / 头饰压住兽耳 / 被头饰遮住的耳朵 / 耳朵 / 头饰",
+      "count": 450,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "ears through headwear",
+      "zh": "耳穿头饰",
+      "desc": "兽耳从帽子等头饰中穿出",
+      "kw": "兽耳穿过帽子 / 耳朵从头饰穿出 / 动物耳穿头饰 / 耳朵穿孔头饰 / 耳朵穿过头饰 / 头饰特征",
+      "count": 21807,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "ears visible through hair",
+      "zh": "耳朵透过头发可见",
+      "desc": "耳朵透过头发隐约可见",
+      "kw": "发间露耳 / 耳朵透发 / 透过头发看到耳朵 / 发下耳朵 / 头发间露出耳朵 / 耳廓可见 / 耳朵 / 发型特征",
+      "count": 1500,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "mismatched animal ear colors",
+      "zh": "不匹配的兽耳颜色",
+      "desc": "角色两侧兽耳颜色不同。",
+      "kw": "不同色兽耳 / 异色兽耳 / 两侧兽耳颜色不同 / 不对称兽耳",
+      "count": 660,
       "rating": "g",
       "nsfw": false
     }

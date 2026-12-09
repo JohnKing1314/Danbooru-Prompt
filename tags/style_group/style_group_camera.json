@@ -1,12 +1,12 @@
 {
   "id": "camera",
-  "name": "镜头与特写",
+  "name": "镜头与视角",
   "icon": "📷",
   "parentId": "style_group",
   "level": 2,
   "order": 4,
   "file": "style_group/style_group_camera.json",
-  "updatedAt": "2026-12-02T10:47:33.477Z",
+  "updatedAt": "2026-12-08T12:55:07.489Z",
   "children": [],
   "tags": [
     {
@@ -848,12 +848,6 @@
       "nsfw": false
     },
     {
-      "en": "hdr",
-      "zh": "高动态范围",
-      "rating": "g",
-      "nsfw": false
-    },
-    {
       "en": "dslr",
       "zh": "单反画质",
       "desc": "可换镜头的数码单反相机",
@@ -1047,12 +1041,6 @@
       "nsfw": false
     },
     {
-      "en": "hyperdetailed",
-      "zh": "超精细",
-      "rating": "g",
-      "nsfw": false
-    },
-    {
       "en": "photorealistic",
       "zh": "照片级真实",
       "desc": "逼真到几乎看不出是画作",
@@ -1152,6 +1140,453 @@
       "rating": "g",
       "nsfw": false,
       "isPhrase": true
+    },
+    {
+      "en": "multiple views",
+      "zh": "多视角并列",
+      "desc": "同一角色多张不同角度/服装/姿势的图拼成一张。",
+      "kw": "多视图 / 三视图 / 摸鱼页 / 组合页 / 多角度图 / 多视角图 / 角色设定图 / 多面图 / multiple angles / 3面図 / 三面図",
+      "count": 281808,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "dutch angle",
+      "zh": "倾斜构图",
+      "desc": "画面倾斜取景的荷兰角",
+      "kw": "倾斜视角 / 倾斜角度 / 荷兰角 / 德国角 / 斜角 / 倾斜取景 / 荷式仰角 / ダッチアングル",
+      "count": 166228,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "pov",
+      "zh": "第一人称视角",
+      "desc": "观看者第一人称视角的构图",
+      "kw": "主观视角 / 主视角 / 一人称视角 / 第一人视角 / 主观视点 / 第一人称视点 / 主角视角 / 观看者视角 / male pov / 一人称视点 / 主観视点 / 自分视点",
+      "count": 208218,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "framing",
+      "zh": "框景构图",
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "wide framing",
+      "zh": "宽松构图",
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "close framing",
+      "zh": "紧凑构图",
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "cinematic framing",
+      "zh": "电影式构图",
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "profile",
+      "zh": "侧脸",
+      "desc": "只露出角色脸部一侧的侧面像。",
+      "kw": "侧面 / 侧颜 / 侧脸照 / 半侧面 / 视角 / in profile / 横颜 / 横顔",
+      "count": 186976,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "group profile",
+      "zh": "全员侧面图",
+      "desc": "全员或多数角色以侧面入画的合影",
+      "kw": "全体侧面图 / 全员侧脸图 / 角色侧面合影 / 团体侧面像 / 全员侧面照 / 侧面全员图 / 全员侧影 / 众角色侧面图",
+      "count": 218,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "high up",
+      "zh": "高处",
+      "desc": "视点或主体处于高处的构图",
+      "kw": "高空 / 高处视角 / 高空视角 / 居高临下 / 位置 / high altitude",
+      "count": 615,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "close-up",
+      "zh": "特写",
+      "desc": "被摄主体非常靠近镜头的特写",
+      "kw": "大特写 / 近景 / 近距离 / 面部特写 / 局部特写 / 特写镜头 / 大头特写 / 贴近拍摄 / closeup / close up",
+      "count": 65182,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "extreme close-up",
+      "zh": "极端特写",
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "inverted",
+      "zh": "上下颠倒",
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "panorama",
+      "zh": "全景",
+      "desc": "画面呈现超出人眼单次视域的宽广视野，常有透视变形。",
+      "kw": "全景图 / 宽景 / 全景视角 / 广角全景 / 环景 / 全景照片 / 风景 / 摄影",
+      "count": 148,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "portrait",
+      "zh": "肖像",
+      "desc": "以角色面部为主的构图，通常不越过胸部。",
+      "kw": "头像 / 大头 / 肖像画 / 脸部特写 / 面部构图 / 胸部以上 / 近景头像 / headshot (composition) / 似颜绘 / 近特写镜头 / ポートレート",
+      "count": 149316,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "sideways",
+      "zh": "画面横置",
+      "desc": "画面旋转约90度横向呈现的构图",
+      "kw": "横向画面 / 横向构图 / 侧向画面 / 图像侧置 / 侧向 / 侧面 / 视角",
+      "count": 6453,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "low angle",
+      "zh": "低角度",
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "high angle",
+      "zh": "高角度",
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "full body",
+      "zh": "全身",
+      "desc": "角色全身完整入镜并占据画面主要部分",
+      "kw": "全身像 / 全身图 / 全身立绘 / 完整全身 / 全身照 / 全身入镜 / 整个人物 / 全身画面 / 全景镜头 / 全身绘 / 全身絵",
+      "count": 1325530,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "lower body",
+      "zh": "下半身",
+      "desc": "画面聚焦腰部以下的下半身",
+      "kw": "腿部特写 / 下半身构图 / 腿部焦点 / 身体部位 / legs only",
+      "count": 8371,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "upper body",
+      "zh": "上半身",
+      "desc": "从腰部/肚脐以上取景的人物构图",
+      "kw": "半身 / 上身 / 上身特写 / 上半身特写 / 腰部以上 / 半身像 / 胸像 / 半身构图 / bust / 中近景镜头",
+      "count": 1233411,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "eye level",
+      "zh": "视平线高度",
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "from side",
+      "zh": "侧面视角",
+      "desc": "从侧面观察角色或主体的视角。",
+      "kw": "侧面 / 侧视 / 侧身 / 侧颜 / 横颜 / 侧面构图 / 侧视图 / side / side view / viewed from side / 从侧面",
+      "count": 350320,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "from above",
+      "zh": "俯视视角",
+      "desc": "从上方俯视被摄对象的视角。",
+      "kw": "俯瞰 / 从上方看 / 鸟瞰 / 高角度 / 自上而下视角 / 顶视图 / 俯视图 / view from above / aerial view / viewed from above / 从上方",
+      "count": 150331,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "from below",
+      "zh": "仰视视角",
+      "desc": "从下方向上仰视角色的视角",
+      "kw": "仰视角 / 低角度 / 从下往上 / 仰视构图 / 由下往上视角 / 低机位 / 视角 / view from below / low angle / viewed from below / 从下面",
+      "count": 123147,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "from front",
+      "zh": "正面视角",
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "from behind",
+      "zh": "背面视角",
+      "desc": "从被摄对象背后观察的视角。",
+      "kw": "背影 / 背面 / 后视图 / 从背后看 / 身后视角 / 从后方 / 背后视角 / viewed from behind / back turned / back view / from back",
+      "count": 338383,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "isometric",
+      "zh": "等距投影",
+      "desc": "平行线不汇聚的等距投影画法",
+      "kw": "等角投影 / 等距视图 / 等轴测图 / 轴测图 / 等比投影 / 游戏视角 / アイソメトリック",
+      "count": 1510,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "panoramic",
+      "zh": "全景画幅",
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "long shot",
+      "zh": "长镜头构图",
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "wide shot",
+      "zh": "远景",
+      "desc": "人物全身可见但占画面比例很小的远景构图。",
+      "kw": "全景镜头 / 远景镜头 / 大远景 / 广角镜头 / 广角 / 摄影视角 / 大全景镜头",
+      "count": 24551,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "cowboy shot",
+      "zh": "七分身构图",
+      "desc": "从大腿以上取景，腿部在画面下方截断",
+      "kw": "大腿以上构图 / 牛仔镜头 / 七分身 / 七分身镜头 / 中景 / 构图 / 中景镜头",
+      "count": 878908,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "medium shot",
+      "zh": "中景",
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "eye-level shot",
+      "zh": "平视镜头",
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "very wide shot",
+      "zh": "大远景",
+      "desc": "主体极小、几乎不可辨别的超远景构图",
+      "kw": "超远景 / 极远镜头 / 超远镜头 / 超远景构图 / 极远景镜头 / 超远距离镜头 / 极大远景 / 远景",
+      "count": 2313,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "establishing shot",
+      "zh": "场景全景",
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "over-the-shoulder shot",
+      "zh": "过肩镜头",
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "wide establishing shot",
+      "zh": "全景建立镜头",
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "food focus",
+      "zh": "美食特写",
+      "desc": "以食物或饮品为画面主体的作品。",
+      "kw": "食物为主 / 美食插画 / 食物主体 / 美食图 / 美食画 / 食物焦点 / 食物 / drink focus / 美食 / なにこれ美味しそう / 食べ物",
+      "count": 17475,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "text focus",
+      "zh": "文字焦点",
+      "desc": "文字是画面的主要部分或唯一重点。",
+      "kw": "文字为主 / 突出文字 / 大字报 / 文字核心 / 文本主体 / 文字 / text",
+      "count": 20095,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "perspective",
+      "zh": "透视画法",
+      "desc": "强调三维纵深、采用强烈透视角度作画",
+      "kw": "透视感 / 强烈透视 / 空间透视 / 三点透视 / 鱼眼透视 / 极致透视 / 透视角度 / パース",
+      "count": 9975,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "forced perspective",
+      "zh": "强制透视",
+      "desc": "利用远近比例制造错觉的摄影/绘画技法",
+      "kw": "错位摄影 / 透视错觉 / 远近错觉 / 错位透视 / 透视 / 摄影技巧",
+      "count": 305,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "straight-on",
+      "zh": "平视视角",
+      "desc": "人物以0度角正对观看者、头身髋均朝向正面",
+      "kw": "正面 / 正面朝向 / 正对镜头 / 正对观众 / 正脸 / 绝对正面 / 正视视角 / 正面角度 / head-on / 从正面 / 真正面 / 直视",
+      "count": 64988,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "aerial view",
+      "zh": "空中视角",
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "top-down view",
+      "zh": "正俯视",
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "isometric view",
+      "zh": "等距视角",
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "bird's-eye view",
+      "zh": "鸟瞰视角",
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "worm's-eye view",
+      "zh": "虫眼视角",
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "three-quarter view",
+      "zh": "四分之三侧面",
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "cropped arms",
+      "zh": "手臂未画全",
+      "desc": "角色手臂未完整画出，非单纯出画",
+      "kw": "手臂不完整 / 手臂截断 / 手臂缺画 / 手臂未画完整 / 手臂画不全 / 手臂出画 / 构图",
+      "count": 2266,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "cropped head",
+      "zh": "头部被截断",
+      "desc": "只画头部与颈部、与身体断开悬浮的构图。",
+      "kw": "断头构图 / 头身分离 / 悬浮头部 / 独立头部 / 头部悬浮 / 无身体头部 / 头部裁剪 / 仅头部",
+      "count": 2901,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "cropped legs",
+      "zh": "腿部裁切",
+      "desc": "角色腿部在画面内被截断，与画面边缘留有空隙，注意与七分身和脚出画区分。",
+      "kw": "腿部出画 / 裁腿 / 腿部截断 / 截腿 / 腿被裁切 / 腿部被截 / 腿出画 / 画面截腿 / cropped feet",
+      "count": 74160,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "cropped torso",
+      "zh": "腰部以上构图",
+      "desc": "只画到腰部以上，下身在画面内被截断",
+      "kw": "齐腰裁剪 / 半身像 / 只画上半身 / 腰部以上 / 齐腰裁切 / 下半身裁切 / 躯干截断 / 构图 / 下身裁切",
+      "count": 77705,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "facing viewer",
+      "zh": "面向观者",
+      "desc": "闭眼或视线他处时面朝观者",
+      "kw": "面朝观众 / 面向观众 / 正对观者 / 面朝外 / 面向画面外 / 朝前 / 正面 / 视角",
+      "count": 107099,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "distant figure",
+      "zh": "远景人物",
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "foreshortening",
+      "zh": "透视收缩",
+      "desc": "把物体画得比实际更短的透视技法，表现特殊角度下的视觉扭曲。",
+      "kw": "前缩透视 / 透视前缩 / 前后缩法 / 短缩透视 / 透视变形 / 透视法 / 技法",
+      "count": 71828,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "over-the-shoulder",
+      "zh": "过肩视角",
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "cropped shoulders",
+      "zh": "肩部裁切",
+      "desc": "画面在颈部或肩上淡出，不画出躯干。",
+      "kw": "裁肩 / 肩部被裁掉 / 肩部淡出 / 肩部消失 / 只画到肩部 / 露肩 / 肩部 / 服装 / 肩下裁切",
+      "count": 9398,
+      "rating": "g",
+      "nsfw": false
     }
   ]
 }

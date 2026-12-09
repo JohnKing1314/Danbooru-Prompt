@@ -1,12 +1,12 @@
 {
   "id": "dresses_fullbody",
-  "name": "连衣裙与连体服",
+  "name": "连体服",
   "icon": "👗",
   "parentId": "outfit_group",
   "level": 2,
-  "order": 3,
+  "order": 4,
   "file": "outfit_group/outfit_group_dresses_fullbody.json",
-  "updatedAt": "2026-12-02T06:01:47.842Z",
+  "updatedAt": "2026-12-09T04:42:33.128Z",
   "children": [],
   "tags": [
     {
@@ -414,15 +414,6 @@
       "desc": "带有拉链的连衣裙",
       "kw": "拉链连身裙 / 拉链洋装 / 拉链裙子 / 拉链式连衣裙 / 拉链裙 / 带拉链的裙子",
       "count": 1230,
-      "rating": "g",
-      "nsfw": false
-    },
-    {
-      "en": "armored dress",
-      "zh": "铠甲裙",
-      "desc": "饰有盔甲或整体做成裙型的铠甲装",
-      "kw": "盔甲连衣裙 / 装甲连衣裙 / 骑士连衣裙 / 甲胄裙 / 盔甲裙 / 战甲连衣裙 / 护甲裙 / armoured dress",
-      "count": 18104,
       "rating": "g",
       "nsfw": false
     },

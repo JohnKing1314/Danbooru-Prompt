@@ -6,7 +6,7 @@
   "level": 2,
   "order": 2,
   "file": "concept_meta_group/concept_meta_group_theme_concept.json",
-  "updatedAt": "2026-12-02T06:01:47.912Z",
+  "updatedAt": "2026-12-08T12:55:07.578Z",
   "children": [],
   "tags": [
     {
@@ -809,6 +809,16 @@
       "nsfw": true
     },
     {
+      "en": "harem",
+      "zh": "后宫",
+      "desc": "被三名以上异性角色围绕示好",
+      "kw": "哈雷姆,后宫团,三宫六院,妻妾成群",
+      "count": 4411,
+      "rating": "s",
+      "nsfw": false,
+      "isNew": true
+    },
+    {
       "en": "k-pop",
       "zh": "韩流",
       "desc": "韩国流行音乐及其偶像团体",
@@ -879,6 +889,16 @@
       "count": 217,
       "rating": "g",
       "nsfw": false
+    },
+    {
+      "en": "defeat",
+      "zh": "败北",
+      "desc": "在战斗或游戏中落败的状态。",
+      "kw": "战败,落败,失败,败北状态",
+      "count": 12307,
+      "rating": "g",
+      "nsfw": false,
+      "isNew": true
     },
     {
       "en": "family",
@@ -1127,6 +1147,25 @@
       "nsfw": false
     },
     {
+      "en": "cheating",
+      "zh": "出轨",
+      "desc": "有伴侣者与他人发生性关系或约会，不忠行为。",
+      "kw": "劈腿,偷情,外遇,不忠",
+      "count": 5832,
+      "rating": "s",
+      "nsfw": false,
+      "isNew": true
+    },
+    {
+      "en": "cheating (relationship)",
+      "zh": "出轨",
+      "desc": "有伴侣者与他人发生性关系或约会，不忠行为。",
+      "kw": "劈腿 / 偷情 / 外遇 / 不忠 / 通奸 / 婚外情 / 戴绿帽 / 背叛伴侣 / cheating / 不伦 / 出轨 / 浮気",
+      "count": 5832,
+      "rating": "q",
+      "nsfw": true
+    },
+    {
       "en": "sex game",
       "zh": "性爱游戏",
       "rating": "q",
@@ -1158,6 +1197,16 @@
       "count": 839,
       "rating": "s",
       "nsfw": false
+    },
+    {
+      "en": "hypnosis",
+      "zh": "催眠|催眠术",
+      "desc": "让人进入高度易受暗示状态的催眠术",
+      "kw": "催眠术,被催眠,催眠状态,催眠暗示",
+      "count": 10586,
+      "rating": "s",
+      "nsfw": false,
+      "isNew": true
     },
     {
       "en": "inktober",
@@ -1445,6 +1494,16 @@
       "nsfw": false
     },
     {
+      "en": "corruption",
+      "zh": "恶堕|婊子化",
+      "desc": "角色由善转恶、由纯洁转淫乱的堕落",
+      "kw": "恶堕化,堕落,腐化,黑化",
+      "count": 11031,
+      "rating": "s",
+      "nsfw": false,
+      "isNew": true
+    },
+    {
       "en": "decepticon",
       "zh": "霸天虎",
       "desc": "《变形金刚》中的狂派势力",
@@ -1548,6 +1607,14 @@
       "count": 1437,
       "rating": "q",
       "nsfw": true
+    },
+    {
+      "en": "voyakiloid",
+      "zh": "弱音(歌手)",
+      "count": 10,
+      "rating": "g",
+      "nsfw": false,
+      "isNew": true
     },
     {
       "en": "anachronism",
@@ -2153,6 +2220,16 @@
       "nsfw": false
     },
     {
+      "en": "female pervert",
+      "zh": "痴女",
+      "desc": "好色主动的女性角色",
+      "kw": "女色狼,色女,好色女,淫女",
+      "count": 8444,
+      "rating": "s",
+      "nsfw": false,
+      "isNew": true
+    },
+    {
       "en": "human scabbard",
       "zh": "人体刀鞘",
       "desc": "武器从人体中拔出却不伤人的表现",
@@ -2501,6 +2578,16 @@
       "nsfw": false
     },
     {
+      "en": "weight conscious",
+      "zh": "人物在意体重",
+      "desc": "对自己的体重感到不满的角色",
+      "kw": "体重焦虑,关注体重,体重敏感,减肥意识",
+      "count": 2561,
+      "rating": "g",
+      "nsfw": false,
+      "isNew": true
+    },
+    {
       "en": "hololive fantasy",
       "zh": "hololive Fantasy",
       "desc": "hololive三期生组合hololive Fantasy全员到齐",
@@ -2562,6 +2649,16 @@
       "count": 2318,
       "rating": "g",
       "nsfw": false
+    },
+    {
+      "en": "bisexual (female)",
+      "zh": "双性恋(女性)",
+      "desc": "性爱图中同时包含男女和女女元素的女性组合。",
+      "kw": "女性双性恋,男女通吃女性,双性向女性,双性恋女子",
+      "count": 4751,
+      "rating": "s",
+      "nsfw": false,
+      "isNew": true
     },
     {
       "en": "chaos (warhammer)",
@@ -2942,15 +3039,6 @@
       "nsfw": false
     },
     {
-      "en": "cheating (relationship)",
-      "zh": "出轨",
-      "desc": "有伴侣者与他人发生性关系或约会，不忠行为。",
-      "kw": "劈腿 / 偷情 / 外遇 / 不忠 / 通奸 / 婚外情 / 戴绿帽 / 背叛伴侣 / cheating / 不伦 / 出轨 / 浮気",
-      "count": 5832,
-      "rating": "q",
-      "nsfw": true
-    },
-    {
       "en": "ancestor and descendant",
       "zh": "祖先与后代",
       "desc": "祖先与后代同框",
@@ -3001,6 +3089,16 @@
       "count": 1313,
       "rating": "g",
       "nsfw": false
+    },
+    {
+      "en": "k/da (league of legends)",
+      "zh": "KDA组合(英雄联盟)",
+      "desc": "以K-pop偶像团体风格设计的虚拟偶像组合，角色来自《英雄联盟》。",
+      "kw": "K,DA (英雄联盟),虚拟团体,LOL",
+      "count": 2089,
+      "rating": "g",
+      "nsfw": false,
+      "isNew": true
     },
     {
       "en": "playable command (touhou)",
@@ -3207,6 +3305,17 @@
       "isPhrase": true
     },
     {
+      "en": "they had lots of sex afterwards",
+      "zh": "之后干了个爽",
+      "desc": "源自推特梗，表示之后发生了大量性行为。",
+      "kw": "之后他们有很多性爱,事后疯狂做爱,这之后大干了一场,之后大干特干",
+      "count": 1433,
+      "rating": "s",
+      "nsfw": false,
+      "isPhrase": true,
+      "isNew": true
+    },
+    {
       "en": "star guardian (league of legends)",
       "zh": "星之守护者（英雄联盟）",
       "desc": "《英雄联盟》中魔法少女主题的皮肤系列",
@@ -3295,6 +3404,14 @@
       "rating": "g",
       "nsfw": false,
       "isPhrase": true
+    },
+    {
+      "en": "damaged",
+      "zh": "损坏状态",
+      "desc": "物体受损但仍能使用或维持原有功能的状态",
+      "count": 8618,
+      "rating": "g",
+      "nsfw": false
     }
   ]
 }

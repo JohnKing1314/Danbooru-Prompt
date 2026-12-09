@@ -6,7 +6,7 @@
   "level": 2,
   "order": 1,
   "file": "action_group/action_group_pose.json",
-  "updatedAt": "2026-12-02T06:01:47.863Z",
+  "updatedAt": "2026-12-08T12:55:07.542Z",
   "children": [],
   "tags": [
     {
@@ -1096,6 +1096,16 @@
       "nsfw": false
     },
     {
+      "en": "under kotatsu",
+      "zh": "钻进被炉的",
+      "desc": "坐在或躺在被炉下，有时从桌底视角取景",
+      "kw": "钻进被炉,被炉下,暖桌下,桌炉下",
+      "count": 2394,
+      "rating": "g",
+      "nsfw": false,
+      "isNew": true
+    },
+    {
       "en": "under umbrella",
       "zh": "在伞下",
       "desc": "待在伞下的情形",
@@ -1771,6 +1781,16 @@
       "count": 16812,
       "rating": "g",
       "nsfw": false
+    },
+    {
+      "en": "stuck",
+      "zh": "壁尻",
+      "desc": "被门缝或狭窄通道等卡住无法脱身",
+      "kw": "卡住,身体卡住,夹住,动不了",
+      "count": 4696,
+      "rating": "s",
+      "nsfw": false,
+      "isNew": true
     },
     {
       "en": "a-pose",
@@ -2946,6 +2966,16 @@
       "nsfw": false
     },
     {
+      "en": "unconscious",
+      "zh": "失神",
+      "desc": "角色因昏厥、醉酒、窒息等失去意识",
+      "kw": "昏迷,昏厥,不省人事,失神",
+      "count": 3968,
+      "rating": "g",
+      "nsfw": false,
+      "isNew": true
+    },
+    {
       "en": "upside-down",
       "zh": "上下颠倒",
       "desc": "画面中的人或物呈上下颠倒状态。",
@@ -3137,6 +3167,16 @@
       "count": 843,
       "rating": "g",
       "nsfw": false
+    },
+    {
+      "en": "knees on chest",
+      "zh": "膝盖蜷到胸前",
+      "desc": "把膝盖收拢贴近胸口的姿势",
+      "kw": "膝盖抵胸,膝盖贴胸,屈膝至胸,双膝贴近胸口",
+      "count": 7588,
+      "rating": "g",
+      "nsfw": false,
+      "isNew": true
     },
     {
       "en": "knees to chest",

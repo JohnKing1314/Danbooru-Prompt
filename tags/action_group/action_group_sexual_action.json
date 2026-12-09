@@ -6,7 +6,7 @@
   "level": 2,
   "order": 8,
   "file": "action_group/action_group_sexual_action.json",
-  "updatedAt": "2026-12-02T06:01:47.875Z",
+  "updatedAt": "2026-12-08T12:55:07.550Z",
   "children": [],
   "tags": [
     {
@@ -604,6 +604,16 @@
       "count": 546,
       "rating": "q",
       "nsfw": true
+    },
+    {
+      "en": "multiple paizuri",
+      "zh": "两个女性(两对胸)进行乳交",
+      "desc": "两名以上女孩同时用胸部夹弄阴茎。",
+      "kw": "多人乳交,双人乳交,合作乳交,共同乳交",
+      "count": 3150,
+      "rating": "e",
+      "nsfw": true,
+      "isNew": true
     },
     {
       "en": "handsfree paizuri",
@@ -1850,6 +1860,16 @@
       "nsfw": true
     },
     {
+      "en": "masturbation through clothing",
+      "zh": "隔着衣服自慰",
+      "desc": "隔着衣服触摸自己自慰，不直接接触性器官。",
+      "kw": "隔衣自慰,隔着衣物自慰,隔裤自慰,不脱衣自慰",
+      "count": 3422,
+      "rating": "e",
+      "nsfw": true,
+      "isNew": true
+    },
+    {
       "en": "facial",
       "zh": "颜射",
       "desc": "精液射在角色脸上的情形",
@@ -1899,6 +1919,16 @@
       "count": 1145,
       "rating": "e",
       "nsfw": true
+    },
+    {
+      "en": "cum while penetrated",
+      "zh": "射在后庭里",
+      "desc": "男性或扶她角色在被插入时射精",
+      "kw": "边被插边射精,被插射精,插入同时射精,被插入射精",
+      "count": 6244,
+      "rating": "e",
+      "nsfw": true,
+      "isNew": true
     },
     {
       "en": "squirting",
@@ -2300,6 +2330,16 @@
       "nsfw": true
     },
     {
+      "en": "forced orgasm",
+      "zh": "强制高潮",
+      "desc": "被束缚或强迫达到高潮",
+      "kw": "强迫高潮,强制绝顶,被迫高潮,强行高潮",
+      "count": 2591,
+      "rating": "e",
+      "nsfw": true,
+      "isNew": true
+    },
+    {
       "en": "peeing",
       "zh": "排尿",
       "desc": "从膀胱排出尿液的行为",
@@ -2307,6 +2347,16 @@
       "count": 15467,
       "rating": "q",
       "nsfw": true
+    },
+    {
+      "en": "public",
+      "zh": "公开场所(性交)",
+      "desc": "在公共场合进行裸露、自慰或性行为等猥亵行为。",
+      "kw": "公开猥亵,公共场合猥亵,当众性行为,公共场合性行为",
+      "count": 20853,
+      "rating": "q",
+      "nsfw": true,
+      "isNew": true
     },
     {
       "en": "ageplay",

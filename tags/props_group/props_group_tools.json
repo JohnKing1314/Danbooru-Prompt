@@ -1,12 +1,12 @@
 {
   "id": "tools",
-  "name": "工具与乐器",
+  "name": "工具与器械",
   "icon": "🔧",
   "parentId": "props_group",
   "level": 2,
-  "order": 3,
+  "order": 6,
   "file": "props_group/props_group_tools.json",
-  "updatedAt": "2026-12-02T06:01:47.890Z",
+  "updatedAt": "2026-12-08T12:55:07.562Z",
   "children": [],
   "tags": [
     {
@@ -73,24 +73,6 @@
       "nsfw": false
     },
     {
-      "en": "pot",
-      "zh": "汤锅",
-      "desc": "模糊标签，建议使用更具体的标签如烹饪锅或花盆。",
-      "kw": "锅 / 厨具 / 容器",
-      "count": 3305,
-      "rating": "g",
-      "nsfw": false
-    },
-    {
-      "en": "cooking pot",
-      "zh": "烹饪锅",
-      "desc": "用于煮炖的深锅",
-      "kw": "煮锅 / 炖锅 / 汤锅 / 深锅 / 锅 / 厨具 / 炊具 / 烹饪用具 / pot (cooking) / 鍋",
-      "count": 4934,
-      "rating": "g",
-      "nsfw": false
-    },
-    {
       "en": "saw",
       "zh": "锯子",
       "desc": "带齿刃的切割工具，多用于锯木",
@@ -105,24 +87,6 @@
       "desc": "电动驱动的圆形锯片锯",
       "kw": "圆盘锯 / 电锯 / 锯片 / 旋转锯 / 圆锯机 / 工具 / 机械 / buzzsaw / 丸锯 / 回転锯 / 丸鋸",
       "count": 1037,
-      "rating": "g",
-      "nsfw": false
-    },
-    {
-      "en": "usb",
-      "zh": "USB",
-      "desc": "连接设备传输数据或供电的标准接口",
-      "kw": "USB接口 / USB连接线 / 通用串行总线 / U盘 / 电子设备 / 接口 / ユニバーサル・シリアル・バス",
-      "count": 1002,
-      "rating": "g",
-      "nsfw": false
-    },
-    {
-      "en": "wok",
-      "zh": "炒锅",
-      "desc": "圆底的中式炒锅，用于翻炒烹饪。",
-      "kw": "中华锅 / 中式炒锅 / 镬 / 铁锅 / 圆底锅 / 炒菜锅 / 广东镬 / 厨具 / 鑊 / 炒鍋 / 中華鍋",
-      "count": 1146,
       "rating": "g",
       "nsfw": false
     },
@@ -145,51 +109,6 @@
       "nsfw": false
     },
     {
-      "en": "drum",
-      "zh": "鼓",
-      "desc": "打击乐器，通常由鼓槌或手敲击发声",
-      "kw": "鼓类乐器 / 鼓具 / 鼓乐器 / 打鼓 / 乐器 / 打击乐 / drums / ドラム",
-      "count": 7392,
-      "rating": "g",
-      "nsfw": false
-    },
-    {
-      "en": "snare drum",
-      "zh": "小军鼓",
-      "desc": "底面绷有响弦、声音清脆短促的军鼓",
-      "kw": "军鼓 / 小鼓 / 响弦鼓 / 边鼓 / 弹簧鼓 / 鼓 / 乐器 / 打击乐",
-      "count": 147,
-      "rating": "g",
-      "nsfw": false
-    },
-    {
-      "en": "taiko drum",
-      "zh": "太鼓",
-      "desc": "日本传统打击乐器，鼓身宽大、用鼓槌敲击",
-      "kw": "和太鼓 / 日本太鼓 / 日式太鼓 / 和鼓 / 乐器 / 日本风格",
-      "count": 799,
-      "rating": "g",
-      "nsfw": false
-    },
-    {
-      "en": "rattle drum",
-      "zh": "拨浪鼓",
-      "desc": "转动时珠子敲击鼓面发声的拨浪鼓",
-      "kw": "波浪鼓 / 拨楞鼓 / 咚咚鼓 / 手摇鼓 / 摇鼓 / 小摇鼓 / 中国风 / 玩具 / denden daiko",
-      "count": 131,
-      "rating": "g",
-      "nsfw": false
-    },
-    {
-      "en": "erhu",
-      "zh": "二胡",
-      "desc": "两弦六角形琴筒的中国拉弦乐器",
-      "kw": "胡琴 / 南胡 / 两弦胡琴 / 乐器 / 中国风 / 弦乐",
-      "count": 461,
-      "rating": "g",
-      "nsfw": false
-    },
-    {
       "en": "fiat",
       "zh": "菲亚特",
       "desc": "意大利汽车及工业集团菲亚特",
@@ -208,15 +127,6 @@
       "nsfw": false
     },
     {
-      "en": "harp",
-      "zh": "竖琴",
-      "desc": "三角形框架的拨弦竖琴",
-      "kw": "拨弦竖琴 / 大竖琴 / 古典竖琴 / 三角竖琴 / 竖琴乐器 / 乐器 / 弦乐器",
-      "count": 1639,
-      "rating": "g",
-      "nsfw": false
-    },
-    {
       "en": "hose",
       "zh": "软管",
       "desc": "输水的长橡胶软管。",
@@ -226,38 +136,11 @@
       "nsfw": false
     },
     {
-      "en": "ipod",
-      "zh": "iPod",
-      "desc": "苹果公司的便携音乐播放器",
-      "kw": "苹果音乐播放器 / 苹果随身听 / iPod播放器 / 苹果播放器 / 音乐播放器 / 电子产品",
-      "count": 1518,
-      "rating": "g",
-      "nsfw": false
-    },
-    {
-      "en": "lyre",
-      "zh": "里拉琴",
-      "desc": "古希腊风格手持弹拨乐器",
-      "kw": "七弦琴 / 古希腊七弦琴 / 莱雅琴 / 小竖琴 / 抱琴 / 弦琴 / 弦乐器 / 古乐器 / 竪琴(古代ギリシア) / リラ(竪琴) / ライアー(竪琴)",
-      "count": 2105,
-      "rating": "g",
-      "nsfw": false
-    },
-    {
       "en": "mg42",
       "zh": "MG42机枪",
       "desc": "二战德军7.92毫米通用机枪，高射速",
       "kw": "MG42通用机枪 / MG42机关枪 / 德国MG42机枪 / 撕布机 / 希特勒的电锯 / 希特勒电锯 / MG42式机枪 / MG42",
       "count": 1321,
-      "rating": "g",
-      "nsfw": false
-    },
-    {
-      "en": "oboe",
-      "zh": "双簧管",
-      "desc": "双簧木管乐器",
-      "kw": "欧伯管 / 欧波 / 奥博 / 音频标签 / 管乐器 / オーボエ",
-      "count": 188,
       "rating": "g",
       "nsfw": false
     },
@@ -307,29 +190,11 @@
       "nsfw": false
     },
     {
-      "en": "tuba",
-      "zh": "大号",
-      "desc": "体型最大、音域最低的铜管乐器。",
-      "kw": "低音大号 / 低音号 / 土巴号 / 土巴大号 / 铜管乐器 / 音乐仪器",
-      "count": 245,
-      "rating": "g",
-      "nsfw": false
-    },
-    {
       "en": "ak-47",
       "zh": "AK-47步枪",
       "desc": "苏联AK-47突击步枪",
       "kw": "阿卡47步枪 / 卡拉什尼科夫步枪 / 阿卡自动步枪 / 四七式突击步枪 / AK-47 / 突击步枪 / 枪械",
       "count": 1000,
-      "rating": "g",
-      "nsfw": false
-    },
-    {
-      "en": "banjo",
-      "zh": "班卓琴",
-      "desc": "圆身长颈、三到六根弦的拨弦乐器班卓琴",
-      "kw": "班卓 / 五弦琴 / 班久琴 / 斑鸠琴 / banjo / 拨弦乐器 / 蓝草音乐",
-      "count": 148,
       "rating": "g",
       "nsfw": false
     },
@@ -424,42 +289,6 @@
       "nsfw": false
     },
     {
-      "en": "bugle",
-      "zh": "军号",
-      "desc": "无活塞铜管乐器，靠唇振发声",
-      "kw": "号角 / 喇叭 / 铜号 / 无活塞军号 / 信号号 / 步号 / 行军号 / 乐器",
-      "count": 155,
-      "rating": "g",
-      "nsfw": false
-    },
-    {
-      "en": "cable",
-      "zh": "线缆",
-      "desc": "电子设备使用的各类线缆。",
-      "kw": "电缆 / 电线 / 连接线 / 数据线 / 电源线 / 线材 / 机械 / electric cable / cables / cord / cords",
-      "count": 29871,
-      "rating": "g",
-      "nsfw": false
-    },
-    {
-      "en": "game link cable",
-      "zh": "游戏联机线",
-      "desc": "连接两台 Game Boy 等掌机进行联机对战的线缆",
-      "kw": "联机线 / 连接线 / GB联机线 / Game Boy联机线 / 宝可梦联机线 / 对战线 / 游戏链接电缆 / game boy配件",
-      "count": 106,
-      "rating": "g",
-      "nsfw": false
-    },
-    {
-      "en": "cello",
-      "zh": "大提琴",
-      "desc": "需坐着演奏的大型弓弦乐器",
-      "kw": "大提琴乐器 / 大提琴演奏 / 提琴 / 大提琴手 / 乐器 / 弦乐器 / 音乐 / violoncello / チェロ / ヴィオロンチェロ",
-      "count": 1172,
-      "rating": "g",
-      "nsfw": false
-    },
-    {
       "en": "crank",
       "zh": "曲柄",
       "desc": "用于转动机构的直角手柄",
@@ -492,33 +321,6 @@
       "desc": "平底锥形瓶身、圆柱瓶颈的实验室烧瓶。",
       "kw": "三角烧瓶 / 锥形烧瓶 / 爱伦美氏烧瓶 / 实验室器具 / 化学用品 / conical flask / 三角フラスコ",
       "count": 1288,
-      "rating": "g",
-      "nsfw": false
-    },
-    {
-      "en": "flute",
-      "zh": "长笛",
-      "desc": "西方横吹管乐器，带吹孔和按键。",
-      "kw": "横笛 / 西洋长笛 / 笛子 / 长笛乐器 / 银笛 / 音频标签 / 乐器 / 吹管乐器 / フルート",
-      "count": 6813,
-      "rating": "g",
-      "nsfw": false
-    },
-    {
-      "en": "chenqing flute",
-      "zh": "陈情笛",
-      "desc": "《魔道祖师》魏无羡所持的笛子陈情",
-      "kw": "陈情 / 陈情笛子 / 魏无羡的笛子 / 鬼笛陈情",
-      "count": 756,
-      "rating": "g",
-      "nsfw": false
-    },
-    {
-      "en": "transverse flute",
-      "zh": "横笛",
-      "desc": "横持吹奏的笛类乐器，如长笛",
-      "kw": "长笛 / 横吹笛 / 侧吹笛 / 西式长笛 / 笛子 / 横吹乐器 / 管乐器 / side-blown flute",
-      "count": 1464,
       "rating": "g",
       "nsfw": false
     },
@@ -595,15 +397,6 @@
       "nsfw": false
     },
     {
-      "en": "ladle",
-      "zh": "长柄勺",
-      "desc": "舀取液体的长柄勺",
-      "kw": "汤勺 / 舀勺 / 大汤勺 / 杓子 / 汤瓢 / 厨具 / おたま",
-      "count": 8570,
-      "rating": "g",
-      "nsfw": false
-    },
-    {
       "en": "lasso",
       "zh": "套索",
       "desc": "可套住目标并收紧的绳圈",
@@ -636,76 +429,6 @@
       "desc": "日本汽车厂商，以转子发动机闻名。",
       "kw": "马自达汽车 / 马自达公司 / 松田汽车 / 万事得 / 汽车 / 品牌 / マツダ株式会社 / マツダ",
       "count": 841,
-      "rating": "g",
-      "nsfw": false
-    },
-    {
-      "en": "phone",
-      "zh": "电话",
-      "desc": "远距离通话设备，含手机与座机。",
-      "kw": "电话机 / 座机 / 固定电话 / 有线电话 / 移动电话 / 手机 / 手机电话 / 无线电话 / telephone / 電話",
-      "count": 157430,
-      "rating": "g",
-      "nsfw": false
-    },
-    {
-      "en": "flip phone",
-      "zh": "翻盖手机",
-      "desc": "可上下翻开的翻盖式手机",
-      "kw": "翻盖机 / 折叠手机 / 翻盖电话 / 翻盖式手机 / 手机 / 电子设备",
-      "count": 10037,
-      "rating": "g",
-      "nsfw": false
-    },
-    {
-      "en": "corded phone",
-      "zh": "有线电话",
-      "desc": "话筒带线的有线电话",
-      "kw": "座机 / 固定电话 / 有线座机 / 带线电话 / 有绳电话 / 座机电话 / 复古电话",
-      "count": 5382,
-      "rating": "g",
-      "nsfw": false
-    },
-    {
-      "en": "rotary phone",
-      "zh": "转盘电话",
-      "desc": "通过旋转拨号盘拨号的旧式电话机",
-      "kw": "拨盘电话 / 旋转拨号电话 / 老式转盘电话 / 黑电话 / 老式电话机 / 转盘式电话 / 拨号电话 / 复古电话 / 黒電話 / 回転ダイヤル式電話機",
-      "count": 2356,
-      "rating": "g",
-      "nsfw": false
-    },
-    {
-      "en": "antique phone",
-      "zh": "古董电话",
-      "desc": "拨号盘式的古董电话",
-      "kw": "老式电话 / 复古电话 / 转盘电话 / 拨号盘电话 / 老电话 / 旧式电话 / 复古 / 电话机 / antique telephone",
-      "count": 3020,
-      "rating": "g",
-      "nsfw": false
-    },
-    {
-      "en": "feature phone",
-      "zh": "功能手机",
-      "desc": "智能手机之前的传统手机",
-      "kw": "功能机 / 非智能手机 / 传统手机 / 按键手机 / 老人机 / 老式手机 / 翻盖手机",
-      "count": 602,
-      "rating": "g",
-      "nsfw": false
-    },
-    {
-      "en": "cordless phone",
-      "zh": "无绳电话",
-      "desc": "话筒与座机无线连接的电话",
-      "kw": "无线电话 / 数字无绳电话 / 子母机电话 / 电话 / 电子产品",
-      "count": 340,
-      "rating": "g",
-      "nsfw": false
-    },
-    {
-      "en": "shoulder phone",
-      "zh": "肩背式电话",
-      "count": 20,
       "rating": "g",
       "nsfw": false
     },
@@ -764,15 +487,6 @@
       "nsfw": false
     },
     {
-      "en": "tongs",
-      "zh": "夹子",
-      "desc": "两根长臂相连的夹取工具，如食品夹、火钳",
-      "kw": "钳子 / 长柄钳 / 火钳 / 食品夹 / 烧烤夹 / 火夹 / 食物夹 / トング / 火ばさみ",
-      "count": 1992,
-      "rating": "g",
-      "nsfw": false
-    },
-    {
       "en": "tools",
       "zh": "工具",
       "desc": "协助作业的各种工具",
@@ -787,15 +501,6 @@
       "desc": "意大利著名踏板摩托车品牌Vespa",
       "kw": "伟士牌摩托 / 维斯帕摩托 / Vespa小摩托 / 意大利踏板车 / 比亚乔Vespa / 伟士牌踏板车 / 摩托车 / 交通工具 / ベスパ",
       "count": 447,
-      "rating": "g",
-      "nsfw": false
-    },
-    {
-      "en": "whisk",
-      "zh": "打蛋器",
-      "desc": "由金属丝圈制成的厨房打蛋工具。",
-      "kw": "蛋抽 / 搅拌器 / 手动打蛋器 / 钢丝打蛋器 / 打蛋帚 / 搅蛋器 / 厨具 / 厨房用品 / eggbeater / ホイッパー / 泡立て器",
-      "count": 4467,
       "rating": "g",
       "nsfw": false
     },
@@ -823,24 +528,6 @@
       "desc": "带提手的圆筒形容器",
       "kw": "提桶 / 吊桶 / 木桶 / 塑料桶 / 铁桶 / 桶子 / 桶 / 容器 / pail / バケツ",
       "count": 21171,
-      "rating": "g",
-      "nsfw": false
-    },
-    {
-      "en": "camera",
-      "zh": "相机",
-      "desc": "拍摄静态照片的相机",
-      "kw": "照相机 / 摄影机 / 数码相机 / 单反 / 傻瓜相机 / 摄影设备 / カメラ",
-      "count": 32953,
-      "rating": "g",
-      "nsfw": false
-    },
-    {
-      "en": "video camera",
-      "zh": "摄像机",
-      "desc": "可拍摄视频的摄像机，含家用与专业机型。",
-      "kw": "录影机 / 摄影机 / 视频摄像机 / 家用摄像机 / 数码摄像机 / 摄影设备 / ビデオカメラ",
-      "count": 3693,
       "rating": "g",
       "nsfw": false
     },
@@ -917,38 +604,11 @@
       "nsfw": false
     },
     {
-      "en": "iphone",
-      "zh": "iPhone",
-      "desc": "苹果公司的智能手机系列",
-      "kw": "苹果手机 / 爱疯 / 苹果智能手机 / 手机 / 电子产品",
-      "count": 2525,
-      "rating": "g",
-      "nsfw": false
-    },
-    {
-      "en": "keytar",
-      "zh": "肩背式键盘",
-      "desc": "可肩背弹奏的键盘乐器。",
-      "kw": "肩背键盘 / 键盘吉他 / 便携键盘 / 肩背电子琴 / 肩背式合成器 / 乐器 / 键盘",
-      "count": 689,
-      "rating": "g",
-      "nsfw": false
-    },
-    {
       "en": "ladder",
       "zh": "梯子",
       "desc": "两根立柱间架横档的攀爬工具",
       "kw": "扶梯 / 登高梯 / 工具 / 建筑 / はしご / ハシゴ",
       "count": 5271,
-      "rating": "g",
-      "nsfw": false
-    },
-    {
-      "en": "laptop",
-      "zh": "笔记本电脑",
-      "desc": "便于携带的个人电脑。",
-      "kw": "笔记本 / 手提电脑 / 笔电 / 便携电脑 / 膝上电脑 / 电脑 / 电子产品 / ノートパソコン / ラップトップ",
-      "count": 11926,
       "rating": "g",
       "nsfw": false
     },
@@ -965,15 +625,6 @@
       "desc": "两端平头的锤状工具，常用木或橡胶制成。",
       "kw": "木锤 / 橡皮锤 / 胶锤 / 大木槌 / 平头锤 / 槌子 / 锤子 / 工具",
       "count": 4489,
-      "rating": "g",
-      "nsfw": false
-    },
-    {
-      "en": "mallet (instrument)",
-      "zh": "乐器槌",
-      "desc": "演奏马林巴、木琴等敲击乐器用的槌",
-      "kw": "琴槌 / 木琴槌 / 马林巴槌 / 演奏槌 / 打击乐器槌 / 鼓槌",
-      "count": 101,
       "rating": "g",
       "nsfw": false
     },
@@ -1140,24 +791,6 @@
       "nsfw": false
     },
     {
-      "en": "screen",
-      "zh": "屏幕",
-      "desc": "显示影像或信息的屏幕，含投影幕与电子显示面。",
-      "kw": "显示屏 / 荧幕 / 大屏幕 / 投影幕 / 显示屏幕 / 电子屏幕 / 电子设备 / 画面",
-      "count": 3640,
-      "rating": "g",
-      "nsfw": false
-    },
-    {
-      "en": "floating screen",
-      "zh": "浮动屏幕",
-      "desc": "悬浮在空中的屏幕或显示器",
-      "kw": "悬浮屏 / 漂浮屏幕 / 浮空屏幕 / 悬浮屏幕 / 科幻 / 显示器 / 界面",
-      "count": 165,
-      "rating": "g",
-      "nsfw": false
-    },
-    {
       "en": "shinai",
       "zh": "竹刀",
       "desc": "剑道使用的竹制练习刀",
@@ -1190,15 +823,6 @@
       "desc": "家用双声道扬声器音响设备，非便携式",
       "kw": "立体声 / 音响 / 音箱 / 家用音响 / 双扬声器音响 / 高保真音响 / 立体声系统 / 电器 / ステレオ",
       "count": 475,
-      "rating": "g",
-      "nsfw": false
-    },
-    {
-      "en": "stylus",
-      "zh": "触控笔",
-      "desc": "在数码设备上绘画写字用的笔状输入工具",
-      "kw": "数位笔 / 数绘笔 / 手写笔 / 笔型输入工具 / 笔 / 文具 / tablet pen / スタイラス",
-      "count": 6421,
       "rating": "g",
       "nsfw": false
     },
@@ -1419,15 +1043,6 @@
       "nsfw": false
     },
     {
-      "en": "boombox",
-      "zh": "手提音响",
-      "desc": "带提手可播放磁带或电台的便携音响",
-      "kw": "手提录音机 / 手提收录机 / 便携音响 / 大喇叭音响 / 拎式音响 / 双卡录音机 / 手提音箱 / 音箱 / ラジカセ / ラジオカセットレコーダー",
-      "count": 836,
-      "rating": "g",
-      "nsfw": false
-    },
-    {
       "en": "bullpup",
       "zh": "无托步枪",
       "desc": "弹匣和枪机位于扳机后方的无托结构枪械。",
@@ -1500,15 +1115,6 @@
       "nsfw": false
     },
     {
-      "en": "earbuds",
-      "zh": "耳塞式耳机",
-      "desc": "塞在耳道外的小型耳机。",
-      "kw": "耳塞 / 平头塞 / 耳塞耳机 / 平头耳塞 / 入耳式耳机 / 耳机 / 电子产品 / 配饰",
-      "count": 5793,
-      "rating": "g",
-      "nsfw": false
-    },
-    {
       "en": "ferrari",
       "zh": "法拉利",
       "desc": "意大利超级跑车制造商法拉利",
@@ -1527,38 +1133,11 @@
       "nsfw": false
     },
     {
-      "en": "gamepad",
-      "zh": "游戏手柄",
-      "desc": "经典的游戏控制器，可双手握持，提供开始、选择、方向导航等功能",
-      "kw": "控制器 / 游戏配件",
-      "count": 2305,
-      "rating": "g",
-      "nsfw": false
-    },
-    {
-      "en": "wii u gamepad",
-      "zh": "Wii U游戏手柄",
-      "desc": "Wii U的主要手柄，自带屏幕。",
-      "kw": "Wii U手柄 / Wii U GamePad / Wii U平板手柄 / Wii U控制器 / Wii U平板控制器 / Wii U 手柄 / 游戏手柄 / 控制器",
-      "count": 131,
-      "rating": "g",
-      "nsfw": false
-    },
-    {
       "en": "griddle",
       "zh": "铁板烧烤盘",
       "desc": "用于煎烤食物的大型平铁板",
       "kw": "铁板烧 / 煎盘 / 烤盘 / 平铁板 / 铁板台 / 饼铛 / 厨具 / 煎锅 / 鉄板 / 鉄板焼き",
       "count": 204,
-      "rating": "g",
-      "nsfw": false
-    },
-    {
-      "en": "guzheng",
-      "zh": "古筝",
-      "desc": "中国传统弹拨乐器，通常有十六至二十一弦。",
-      "kw": "汉筝 / 中国古筝 / 传统古筝 / 二十一弦古筝 / 古筝乐器 / 中国风 / 古风 / 乐器",
-      "count": 147,
       "rating": "g",
       "nsfw": false
     },
@@ -1644,15 +1223,6 @@
       "nsfw": false
     },
     {
-      "en": "maracas",
-      "zh": "沙锤",
-      "desc": "拉丁美洲成对摇奏的葫芦制沙锤",
-      "kw": "马拉卡斯 / 沙铃 / 沙球 / 摇响器 / 葫芦沙锤 / 手摇沙锤 / 马拉卡 / 乐器 / maraca",
-      "count": 1120,
-      "rating": "g",
-      "nsfw": false
-    },
-    {
       "en": "mclaren",
       "zh": "迈凯轮",
       "desc": "英国超级跑车制造商",
@@ -1703,15 +1273,6 @@
       "desc": "西格绍尔2015年推出的冲锋枪",
       "kw": "西格绍尔MPX / SIG MPX / MPX冲锋枪 / 西格绍尔冲锋枪 / 冲锋枪 / 武器 / sig sauer mpx / mpx",
       "count": 726,
-      "rating": "g",
-      "nsfw": false
-    },
-    {
-      "en": "ocarina",
-      "zh": "陶笛",
-      "desc": "蛋形木管乐器，常见于《塞尔达传说》",
-      "kw": "奥卡利那笛 / 洋埙 / 陶土笛 / 塞尔达陶笛 / 蛋形陶笛 / 音频标签 / 奥卡丽娜 / 吹奏乐器 / オカリナ",
-      "count": 809,
       "rating": "g",
       "nsfw": false
     },
@@ -1815,31 +1376,6 @@
       "nsfw": false
     },
     {
-      "en": "spatula",
-      "zh": "锅铲",
-      "desc": "用于翻面或盛取食物的平头厨房用具。",
-      "kw": "锅铲子 / 煎铲 / 平头铲 / 炒菜铲 / 铲子 / 厨具 / 厨房用品 / へら / フライ返し",
-      "count": 5058,
-      "rating": "g",
-      "nsfw": false
-    },
-    {
-      "en": "serving spatula",
-      "zh": "蛋糕铲",
-      "count": 15,
-      "rating": "g",
-      "nsfw": false
-    },
-    {
-      "en": "speaker",
-      "zh": "扬声器",
-      "desc": "把电信号转换为声音的声音输出设备",
-      "kw": "音箱 / 喇叭 / 扬声器喇叭 / 音响 / 扩音器 / 电子设备 / speakers / loudspeaker / スピーカー",
-      "count": 5856,
-      "rating": "g",
-      "nsfw": false
-    },
-    {
       "en": "stapler",
       "zh": "订书机",
       "desc": "装订纸张用的工具",
@@ -1874,15 +1410,6 @@
       "nsfw": false
     },
     {
-      "en": "toaster",
-      "zh": "烤面包机",
-      "desc": "烤面包片用的小型电器。",
-      "kw": "面包机 / 吐司机 / 多士炉 / 烤土司机 / 面包烘烤器 / 厨房电器 / 家电 / トースター",
-      "count": 396,
-      "rating": "g",
-      "nsfw": false
-    },
-    {
       "en": "toolbox",
       "zh": "工具箱",
       "desc": "收纳工具用的箱子",
@@ -1901,29 +1428,11 @@
       "nsfw": false
     },
     {
-      "en": "trumpet",
-      "zh": "小号",
-      "desc": "带三个活塞阀的铜管乐器",
-      "kw": "喇叭 / 小喇叭 / 铜管小号 / 西洋小号 / 乐器 / 铜管",
-      "count": 3903,
-      "rating": "g",
-      "nsfw": false
-    },
-    {
       "en": "tsuzumi",
       "zh": "日本手鼓",
       "desc": "沙漏形日式传统手鼓",
       "kw": "日式手鼓 / 日式鼓 / 和式手鼓 / 日本鼓 / 手鼓（日本） / 沙漏鼓 / 小提鼓 / 鼓 / 鼓 / つづみ",
       "count": 359,
-      "rating": "g",
-      "nsfw": false
-    },
-    {
-      "en": "ukulele",
-      "zh": "尤克里里",
-      "desc": "类似吉他的四弦小型拨弦乐器，风行于夏威夷",
-      "kw": "乌克丽丽 / 尤克里里琴 / 夏威夷四弦琴 / 夏威夷小吉他 / 乐器 / 弦乐器 / ukelele / ウクレレ",
-      "count": 485,
       "rating": "g",
       "nsfw": false
     },
@@ -1937,47 +1446,11 @@
       "nsfw": false
     },
     {
-      "en": "walkman",
-      "zh": "随身听",
-      "desc": "索尼在70年代推出的便携式音频播放器，含后续卡带机型",
-      "kw": "便携式磁带播放器 / 卡带随身听 / 索尼随身听 / 音乐播放器 / 电子产品 / ウォークマン",
-      "count": 573,
-      "rating": "g",
-      "nsfw": false
-    },
-    {
-      "en": "digital walkman",
-      "zh": "数字随身听",
-      "desc": "索尼推出的数字音乐随身听系列。",
-      "kw": "随身听 / 索尼随身听 / 数字随身听播放器 / 便携数字播放器 / MP3随身听 / 音乐播放器 / 电子设备",
-      "count": 841,
-      "rating": "g",
-      "nsfw": false
-    },
-    {
       "en": "warship",
       "zh": "军舰",
       "desc": "海军用于作战的军用舰艇，不含舰船拟人角色",
       "kw": "战舰 / 舰艇 / 军用舰船 / 战斗舰艇 / 海军舰艇 / 舰船 / 军事 / 架空舰 / 軍艦 / 軍用艦船 / 艦船",
       "count": 3350,
-      "rating": "g",
-      "nsfw": false
-    },
-    {
-      "en": "xbox 360",
-      "zh": "Xbox 360",
-      "desc": "微软推出的第二代Xbox游戏机。",
-      "kw": "微软Xbox 360 / Xbox360 / XBOX360 / 360游戏机 / 微软360 / 游戏机 / 电子设备 / xbox360",
-      "count": 294,
-      "rating": "g",
-      "nsfw": false
-    },
-    {
-      "en": "bagpipes",
-      "zh": "风笛",
-      "desc": "源自苏格兰的簧管吹奏乐器。",
-      "kw": "苏格兰风笛 / 爱尔兰风笛 / 风笛管 / 风笛乐器 / 乐器 / 苏格兰风",
-      "count": 124,
       "rating": "g",
       "nsfw": false
     },
@@ -2000,15 +1473,6 @@
       "nsfw": false
     },
     {
-      "en": "game boy",
-      "zh": "Game Boy掌机",
-      "desc": "任天堂的掌上游戏机系列",
-      "kw": "任天堂掌机 / GB掌机 / 游戏男孩掌机 / 任天堂Game Boy / 任天堂GB / 掌上游戏机 / Game Boy / 任天堂 / gameboy / ゲームボーイ",
-      "count": 1602,
-      "rating": "g",
-      "nsfw": false
-    },
-    {
       "en": "caduceus",
       "zh": "双蛇杖",
       "desc": "双蛇缠绕的赫耳墨斯之杖，常与单蛇杖混淆",
@@ -2018,38 +1482,11 @@
       "nsfw": false
     },
     {
-      "en": "cauldron",
-      "zh": "大釜",
-      "desc": "架在火上加热的大金属锅",
-      "kw": "大铁锅 / 坩埚 / 巫婆锅 / 魔法锅 / 煮锅 / 厨具 / 大鍋",
-      "count": 1546,
-      "rating": "g",
-      "nsfw": false
-    },
-    {
       "en": "chainsaw",
       "zh": "电锯",
       "desc": "机动链锯，常作为恐怖片武器。",
       "kw": "链锯 / 油锯 / 机动链锯 / 工具 / 武器 / チェーンソー / チェンソー",
       "count": 5816,
-      "rating": "g",
-      "nsfw": false
-    },
-    {
-      "en": "clarinet",
-      "zh": "单簧管",
-      "desc": "用单簧片发声的木管乐器。",
-      "kw": "黑管 / 克拉管 / 单簧管乐器 / 乐器 / 木管 / クラリネット",
-      "count": 369,
-      "rating": "g",
-      "nsfw": false
-    },
-    {
-      "en": "computer",
-      "zh": "电脑",
-      "desc": "按指令处理数据的电子计算机",
-      "kw": "计算机 / 个人电脑 / 台式机 / 台式电脑 / 笔记本 / 笔记本电脑 / 微机 / 电子计算机 / コンピューター / コンピュータ / パソコン",
-      "count": 20867,
       "rating": "g",
       "nsfw": false
     },
@@ -2117,29 +1554,11 @@
       "nsfw": false
     },
     {
-      "en": "joystick",
-      "zh": "操纵杆",
-      "desc": "带握杆和按键的游戏控制器，常见于街机",
-      "kw": "摇杆 / 游戏摇杆 / 控制杆 / 飞行摇杆 / 街机摇杆 / 手柄摇杆 / 控制器 / 游戏设备 / ジョイスティック",
-      "count": 1200,
-      "rating": "g",
-      "nsfw": false
-    },
-    {
       "en": "keyblade",
       "zh": "键刃",
       "desc": "《王国之心》中钥匙形状的武器。",
       "kw": "钥匙刃 / 钥刃 / 键剑 / 钥匙剑 / 王国之心键刃 / 武器 / 王国之心 / キーブレード",
       "count": 1303,
-      "rating": "g",
-      "nsfw": false
-    },
-    {
-      "en": "melodica",
-      "zh": "口风琴",
-      "desc": "键盘在上、从侧面吹气并按键演奏的乐器",
-      "kw": "键盘口琴 / 吹奏键盘 / 美乐迪卡 / 口吹风琴 / 乐器 / 风琴",
-      "count": 191,
       "rating": "g",
       "nsfw": false
     },
@@ -2187,15 +1606,6 @@
       "nsfw": false
     },
     {
-      "en": "frying pan",
-      "zh": "平底锅",
-      "desc": "平底用于煎炒食物的锅",
-      "kw": "煎锅 / 煎盘 / 平底煎锅 / 平底炒锅 / 煎锅子 / 厨具 / 炊具 / cooking pan / skillet / フライパン / 프라이팬",
-      "count": 6800,
-      "rating": "g",
-      "nsfw": false
-    },
-    {
       "en": "tamagoyaki pan",
       "zh": "玉子烧锅",
       "desc": "制作玉子烧用的长方形煎锅",
@@ -2219,15 +1629,6 @@
       "desc": "《海贼王》中记录磁场的球形罗盘。",
       "kw": "记录指针 / 磁力指针 / 海贼王记录指针 / 航海指针 / 磁场指针 / 罗盘指针 / 海贼王 / 航海仪器",
       "count": 1775,
-      "rating": "g",
-      "nsfw": false
-    },
-    {
-      "en": "recorder",
-      "zh": "竖笛",
-      "desc": "竖吹的木管乐器，学校常见塑料高音竖笛",
-      "kw": "直笛 / 木笛 / 高音竖笛 / 巴洛克竖笛 / 学校竖笛 / 塑料竖笛 / 音频标签 / 乐器 / リコーダー",
-      "count": 1790,
       "rating": "g",
       "nsfw": false
     },
@@ -2259,29 +1660,11 @@
       "nsfw": false
     },
     {
-      "en": "drum set",
-      "zh": "架子鼓",
-      "desc": "由多个鼓和镲组合的套鼓，一人演奏",
-      "kw": "爵士鼓 / 鼓组 / 套鼓 / 鼓套件 / 爵士鼓套装 / 架子鼓组 / 乐器 / 鼓 / drum kit / ドラム",
-      "count": 3103,
-      "rating": "g",
-      "nsfw": false
-    },
-    {
       "en": "shakujou",
       "zh": "锡杖",
       "desc": "佛教仪式用带金属环的锡杖。",
       "kw": "禅杖 / 佛杖 / 僧杖 / 环锡杖 / 佛教锡杖 / 佛教法器 / 僧侣杖 / 日本风 / shakujo / khakkhara / sounding staff / priest staff (buddhist)",
       "count": 1308,
-      "rating": "g",
-      "nsfw": false
-    },
-    {
-      "en": "shamisen",
-      "zh": "三味线",
-      "desc": "日本传统三弦乐器，用拨子演奏",
-      "kw": "三弦 / 日本三弦 / 三味线琴 / 三味线乐器 / 日本乐器 / 和风 / 弦乐 / shamisen (instrument) / 三味線",
-      "count": 694,
       "rating": "g",
       "nsfw": false
     },
@@ -2304,33 +1687,6 @@
       "nsfw": false
     },
     {
-      "en": "music stand",
-      "zh": "谱架",
-      "desc": "用于放置乐谱的谱架",
-      "kw": "乐谱架 / 谱台 / 乐谱摆放架 / 音乐器材 / 支架 / 谱面台",
-      "count": 440,
-      "rating": "g",
-      "nsfw": false
-    },
-    {
-      "en": "microphone stand",
-      "zh": "麦克风支架",
-      "desc": "支撑麦克风、解放双手的可调支架",
-      "kw": "麦克风杆 / 话筒架 / 话筒支架 / 麦克风撑杆 / 麦克风立柱 / 麦克风架 / 音乐道具 / 舞台设备 / マイクスタンド",
-      "count": 10082,
-      "rating": "g",
-      "nsfw": false
-    },
-    {
-      "en": "trombone",
-      "zh": "长号",
-      "desc": "靠U形拉管改变音高的铜管乐器",
-      "kw": "伸缩长号 / 拉管长号 / 拉管 / 乐器 / 铜管 / トロンボーン",
-      "count": 522,
-      "rating": "g",
-      "nsfw": false
-    },
-    {
       "en": "tuanshan",
       "zh": "团扇",
       "desc": "中国式圆形丝质团扇",
@@ -2345,15 +1701,6 @@
       "desc": "毛瑟公司设计的栓动步枪系列，使用7.92毫米枪弹",
       "kw": "毛瑟98 / 毛瑟98K / 98K / 毛瑟栓动步枪 / 毛瑟步枪 / 毛瑟G98 / 枪械 / 武器 / gewehr 98 / type 24 (chiang kai-shek rifle) / wz.29 / kar 98",
       "count": 1032,
-      "rating": "g",
-      "nsfw": false
-    },
-    {
-      "en": "accordion",
-      "zh": "手风琴",
-      "desc": "靠推拉矩形风箱发声、一侧带琴键的乐器",
-      "kw": "手拉风琴 / 键盘式手风琴 / 风琴 / 手风琴演奏 / 手风琴乐器 / 乐器 / アコーディオン",
-      "count": 394,
       "rating": "g",
       "nsfw": false
     },
@@ -2421,24 +1768,6 @@
       "nsfw": false
     },
     {
-      "en": "castanets",
-      "zh": "响板",
-      "desc": "两片凹形木壳相击发声的响板",
-      "kw": "西班牙响板 / 木响板 / 手响板 / 响板乐器 / 乐器 / 打击乐 / castanet",
-      "count": 206,
-      "rating": "g",
-      "nsfw": false
-    },
-    {
-      "en": "cellphone",
-      "zh": "手机",
-      "desc": "可随身携带的小型移动电话。",
-      "kw": "移动电话 / 行动电话 / 手提电话 / 电话 / 便携式电话 / 智能手机 / 手机电话 / 掌上电话 / cell phone / mobile phone / keitai / 携帯电话",
-      "count": 139034,
-      "rating": "g",
-      "nsfw": false
-    },
-    {
       "en": "chevrolet",
       "zh": "雪佛兰",
       "desc": "通用汽车旗下的雪佛兰品牌及车辆",
@@ -2502,15 +1831,6 @@
       "nsfw": false
     },
     {
-      "en": "floppy disk",
-      "zh": "软盘",
-      "desc": "封在塑料壳内的磁性存储软盘",
-      "kw": "软磁盘 / 磁盘 / 3.5英寸软盘 / 磁碟 / 软碟 / 电脑软盘 / 塑料磁盘 / 存储设备 / フロッピーディスク / ディスケット",
-      "count": 504,
-      "rating": "g",
-      "nsfw": false
-    },
-    {
       "en": "euphonium",
       "zh": "上低音号",
       "desc": "中低音铜管乐器，常见于管乐团，台湾称悠风号",
@@ -2547,24 +1867,6 @@
       "nsfw": false
     },
     {
-      "en": "electric fan",
-      "zh": "电风扇",
-      "desc": "用电动叶片送风",
-      "kw": "电扇 / 风扇 / 电动风扇 / 台扇 / 落地扇 / 吊扇 / 家电 / fan (electric) / 扇风机 / 扇風機",
-      "count": 6357,
-      "rating": "g",
-      "nsfw": false
-    },
-    {
-      "en": "handheld electric fan",
-      "zh": "手持电风扇",
-      "desc": "个人使用的小型手持电动风扇",
-      "kw": "手持风扇 / 便携电风扇 / 手持小电扇 / 便携小风扇 / 小手拿风扇 / 电器 / 道具 / handheld fan",
-      "count": 529,
-      "rating": "g",
-      "nsfw": false
-    },
-    {
       "en": "flintlock",
       "zh": "燧发枪",
       "desc": "以燧石击打钢片点火的老式枪械",
@@ -2585,15 +1887,6 @@
       "desc": "自行车或摩托车带握把的车把",
       "kw": "车把手 / 自行车把 / 摩托车把 / 龙头把 / 自行车把手 / 摩托车把手",
       "count": 628,
-      "rating": "g",
-      "nsfw": false
-    },
-    {
-      "en": "harmonica",
-      "zh": "口琴",
-      "desc": "吹奏式自由簧管乐器",
-      "kw": "布鲁斯口琴 / 蓝调口琴 / 十孔口琴 / 半音阶口琴 / 复音口琴 / 吹琴 / 乐器 / 吹奏乐器 / ハーモニカ",
-      "count": 347,
       "rating": "g",
       "nsfw": false
     },
@@ -2625,38 +1918,11 @@
       "nsfw": false
     },
     {
-      "en": "lute (instrument)",
-      "zh": "鲁特琴",
-      "desc": "琴颈带弦、背面圆鼓的鲁特琴",
-      "kw": "鲁特 / 琉特琴 / 古鲁特琴 / 圆背鲁特琴 / 乐器 / 弦乐器",
-      "count": 2292,
-      "rating": "g",
-      "nsfw": false
-    },
-    {
-      "en": "biwa lute",
-      "zh": "日本琵琶",
-      "desc": "日本传统短颈拨弦乐器，多用于说唱叙事",
-      "kw": "琵琶 / 日式琵琶 / 日本四弦琵琶 / 短颈琵琶 / 乐器 / 日本传统 / 和风",
-      "count": 1001,
-      "rating": "g",
-      "nsfw": false
-    },
-    {
       "en": "megaphone",
       "zh": "扩音器",
       "desc": "对着嘴部使用的锥形扩音器，含电子喊话器",
       "kw": "喇叭 / 喊话器 / 扩音喇叭 / 手持扩音器 / 大喇叭 / 道具 / 通讯设备 / bullhorn / bull horn / 扩声器 / メガホン",
       "count": 7143,
-      "rating": "g",
-      "nsfw": false
-    },
-    {
-      "en": "microwave",
-      "zh": "微波炉",
-      "desc": "利用微波加热食物的电器",
-      "kw": "微波烤箱 / 微波加热器 / 家电 / 厨房用品 / 電子レンジ",
-      "count": 1352,
       "rating": "g",
       "nsfw": false
     },
@@ -2675,15 +1941,6 @@
       "desc": "《银河战士》萨姆斯零装甲形态的麻痹枪",
       "kw": "麻痹手枪 / 眩晕枪 / 电击麻痹枪 / 帕拉莱萨 / 电击枪 / 萨姆斯武器 / パラライザー",
       "count": 977,
-      "rating": "g",
-      "nsfw": false
-    },
-    {
-      "en": "tablet pc",
-      "zh": "平板电脑",
-      "desc": "带触摸屏、无内置键盘的平板电脑",
-      "kw": "平板 / 平板机 / 触屏平板 / 平板设备 / 电子产品 / タブレットpc",
-      "count": 9646,
       "rating": "g",
       "nsfw": false
     },
@@ -2715,60 +1972,6 @@
       "nsfw": false
     },
     {
-      "en": "hot plate",
-      "zh": "电热盘",
-      "desc": "小型便携电热板，可加热食物或烧水。",
-      "kw": "电炉 / 电热炉 / 便携电炉 / 加热板 / 小型电炉",
-      "count": 59,
-      "rating": "g",
-      "nsfw": false
-    },
-    {
-      "en": "sizzler plate",
-      "zh": "铁板烧盘",
-      "desc": "上桌前加热的铸铁铁板烧餐盘，常配木托",
-      "kw": "铁板餐盘 / 滋滋盘 / 热铁板盘 / 铁板托盘 / 铁板烧餐盘 / 铸铁铁板烧盘",
-      "count": 83,
-      "rating": "g",
-      "nsfw": false
-    },
-    {
-      "en": "cd player",
-      "zh": "CD播放机",
-      "desc": "播放音频CD的电子设备。",
-      "kw": "CD机 / CD播放器 / 激光唱机 / 光碟播放器 / CD音响 / CD播放设备 / 音响设备 / 电子产品",
-      "count": 392,
-      "rating": "g",
-      "nsfw": false
-    },
-    {
-      "en": "mp3 player",
-      "zh": "MP3播放器",
-      "desc": "便携式数字音频播放器。",
-      "kw": "MP3 / MP3随身听 / 便携式音乐播放器 / 数字音乐播放器 / 随身听 / 电子产品 / 音乐播放器",
-      "count": 5814,
-      "rating": "g",
-      "nsfw": false
-    },
-    {
-      "en": "cassette player",
-      "zh": "卡带机",
-      "desc": "播放录音磁带的设备",
-      "kw": "卡式磁带播放器 / 卡带播放器 / 磁带播放机 / 卡带录音机 / 卡式录音机 / 磁带播放器 / 电器 / 复古 / カセットプレーヤー",
-      "count": 846,
-      "rating": "g",
-      "nsfw": false
-    },
-    {
-      "en": "projector",
-      "zh": "投影仪",
-      "desc": "将图像投射到屏幕的显示设备",
-      "kw": "投影机 / 放映机 / 幻灯机 / 电子设备 / 映写机 / プロジェクタ / 映写機",
-      "count": 322,
-      "rating": "g",
-      "nsfw": false
-    },
-    {
       "en": "propeller",
       "zh": "螺旋桨",
       "desc": "旋转产生推力的多叶螺旋桨。",
@@ -2783,15 +1986,6 @@
       "desc": "环绕天体运行的人造装置",
       "kw": "人造卫星 / 人造天体 / 卫星装置 / 环绕卫星 / 人造地球卫星 / 航天器 / 科技 / 人工卫星 / 人工衛星 / じんこうえいせい / 衛星",
       "count": 622,
-      "rating": "g",
-      "nsfw": false
-    },
-    {
-      "en": "saxophone",
-      "zh": "萨克斯管",
-      "desc": "常用于爵士与古典乐的管乐器，有四种常见音域",
-      "kw": "萨克斯 / 萨克斯风 / 萨克斯管乐器 / 萨克管 / 乐器 / 管乐 / サクソフォン / サクソフォーン / サキソフォン",
-      "count": 843,
       "rating": "g",
       "nsfw": false
     },
@@ -2837,15 +2031,6 @@
       "desc": "末端带大爪子的长棍武器",
       "kw": "熊爪棒 / 爪棍 / 兽爪棍 / 动物爪杖 / 大手爪棒 / 爪形杖 / 熊爪锤 / 爪子长棍 / bear paw hammer",
       "count": 504,
-      "rating": "g",
-      "nsfw": false
-    },
-    {
-      "en": "arcade stick",
-      "zh": "街机摇杆",
-      "desc": "还原街机柜摇杆与按键布局的游戏控制器",
-      "kw": "摇杆 / 街机控制器 / 格斗摇杆 / 大摇杆 / 游戏配件 / アーケードコントローラー / アケコン",
-      "count": 517,
       "rating": "g",
       "nsfw": false
     },
@@ -2913,15 +2098,6 @@
       "nsfw": false
     },
     {
-      "en": "xylophone",
-      "zh": "木琴",
-      "desc": "用两根小槌敲击木条或金属条的打击乐器",
-      "kw": "木琴乐器 / 敲击木琴 / 打击木琴 / 木制木琴 / 小木琴 / 木片琴 / 儿童木琴 / 乐器",
-      "count": 124,
-      "rating": "g",
-      "nsfw": false
-    },
-    {
       "en": "pastry bag",
       "zh": "裱花袋",
       "desc": "挤奶油裱花用的锥形袋子",
@@ -2985,15 +2161,6 @@
       "nsfw": false
     },
     {
-      "en": "drumsticks",
-      "zh": "鼓槌",
-      "desc": "敲鼓用的一对鼓槌，不是鸡腿。",
-      "kw": "鼓棒 / 鼓棍 / 鼓锤 / 敲鼓棒 / 乐器 / 配件 / drumstick",
-      "count": 5833,
-      "rating": "g",
-      "nsfw": false
-    },
-    {
       "en": "hair dryer",
       "zh": "吹风机",
       "desc": "吹干和打理头发的手持电器",
@@ -3039,24 +2206,6 @@
       "nsfw": false
     },
     {
-      "en": "instrument",
-      "zh": "乐器",
-      "desc": "演奏音乐用的乐器。",
-      "kw": "民族乐器 / 器乐 / 乐器类 / 音频标签 / 音乐器材 / 演奏工具 / instruments / 楽器 / 民族楽器",
-      "count": 83570,
-      "rating": "g",
-      "nsfw": false
-    },
-    {
-      "en": "piano keys",
-      "zh": "琴键",
-      "desc": "画面突出显示、不依附具体乐器的琴键",
-      "kw": "钢琴键 / 黑白键 / 键盘琴键 / 琴键特写 / 乐器键 / 钢琴 / 乐器",
-      "count": 1207,
-      "rating": "g",
-      "nsfw": false
-    },
-    {
       "en": "kingdom key",
       "zh": "王国钥匙",
       "desc": "《王国之心》中索拉的初始键刃",
@@ -3093,83 +2242,11 @@
       "nsfw": false
     },
     {
-      "en": "microphone",
-      "zh": "麦克风",
-      "desc": "用于录音或扩音的麦克风",
-      "kw": "话筒 / 麦克 / 扩音器 / 咪高峰 / 麦 / 无线麦克风 / 道具 / mic / マイク",
-      "count": 74412,
-      "rating": "g",
-      "nsfw": false
-    },
-    {
-      "en": "boom microphone",
-      "zh": "吊杆麦克风",
-      "desc": "装在长杆上、常用于影视收音的麦克风",
-      "kw": "吊杆话筒 / 长杆麦克风 / 挑杆麦克风 / 挑杆话筒 / 话筒吊杆 / 录音杆麦克风 / 吊杆式麦克风 / 长柄麦克风",
-      "count": 180,
-      "rating": "g",
-      "nsfw": false
-    },
-    {
-      "en": "studio microphone",
-      "zh": "录音棚麦克风",
-      "desc": "录音棚中使用的专业麦克风，常带防喷罩。",
-      "kw": "录音室麦克风 / 录音麦克风 / 广播麦克风 / 专业麦克风 / 麦克风 / 录音设备",
-      "count": 660,
-      "rating": "g",
-      "nsfw": false
-    },
-    {
-      "en": "throat microphone",
-      "zh": "喉咙麦克风",
-      "desc": "贴喉接触拾音的颈挂式麦克风",
-      "kw": "喉麦 / 喉部麦克风 / 颈挂式麦克风 / 贴喉麦克风 / 项圈麦克风 / 麦克风 / 通讯设备",
-      "count": 1256,
-      "rating": "g",
-      "nsfw": false
-    },
-    {
-      "en": "vintage microphone",
-      "zh": "复古麦克风",
-      "desc": "上世纪70年代及以前的老式麦克风。",
-      "kw": "老式麦克风 / 古董麦克风 / 经典麦克风 / 怀旧麦克风 / 道具 / 麦克风",
-      "count": 683,
-      "rating": "g",
-      "nsfw": false
-    },
-    {
-      "en": "organ (instrument)",
-      "zh": "管风琴",
-      "desc": "键盘演奏的管风琴类乐器。",
-      "kw": "风琴 / 管风琴类乐器 / 教堂风琴 / 大型管风琴 / 风琴乐器 / 管风琴演奏 / 乐器 / 键盘乐器",
-      "count": 247,
-      "rating": "g",
-      "nsfw": false
-    },
-    {
-      "en": "pipe organ",
-      "zh": "管风琴",
-      "desc": "大型键盘乐器，由音管发声",
-      "kw": "风琴 / 教堂管风琴 / 音频标签 / 乐器 / 教堂乐器",
-      "count": 105,
-      "rating": "g",
-      "nsfw": false
-    },
-    {
       "en": "paintbrush",
       "zh": "画笔",
       "desc": "各类画笔的统称，需搭配具体笔种标签",
       "kw": "画刷 / 油漆刷 / 画笔刷 / 绘画用笔 / 彩绘笔 / 颜料刷 / 油刷 / 涂刷笔 / paint brush / 画筆 / がひつ",
       "count": 20158,
-      "rating": "g",
-      "nsfw": false
-    },
-    {
-      "en": "phonograph",
-      "zh": "留声机",
-      "desc": "用唱针读取唱片纹路放音的装置。",
-      "kw": "唱片机 / 电唱机 / 留声器 / 唱机 / 手摇留声机 / 唱片播放器 / 老式留声机 / 蜡筒留声机 / record player / record machine / gramophone / victrola",
-      "count": 3031,
       "rating": "g",
       "nsfw": false
     },
@@ -3183,15 +2260,6 @@
       "nsfw": false
     },
     {
-      "en": "rolling pin",
-      "zh": "擀面杖",
-      "desc": "把面团擀平的圆柱形擀面杖",
-      "kw": "擀面棍 / 擀面棒 / 面棍 / 面杖 / 擀面柱 / 撖面杖 / 厨具 / 工具 / 面棒 / 麺棒 / めんぼう / 밀방망이",
-      "count": 500,
-      "rating": "g",
-      "nsfw": false
-    },
-    {
       "en": "alfa romeo",
       "zh": "阿尔法·罗密欧",
       "desc": "意大利汽车品牌阿尔法·罗密欧",
@@ -3201,27 +2269,9 @@
       "nsfw": false
     },
     {
-      "en": "smartphone",
-      "zh": "智能手机",
-      "desc": "以触摸屏为主的掌上智能设备",
-      "kw": "手机 / 智能机 / 智慧型手机 / 触屏手机 / 电子产品 / smart phone / スマートフォン / スマホ",
-      "count": 120302,
-      "rating": "g",
-      "nsfw": false
-    },
-    {
       "en": "pop socket",
       "zh": "气囊支架",
       "count": 28,
-      "rating": "g",
-      "nsfw": false
-    },
-    {
-      "en": "tambourine",
-      "zh": "铃鼓",
-      "desc": "带成对小钹的框形打击乐器。",
-      "kw": "手鼓 / 小手鼓 / 铃框鼓 / 铃圈 / 摇铃鼓 / 乐器 / 打击乐 / タンバリン",
-      "count": 1276,
       "rating": "g",
       "nsfw": false
     },
@@ -3343,15 +2393,6 @@
       "nsfw": false
     },
     {
-      "en": "double bass",
-      "zh": "低音提琴",
-      "desc": "体积最大的低音弦乐器。",
-      "kw": "倍大提琴 / 大贝斯 / 低音大提琴 / 弦贝斯 / 乐器 / 弦乐器 / contrabass / コントラバス",
-      "count": 397,
-      "rating": "g",
-      "nsfw": false
-    },
-    {
       "en": "fender jazz bass",
       "zh": "芬达爵士贝斯",
       "desc": "Fender公司1960年推出的Jazz Bass型号贝斯",
@@ -3388,38 +2429,11 @@
       "nsfw": false
     },
     {
-      "en": "mixing bowl",
-      "zh": "搅拌碗",
-      "desc": "烹饪时用于搅拌食材的碗",
-      "kw": "拌料盆 / 料理碗 / 混合碗 / 搅拌盆 / 打蛋盆 / 调拌碗 / 厨具 / 容器",
-      "count": 2854,
-      "rating": "g",
-      "nsfw": false
-    },
-    {
       "en": "pencil case",
       "zh": "笔袋",
       "desc": "学生装笔和文具的盒子或袋子",
       "kw": "笔盒 / 文具盒 / 铅笔袋 / 文具袋 / 笔箱 / 文具 / 学校用品",
       "count": 2078,
-      "rating": "g",
-      "nsfw": false
-    },
-    {
-      "en": "smartphone case",
-      "zh": "手机壳",
-      "desc": "套在智能手机外面的保护壳。",
-      "kw": "手机保护壳 / 手机套 / 手机保护套 / 智能机壳 / 电话壳 / 手机配件 / 配饰",
-      "count": 1295,
-      "rating": "g",
-      "nsfw": false
-    },
-    {
-      "en": "rice cooker",
-      "zh": "电饭煲",
-      "desc": "能自动煮饭的电饭锅",
-      "kw": "电锅 / 饭锅 / 煮饭锅 / 电锅子 / 电子锅 / 厨具 / 家电 / 炊饭器 / 炊飯器",
-      "count": 652,
       "rating": "g",
       "nsfw": false
     },
@@ -3465,24 +2479,6 @@
       "desc": "《Muv-Luv》系列中用于对抗BETA的双足步行机体",
       "kw": "战术机 / 战术步行战斗机 / Muv-Luv战术机 / 机甲 / 科幻 / 机械 / 戦术机 / 第3世代戦术机 / 戦術機 / 戰術機",
       "count": 576,
-      "rating": "g",
-      "nsfw": false
-    },
-    {
-      "en": "horn (instrument)",
-      "zh": "号角",
-      "desc": "用作乐器或警报的喇叭形中空器具",
-      "kw": "角笛 / 喇叭 / 号角乐器 / 吹角 / 牛角号 / 兽角号 / 角制号角 / 羊角号",
-      "count": 648,
-      "rating": "g",
-      "nsfw": false
-    },
-    {
-      "en": "french horn",
-      "zh": "圆号",
-      "desc": "盘绕成圈、末端喇叭口的圆号。",
-      "kw": "法国号 / 法国圆号 / 法兰西号 / 乐器 / 铜管乐器 / フレンチホルン",
-      "count": 403,
       "rating": "g",
       "nsfw": false
     },
@@ -3552,33 +2548,6 @@
       "desc": "面包师把面包披萨送进烤炉的长柄铲",
       "kw": "烤炉铲 / 长柄烤炉铲 / 面包铲 / 披萨长柄铲 / 送饼铲 / 烤盘铲 / 披萨木铲 / pizza peel / pizza spatula / pizza shovel",
       "count": 65,
-      "rating": "g",
-      "nsfw": false
-    },
-    {
-      "en": "grand piano",
-      "zh": "三角钢琴",
-      "desc": "琴弦与音板水平放置的大型钢琴。",
-      "kw": "平台钢琴 / 大钢琴 / 卧式钢琴 / 演奏会钢琴 / 音乐会钢琴 / 三角琴 / 平台琴 / 乐器 / グランドピアノ",
-      "count": 3588,
-      "rating": "g",
-      "nsfw": false
-    },
-    {
-      "en": "upright piano",
-      "zh": "立式钢琴",
-      "desc": "琴弦竖直排列的钢琴",
-      "kw": "直立式钢琴 / 竖式钢琴 / 立式琴 / 乐器 / 家具 / アップライトピアノ",
-      "count": 382,
-      "rating": "g",
-      "nsfw": false
-    },
-    {
-      "en": "field radio",
-      "zh": "野战无线电",
-      "desc": "可背负的军用无线电设备",
-      "kw": "野战电台 / 军用无线电 / 背负式电台 / 战场无线电 / 军用电台 / 战地无线电 / 通讯设备 / 军事装备",
-      "count": 186,
       "rating": "g",
       "nsfw": false
     },
@@ -3682,15 +2651,6 @@
       "nsfw": false
     },
     {
-      "en": "synthesizer",
-      "zh": "合成器",
-      "desc": "可编辑参数或自制音色的电子键盘乐器",
-      "kw": "电子合成器 / 音乐合成器 / 合成器乐器 / 电子乐器 / 键盘 / 音乐设备 / シンセサイザー",
-      "count": 335,
-      "rating": "g",
-      "nsfw": false
-    },
-    {
       "en": "oxygen tank",
       "zh": "氧气罐",
       "desc": "装有氧气的储气罐。",
@@ -3723,15 +2683,6 @@
       "desc": "伯莱塔公司生产的12号半自动霰弹枪",
       "kw": "伯莱塔1301 / 贝雷塔1301 / 伯莱塔M1301 / M1301霰弹枪 / 1301战术霰弹枪 / 贝雷塔 1301 / 霰弹枪 / 武器 / ベレッタ1301",
       "count": 1108,
-      "rating": "g",
-      "nsfw": false
-    },
-    {
-      "en": "nintendo 3ds",
-      "zh": "任天堂3DS",
-      "desc": "任天堂2011年发售的具备裸眼3D功能的掌上游戏机。",
-      "kw": "3DS掌机 / 任天堂3DS掌机 / 3DS游戏机 / 任天堂3DS游戏机 / 裸眼3D掌机 / N3DS / 任天堂3DS主机 / 游戏机 / nintendo3ds / ニンテンドー3ds",
-      "count": 1197,
       "rating": "g",
       "nsfw": false
     },
@@ -3795,33 +2746,6 @@
       "desc": "带限位梳可调长度的理发推子。",
       "kw": "推子 / 理发器 / 电推剪 / 电推子 / 剪发器 / 理发剪 / 工具 / 理发 / trimmer",
       "count": 198,
-      "rating": "g",
-      "nsfw": false
-    },
-    {
-      "en": "game console",
-      "zh": "游戏机",
-      "desc": "连接电视使用的家用游戏主机",
-      "kw": "游戏主机 / 家用游戏机 / 电视游戏机 / 电子设备 / 娱乐 / video game console / ゲーム機",
-      "count": 6016,
-      "rating": "g",
-      "nsfw": false
-    },
-    {
-      "en": "mixing console",
-      "zh": "调音台",
-      "desc": "用于混合并调节麦克风、乐器等音频信号的设备",
-      "kw": "混音台 / 调音控制台 / 混音控制台 / 音频混合台 / 音响调音台 / 音乐设备 / mixing table / mixer (console)",
-      "count": 354,
-      "rating": "g",
-      "nsfw": false
-    },
-    {
-      "en": "handheld game console",
-      "zh": "掌上游戏机",
-      "desc": "便于携带的掌上游戏机",
-      "kw": "掌机 / 便携游戏机 / 手持游戏机 / 便携式游戏机 / 游戏设备 / 电子产品 / handheld / 携帯ゲーム機",
-      "count": 15985,
       "rating": "g",
       "nsfw": false
     },
@@ -3896,15 +2820,6 @@
       "nsfw": false
     },
     {
-      "en": "butter knife",
-      "zh": "黄油刀",
-      "desc": "用于涂抹黄油的钝刃刀。",
-      "kw": "奶油刀 / 抹黄油刀 / 涂黄油刀 / 餐刀 / 厨具 / 刀具",
-      "count": 441,
-      "rating": "g",
-      "nsfw": false
-    },
-    {
       "en": "fishing line",
       "zh": "钓鱼线",
       "desc": "钓竿上用来钓鱼的线",
@@ -3928,15 +2843,6 @@
       "desc": "俄国莫辛-纳甘栓动步枪。",
       "kw": "莫辛-纳甘 / 莫辛纳甘步枪 / M1891步枪 / 纳甘步枪 / 莫辛步枪 / 俄国莫辛纳甘 / 枪械 / 武器 / モシン・ナガン",
       "count": 1093,
-      "rating": "g",
-      "nsfw": false
-    },
-    {
-      "en": "utensil rack",
-      "zh": "厨具架",
-      "desc": "挂放汤勺锅铲等厨具的壁挂架。",
-      "kw": "厨房器具架 / 锅铲架 / 挂厨具架 / 壁挂厨具架 / 厨具挂架 / 餐具架 / 厨房用具",
-      "count": 104,
       "rating": "g",
       "nsfw": false
     },
@@ -4009,15 +2915,6 @@
       "desc": "带大容量水仓和泵动加压装置的水枪",
       "kw": "加压水枪 / 泵动水枪 / 超级水枪玩具 / 大容量水枪 / 玩具 / 水枪",
       "count": 586,
-      "rating": "g",
-      "nsfw": false
-    },
-    {
-      "en": "guitar strap",
-      "zh": "吉他背带",
-      "desc": "演奏时挂在肩上的吉他背带",
-      "kw": "吉他肩带 / 吉他带 / 吉他挂带 / 背带 / 乐器配件",
-      "count": 934,
       "rating": "g",
       "nsfw": false
     },
@@ -4238,110 +3135,11 @@
       "nsfw": false
     },
     {
-      "en": "playstation 1",
-      "zh": "PlayStation 1",
-      "desc": "索尼1994年推出的初代PlayStation主机",
-      "kw": "PS1 / 初代PlayStation / 索尼PlayStation / PSX / PS一代 / PlayStation初代 / 索尼PS1 / 游戏机 / ps1 / psx / プレイステーション",
-      "count": 268,
-      "rating": "g",
-      "nsfw": false
-    },
-    {
-      "en": "playstation 2",
-      "zh": "PS2",
-      "desc": "索尼2000年推出的游戏主机。",
-      "kw": "PS2游戏机 / PlayStation 2主机 / 索尼PS2 / PlayStation 2 / 游戏机 / 电子产品 / ps2 / プレイステーション2",
-      "count": 337,
-      "rating": "g",
-      "nsfw": false
-    },
-    {
-      "en": "playstation 3",
-      "zh": "PS3",
-      "desc": "索尼2006年推出的游戏主机",
-      "kw": "PS3主机 / 索尼PS3 / PS3游戏机 / PS3家用机 / PlayStation 3 / 游戏机 / 电子产品 / ps3 / プレイステーション3",
-      "count": 226,
-      "rating": "g",
-      "nsfw": false
-    },
-    {
-      "en": "playstation 4",
-      "zh": "PS4",
-      "desc": "索尼2013年推出的PlayStation 4主机",
-      "kw": "PS4主机 / PlayStation 4游戏机 / 索尼PS4 / 第四代PlayStation / 游戏机 / 索尼 / 主机 / ps4 / プレイステーション4",
-      "count": 413,
-      "rating": "g",
-      "nsfw": false
-    },
-    {
-      "en": "playstation 5",
-      "zh": "PS5",
-      "desc": "索尼2020年推出的PlayStation 5主机",
-      "kw": "索尼PS5 / PS5主机 / PS五代 / 索尼PS5主机 / PlayStation 5 / 游戏机 / 主机 / ps5 / プレイステーション5",
-      "count": 461,
-      "rating": "g",
-      "nsfw": false
-    },
-    {
-      "en": "radio antenna",
-      "zh": "无线电天线",
-      "desc": "用于接收无线电信号的杆状天线。",
-      "kw": "天线 / 无线电接收天线 / 金属天线 / 信号天线 / 电台天线 / 通讯设备 / 电子 / アンテナ",
-      "count": 11351,
-      "rating": "g",
-      "nsfw": false
-    },
-    {
-      "en": "circuit board",
-      "zh": "电路板",
-      "desc": "电脑或电子设备的印刷电路板",
-      "kw": "线路板 / 印刷电路板 / PCB板 / 电路板纹理 / 电子电路板 / 电脑主板 / 电路板背景 / 电子元件 / circuitboard",
-      "count": 512,
-      "rating": "g",
-      "nsfw": false
-    },
-    {
-      "en": "cutting board",
-      "zh": "砧板",
-      "desc": "切食材用的砧板",
-      "kw": "菜板 / 案板 / 切菜板 / 厨具 / 厨房 / chopping board / まな板",
-      "count": 2528,
-      "rating": "g",
-      "nsfw": false
-    },
-    {
-      "en": "computer chip",
-      "zh": "电脑芯片",
-      "desc": "硅晶片制成的电脑芯片。",
-      "kw": "芯片 / 计算机芯片 / 集成电路芯片 / 晶片 / 电脑晶片 / 微芯片 / IC芯片 / 电子元件",
-      "count": 355,
-      "rating": "g",
-      "nsfw": false
-    },
-    {
       "en": "claw (weapon)",
       "zh": "爪（武器）",
       "desc": "套在手上使用的利爪状武器",
       "kw": "手甲钩 / 钩爪 / 手爪 / 爪型武器 / 利爪武器 / 爪刃 / 腕爪 / 猫爪武器",
       "count": 4359,
-      "rating": "g",
-      "nsfw": false
-    },
-    {
-      "en": "digital clock",
-      "zh": "数字时钟",
-      "desc": "用数字显示时间的时钟。",
-      "kw": "数码时钟 / 数字钟 / 电子钟 / 数码钟 / 时钟",
-      "count": 1273,
-      "rating": "g",
-      "nsfw": false
-    },
-    {
-      "en": "measuring cup",
-      "zh": "量杯",
-      "desc": "侧面印有刻度、用于准确量取食材或液体的杯子。",
-      "kw": "计量杯 / 刻度量杯 / 量米杯 / 测量杯 / 厨房量杯 / 带刻度的杯子 / 厨具 / 容器 / 計量カップ",
-      "count": 222,
       "rating": "g",
       "nsfw": false
     },
@@ -4548,15 +3346,6 @@
       "nsfw": false
     },
     {
-      "en": "chinese spoon",
-      "zh": "散莲花",
-      "desc": "短柄深勺的中式汤匙，又称调羹",
-      "kw": "中国汤匙 / 调羹 / 汤勺 / 中式勺子 / 中国勺子 / 瓷汤匙 / 短柄汤匙 / 散莲华 / 散蓮華 / 調羹 / レンゲ(食器)",
-      "count": 259,
-      "rating": "g",
-      "nsfw": false
-    },
-    {
       "en": "weapon tassel",
       "zh": "武器流苏",
       "desc": "系在武器柄端或刃部的装饰性流苏，常见于中式兵器。",
@@ -4593,15 +3382,6 @@
       "nsfw": false
     },
     {
-      "en": "walkie-talkie",
-      "zh": "对讲机",
-      "desc": "手持式无线电收发设备",
-      "kw": "步话机 / 无线电对讲机 / 手持对讲机 / 双向无线电 / 通讯工具 / walkie talkie / トランシーバー",
-      "count": 4388,
-      "rating": "g",
-      "nsfw": false
-    },
-    {
       "en": "audio-technica",
       "zh": "铁三角",
       "desc": "日本音频设备品牌铁三角",
@@ -4634,15 +3414,6 @@
       "desc": "装在自行车前方的车筐，用于载物。",
       "kw": "自行车篮 / 自行车菜篮 / 单车车篮 / 单车菜篮 / 脚踏车车篮 / 脚踏车菜篮 / 车头篮 / 前置车篮",
       "count": 1331,
-      "rating": "g",
-      "nsfw": false
-    },
-    {
-      "en": "arcade cabinet",
-      "zh": "街机柜",
-      "desc": "投币游玩的街机机体或框体",
-      "kw": "街机机台 / 街机框体 / 电玩机台 / 投币游戏机 / 游戏机台 / 街机机体 / 大型电玩机台 / 游戏机 / アーケードゲーム筐体",
-      "count": 1320,
       "rating": "g",
       "nsfw": false
     },
@@ -4692,15 +3463,6 @@
       "nsfw": false
     },
     {
-      "en": "computer mouse",
-      "zh": "鼠标",
-      "desc": "用于控制光标指针的鼠标。",
-      "kw": "光电鼠标 / 无线鼠标 / 电脑配件 / 电子产品 / mouse (computer) / マウス",
-      "count": 5816,
-      "rating": "g",
-      "nsfw": false
-    },
-    {
       "en": "fender mustang",
       "zh": "芬达野马吉他",
       "desc": "Fender于1964年推出的Mustang电吉他",
@@ -4742,24 +3504,6 @@
       "desc": "角色携带或画面中出现多把剑",
       "kw": "多剑 / 复数剑 / 多把刀剑 / 多柄剑 / 武器 / 刀剑",
       "count": 3805,
-      "rating": "g",
-      "nsfw": false
-    },
-    {
-      "en": "drawing tablet",
-      "zh": "数位板",
-      "desc": "连接电脑作画用的数位板，也称手绘板",
-      "kw": "手绘板 / 绘画板 / 绘图板 / 数位绘图板 / 板子 / 电绘板 / 数位屏 / 数字画板 / ペンタブレット / ペンタブ / 液晶ペンタブレット / 液晶タブレット",
-      "count": 3889,
-      "rating": "g",
-      "nsfw": false
-    },
-    {
-      "en": "computer tower",
-      "zh": "电脑主机箱",
-      "desc": "容纳电脑主要部件的机箱",
-      "kw": "电脑主机 / 主机箱 / 机箱 / 塔式机箱 / 台式机主机 / 电脑塔 / 电子设备 / 电脑配件 / desktop tower",
-      "count": 808,
       "rating": "g",
       "nsfw": false
     },
@@ -4836,78 +3580,6 @@
       "nsfw": false
     },
     {
-      "en": "game controller",
-      "zh": "游戏手柄",
-      "desc": "与主机分离、用于操作游戏的手柄",
-      "kw": "手柄 / 游戏控制器 / 游戏机手柄 / 电玩手柄 / 主机手柄 / 摇杆手柄 / 游戏配件 / 控制器 / gamepad / コントローラー",
-      "count": 19067,
-      "rating": "g",
-      "nsfw": false
-    },
-    {
-      "en": "xbox controller",
-      "zh": "Xbox控制器",
-      "desc": "Xbox系列游戏机配套的手柄。",
-      "kw": "Xbox手柄 / Xbox手把 / Xbox游戏手柄 / Xbox遥控器 / 游戏手柄 / 控制器",
-      "count": 212,
-      "rating": "g",
-      "nsfw": false
-    },
-    {
-      "en": "famicom controller",
-      "zh": "红白机手柄",
-      "desc": "红白机的有线手柄，二号手柄带麦克风",
-      "kw": "FC手柄 / 红白机控制器 / 任天堂红白机手柄 / Famicom手柄 / 游戏手柄 / 道具 / 复古 / famicom gamepad",
-      "count": 198,
-      "rating": "g",
-      "nsfw": false
-    },
-    {
-      "en": "gamecube controller",
-      "zh": "GameCube手柄",
-      "desc": "任天堂GameCube游戏机专用手柄。",
-      "kw": "NGC手柄 / GameCube控制器 / 任天堂GameCube手柄 / GC手柄 / GameCube 控制器 / 游戏手柄 / 配件",
-      "count": 232,
-      "rating": "g",
-      "nsfw": false
-    },
-    {
-      "en": "nintendo 64 controller",
-      "zh": "Nintendo 64控制器",
-      "desc": "任天堂N64主机的三叉式手柄，中央有摇杆",
-      "kw": "N64手柄 / 任天堂64控制器 / N64控制器 / 任天堂64手柄 / N64游戏手柄 / 游戏手柄 / 任天堂配件",
-      "count": 210,
-      "rating": "g",
-      "nsfw": false
-    },
-    {
-      "en": "playstation controller",
-      "zh": "PS手柄",
-      "desc": "用于PlayStation系列游戏机的手柄",
-      "kw": "PS控制器 / PS游戏手柄 / 索尼手柄 / PlayStation手柄 / PlayStation控制器 / 游戏手柄 / 电子配件",
-      "count": 2331,
-      "rating": "g",
-      "nsfw": false
-    },
-    {
-      "en": "super famicom controller",
-      "zh": "超级红白机手柄",
-      "desc": "超级红白机的手柄，首次引入肩键",
-      "kw": "超任手柄 / SFC手柄 / 超级任天堂手柄 / 超级红白机控制器 / 超任控制器 / SFC控制器 / 超级任天堂控制器 / 游戏手柄 / super famicom gamepad",
-      "count": 265,
-      "rating": "g",
-      "nsfw": false
-    },
-    {
-      "en": "nintendo switch pro controller",
-      "zh": "Nintendo Switch Pro控制器",
-      "desc": "Switch的传统造型手柄Pro手柄",
-      "kw": "Switch Pro手柄 / NS Pro手柄 / Switch Pro控制器 / 任天堂Switch Pro手柄 / 任天堂 Switch Pro 控制器 / 游戏手柄 / 控制器 / プロコン",
-      "count": 187,
-      "rating": "g",
-      "nsfw": false
-    },
-    {
       "en": "charging device",
       "zh": "充电设备",
       "desc": "给手机等设备充电",
@@ -4949,24 +3621,6 @@
       "desc": "外形古老或年代久远的火器",
       "kw": "老式火器 / 古董枪 / 旧式枪械 / 古旧火枪 / 老枪 / 古董枪械 / 武器 / 古董",
       "count": 2101,
-      "rating": "g",
-      "nsfw": false
-    },
-    {
-      "en": "acoustic guitar",
-      "zh": "原声吉他",
-      "desc": "靠共鸣箱发声的原声吉他",
-      "kw": "木吉他 / 民谣吉他 / 古典吉他 / 空心吉他 / 不插电吉他 / 乐器 / アコギ",
-      "count": 3045,
-      "rating": "g",
-      "nsfw": false
-    },
-    {
-      "en": "electric guitar",
-      "zh": "电吉他",
-      "desc": "靠拾音器把弦振动转为电信号的吉他。",
-      "kw": "电吉它 / 电子吉他 / 电吉他琴 / 电声吉他 / 乐器 / 吉他 / 摇滚 / エレキギター",
-      "count": 16688,
       "rating": "g",
       "nsfw": false
     },
@@ -5016,15 +3670,6 @@
       "nsfw": false
     },
     {
-      "en": "barcode scanner",
-      "zh": "条码扫描器",
-      "desc": "读取条形码并传输数据的扫描设备",
-      "kw": "条码扫描仪 / 扫码枪 / 条码枪 / 条码扫描枪 / 扫描枪 / 条码读取器 / 条码扫描机 / 条形码扫描枪",
-      "count": 874,
-      "rating": "g",
-      "nsfw": false
-    },
-    {
       "en": "cocktail shaker",
       "zh": "摇酒壶",
       "desc": "摇匀并冷却鸡尾酒的摇酒壶",
@@ -5043,15 +3688,6 @@
       "nsfw": false
     },
     {
-      "en": "nintendo switch",
-      "zh": "任天堂Switch",
-      "desc": "任天堂2017年发售的混合型主机",
-      "kw": "任天堂混合主机 / 任天堂游戏机 / 任天堂掌上主机 / 游戏机 / nintendoswitch / ニンテンドースイッチ / ニンテンドーswitch",
-      "count": 9337,
-      "rating": "g",
-      "nsfw": false
-    },
-    {
       "en": "tokoroten-tsuki",
       "zh": "心太推条器",
       "rating": "g",
@@ -5063,15 +3699,6 @@
       "desc": "Gibson公司1958年推出的V形电吉他",
       "kw": "Flying V吉他 / 飞行V吉他 / V型吉他 / 吉普森Flying V / Gibson Flying V / 吉他 / 乐器 / flying v",
       "count": 268,
-      "rating": "g",
-      "nsfw": false
-    },
-    {
-      "en": "game boy advance",
-      "zh": "GBA掌机",
-      "desc": "任天堂2001年发售的32位掌机。",
-      "kw": "GBA / 游戏男孩Advance / 任天堂GBA掌机 / GBA游戏机 / 游戏机 / 掌机 / gameboy advance / ゲームボーイアドバンス",
-      "count": 545,
       "rating": "g",
       "nsfw": false
     },
@@ -5148,24 +3775,6 @@
       "nsfw": false
     },
     {
-      "en": "walkman nw-s203f",
-      "zh": "Walkman NW-S203F",
-      "desc": "圆柱形机身配长条屏幕的Walkman数字播放器，曾在女神异闻录3中出现",
-      "kw": "索尼Walkman NW-S203F / NW-S203F播放器 / 索尼随身听NW-S203F / 播放器 / 电子设备",
-      "count": 571,
-      "rating": "g",
-      "nsfw": false
-    },
-    {
-      "en": "playstation vita",
-      "zh": "PlayStation Vita",
-      "desc": "索尼2011年推出的掌机 PlayStation Vita。",
-      "kw": "PS Vita / PSV / PSVita / 索尼PSV / PS Vita掌机 / 游戏机 / 掌机 / ps vita / psvita",
-      "count": 438,
-      "rating": "g",
-      "nsfw": false
-    },
-    {
       "en": "rickenbacker 4001",
       "zh": "Rickenbacker 4001贝斯",
       "desc": "Rickenbacker 公司1961年推出的贝斯型号",
@@ -5202,15 +3811,6 @@
       "nsfw": false
     },
     {
-      "en": "unworn headphones",
-      "zh": "未戴的耳机",
-      "desc": "画面中有但没戴在头上的耳机。",
-      "kw": "没戴耳机 / 摘下耳机 / 挂脖耳机 / 未佩戴耳机 / 耳机未戴 / 没戴上的耳机 / 耳机 / 配件",
-      "count": 1228,
-      "rating": "g",
-      "nsfw": false
-    },
-    {
       "en": "gibson brands inc",
       "zh": "吉普森公司",
       "desc": "美国著名吉他及乐器制造商吉普森公司。",
@@ -5225,42 +3825,6 @@
       "desc": "Fender 1958年推出的Jazzmaster电吉他",
       "kw": "芬达爵士大师 / 爵士大师电吉他 / 芬达电吉他 / 芬达 Jazzmaster / 吉他 / 乐器 / jazzmaster / psychederhythm psychomaster",
       "count": 559,
-      "rating": "g",
-      "nsfw": false
-    },
-    {
-      "en": "keyboard (instrument)",
-      "zh": "电子键盘",
-      "desc": "非钢琴类的电子键盘乐器，如电子琴、合成器",
-      "kw": "键盘乐器 / 电子琴 / 合成器 / 电钢琴 / 便携键盘 / 键盘 / 键盘 (乐器) / 乐器 / electric keyboard / 键盘楽器 / 鍵盤 / 鍵盤楽器",
-      "count": 4272,
-      "rating": "g",
-      "nsfw": false
-    },
-    {
-      "en": "computer keyboard",
-      "zh": "电脑键盘",
-      "desc": "向电脑输入字符的键盘",
-      "kw": "键盘 / 计算机键盘 / 电脑键盘设备 / PC键盘 / 键盘外设 / 打字键盘 / 键鼠套装键盘 / 机械键盘 / keyboard (computer) / キーボード",
-      "count": 9861,
-      "rating": "g",
-      "nsfw": false
-    },
-    {
-      "en": "holographic keyboard",
-      "zh": "全息键盘",
-      "desc": "投影在空中的全息键盘",
-      "kw": "全息投影键盘 / 虚拟键盘 / 投影键盘 / 激光键盘 / 激光投影键盘 / 全息界面 / 科幻键盘 / 虚拟设备",
-      "count": 111,
-      "rating": "g",
-      "nsfw": false
-    },
-    {
-      "en": "koto (instrument)",
-      "zh": "日本筝",
-      "desc": "日本传统十三弦拨弦乐器",
-      "kw": "十三弦筝 / 日本古筝 / 和筝 / 日本琴 / 筝 / 日本乐器 / 弦乐器 / 古风",
-      "count": 260,
       "rating": "g",
       "nsfw": false
     },
@@ -5283,15 +3847,6 @@
       "nsfw": false
     },
     {
-      "en": "holographic monitor",
-      "zh": "全息显示器",
-      "desc": "由全息影像构成的显示器。",
-      "kw": "全息显示屏 / 全息屏幕 / 全息投影屏 / 立体显示器 / 全息监视器 / 科技 / holographic screen / holographic display",
-      "count": 1218,
-      "rating": "g",
-      "nsfw": false
-    },
-    {
       "en": "mitsubishi motors",
       "zh": "三菱汽车",
       "desc": "日本三菱集团的汽车制造公司。",
@@ -5301,38 +3856,11 @@
       "nsfw": false
     },
     {
-      "en": "pipa (instrument)",
-      "zh": "琵琶",
-      "desc": "中国梨形音箱四弦弹拨乐器",
-      "kw": "中国琵琶 / 琵琶乐器 / 四弦琵琶 / 中国风 / 古风 / 乐器",
-      "count": 528,
-      "rating": "g",
-      "nsfw": false
-    },
-    {
-      "en": "earphones removed",
-      "zh": "摘下的耳机",
-      "desc": "耳机被摘下，未佩戴",
-      "kw": "耳机摘下 / 取下耳机 / 耳机卸下 / 未佩戴耳机 / 耳机脱下 / 摘掉耳机 / 耳机 / 动作",
-      "count": 896,
-      "rating": "g",
-      "nsfw": false
-    },
-    {
       "en": "single earphone removed",
       "zh": "只戴单侧耳机",
       "desc": "只戴一侧耳机，另一侧摘下",
       "kw": "只戴一边耳机 / 单耳耳机 / 一侧耳机摘下 / 单侧耳机 / 只戴一只耳机 / 一耳戴耳机 / 摘下一只耳机 / 耳机",
       "count": 658,
-      "rating": "g",
-      "nsfw": false
-    },
-    {
-      "en": "ruan (instrument)",
-      "zh": "阮",
-      "desc": "阮是中国传统弹拨弦乐器，形似琵琶，有品柱琴颈、圆形琴身和四根弦，但底座为圆形而非梨形。汉至唐时期「琵琶」泛指各类弹拨乐器，相传阮可能源自秦代修筑长城劳工用弦绷在拨浪鼓上制成的「弦鼗」。武则天时期（约684–704年）在四川古墓中发现形似秦琵琶的铜制乐器，因阮咸擅长演奏此类乐器，遂",
-      "kw": "音频标签 / 弹拨乐器 / 阮咸 / 民族乐器",
-      "count": 168,
       "rating": "g",
       "nsfw": false
     },
@@ -5382,29 +3910,11 @@
       "nsfw": false
     },
     {
-      "en": "wireless earphones",
-      "zh": "无线耳机",
-      "desc": "通过蓝牙等无线连接的耳机。",
-      "kw": "无线耳塞 / 蓝牙耳机 / 无线入耳式耳机 / 真无线耳机 / 无线耳麦 / 耳机 / 配饰",
-      "count": 1139,
-      "rating": "g",
-      "nsfw": false
-    },
-    {
       "en": "kawasaki (company)",
       "zh": "川崎（公司）",
       "desc": "日本川崎重工及旗下摩托车品牌。",
       "kw": "川崎重工 / 川崎重工业 / 川崎公司 / 川崎摩托车 / 川崎重工集团 / 川崎 (公司) / 品牌 / 摩托车 / kawasaki / 川崎重工業 / 川崎",
       "count": 285,
-      "rating": "g",
-      "nsfw": false
-    },
-    {
-      "en": "camera around neck",
-      "zh": "脖子上挂相机",
-      "desc": "挂在脖子上的相机",
-      "kw": "挂脖相机 / 颈挂相机 / 相机挂在脖子上 / 挂颈相机 / 颈上相机 / 挂在脖子上的相机 / 相机 / 摄影 / camera on neck / camera hanging from neck",
-      "count": 1199,
       "rating": "g",
       "nsfw": false
     },
@@ -5436,12 +3946,6 @@
       "nsfw": false
     },
     {
-      "en": "mandoline (utensil)",
-      "zh": "切片刨丝器",
-      "rating": "g",
-      "nsfw": false
-    },
-    {
       "en": "table tennis paddle",
       "zh": "乒乓球拍",
       "desc": "打乒乓球用的球拍",
@@ -5456,15 +3960,6 @@
       "desc": "东方Project泄矢诹访子的铁环武器",
       "kw": "洩矢的铁环 / 泄矢铁轮 / 洩矢铁轮 / 泄矢的铁之环 / 守矢的铁环 / 东方Project / 武器 / moriya's rings / moriya's iron ring / moriyas iron ring / moriyas iron rings",
       "count": 586,
-      "rating": "g",
-      "nsfw": false
-    },
-    {
-      "en": "game boy advance sp",
-      "zh": "Game Boy Advance SP",
-      "desc": "可折叠翻盖设计的Game Boy Advance SP",
-      "kw": "GBA SP / GBASP / GBA折叠机 / 游戏机 / 掌机 / gameboy advance sp / ゲームボーイアドバンスsp",
-      "count": 207,
       "rating": "g",
       "nsfw": false
     },
@@ -5492,15 +3987,6 @@
       "desc": "演唱会等场合使用的电池式手持应援灯",
       "kw": "应援灯 / 应援棒 / 手灯 / 电光棒 / 演唱会应援灯 / 笔灯 / 荧光棒 / 道具 / ペンライト",
       "count": 2379,
-      "rating": "g",
-      "nsfw": false
-    },
-    {
-      "en": "playstation portable",
-      "zh": "索尼PSP掌机",
-      "desc": "索尼2004年推出的便携式游戏机。",
-      "kw": "PSP掌机 / PSP游戏机 / 索尼PSP / PSP便携游戏机 / PlayStation Portable掌机 / PSP机 / PSP / 游戏机 / psp / プレイステーション・ポータブル",
-      "count": 1754,
       "rating": "g",
       "nsfw": false
     },
@@ -5550,15 +4036,6 @@
       "nsfw": false
     },
     {
-      "en": "triangle (instrument)",
-      "zh": "三角铁",
-      "desc": "三角形金属打击乐器。",
-      "kw": "三角铃 / 三角铁乐器 / 三角打击乐器 / 三角器 / 乐器 / 打击乐器",
-      "count": 338,
-      "rating": "g",
-      "nsfw": false
-    },
-    {
       "en": "marshall amplification",
       "zh": "马歇尔音箱",
       "desc": "英国品牌Marshall的吉他音箱与音响设备",
@@ -5595,15 +4072,6 @@
       "nsfw": false
     },
     {
-      "en": "holographic touchscreen",
-      "zh": "全息触摸屏",
-      "desc": "可触控的全息屏幕",
-      "kw": "全息触屏 / 全息触控屏 / 投影触摸屏 / 全息交互屏 / 科幻 / 设备",
-      "count": 226,
-      "rating": "g",
-      "nsfw": false
-    },
-    {
       "en": "ambrosia (dungeon meshi)",
       "zh": "安布罗西亚法杖",
       "desc": "《迷宫饭》中玛露希尔的法杖",
@@ -5618,15 +4086,6 @@
       "desc": "《异度神剑2》中能与御刃者共鸣的核心水晶。",
       "kw": "核心水晶 / 异度神剑核心水晶 / 异度之刃核心水晶 / 异度神剑2核心水晶 / 异度之刃2核心水晶 / 核心水晶(异度神剑) / 游戏道具 / 幻想",
       "count": 3400,
-      "rating": "g",
-      "nsfw": false
-    },
-    {
-      "en": "ice cream scoop (utensil)",
-      "zh": "冰淇淋勺",
-      "desc": "挖取冰淇淋球用的半球形勺具",
-      "kw": "冰淇淋挖勺 / 冰激凌勺 / 雪糕勺 / 挖冰淇淋勺 / 冰淇淋球勺 / 冰激凌挖球器 / 冰淇淋杓 / 冰淇淋勺(器具) / ice cream scoop",
-      "count": 111,
       "rating": "g",
       "nsfw": false
     },

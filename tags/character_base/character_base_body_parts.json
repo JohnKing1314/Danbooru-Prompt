@@ -4,9 +4,9 @@
   "icon": "🫀",
   "parentId": "character_base",
   "level": 2,
-  "order": 21,
+  "order": 23,
   "file": "character_base/character_base_body_parts.json",
-  "updatedAt": "2026-12-02T06:01:47.837Z",
+  "updatedAt": "2026-12-09T04:35:48.760Z",
   "children": [],
   "tags": [
     {

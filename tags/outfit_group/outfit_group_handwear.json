@@ -4,9 +4,9 @@
   "icon": "🧤",
   "parentId": "outfit_group",
   "level": 2,
-  "order": 11,
+  "order": 15,
   "file": "outfit_group/outfit_group_handwear.json",
-  "updatedAt": "2026-12-02T06:01:47.852Z",
+  "updatedAt": "2026-12-09T04:42:33.148Z",
   "children": [],
   "tags": [
     {
@@ -175,15 +175,6 @@
       "desc": "画面中有但没被戴上的手套",
       "kw": "脱下的手套 / 没戴的手套 / 摘下的手套 / 未佩戴手套 / 放置的手套 / 手套没戴 / 手套 / 服装 / glove removed / gloves removed",
       "count": 3304,
-      "rating": "g",
-      "nsfw": false
-    },
-    {
-      "en": "armored gloves",
-      "zh": "装甲手套",
-      "desc": "带有金属或装甲保护的手套。",
-      "kw": "手套 / 护甲",
-      "count": 3517,
       "rating": "g",
       "nsfw": false
     },
@@ -638,15 +629,6 @@
       "nsfw": false
     },
     {
-      "en": "arm armor",
-      "zh": "手臂护甲",
-      "desc": "覆盖手臂的盔甲或护具。",
-      "kw": "臂甲 / 手臂盔甲 / 护臂 / 臂铠 / 手甲 / 前臂护甲 / 上臂护甲 / 护甲",
-      "count": 4489,
-      "rating": "g",
-      "nsfw": false
-    },
-    {
       "en": "glove bow",
       "zh": "手套蝴蝶结",
       "desc": "手套上装饰的蝴蝶结",
@@ -809,15 +791,6 @@
       "nsfw": false
     },
     {
-      "en": "gauntlets",
-      "zh": "护手",
-      "desc": "连到前臂的金属护手，属于铠甲部件。",
-      "kw": "手甲 / 金属手套 / 铁手套 / 笼手 / 装甲手套 / 护腕 / 铠甲 / gauntlet / 籠手 / ガントレット",
-      "count": 70350,
-      "rating": "g",
-      "nsfw": false
-    },
-    {
       "en": "bridal gauntlets",
       "zh": "新娘手套",
       "desc": "以指环固定、无指孔的长手套，常用于婚纱",
@@ -827,38 +800,11 @@
       "nsfw": false
     },
     {
-      "en": "clawed gauntlets",
-      "zh": "带爪护手",
-      "desc": "指尖带假爪的手部护具",
-      "kw": "爪手套 / 爪护手 / 利爪手套 / 爪甲护手 / 带爪手套 / 爪形手套 / 利爪护手 / 护手",
-      "count": 3567,
-      "rating": "g",
-      "nsfw": false
-    },
-    {
-      "en": "spiked gauntlets",
-      "zh": "尖刺护手",
-      "desc": "表面带尖刺的护手",
-      "kw": "尖刺手套 / 尖刺手甲 / 带刺护手 / 钉刺护手 / 刺护手 / 尖刺护腕 / 护腕 / 武器",
-      "count": 875,
-      "rating": "g",
-      "nsfw": false
-    },
-    {
       "en": "single bridal gauntlet",
       "zh": "单只新娘手套",
       "desc": "只在一只手臂上戴的新娘长手套",
       "kw": "单边新娘手套 / 单只新娘长手套 / 单臂新娘手套 / 新娘单手套 / 单只婚纱手套 / 单边婚纱长手套 / 单侧新娘长手套 / 手套 / bridal gauntlet",
       "count": 2081,
-      "rating": "g",
-      "nsfw": false
-    },
-    {
-      "en": "black gauntlets",
-      "zh": "黑色长手套",
-      "desc": "护住手掌与小臂的黑色长手套",
-      "kw": "黑长手套 / 黑色护臂手套 / 黑色臂铠手套 / 黑色防护手套 / 黑色露指长手套 / 黑色战斗手套 / 黑色护手 / 黑色护腕",
-      "count": 543,
       "rating": "g",
       "nsfw": false
     },
@@ -937,24 +883,6 @@
       "desc": "缠在前臂上的布条，类似围巾的装饰",
       "kw": "臂巾 / 手臂丝巾 / 前臂围巾 / 手臂缠绕巾 / 手臂披巾 / 手臂装饰巾 / 臂部围巾 / 配饰",
       "count": 529,
-      "rating": "g",
-      "nsfw": false
-    },
-    {
-      "en": "vambraces",
-      "zh": "前臂甲",
-      "desc": "佩戴在前臂上的长护甲。",
-      "kw": "护臂 / 臂甲 / 小臂甲 / 前臂护甲 / 前臂铠 / 护具 / 铠甲 / vambrace / ヴァンブレイス",
-      "count": 24361,
-      "rating": "g",
-      "nsfw": false
-    },
-    {
-      "en": "single vambrace",
-      "zh": "单侧护臂甲",
-      "desc": "只戴在一只手臂上的护臂甲。",
-      "kw": "单臂护甲 / 单边护臂 / 只戴一只的护臂甲 / 单护臂 / 单侧护臂 / 护臂 / 盔甲",
-      "count": 728,
       "rating": "g",
       "nsfw": false
     },
@@ -1315,6 +1243,16 @@
       "count": 13255,
       "rating": "g",
       "nsfw": false
+    },
+    {
+      "en": "bandaged hands",
+      "zh": "缠着绷带的手",
+      "desc": "至少一只手缠着绷带。",
+      "kw": "手缠绷带,手部绷带,绷带手,缠着绷带的手",
+      "count": 13255,
+      "rating": "g",
+      "nsfw": false,
+      "isNew": true
     },
     {
       "en": "sleeve rolled up",

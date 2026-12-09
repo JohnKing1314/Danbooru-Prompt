@@ -6,7 +6,7 @@
   "level": 2,
   "order": 5,
   "file": "concept_meta_group/concept_meta_group_meta_info.json",
-  "updatedAt": "2026-12-02T06:01:47.918Z",
+  "updatedAt": "2026-12-08T12:55:07.583Z",
   "children": [],
   "tags": [
     {
@@ -322,12 +322,6 @@
       "en": "bad hentai-foundry id",
       "zh": "失效的Hentai-Foundry_ID",
       "count": 1464,
-      "rating": "g",
-      "nsfw": false
-    },
-    {
-      "en": "newest",
-      "zh": "最新版本",
       "rating": "g",
       "nsfw": false
     },
@@ -719,18 +713,6 @@
       "desc": "图像被超分辨率技术放大，第三方放大一般禁止上传。",
       "kw": "超分 / 高清放大 / 放大处理 / 超分放大 / 超分辨率处理 / 图像超分 / upscale",
       "count": 3142,
-      "rating": "g",
-      "nsfw": false
-    },
-    {
-      "en": "year 2024",
-      "zh": "2024年时代",
-      "rating": "g",
-      "nsfw": false
-    },
-    {
-      "en": "year 2025",
-      "zh": "2025年时代",
       "rating": "g",
       "nsfw": false
     },
@@ -2558,15 +2540,6 @@
       "desc": "由付费约稿人本人上传的作品。",
       "kw": "约稿人上传 / 金主上传 / 甲方上传 / 委托者上传 / 委托人发布 / 约稿者上传",
       "count": 14363,
-      "rating": "g",
-      "nsfw": false
-    },
-    {
-      "en": "incredibly absurdres",
-      "zh": "极高分辨率",
-      "desc": "宽或高至少10000像素的超高分辨率图",
-      "kw": "超高分辨率 / 巨大分辨率 / 极高清晰度 / 超高清晰度 / 10000像素以上 / 超高解析度",
-      "count": 6881,
       "rating": "g",
       "nsfw": false
     },

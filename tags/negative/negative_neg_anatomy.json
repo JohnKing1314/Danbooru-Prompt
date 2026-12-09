@@ -1,0 +1,365 @@
+{
+  "id": "neg_anatomy",
+  "name": "人体与手部畸形",
+  "icon": "🖐️",
+  "parentId": "negative",
+  "level": 2,
+  "order": 2,
+  "file": "negative/negative_neg_anatomy.json",
+  "updatedAt": "2026-12-08T12:55:07.586Z",
+  "children": [],
+  "tags": [
+    {
+      "en": "bad hands",
+      "zh": "手部错误",
+      "desc": "手部画得拙劣或结构错误。",
+      "kw": "画手崩坏 / 手部崩坏 / 手画错 / 手部畸形 / 手部结构错误 / 手指崩坏 / 手残 / 手部画坏",
+      "count": 3398,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "mutated hands",
+      "zh": "畸形手",
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "deformed hands",
+      "zh": "手部变形",
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "poorly drawn hands",
+      "zh": "手部崩坏",
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "extra digits",
+      "zh": "多指（趾）",
+      "desc": "手指或脚趾多于正常数量。",
+      "kw": "多指 / 多指症 / 多趾 / 多趾症 / 六指 / 额外手指 / 多手指 / 异常 / extra digit / extra fingers / polydactyly / 指6本",
+      "count": 547,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "fewer digits",
+      "zh": "少指（趾）",
+      "desc": "手指或脚趾少于五根",
+      "kw": "少指 / 少趾 / 少指趾 / 手指脚趾少于五根 / 指数异常 / 手指异常 / 3finger hand / 4本指",
+      "count": 6496,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "extra fingers",
+      "zh": "多余手指",
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "fused fingers",
+      "zh": "手指粘连",
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "missing fingers",
+      "zh": "缺手指",
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "too many fingers",
+      "zh": "手指过多",
+      "count": 20,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "bad arm",
+      "zh": "手臂画崩",
+      "desc": "手臂比例或结构明显画错的画面。",
+      "kw": "手臂画得不好 / 手臂比例失调 / 手臂结构错误 / 手臂画错 / 崩坏的手臂 / 受伤的手臂 / 伤臂 / 伤口",
+      "count": 752,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "missing arms",
+      "zh": "缺失手臂",
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "bad ass",
+      "zh": "画崩的屁股",
+      "desc": "臀部画得变形或比例错误的图",
+      "kw": "画崩的臀部 / 屁股画坏 / 臀部画崩 / 坏屁股 / 画得差的屁股 / 酷毙了 / 酷炫 / 硬汉风格",
+      "count": 116,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "bad leg",
+      "zh": "腿画崩了",
+      "desc": "腿部画得拙劣或比例错误",
+      "kw": "腿画得差 / 腿崩坏 / 腿部崩坏 / 腿比例失调 / 腿解剖错误 / 腿画崩 / 腿怪怪的 / 腿部不好",
+      "count": 772,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "extra legs",
+      "zh": "多余腿",
+      "desc": "角色比正常多出的腿",
+      "kw": "多腿 / 额外腿 / 多出来的腿 / 多脚 / 额外的腿 / 额外肢体 / 怪物",
+      "count": 974,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "missing legs",
+      "zh": "缺失腿",
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "bad feet",
+      "zh": "画崩的脚",
+      "desc": "脚部画得拙劣或结构错误",
+      "kw": "脚部画法错误 / 糟糕的脚 / 脚部崩坏 / 画坏的脚 / 脚部结构错误 / 脚画崩了 / 脚部 / 低质量",
+      "count": 3929,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "two heads",
+      "zh": "两个头",
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "extra heads",
+      "zh": "多余头部",
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "missing head",
+      "zh": "缺失头部",
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "floating head",
+      "zh": "漂浮头颅",
+      "desc": "看似悬空漂浮、身首分离的头部",
+      "kw": "悬空头 / 飞头 / 漂浮脑袋 / 悬空头颅 / 断头漂浮 / 悬浮头 / 浮头",
+      "count": 821,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "extra ears",
+      "zh": "多余耳朵",
+      "desc": "角色同时拥有人耳和兽耳",
+      "kw": "双重耳朵 / 四声道 / 人耳兽耳 / 四只耳朵 / 双耳四耳 / 额外耳朵 / 多出来的耳朵 / 兽耳 / double ears / 四つ耳",
+      "count": 92688,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "missing ears",
+      "zh": "缺失耳朵",
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "wrong foot",
+      "zh": "画错脚",
+      "desc": "作画失误，把脚画到了错误的腿上。",
+      "kw": "左右脚错误 / 脚画反 / 左右脚颠倒 / 腿脚错位 / 脚部作画失误 / 穿错脚的鞋 / 鞋子 / wrong feet",
+      "count": 1083,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "extra toes",
+      "zh": "多余脚趾",
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "fused toes",
+      "zh": "脚趾粘连",
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "missing toes",
+      "zh": "缺失脚趾",
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "bad anatomy",
+      "zh": "解剖错误",
+      "desc": "人体结构画得明显不正确的图",
+      "kw": "人体结构错误 / 结构崩坏 / 肢体错位 / 人体崩坏 / 画崩 / 比例失调 / 身体画错 / 糟糕的人体比例",
+      "count": 18416,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "alien anatomy",
+      "zh": "异形结构",
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "wrong anatomy",
+      "zh": "错误结构",
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "extra limbs",
+      "zh": "多余肢体",
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "fused limbs",
+      "zh": "肢体融合",
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "missing limbs",
+      "zh": "缺失肢体",
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "floating limbs",
+      "zh": "肢体漂浮",
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "malformed limbs",
+      "zh": "肢体畸形",
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "disconnected limbs",
+      "zh": "肢体断裂",
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "twisted body",
+      "zh": "身体扭曲",
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "missing eyes",
+      "zh": "缺失眼睛",
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "bad proportions",
+      "zh": "比例失调",
+      "desc": "人体各部位比例明显失调或画崩",
+      "kw": "人体比例失调 / 身体比例不协调 / 畸形比例 / 比例崩坏 / 身体比例崩坏 / 透视错误 / 比例错误 / 画风缺陷",
+      "count": 2421,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "ugly",
+      "zh": "丑陋",
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "bad eyes",
+      "zh": "眼睛错误",
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "asymmetric eyes",
+      "zh": "双眼不对称",
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "bad face",
+      "zh": "脸部错误",
+      "desc": "脸部比例或五官明显画得失常",
+      "kw": "脸崩 / 崩脸 / 画崩的脸 / 脸部画崩 / 糟糕的脸 / 不好的脸 / 脸画得差 / 崩坏脸",
+      "count": 200,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "ugly face",
+      "zh": "丑陋面容",
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "deformed face",
+      "zh": "面部变形",
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "poorly drawn face",
+      "zh": "脸部崩坏",
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "bad teeth",
+      "zh": "牙齿错误",
+      "count": 32,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "disfigured",
+      "zh": "面容损毁",
+      "desc": "面容或身体严重受损变形",
+      "kw": "容貌损毁 / 面部毁损 / 破相 / 毁容的 / 面部严重受损 / 毁容角色 / 面容损伤",
+      "count": 107,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "anatomical nonsense",
+      "zh": "身体结构乱来",
+      "desc": "角色身体结构故意无视常识和常规风格，以达到搞笑或猎奇效果",
+      "kw": "解剖学胡来 / 人体结构崩坏 / 解剖崩坏 / 猎奇解剖 / 身体结构混乱 / 无视人体结构 / 夸张体型 / 解剖学谬误",
+      "count": 579,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "mutation",
+      "zh": "身体变异",
+      "desc": "解剖结构上特别显着的异常变化。",
+      "count": 600,
+      "rating": "g",
+      "nsfw": false
+    }
+  ]
+}

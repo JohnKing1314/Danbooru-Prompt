@@ -1,0 +1,155 @@
+{
+  "id": "quality",
+  "name": "画质与评分",
+  "icon": "🏆",
+  "parentId": "style_group",
+  "level": 2,
+  "order": 1,
+  "file": "style_group/style_group_quality.json",
+  "updatedAt": "2026-12-08T12:55:07.475Z",
+  "children": [],
+  "tags": [
+    {
+      "en": "highres",
+      "zh": "高分辨率",
+      "desc": "宽至少1600像素或高至少1200像素的图",
+      "kw": "高清 / 高清图 / 高清晰度 / 高分辨率图 / 大图 / 高清分辨率 / 高解析度 / 高清画质 / hires / high res / high resolution",
+      "count": 8423932,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "score_7",
+      "zh": "评分七分",
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "score_8",
+      "zh": "评分八分",
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "score_9",
+      "zh": "评分九分",
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "absurdres",
+      "zh": "超高清",
+      "desc": "宽至少3200或高至少2400像素的图",
+      "kw": "超高清晰度 / 超清 / 超高画质 / 超级分辨率 / 高清大图 / 超高分 / 超高像素 / insaneres / very high resolution",
+      "count": 3118776,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "score_7_up",
+      "zh": "评分七分以上",
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "score_8_up",
+      "zh": "评分八分以上",
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "masterpiece",
+      "zh": "杰作",
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "best quality",
+      "zh": "最佳质量",
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "very aesthetic",
+      "zh": "极具美感",
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "4k",
+      "zh": "4K画质",
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "8k",
+      "zh": "8K画质",
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "detailed",
+      "zh": "细节丰富",
+      "count": 20,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "dense detail",
+      "zh": "密集细节",
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "intricate details",
+      "zh": "精细细节",
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "high dynamic range",
+      "zh": "高动态范围",
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "hdr",
+      "zh": "高动态范围",
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "hyperdetailed",
+      "zh": "超精细",
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "newest",
+      "zh": "最新版本",
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "year 2024",
+      "zh": "2024年时代",
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "year 2025",
+      "zh": "2025年时代",
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "incredibly absurdres",
+      "zh": "极高分辨率",
+      "desc": "宽或高至少10000像素的超高分辨率图",
+      "kw": "超高分辨率 / 巨大分辨率 / 极高清晰度 / 超高清晰度 / 10000像素以上 / 超高解析度",
+      "count": 6881,
+      "rating": "g",
+      "nsfw": false
+    }
+  ]
+}

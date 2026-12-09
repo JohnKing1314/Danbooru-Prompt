@@ -1,14 +1,24 @@
 {
   "id": "pussy",
-  "name": "女性私密部位",
+  "name": "雌性私密部位",
   "icon": "🌸",
   "parentId": "character_base",
   "level": 2,
-  "order": 19,
+  "order": 21,
   "file": "character_base/character_base_pussy.json",
-  "updatedAt": "2026-12-02T06:01:47.835Z",
+  "updatedAt": "2026-12-09T04:35:48.755Z",
   "children": [],
   "tags": [
+    {
+      "en": "ovum",
+      "zh": "卵子",
+      "desc": "女性生殖细胞。",
+      "kw": "卵细胞,卵母细胞,雌性生殖细胞,雌配子",
+      "count": 5173,
+      "rating": "q",
+      "nsfw": true,
+      "isNew": true
+    },
     {
       "en": "labia",
       "zh": "阴唇",
@@ -131,6 +141,16 @@
       "nsfw": true
     },
     {
+      "en": "gaping",
+      "zh": "敞开的|撑开的(阴部和屁眼)",
+      "desc": "性交后穴口自行张开的状态。",
+      "kw": "开洞,洞开,扩张,穴口扩张",
+      "count": 6741,
+      "rating": "q",
+      "nsfw": true,
+      "isNew": true
+    },
+    {
       "en": "uterus",
       "zh": "子宫",
       "desc": "女性生殖器官，妊娠时容纳并滋养胎儿。",
@@ -138,6 +158,16 @@
       "count": 12197,
       "rating": "q",
       "nsfw": true
+    },
+    {
+      "en": "urethra",
+      "zh": "尿道",
+      "desc": "男女排尿的开口，图中多指女性",
+      "kw": "尿道口,排尿口,尿口,尿道孔",
+      "count": 9174,
+      "rating": "q",
+      "nsfw": true,
+      "isNew": true
     },
     {
       "en": "cameltoe",

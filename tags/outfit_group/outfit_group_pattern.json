@@ -4,9 +4,9 @@
   "icon": "🎨",
   "parentId": "outfit_group",
   "level": 2,
-  "order": 16,
+  "order": 20,
   "file": "outfit_group/outfit_group_pattern.json",
-  "updatedAt": "2026-12-02T06:01:47.858Z",
+  "updatedAt": "2026-12-09T04:42:33.157Z",
   "children": [],
   "tags": [
     {
@@ -2642,6 +2642,81 @@
       "desc": "西行寺幽幽子所持扇子上的图案设计",
       "kw": "幽幽子团扇图案 / 幽幽子扇子设计 / 西行寺幽幽子的扇子纹样 / 幽幽子团扇花纹 / 西行寺幽幽子的扇子花纹 / 东方Project / 扇子图案 / yuyuko's fan design / yuyuko's fan pattern / charisma fan / charismatic fan",
       "count": 521,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "denim",
+      "zh": "牛仔布",
+      "desc": "斜纹织法的结实棉质布料",
+      "kw": "丹宁 / 牛仔 / 单宁 / 劳动布 / 牛仔面料 / 丹宁布 / 面料 / デニム / 데님",
+      "count": 110849,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "latex",
+      "zh": "乳胶",
+      "desc": "黑色有光泽、常与恋物装束相关的橡胶材质",
+      "kw": "橡胶 / 胶衣 / 乳胶衣 / 胶质服装 / 橡胶衣 / 乳胶材质 / 橡胶材质 / 胶制服装 / ラバー / 艦ラバー / ラテックス",
+      "count": 20111,
+      "rating": "s",
+      "nsfw": false
+    },
+    {
+      "en": "leather",
+      "zh": "皮衣",
+      "desc": "经鞣制的耐用柔韧皮革材质",
+      "kw": "皮 / 真皮 / 皮革材质 / 皮面 / 材质 / 革 / レザー / ひかく / 피혁",
+      "count": 21762,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "transparent",
+      "zh": "透明材质",
+      "desc": "非衣物物体允许光线部分穿透的物理特性",
+      "count": 14691,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "fluffy",
+      "zh": "毛茸茸质感",
+      "desc": "柔软、轻盈且蓬松的特质，让人想拥抱（如厚毛动物）",
+      "count": 6767,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "fur",
+      "zh": "毛皮材质",
+      "desc": "动物皮毛材质或毛绒质感",
+      "count": 5577,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "single vertical stripe",
+      "zh": "单条纵纹",
+      "desc": "紧身衣物上的窄垂直条纹，通常用于强调身体比例，不包括接缝或反光。",
+      "count": 3418,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "spandex",
+      "zh": "氨纶紧身面料",
+      "desc": "合成纤维，以高弹性着称，常用于制作紧身运动服",
+      "count": 3313,
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "embroidery",
+      "zh": "刺绣",
+      "desc": "用丝线、棉线等材料在织物、皮革或纸上绣出凸起装饰图案的艺术。",
+      "count": 2236,
       "rating": "g",
       "nsfw": false
     }

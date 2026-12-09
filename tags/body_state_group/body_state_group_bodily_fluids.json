@@ -6,7 +6,7 @@
   "level": 2,
   "order": 3,
   "file": "body_state_group/body_state_group_bodily_fluids.json",
-  "updatedAt": "2026-12-02T06:01:47.880Z",
+  "updatedAt": "2026-12-08T12:55:07.554Z",
   "children": [],
   "tags": [
     {
@@ -92,6 +92,16 @@
       "count": 25065,
       "rating": "q",
       "nsfw": true
+    },
+    {
+      "en": "overflow",
+      "zh": "精液溢出(未拔出)",
+      "desc": "阴茎还插着时精液从穴口溢出。",
+      "kw": "精液外溢,溢出精液,精液流出,精液满溢",
+      "count": 42482,
+      "rating": "e",
+      "nsfw": true,
+      "isNew": true
     },
     {
       "en": "lactation",
@@ -233,6 +243,16 @@
       "count": 1443,
       "rating": "q",
       "nsfw": true
+    },
+    {
+      "en": "cum on lower body",
+      "zh": "射在下半身上",
+      "desc": "精液直接接触并附着在身体皮肤上。",
+      "kw": "射在身上,精液在身上,身体上有精液,精液涂身",
+      "count": 131989,
+      "rating": "q",
+      "nsfw": true,
+      "isNew": true
     },
     {
       "en": "precum drip",

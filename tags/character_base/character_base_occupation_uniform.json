@@ -1,12 +1,12 @@
 {
   "id": "occupation_uniform",
-  "name": "职业",
+  "name": "职业与身份",
   "icon": "💼",
-  "parentId": "outfit_group",
+  "parentId": "character_base",
   "level": 2,
-  "order": 1,
-  "file": "outfit_group/outfit_group_occupation_uniform.json",
-  "updatedAt": "2026-12-02T06:01:47.838Z",
+  "order": 2,
+  "file": "character_base/character_base_occupation_uniform.json",
+  "updatedAt": "2026-12-09T04:35:48.719Z",
   "children": [],
   "tags": [
     {
@@ -1097,6 +1097,13 @@
       "nsfw": false
     },
     {
+      "en": "gym leader",
+      "zh": "体操队队长",
+      "rating": "g",
+      "nsfw": false,
+      "isNew": true
+    },
+    {
       "en": "lumberjack",
       "zh": "伐木工",
       "count": 34,
@@ -1406,6 +1413,14 @@
     {
       "en": "oracle (ancient greece)",
       "zh": "古希腊神谕祭司",
+      "rating": "g",
+      "nsfw": false
+    },
+    {
+      "en": "goalkeeper",
+      "zh": "守门员",
+      "desc": "足球比赛中戴手套、穿不同队服的位置",
+      "count": 440,
       "rating": "g",
       "nsfw": false
     }

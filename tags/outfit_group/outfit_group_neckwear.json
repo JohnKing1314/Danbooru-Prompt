@@ -4,9 +4,9 @@
   "icon": "🧣",
   "parentId": "outfit_group",
   "level": 2,
-  "order": 9,
+  "order": 13,
   "file": "outfit_group/outfit_group_neckwear.json",
-  "updatedAt": "2026-12-02T06:01:47.850Z",
+  "updatedAt": "2026-12-09T04:42:33.143Z",
   "children": [],
   "tags": [
     {
@@ -1202,6 +1202,16 @@
       "nsfw": false
     },
     {
+      "en": "dog collar",
+      "zh": "狗项圈",
+      "desc": "类似宠物项圈风格的项圈，常见狗项圈",
+      "kw": "动物项圈,狗项圈,犬项圈,兽用项圈",
+      "count": 19076,
+      "rating": "s",
+      "nsfw": false,
+      "isNew": true
+    },
+    {
       "en": "fur collar",
       "zh": "毛领",
       "desc": "整体由毛皮制成的衣领，区别于仅边缘有毛的领子。",
@@ -1609,15 +1619,6 @@
     {
       "en": "cravat",
       "zh": "领巾",
-      "rating": "g",
-      "nsfw": false
-    },
-    {
-      "en": "gorget",
-      "zh": "护喉",
-      "desc": "保护喉部的护颈甲，后来也有装饰作用。",
-      "kw": "护颈甲 / 颈甲 / 护颈 / 喉甲 / 护喉铠甲 / 护颈铠甲 / 盔甲",
-      "count": 4474,
       "rating": "g",
       "nsfw": false
     },
@@ -2876,6 +2877,13 @@
       "nsfw": false
     },
     {
+      "en": "checkered neckwear",
+      "zh": "格子领口",
+      "rating": "g",
+      "nsfw": false,
+      "isNew": true
+    },
+    {
       "en": "festoon (necklace)",
       "zh": "花彩项链",
       "desc": "主链上垂挂宝石装饰的项链，形似垂花花环。",
@@ -3052,6 +3060,14 @@
       "rating": "g",
       "nsfw": false,
       "isPhrase": true
+    },
+    {
+      "en": "bone necklace",
+      "zh": "骨头项链",
+      "desc": "用骨头制成或装饰有骨头的项链。",
+      "count": 465,
+      "rating": "g",
+      "nsfw": false
     }
   ]
 }

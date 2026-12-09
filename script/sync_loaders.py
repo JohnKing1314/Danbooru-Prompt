@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 """
-Danbooru Prompt V1.1 · 外部数据与 JS 加载器同步生成脚本 (script/sync_loaders.py)
+Danbooru Prompt V1.2 · 外部数据与 JS 加载器同步生成脚本 (script/sync_loaders.py)
 负责扫描 tags/、tags/_characters_/、user-data.json、help.md、update.md 并同步生成对应的 JS 加载器文件。
 """
 
@@ -96,10 +96,10 @@ def scan_char_tree(reconcile_indexes=True):
             for i, m in enumerate(majors)
         ]
         with open(os.path.join(CHARS_DIR, "index.json"), "w", encoding="utf-8") as wf:
-            json.dump({"app": "Danbooru Prompt", "version": "1.1", "type": "character_tree_manifest", "majors": index_majors}, wf, ensure_ascii=False, indent=2)
+            json.dump({"app": "Danbooru Prompt", "version": "1.2", "type": "character_tree_manifest", "majors": index_majors}, wf, ensure_ascii=False, indent=2)
             wf.write("\n")
         with open(os.path.join(CHARS_DIR, "manifest.json"), "w", encoding="utf-8") as wf:
-            json.dump({"schema": "danbooru-prompt-external-characters-v2", "version": "1.1", "updatedAt": now_iso, "majors": manifest_majors}, wf, ensure_ascii=False, indent=2)
+            json.dump({"schema": "danbooru-prompt-external-characters-v2", "version": "1.2", "updatedAt": now_iso, "majors": manifest_majors}, wf, ensure_ascii=False, indent=2)
             wf.write("\n")
     return majors
 
@@ -198,7 +198,7 @@ def sync_all_loaders():
 
     manifest = {
         "schema": "danbooru-prompt-external-tags-v2",
-        "version": "1.1",
+        "version": "1.2",
         "type": "tag_tree_manifest",
         "updatedAt": now_iso,
         "majors": [
@@ -226,20 +226,20 @@ def sync_all_loaders():
         f.write("\n")
 
     tags_js = (
-        "/* Danbooru Prompt V1.1 · 外部标签文件夹 (tags/) 同步加载器 */\n"
+        "/* Danbooru Prompt V1.2 · 外部标签文件夹 (tags/) 同步加载器 */\n"
         f"window.__EXT_TAG_TREE_TS__ = {json.dumps(now_iso)};\n"
         f"window.__EXT_TAG_TREE__ = {json.dumps(majors_tree, ensure_ascii=False)};\n"
     )
     with open(os.path.join(TAGS_DIR, "tags-loader.js"), "w", encoding="utf-8") as f:
         f.write(tags_js)
     with open(os.path.join(JS_DIR, "tag-fs-data.js"), "w", encoding="utf-8") as f:
-        f.write("/* Danbooru Prompt V1.1 · 外部标签树桥接器 (共享 tags/tags-loader.js 内存引用) */\nwindow.PG_TAG_FS_DATA = { version: 3, updatedAt: window.__EXT_TAG_TREE_TS__, majors: window.__EXT_TAG_TREE__ || [] };\n")
+        f.write("/* Danbooru Prompt V1.2 · 外部标签树桥接器 (共享 tags/tags-loader.js 内存引用) */\nwindow.PG_TAG_FS_DATA = { version: 3, updatedAt: window.__EXT_TAG_TREE_TS__, majors: window.__EXT_TAG_TREE__ || [] };\n")
 
     # Sync characters in tags/_characters_/
     char_majors = scan_char_tree()
     if os.path.exists(CHARS_DIR):
         chars_js = (
-            "/* Danbooru Prompt V1.1 · 外部角色文件夹 (tags/_characters_/) 同步加载器 */\n"
+            "/* Danbooru Prompt V1.2 · 外部角色文件夹 (tags/_characters_/) 同步加载器 */\n"
             f"window.__EXT_CHAR_TREE__ = {json.dumps(char_majors, ensure_ascii=False)};\n"
         )
         with open(os.path.join(CHARS_DIR, "chars-loader.js"), "w", encoding="utf-8") as f:
@@ -266,7 +266,7 @@ def sync_all_loaders():
         with open(ud_path, "r", encoding="utf-8") as f:
             ud = json.load(f)
         with open(os.path.join(JS_DIR, "user-data-loader.js"), "w", encoding="utf-8") as f:
-            f.write("/* Danbooru Prompt V1.1 · 用户操作数据外置加载器 */\nwindow.__EXT_USER_DATA__ = " + json.dumps(ud, ensure_ascii=False) + ";\n")
+            f.write("/* Danbooru Prompt V1.2 · 用户操作数据外置加载器 */\nwindow.__EXT_USER_DATA__ = " + json.dumps(ud, ensure_ascii=False) + ";\n")
 
     # Sync help-loader.js and changelog-loader.js
     help_path = os.path.join(ROOT_DIR, "help.md")
@@ -274,14 +274,14 @@ def sync_all_loaders():
         with open(help_path, "r", encoding="utf-8") as f:
             help_md = f.read()
         with open(os.path.join(JS_DIR, "help-loader.js"), "w", encoding="utf-8") as f:
-            f.write("/* Danbooru Prompt V1.1 · 使用帮助文档 (help.md) 外置加载器 */\nwindow.__DEFAULT_HELP_MD__ = " + json.dumps(help_md, ensure_ascii=False) + ";\n")
+            f.write("/* Danbooru Prompt V1.2 · 使用帮助文档 (help.md) 外置加载器 */\nwindow.__DEFAULT_HELP_MD__ = " + json.dumps(help_md, ensure_ascii=False) + ";\n")
 
     cl_path = os.path.join(ROOT_DIR, "update.md")
     if os.path.exists(cl_path):
         with open(cl_path, "r", encoding="utf-8") as f:
             cl_md = f.read()
         with open(os.path.join(JS_DIR, "changelog-loader.js"), "w", encoding="utf-8") as f:
-            f.write("/* Danbooru Prompt V1.1 · 更新日志 (update.md) 外置加载器 */\nwindow.__DEFAULT_CHANGELOG_MD__ = " + json.dumps(cl_md, ensure_ascii=False) + ";\n")
+            f.write("/* Danbooru Prompt V1.2 · 更新日志 (update.md) 外置加载器 */\nwindow.__DEFAULT_CHANGELOG_MD__ = " + json.dumps(cl_md, ensure_ascii=False) + ";\n")
 
     total_chars = sum(sum(len(s.get("characters", [])) for s in cm.get("children", [])) for cm in char_majors)
     
@@ -308,14 +308,14 @@ def sync_all_loaders():
             items.sort(key=_pk)
         with open(os.path.join(sub_dir, "index.json"), "w", encoding="utf-8") as f:
             json.dump({
-                "version": "1.1",
+                "version": "1.2",
                 "kind": kind,
                 "count": len(items),
                 "items": [{"id": x.get("id") or x.get("key"), "name": x.get("name", ""), "file": safe_lib_file_id(x.get("id") or x.get("key")) + ".json"} for x in items]
             }, f, ensure_ascii=False, indent=2)
         lib_results[kind] = items
     with open(os.path.join(lib_root, "libraries-loader.js"), "w", encoding="utf-8") as f:
-        f.write("/* Danbooru Prompt V1.1 · Unified Libraries Loader (libraries/{random_schemes,templates,presets}) */\n")
+        f.write("/* Danbooru Prompt V1.2 · Unified Libraries Loader (libraries/{random_schemes,templates,presets}) */\n")
         f.write("window.__EXT_LIBRARIES_LOADED__ = true;\n")
         f.write("window.__EXT_RANDOM_SCHEMES__ = " + json.dumps(lib_results["random_schemes"], ensure_ascii=False) + ";\n")
         f.write("window.__EXT_TEMPLATES__ = " + json.dumps(lib_results["templates"], ensure_ascii=False) + ";\n")

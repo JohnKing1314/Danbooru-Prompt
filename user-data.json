@@ -1,6 +1,6 @@
 {
   "app": "Danbooru Prompt",
-  "version": "1.1",
+  "version": "1.2",
   "type": "user_operation_data",
   "note": "保存用户的收藏、最近使用、提示词历史、存档、自定义词条、NSFW红底标记、随机组合规则与排序布局",
   "updatedAt": "2026-12-09T05:45:40.612Z",
@@ -3742,7 +3742,7 @@
   },
   "layoutOrder": {
     "app": "Danbooru Prompt",
-    "version": "1.1",
+    "version": "1.2",
     "type": "layout_order",
     "note": "仅影响页面大分类与小分类展示排序，不修改标签库数据文件",
     "updatedAt": "2026-12-08T12:55:07.908Z",

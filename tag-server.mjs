@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 /**
- * Danbooru Prompt V1.1 · 标签库、角色库、角色图片(img/)、排序布局与帮助文档本地同步服务 (零依赖 Node.js 标准库实现)
+ * Danbooru Prompt V1.2 · 标签库、角色库、角色图片(img/)、排序布局与帮助文档本地同步服务 (零依赖 Node.js 标准库实现)
  * 作用：
  * 1. 托管 danbooru_prompt.html、logo.ico、help.md、update.md、layout-order.json、tags/、characters/ 与 img/ 外部目录
  * 2. 提供 REST API 扫描与实时更新 tags/<major>/<major>.json 及 tags/<major>/<major>_<sub>.json 二级标签库、
@@ -239,7 +239,7 @@ function syncLibrariesLoader() {
       });
     }
     atomicWriteText(path.join(dir, 'index.json'), JSON.stringify({
-      version: '1.1',
+      version: '1.2',
       kind,
       count: items.length,
       items: items.map(x => ({ id: x.id || x.key, name: x.name || '', file: (safeLibFileId(x.id || x.key) || 'item') + '.json' }))
@@ -247,7 +247,7 @@ function syncLibrariesLoader() {
     results[kind] = items;
   }
   const loaderText = [
-    '/* Danbooru Prompt V1.1 · Unified Libraries Loader (libraries/{random_schemes,templates,presets}) */',
+    '/* Danbooru Prompt V1.2 · Unified Libraries Loader (libraries/{random_schemes,templates,presets}) */',
     'window.__EXT_LIBRARIES_LOADED__ = true;',
     'window.__EXT_RANDOM_SCHEMES__ = ' + JSON.stringify(results.random_schemes) + ';',
     'window.__EXT_TEMPLATES__ = ' + JSON.stringify(results.templates) + ';',
@@ -463,7 +463,7 @@ function cleanupRedundantTagFolders(validMajorIdsOpt = null) {
 function scanTagTree() {
   ensureDir(TAGS_DIR);
   const indexFile = path.join(TAGS_DIR, 'index.json');
-  const manifest = readJsonSafe(indexFile) || { version: '1.1', majors: [] };
+  const manifest = readJsonSafe(indexFile) || { version: '1.2', majors: [] };
   const majorOrderMap = new Map();
   (manifest.majors || []).forEach((m, idx) => majorOrderMap.set(m.id, m.order || idx + 1));
 
@@ -539,7 +539,7 @@ function syncManifest(majors) {
   syncTagLoaderJs(majors);
   const indexFile = path.join(TAGS_DIR, 'index.json');
   const manifest = {
-    version: '1.1',
+    version: '1.2',
     type: 'tag_tree_manifest',
     updatedAt: new Date().toISOString(),
     majors: majors.map((m, idx) => ({
@@ -813,18 +813,18 @@ function writeCharTreeAll(majors) {
   try {
     atomicWriteText(
       path.join(CHARS_DIR, 'chars-loader.js'),
-      '/* Danbooru Prompt V1.1 · 外部角色文件夹 (tags/_characters_/) 同步加载器 */\nwindow.__EXT_CHAR_TREE__ = ' + JSON.stringify(scanCharTree()) + ';\n'
+      '/* Danbooru Prompt V1.2 · 外部角色文件夹 (tags/_characters_/) 同步加载器 */\nwindow.__EXT_CHAR_TREE__ = ' + JSON.stringify(scanCharTree()) + ';\n'
     );
   } catch (e) {}
   writeJsonPretty(path.join(CHARS_DIR, 'index.json'), {
     app: 'Danbooru Prompt',
-    version: '1.1',
+    version: '1.2',
     type: 'character_tree_manifest',
     majors: manifestMajors
   });
   writeJsonPretty(path.join(CHARS_DIR, 'manifest.json'), {
     schema: 'danbooru-prompt-external-characters-v2',
-    version: '1.1',
+    version: '1.2',
     updatedAt: nowIso,
     majors: manifestV2Majors
   });
@@ -1370,7 +1370,7 @@ const server = http.createServer(async (req, res) => {
       const body = await readBody(req);
       const layoutObj = {
         app: 'Danbooru Prompt',
-        version: '1.1',
+        version: '1.2',
         type: 'layout_order',
         note: '仅影响页面大分类与小分类展示排序，不修改标签库数据文件',
         updatedAt: new Date().toISOString(),
@@ -1414,7 +1414,7 @@ const server = http.createServer(async (req, res) => {
     if (pathname === '/api/health' && req.method === 'GET') {
       const hasKey = !!(process.env.DEEPSEEK_API_KEY || process.env.OPENAI_API_KEY || process.env.LLM_API_KEY);
       const model = process.env.LLM_MODEL || 'deepseek-chat';
-      return sendJson(res, 200, { ok: true, version: '1.1', port: activeBoundPort, tags: _cachedTagCount, model, hasKey }, req);
+      return sendJson(res, 200, { ok: true, version: '1.2', port: activeBoundPort, tags: _cachedTagCount, model, hasKey }, req);
     }
 
     // 5.5 用户操作数据文件 user-data.json 读取与写入接口
@@ -1427,7 +1427,7 @@ const server = http.createServer(async (req, res) => {
       const body = await readBody(req);
       const uObj = {
         app: 'Danbooru Prompt',
-        version: '1.1',
+        version: '1.2',
         type: 'user_operation_data',
         note: '保存用户的收藏、最近使用、提示词历史、存档、自定义词条、NSFW红底标记、随机组合规则与排序布局',
         updatedAt: new Date().toISOString(),
@@ -1449,7 +1449,7 @@ const server = http.createServer(async (req, res) => {
     if (pathname === '/api/offline/meta' && req.method === 'GET') {
       await offlineRecInitPromise;
       const meta = readJsonSafe(path.join(TAGS_DIR, '_offline_db_', 'offline-meta.json')) || {};
-      return sendJson(res, 200, { ok: true, version: '1.1', meta, recEngine: offlineRecEngine.getStatus() }, req);
+      return sendJson(res, 200, { ok: true, version: '1.2', meta, recEngine: offlineRecEngine.getStatus() }, req);
     }
     if (pathname === '/api/offline/status' && req.method === 'GET') {
       await offlineRecInitPromise;
@@ -1787,7 +1787,7 @@ function startServerWithRetry(portToTry, attempt = 1) {
       );
     } catch (e) {}
     console.log(`================================================================`);
-    console.log(`[Danbooru Prompt V1.1 本地模块化服务] 已启动: ${url}`);
+    console.log(`[Danbooru Prompt V1.2 本地模块化服务] 已启动: ${url}`);
     console.log(`[随机端口区间]: ${PORT_MIN} - ${PORT_MAX} (当前绑定端口: ${activeBoundPort})`);
     console.log(`[标签库存储目录]: ${TAGS_DIR}`);
     offlineRecInitPromise.then(() => {

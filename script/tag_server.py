@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 """
-Danbooru Prompt V1.1 · 本地同步服务 Python 标准库实现 (script/tag_server.py)
+Danbooru Prompt V1.2 · 本地同步服务 Python 标准库实现 (script/tag_server.py)
 零外部依赖，支持：
 1. 动态渲染模块化页面外壳 (通过 script/app_shell.py)
 2. 托管 tags/、tags/_characters_/、img/、js/、materials/、help.md、update.md、layout-order.json、user-data.json
@@ -331,12 +331,12 @@ def sync_manifest(majors):
             atomic_write_text(os.path.join(TAGS_DIR, "tags-loader.js"), js_txt)
             atomic_write_text(
                 os.path.join(ROOT_DIR, "js", "tag-fs-data.js"),
-                "/* Danbooru Prompt V1.1 · 外部标签树桥接器 */\nwindow.PG_TAG_FS_DATA = { version: 3, updatedAt: window.__EXT_TAG_TREE_TS__, majors: window.__EXT_TAG_TREE__ || [] };\n"
+                "/* Danbooru Prompt V1.2 · 外部标签树桥接器 */\nwindow.PG_TAG_FS_DATA = { version: 3, updatedAt: window.__EXT_TAG_TREE_TS__, majors: window.__EXT_TAG_TREE__ || [] };\n"
             )
         except Exception:
             pass
         manifest = {
-            "version": "1.1",
+            "version": "1.2",
             "type": "tag_tree_manifest",
             "updatedAt": now_iso,
             "majors": [
@@ -656,19 +656,19 @@ def write_char_tree_all(majors):
         try:
             atomic_write_text(
                 os.path.join(CHARS_DIR, "chars-loader.js"),
-                "/* Danbooru Prompt V1.1 · 外部角色文件夹 (tags/_characters_/) 同步加载器 */\nwindow.__EXT_CHAR_TREE__ = " + json.dumps(scan_char_tree(), ensure_ascii=False) + ";\n"
+                "/* Danbooru Prompt V1.2 · 外部角色文件夹 (tags/_characters_/) 同步加载器 */\nwindow.__EXT_CHAR_TREE__ = " + json.dumps(scan_char_tree(), ensure_ascii=False) + ";\n"
             )
         except Exception:
             pass
         write_json_pretty(os.path.join(CHARS_DIR, "index.json"), {
             "app": "Danbooru Prompt",
-            "version": "1.1",
+            "version": "1.2",
             "type": "character_tree_manifest",
             "majors": manifest_majors,
         })
         write_json_pretty(os.path.join(CHARS_DIR, "manifest.json"), {
             "schema": "danbooru-prompt-external-characters-v2",
-            "version": "1.1",
+            "version": "1.2",
             "updatedAt": now_iso,
             "majors": manifest_v2_majors,
         })
@@ -724,14 +724,14 @@ def sync_libraries_loader():
                     return (0, int(k[1:])) if (k.startswith("p") and k[1:].isdigit()) else (1, k)
                 items.sort(key=_pk)
             write_json_pretty(os.path.join(sub_dir, "index.json"), {
-                "version": "1.1",
+                "version": "1.2",
                 "kind": kind,
                 "count": len(items),
                 "items": [{"id": x.get("id") or x.get("key"), "name": x.get("name", ""), "file": (safe_lib_file_id(x.get("id") or x.get("key")) or "item") + ".json"} for x in items]
             })
             results[kind] = items
         loader_txt = (
-            "/* Danbooru Prompt V1.1 · Unified Libraries Loader (libraries/{random_schemes,templates,presets}) */\n"
+            "/* Danbooru Prompt V1.2 · Unified Libraries Loader (libraries/{random_schemes,templates,presets}) */\n"
             "window.__EXT_LIBRARIES_LOADED__ = true;\n"
             "window.__EXT_RANDOM_SCHEMES__ = " + json.dumps(results["random_schemes"], ensure_ascii=False) + ";\n"
             "window.__EXT_TEMPLATES__ = " + json.dumps(results["templates"], ensure_ascii=False) + ";\n"
@@ -992,7 +992,7 @@ class TagServerHandler(BaseHTTPRequestHandler):
             model_name = os.environ.get("LLM_MODEL") or "deepseek-chat"
             return self._send_json(200, {
                 "ok": True,
-                "version": "1.1",
+                "version": "1.2",
                 "port": ACTIVE_PORT,
                 "tags": CACHED_TAG_COUNT,
                 "model": model_name,
@@ -1001,7 +1001,7 @@ class TagServerHandler(BaseHTTPRequestHandler):
 
         if pathname == "/api/offline/meta":
             meta = read_json_safe(os.path.join(TAGS_DIR, "_offline_db_", "offline-meta.json")) or {}
-            return self._send_json(200, {"ok": True, "version": "1.1", "meta": meta, "recEngine": OFFLINE_REC_ENGINE.get_status()})
+            return self._send_json(200, {"ok": True, "version": "1.2", "meta": meta, "recEngine": OFFLINE_REC_ENGINE.get_status()})
 
         if pathname == "/api/offline/status":
             st = OFFLINE_REC_ENGINE.get_status()
@@ -1369,7 +1369,7 @@ class TagServerHandler(BaseHTTPRequestHandler):
         if pathname == "/api/layout":
             layout_obj = {
                 "app": "Danbooru Prompt",
-                "version": "1.1",
+                "version": "1.2",
                 "type": "layout_order",
                 "note": "仅影响页面大分类与小分类展示排序，不修改标签库数据文件",
                 "updatedAt": datetime.now(timezone.utc).isoformat(),
@@ -1384,7 +1384,7 @@ class TagServerHandler(BaseHTTPRequestHandler):
         if pathname in ("/api/userdata", "/api/user-data"):
             u_obj = {
                 "app": "Danbooru Prompt",
-                "version": "1.1",
+                "version": "1.2",
                 "type": "user_operation_data",
                 "note": "保存用户的收藏、最近使用、提示词历史、存档、自定义词条、NSFW红底标记、随机组合规则与排序布局",
                 "updatedAt": datetime.now(timezone.utc).isoformat(),
@@ -1398,7 +1398,7 @@ class TagServerHandler(BaseHTTPRequestHandler):
                 try:
                     atomic_write_text(
                         USER_DATA_LOADER_FILE,
-                        "/* Danbooru Prompt V1.1 · 用户操作数据外置加载器 */\nwindow.__EXT_USER_DATA__ = " + json.dumps(u_obj, ensure_ascii=False) + ";\n"
+                        "/* Danbooru Prompt V1.2 · 用户操作数据外置加载器 */\nwindow.__EXT_USER_DATA__ = " + json.dumps(u_obj, ensure_ascii=False) + ";\n"
                     )
                 except Exception:
                     pass
@@ -1798,7 +1798,7 @@ def main():
 
     server = ThreadingHTTPServer(("127.0.0.1", ACTIVE_PORT), TagServerHandler)
     url = f"http://127.0.0.1:{ACTIVE_PORT}/"
-    print(f"[Danbooru Prompt V1.1 Python 本地模块化服务] 已启动: {url}")
+    print(f"[Danbooru Prompt V1.2 Python 本地模块化服务] 已启动: {url}")
     rec_st = OFFLINE_REC_ENGINE.get_status()
     if rec_st.get("sqliteAvailable"):
         sts = rec_st.get("stats") or {}

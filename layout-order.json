@@ -1,6 +1,6 @@
 {
   "app": "Danbooru Prompt",
-  "version": "1.1",
+  "version": "1.2",
   "type": "layout_order",
   "note": "仅影响页面大分类与小分类展示排序，不修改标签库数据文件",
   "updatedAt": "2026-12-08T12:55:07.908Z",

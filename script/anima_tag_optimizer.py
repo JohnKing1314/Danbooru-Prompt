@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 """
-Danbooru Prompt V1.1 · Anima 官方标签规范化与词库优化脚本 (script/anima_tag_optimizer.py)
+Danbooru Prompt V1.2 · Anima 官方标签规范化与词库优化脚本 (script/anima_tag_optimizer.py)
 规则说明：
 1. 全部视觉标签使用小写字母 (lowercase)。
 2. 常规标签统一使用空格 (spaces) 替代下划线 (_)，仅以下两类保留下划线或特殊符号：

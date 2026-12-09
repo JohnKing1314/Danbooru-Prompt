@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 """
-Danbooru Prompt V1.1 · 全量离线共现与画师推荐 SQLite 引擎 (Python 标准库 sqlite3 实现)
+Danbooru Prompt V1.2 · 全量离线共现与画师推荐 SQLite 引擎 (Python 标准库 sqlite3 实现)
 与 js/offline-rec-engine.mjs 保持输入输出结构及排序算法完全一致。
 """
 

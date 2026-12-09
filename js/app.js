@@ -13,7 +13,7 @@
       syncSavesHistoryBidirectional({ pushLocal: true });
     }
   }
-  try { document.title = 'Danbooru Prompt V1.1'; } catch (e) {}
+  try { document.title = 'Danbooru Prompt V1.2'; } catch (e) {}
   var state;
   let _outputDirty = false;
   let _isComposingOutput = false;
@@ -14419,7 +14419,7 @@ function ipMergeMap() { return window.PG_IP_MERGE || {}; }
             const okChar = await fs.syncCharTreeToBrowserDirHandle();
             if (okChar && typeof fs.saveCharLocalMirror === 'function') fs.saveCharLocalMirror(false);
           } else if (typeof fs.writeTextViaDirHandle === 'function') {
-            await fs.writeTextViaDirHandle('tags/_characters_/chars-loader.js', '/* Danbooru Prompt V1.1 · 外部角色文件夹 (tags/_characters_/) 同步加载器 */\nwindow.__EXT_CHAR_TREE__ = ' + JSON.stringify(fs.charMajors) + ';\n');
+            await fs.writeTextViaDirHandle('tags/_characters_/chars-loader.js', '/* Danbooru Prompt V1.2 · 外部角色文件夹 (tags/_characters_/) 同步加载器 */\nwindow.__EXT_CHAR_TREE__ = ' + JSON.stringify(fs.charMajors) + ';\n');
             if (typeof fs.saveCharLocalMirror === 'function') fs.saveCharLocalMirror(false);
           }
         } catch (eChar2) {}

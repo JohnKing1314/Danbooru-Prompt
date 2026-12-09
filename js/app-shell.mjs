@@ -1,5 +1,5 @@
 /**
- * Danbooru Prompt V1.1 · 零根目录 HTML 动态入口壳生成器 (js/app-shell.mjs)
+ * Danbooru Prompt V1.2 · 零根目录 HTML 动态入口壳生成器 (js/app-shell.mjs)
  * 由 tag-server.mjs 在内存中动态拼装完整页面并返回给浏览器，集成离线全量词库、别名库、共现推荐与画师特征引擎。
  */
 export function buildAppEntryHtml(activePort = 18177) {
@@ -9,7 +9,7 @@ export function buildAppEntryHtml(activePort = 18177) {
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Danbooru Prompt V1.1</title>
+<title>Danbooru Prompt V1.2</title>
 <link id="pageFavicon" rel="icon" href="logo_chibi.ico">
 <link rel="stylesheet" href="js/app-styles.css">
 <link rel="stylesheet" href="materials/glass-theme.css">

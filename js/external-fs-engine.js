@@ -817,7 +817,7 @@
           '/* External Tag Library Loader (auto-synced with tags/<major>/<major>_<sub>.json) */\nwindow.__EXT_TAG_TREE_TS__ = ' + JSON.stringify(ts) + ';\nwindow.__EXT_TAG_TREE__ = ' + JSON.stringify(this.majors) + ';\n'
         );
         const manifest = {
-          version: '1.1',
+          version: '1.2',
           type: 'tag_tree_manifest',
           updatedAt: ts,
           majors: this.majors.map((m, idx) => ({
@@ -921,19 +921,19 @@
         }
         await this.writeTextViaDirHandle('tags/_characters_/index.json', JSON.stringify({
           app: 'Danbooru Prompt',
-          version: '1.1',
+          version: '1.2',
           type: 'character_tree_manifest',
           majors: manifestMajors
         }, null, 2) + '\n');
         await this.writeTextViaDirHandle('tags/_characters_/manifest.json', JSON.stringify({
           schema: 'danbooru-prompt-external-characters-v2',
-          version: '1.1',
+          version: '1.2',
           updatedAt: ts,
           majors: manifestV2Majors
         }, null, 2) + '\n');
         await this.writeTextViaDirHandle(
           'tags/_characters_/chars-loader.js',
-          '/* Danbooru Prompt V1.1 · 外部角色文件夹 (tags/_characters_/) 同步加载器 */\nwindow.__EXT_CHAR_TREE__ = ' + JSON.stringify(this.charMajors || []) + ';\n'
+          '/* Danbooru Prompt V1.2 · 外部角色文件夹 (tags/_characters_/) 同步加载器 */\nwindow.__EXT_CHAR_TREE__ = ' + JSON.stringify(this.charMajors || []) + ';\n'
         );
         return true;
       } catch (e) {
@@ -1243,7 +1243,7 @@
       if (this.dirHandle) {
         try {
           await this.writeTextViaDirHandle('user-data.json', JSON.stringify(merged, null, 2) + '\n');
-          await this.writeTextViaDirHandle('js/user-data-loader.js', '/* Danbooru Prompt V1.1 · 用户操作数据外置加载器 */\nwindow.__EXT_USER_DATA__ = ' + JSON.stringify(merged) + ';\n');
+          await this.writeTextViaDirHandle('js/user-data-loader.js', '/* Danbooru Prompt V1.2 · 用户操作数据外置加载器 */\nwindow.__EXT_USER_DATA__ = ' + JSON.stringify(merged) + ';\n');
         } catch (e) {}
       }
       const candidates = this.getServerBases();

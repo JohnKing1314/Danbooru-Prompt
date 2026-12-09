@@ -6,7 +6,7 @@
 
 ### 现代化二次元 AI 绘画提示词编排、可视化角色立绘库与离线双引擎同步工作台
 
-**零外部依赖 · 纯原生前端 · SQLite 离线全量推荐 · Node 22.5+ / Python 3 双引擎落盘 · 适配 WebUI / NovelAI / ComfyUI / Anima**
+**零外部依赖 · 纯原生前端 · SQLite 离线全量推荐 · Node 22.5+ / Python 3 双引擎落盘 · 适配 WebUI / ComfyUI / Anima**
 
 [![Version](https://img.shields.io/badge/Version-V1.2-6366F1.svg?style=flat-square)](update.md)
 [![Node](https://img.shields.io/badge/Node.js-%3E%3D22.5%20SQLite-339933.svg?style=flat-square&logo=node.js&logoColor=white)](https://nodejs.org/)
@@ -21,7 +21,7 @@
   <a href="#-核心规模与能力总览">数据规模</a> •
   <a href="#-v12-重点升级与修复">V1.2 更新</a> •
   <a href="#-离线智能推荐与画师推荐">智能与画师推荐</a> •
-  <a href="#-防撕裂随机抽卡引擎">防撕裂抽卡</a> •
+  <a href="#-随机抽卡引擎">抽卡</a> •
   <a href="#-词库分类架构">词库架构</a> •
   <a href="#-快速启动指南">快速启动</a> •
   <a href="#-开源许可与致谢">来源致谢</a>
@@ -33,17 +33,17 @@
 
 ## 🖼️ 界面实机预览
 
-> 以下均为 **16:9** 分辨率下的本地实机运行截图，支持深色 / 浅色双毛玻璃主题一键切换与 NSFW 一键隔离。
+> 以下均为 **16:9** 分辨率下的本地实机运行截图，支持深色 / 浅色主题一键切换与 NSFW 一键隔离。
 
 <table>
   <tr>
     <td width="50%" align="center">
-      <img src="docs/images/preview-workspace.png" alt="深色毛玻璃主工作台" width="100%" /><br />
-      <sub><b>深色毛玻璃主工作台</b> · 9 大类 90 子分类、19,681 条分级标签与右侧编排栏</sub>
+      <img src="docs/images/preview-workspace.png" alt="深色主工作台" width="100%" /><br />
+      <sub><b>深色主工作台</b> · 9 大类 90 子分类、19,681 条分级标签与右侧编排栏</sub>
     </td>
     <td width="50%" align="center">
-      <img src="docs/images/preview-characters.png" alt="浅色毛玻璃角色立绘库" width="100%" /><br />
-      <sub><b>浅色毛玻璃主题与角色库</b> · 2,322 名角色 100% 立绘覆盖，一行四卡展示</sub>
+      <img src="docs/images/preview-characters.png" alt="浅色角色立绘库" width="100%" /><br />
+      <sub><b>浅色主题与角色库</b> · 2,322 名角色 100% 立绘覆盖，一行四卡展示</sub>
     </td>
   </tr>
   <tr>
@@ -80,7 +80,7 @@
 - **🔒 修复侧边栏锁定 Tag 无法正常清除 Bug**：修复仅剩锁定标签或锁定角色时点击清空无反应的问题，支持无未锁定项时或按住 `Shift` 弹窗确认后一键解除锁定并强制清空（支持 `Ctrl + Z` 撤回）；同步修复多角色共享标签的锁定归属冲突。
 - **🖼️ 修复图片解析预览图显示异常**：修复图片元数据解析弹窗上传、切换或清空图片时预览图不显示及旧图残留问题，完善对象 URL 释放与状态重置。
 - **🚀 修复启动器端口占用冲突 Bug**：修复首选端口被占用时重试绑定触发重复监听或重复弹出浏览器的问题，改为单次监听、原子写入 `js/server-port.js` 并增加打开守护；升级 `启动.bat` 自动优先选择 Node.js 22.5+ 或 Python 3 以启用完整 SQLite 引擎。
-- **🛡️ 代码优化、安全漏洞修复与细节打磨**：为双引擎服务端新增静态目录白名单、敏感扩展名拦截（禁止直接下载 `.sqlite`/`.mjs`/`.py`/`.bat`）与串行写锁；精简毛玻璃材质文件结构提升流畅度，并修复多项界面与状态边界小 Bug。
+- **🛡️ 代码优化、安全漏洞修复与细节打磨**：为双引擎服务端新增静态目录白名单、敏感扩展名拦截（禁止直接下载 `.sqlite`/`.mjs`/`.py`/`.bat`）与串行写锁；精简材质文件结构提升流畅度，并修复多项界面与状态边界小 Bug。
 
 > 完整更新记录见 [update.md](update.md)，详细功能与操作技巧见 [help.md](help.md)。
 
@@ -254,7 +254,7 @@ Danbooru-Prompt/
 │   └── index.json                 # 分类树总清单索引（9 大类 / 90 子分类）
 ├── img/                           # 2,322 名角色分层立绘库（img/<大类>/<作品>/）
 ├── libraries/                     # 统一扩展库（299 预设 / 12 模板 / 抽卡方案）
-└── materials/                     # 轻量化深浅双色毛玻璃主题与图标资源
+└── materials/                     # 轻量化深浅双色主题与图标资源
 ```
 
 ---

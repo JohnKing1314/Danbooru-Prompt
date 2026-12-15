@@ -38,21 +38,21 @@
 <table>
   <tr>
     <td width="50%" align="center">
-      <img src="docs/images/preview-workspace.png" alt="深色主工作台" width="100%" /><br />
+      <img src="docs/images/showcase-workspace-dark.png" alt="深色主工作台" width="100%" /><br />
       <sub><b>深色主工作台</b> · 9 大类 90 子分类、19,682 条分级标签与右侧编排栏</sub>
     </td>
     <td width="50%" align="center">
-      <img src="docs/images/preview-characters.png" alt="浅色角色立绘库" width="100%" /><br />
+      <img src="docs/images/showcase-characters-light.png" alt="浅色角色立绘库" width="100%" /><br />
       <sub><b>浅色主题与角色库</b> · 2,322 名角色 100% 立绘覆盖，一行四卡展示</sub>
     </td>
   </tr>
   <tr>
     <td width="50%" align="center">
-      <img src="docs/images/preview-smart-rec.png" alt="智能关联推荐面板" width="100%" /><br />
+      <img src="docs/images/showcase-smart-rec.png" alt="智能关联推荐面板" width="100%" /><br />
       <sub><b>智能关联推荐面板</b> · 离线 SQLite NPMI 共现补全、角色与分组推荐</sub>
     </td>
     <td width="50%" align="center">
-      <img src="docs/images/preview-artist-rec.png" alt="画师风格推荐面板" width="100%" /><br />
+      <img src="docs/images/showcase-artist-rec.png" alt="画师风格推荐面板" width="100%" /><br />
       <sub><b>画师风格推荐面板</b> · 26,120 位画师多标签联合契合度实时排序</sub>
     </td>
   </tr>

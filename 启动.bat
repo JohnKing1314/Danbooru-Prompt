@@ -1,24 +1,24 @@
 @echo off
 chcp 65001 >nul
-title Danbooru Prompt V1.2 本地标签库同步服务
+title Danbooru Prompt V1.3 本地标签库同步服务
 cd /d "%~dp0"
 echo ================================================================
-echo   [Danbooru Prompt V1.2] 正在启动本地模块化同步服务...
+echo   [Danbooru Prompt V1.3] 正在启动本地模块化同步服务...
 echo   提示：请保持此黑色窗口开启，关闭窗口将停止文件夹实时写入同步。
 echo ================================================================
 set AUTO_OPEN_BROWSER=1
 set HAS_LEGACY_NODE=0
 where node >nul 2>nul
 if errorlevel 1 goto :try_python
-node -e "const p=process.versions.node.split('.').map(Number);process.exit((p[0]>22||(p[0]===22&&p[1]>=5))?0:1)" >nul 2>nul
+node -e "require('node:sqlite')" >nul 2>nul
 if errorlevel 1 goto :legacy_node
-echo [启动引擎] 检测到 Node.js 22.5+，正在启动零依赖本地服务 ^(SQLite 全量引擎^)...
+echo [启动引擎] 检测到支持原生 node:sqlite 的 Node.js，正在启动零依赖本地服务 ^(SQLite 全量引擎^)...
 node "%~dp0tag-server.mjs"
 goto :end
 
 :legacy_node
 set HAS_LEGACY_NODE=1
-echo [提示] 检测到旧版 Node.js ^(低于 22.5，不支持内置 node:sqlite^)，优先尝试 Python 3 服务...
+echo [提示] 当前 Node.js 未原生启用 node:sqlite，优先尝试 Python 3 服务...
 
 :try_python
 where python >nul 2>nul
@@ -46,7 +46,7 @@ echo [提示] 未检测到 Node.js 或 Python，将以纯静态离线模式打�
 if exist "%~dp0danbooru_prompt.html" (
     start "" "%~dp0danbooru_prompt.html"
 ) else (
-    echo [错误] 未找到 Node.js 或 Python 环境，请安装 Node.js ^(推荐 22.5+^) 或 Python 3 后重试。
+    echo [错误] 未找到 Node.js 或 Python 环境，请安装 Node.js ^(推荐 22.13+^) 或 Python 3 后重试。
     pause
 )
 :end

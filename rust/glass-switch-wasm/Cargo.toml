@@ -1,0 +1,15 @@
+[package]
+name = "glass-switch-wasm"
+version = "0.2.0"
+edition = "2024"
+description = "Rust WebAssembly analytical Snell-refraction lens renderer and coupled spring physics engine for Liquid Glass switches"
+
+[lib]
+crate-type = ["cdylib"]
+
+[profile.release]
+opt-level = 3
+lto = true
+codegen-units = 1
+panic = "abort"
+strip = true

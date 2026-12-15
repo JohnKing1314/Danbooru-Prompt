@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 """
-Danbooru Prompt V1.2 · 离线全量推荐数据库与静态兜底包构建脚本 (script/build_offline_rec_db.py)
+Danbooru Prompt V1.3 · 离线全量推荐数据库与静态兜底包构建脚本 (script/build_offline_rec_db.py)
 
 从 DanbooruSearchOnline 的 origin_database 原始表构建两套离线产物：
 1. tags/_offline_db_/offline-rec.sqlite
@@ -443,7 +443,7 @@ def build_databases(src_dir: str, sqlite_out: str, cooc_js_out: str, artist_js_o
 
     cooc_js_tmp = cooc_js_out + ".tmp"
     with open(cooc_js_tmp, "w", encoding="utf-8") as f:
-        f.write(f"/* Danbooru Prompt V1.2 · 离线增强兜底共现库 (含精选分类词与角色库，Top {fallback_cooc_top} NPMI 邻居) */\n")
+        f.write(f"/* Danbooru Prompt V1.3 · 离线增强兜底共现库 (含精选分类词与角色库，Top {fallback_cooc_top} NPMI 邻居) */\n")
         f.write("window.__EXT_COOC_TOP25__ = ")
         json.dump(fallback_cooc, f, ensure_ascii=False, separators=(",", ":"))
         f.write(";\n")
@@ -478,7 +478,7 @@ def build_databases(src_dir: str, sqlite_out: str, cooc_js_out: str, artist_js_o
 
     artist_js_tmp = artist_js_out + ".tmp"
     with open(artist_js_tmp, "w", encoding="utf-8") as f:
-        f.write("/* Danbooru Prompt V1.2 · 离线增强兜底画师共现库 (覆盖全部分类词与角色库，紧凑元组含 NSFW 标记) */\n")
+        f.write("/* Danbooru Prompt V1.3 · 离线增强兜底画师共现库 (覆盖全部分类词与角色库，紧凑元组含 NSFW 标记) */\n")
         f.write("window.__EXT_ARTIST_DB__ = ")
         json.dump({"profiles": fallback_profiles, "tagToArtists": fallback_t2a}, f, ensure_ascii=False, separators=(",", ":"))
         f.write(";\n")
@@ -496,7 +496,7 @@ def build_databases(src_dir: str, sqlite_out: str, cooc_js_out: str, artist_js_o
 
     new_meta = dict(old_meta)
     new_meta.update({
-        "version": old_meta.get("version", "1.1"),
+        "version": old_meta.get("version", "1.3"),
         "coocSeedCount": len(fallback_cooc),
         "artistProfileCount": len(fallback_profiles),
         "artistTagCount": len(fallback_t2a),

@@ -1,0 +1,185 @@
+/* ==========================================================================
+   Pixel Day/Night Theme Toggle Styles
+   Seamlessly integrates the LeiBox pixel toggle into the Glacial Prism topbar
+   without altering topbar height, alignment, or visual theme consistency.
+   ========================================================================== */
+
+#btnThemeBulb.dp-pixel-theme-toggle,
+.dp-pixel-toggle-host {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: var(--pt-w, 65px) !important;
+  min-width: var(--pt-w, 65px) !important;
+  height: var(--pt-h, 34px) !important;
+  flex: 0 0 var(--pt-w, 65px) !important;
+  padding: 0 !important;
+  margin: 0 !important;
+  border: 0 !important;
+  background: transparent !important;
+  box-shadow: none !important;
+  overflow: visible !important;
+  vertical-align: middle;
+  contain: layout style;
+  isolation: isolate;
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+#btnThemeBulb.dp-pixel-theme-toggle:empty {
+  border-radius: 10.75px;
+  background: linear-gradient(180deg, #090d16, #0e1524) !important;
+  box-shadow: inset 0 2px 4px rgba(2, 5, 12, 0.85), 0 0 0 1px rgba(186, 224, 255, 0.20) !important;
+}
+
+:root[data-theme="light"] #btnThemeBulb.dp-pixel-theme-toggle:empty {
+  background: linear-gradient(180deg, #dededd, #ebebea) !important;
+  box-shadow: inset 0 2px 4px rgba(189, 189, 186, 0.75), 0 0 0 1px rgba(15, 23, 42, 0.14) !important;
+}
+
+.dp-pixel-switch {
+  position: relative;
+  z-index: 1;
+  display: block;
+  width: 100%;
+  height: 100%;
+  padding: 0;
+  margin: 0;
+  border: 0;
+  border-radius: var(--pt-radius, 10.75px);
+  background: linear-gradient(180deg, var(--pt-track-top, #090d16), var(--pt-track-bottom, #0e1524));
+  box-shadow:
+    inset 0 2px 4px var(--pt-track-inset, rgba(2, 5, 12, 0.9)),
+    inset 0 -1px 1px var(--pt-track-light, rgba(30, 44, 68, 0.8)),
+    0 0 0 1px var(--pt-track-edge, rgba(186, 224, 255, 0.22)),
+    0 4px 10px -4px var(--pt-track-shadow, rgba(2, 6, 18, 0.55));
+  outline-offset: 3px;
+  cursor: grab;
+  touch-action: pan-y;
+  user-select: none;
+  -webkit-user-select: none;
+  -webkit-tap-highlight-color: transparent;
+  transition: transform 0.15s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.dp-pixel-switch:hover {
+  transform: translateY(-1px);
+}
+
+.dp-pixel-switch[data-dragging] {
+  cursor: grabbing;
+  transform: none;
+}
+
+.dp-pixel-switch:focus-visible {
+  outline: 2px solid var(--pt-focus, var(--accent, #38bdf8));
+  outline-offset: 3px;
+}
+
+.dp-pixel-switch > * {
+  pointer-events: none;
+}
+
+/* Fallback frosted glass knob when WebGL2 is unavailable */
+.dp-pixel-knob {
+  position: absolute;
+  left: 0;
+  top: 0;
+  display: block;
+  border-radius: 8.6px;
+  will-change: transform;
+  background:
+    url('pixel-noise.svg') repeat,
+    linear-gradient(180deg, var(--pt-knob-top, rgba(76, 86, 109, 0.56)), var(--pt-knob-bottom, rgba(36, 43, 61, 0.46)));
+  box-shadow:
+    inset 0 0 0 1px var(--pt-knob-rim, rgba(219, 234, 254, 0.32)),
+    inset 0 1px 2px rgba(255, 255, 255, 0.22),
+    0 3px 6px -2px var(--pt-knob-shadow, rgba(2, 6, 18, 0.48));
+}
+
+/* Oversized transparent effect canvases so LED halo never clips at track edge */
+.dp-pixel-effects,
+.dp-pixel-glass {
+  position: absolute;
+  left: calc(var(--pt-pad, 12px) * -1);
+  top: calc(var(--pt-pad, 12px) * -1);
+  width: calc(var(--pt-w, 65px) + var(--pt-pad, 12px) * 2);
+  height: calc(var(--pt-h, 34px) + var(--pt-pad, 12px) * 2);
+  display: block;
+  pointer-events: none;
+  will-change: transform;
+}
+
+.dp-pixel-glass {
+  z-index: 2;
+  transition: transform 0.15s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.dp-pixel-toggle-host:has(.dp-pixel-switch:hover:not([data-dragging])) .dp-pixel-glass {
+  transform: translateY(-1px);
+}
+
+.dp-pixel-toggle-host[data-glass-renderer="webgl2"] .dp-pixel-switch {
+  background: transparent;
+  box-shadow: none;
+}
+
+.dp-pixel-toggle-host[data-glass-renderer="webgl2"] .dp-pixel-knob {
+  visibility: hidden;
+}
+
+/* GPU View Transition layer rules: smooth full-page theme color morphing synced to toggle slide distance */
+html.dp-vt-active #btnThemeBulb.dp-pixel-theme-toggle {
+  view-transition-name: dp-pixel-toggle;
+}
+
+::view-transition,
+::view-transition-group(*),
+::view-transition-image-pair(*),
+::view-transition-old(*),
+::view-transition-new(*) {
+  pointer-events: none;
+}
+
+::view-transition-group(root),
+::view-transition-old(root),
+::view-transition-new(root) {
+  animation: none;
+  mix-blend-mode: normal;
+  pointer-events: none;
+}
+
+::view-transition-old(root) {
+  z-index: 1;
+}
+
+::view-transition-new(root) {
+  z-index: 2;
+  opacity: 0;
+}
+
+::view-transition-group(dp-pixel-toggle) {
+  z-index: 100;
+  animation: none;
+  pointer-events: none;
+}
+
+::view-transition-old(dp-pixel-toggle) {
+  display: none;
+  animation: none;
+}
+
+::view-transition-new(dp-pixel-toggle) {
+  animation: none;
+}
+
+/* Mobile compact layout compatibility */
+@media (max-width: 640px) {
+  #btnThemeBulb.dp-pixel-theme-toggle,
+  .dp-pixel-toggle-host {
+    --pt-w: 61px;
+    --pt-h: 32px;
+    --pt-pad: 9px;
+  }
+}

@@ -12,6 +12,14 @@ __pycache__/
 *.pyc
 *.pyo
 
+# Rust build artifacts
+rust/*/target/
+
+# Local runtime user data & server port (auto-generated on server start)
+user-data.json
+js/user-data-loader.js
+js/server-port.js
+
 # System files
 .DS_Store
 Thumbs.db

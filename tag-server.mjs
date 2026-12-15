@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 /**
- * Danbooru Prompt V1.2 · 标签库、角色库、角色图片(img/)、排序布局与帮助文档本地同步服务 (零依赖 Node.js 标准库实现)
+ * Danbooru Prompt V1.3 · 标签库、角色库、角色图片(img/)、排序布局与帮助文档本地同步服务 (零依赖 Node.js 标准库实现)
  * 作用：
  * 1. 托管 danbooru_prompt.html、logo.ico、help.md、update.md、layout-order.json、tags/、characters/ 与 img/ 外部目录
  * 2. 提供 REST API 扫描与实时更新 tags/<major>/<major>.json 及 tags/<major>/<major>_<sub>.json 二级标签库、
@@ -40,7 +40,7 @@ const ALLOWED_STATIC_ROOT_FILES = new Set([
   'favicon.ico', 'logo.ico', 'logo_chibi.ico', 'logo_dp.ico',
   'help.md', 'update.md', 'layout-order.json'
 ]);
-const ALLOWED_STATIC_DIRS = new Set(['js', 'materials', 'tags', 'img', 'libraries']);
+const ALLOWED_STATIC_DIRS = new Set(['js', 'materials', 'tags', 'img', 'libraries', 'docs']);
 const BLOCKED_STATIC_EXTS = new Set(['.sqlite', '.sqlite3', '.db', '.mjs', '.py', '.pyc', '.bat', '.cmd', '.sh', '.bak', '.tmp']);
 
 function isWindowsReservedName(name) {
@@ -200,6 +200,37 @@ function writeJsonPretty(filePath, data) {
   atomicWriteText(filePath, JSON.stringify(data, null, 2) + '\n');
 }
 
+function stableJsonNormalize(val) {
+  if (Array.isArray(val)) return val.map(stableJsonNormalize);
+  if (val && typeof val === 'object') {
+    const out = {};
+    for (const k of Object.keys(val).sort()) {
+      out[k] = stableJsonNormalize(val[k]);
+    }
+    return out;
+  }
+  return val;
+}
+
+function writeJsonPrettyIfChanged(filePath, data) {
+  if (fs.existsSync(filePath)) {
+    try {
+      const existing = JSON.parse(fs.readFileSync(filePath, 'utf8'));
+      if (existing && typeof existing === 'object' && !Array.isArray(existing) && data && typeof data === 'object' && !Array.isArray(data)) {
+        const cmpOld = { ...existing };
+        const cmpNew = { ...data };
+        delete cmpOld.updatedAt;
+        delete cmpNew.updatedAt;
+        if (JSON.stringify(stableJsonNormalize(cmpOld)) === JSON.stringify(stableJsonNormalize(cmpNew))) {
+          return false;
+        }
+      }
+    } catch (_) {}
+  }
+  writeJsonPretty(filePath, data);
+  return true;
+}
+
 /**
  * 扫描 img/ 文件夹，建立 角色图片命名 -> 相对路径 映射，并同步 img/img-loader.js
  */
@@ -238,16 +269,16 @@ function syncLibrariesLoader() {
         return ka.localeCompare(kb);
       });
     }
-    atomicWriteText(path.join(dir, 'index.json'), JSON.stringify({
-      version: '1.2',
+    writeJsonPrettyIfChanged(path.join(dir, 'index.json'), {
+      version: '1.3',
       kind,
       count: items.length,
       items: items.map(x => ({ id: x.id || x.key, name: x.name || '', file: (safeLibFileId(x.id || x.key) || 'item') + '.json' }))
-    }, null, 2));
+    });
     results[kind] = items;
   }
   const loaderText = [
-    '/* Danbooru Prompt V1.2 · Unified Libraries Loader (libraries/{random_schemes,templates,presets}) */',
+    '/* Danbooru Prompt V1.3 · Unified Libraries Loader (libraries/{random_schemes,templates,presets}) */',
     'window.__EXT_LIBRARIES_LOADED__ = true;',
     'window.__EXT_RANDOM_SCHEMES__ = ' + JSON.stringify(results.random_schemes) + ';',
     'window.__EXT_TEMPLATES__ = ' + JSON.stringify(results.templates) + ';',
@@ -411,17 +442,112 @@ function scanCharImages() {
   return map;
 }
 
-function syncUserDataLoaderFromDisk() {
-  const udata = readJsonSafe(USER_DATA_FILE);
-  if (!udata || typeof udata !== 'object') return;
+function generateUserDataProfileId() {
+  return 'ud_' + Date.now().toString(36) + '_' + Math.random().toString(36).slice(2, 10);
+}
+
+function buildDefaultUserData() {
+  const layoutObj = readJsonSafe(LAYOUT_FILE);
+  const uObj = {
+    app: 'Danbooru Prompt',
+    version: '1.3',
+    type: 'user_operation_data',
+    note: '保存用户的收藏、最近使用、提示词历史、存档、自定义词条、NSFW红底标记、随机组合规则与排序布局',
+    profileId: generateUserDataProfileId(),
+    freshReset: true,
+    updatedAt: new Date().toISOString(),
+    nsfwCustomOn: [],
+    nsfwCustomOff: [],
+    favTags: [],
+    recentTags: [],
+    favChars: [],
+    recentChars: [],
+    recentCharTags: [],
+    history: [],
+    saves: [],
+    deletedSaveIds: {},
+    deletedHistorySigs: {},
+    historyClearedAt: 0,
+    custom: [],
+    customCharCats: [],
+    customTagCats: [],
+    customTpls: [],
+    deletedTplIds: [],
+    seenNewTags: [],
+    seenNewChars: [],
+    sel: [],
+    neg: [],
+    chars: [],
+    randCfg: {},
+    ratingOverrides: {},
+    customChars: [],
+    charCustomSubs: [],
+    charDeletedSubs: [],
+    _custTagCatsInited: false,
+    charDescMap: {},
+    impStage: { groups: [] },
+    settings: {
+      settingsVersion: 3.6,
+      theme: 'dark',
+      logoStyle: 'chibi',
+      syntax: 'sd',
+      escape: true,
+      model: 'anima',
+      modelPrefix: false,
+      stickySubHead: true,
+      randomN: 8,
+      randomNsfw: false,
+      outLock: false,
+      autosave: false,
+      autoTr: true,
+      soundFx: false,
+      showZh: true,
+      showNsfw: false,
+      autoOrder: true,
+      mossMode: false,
+      rightSidebarOpen: true,
+      online: true,
+      forceOnline: false
+    }
+  };
+  if (layoutObj && typeof layoutObj === 'object' && !Array.isArray(layoutObj)) {
+    uObj.layoutOrder = layoutObj;
+  }
+  return uObj;
+}
+
+function writeUserDataLoaderFile(uObj) {
   try {
     fs.mkdirSync(path.dirname(USER_DATA_LOADER_FILE), { recursive: true });
-    const nextContent = '/* Danbooru Prompt · 用户操作数据外置加载器 */\nwindow.__EXT_USER_DATA__ = ' + JSON.stringify(udata) + ';\n';
+    const nextContent = '/* Danbooru Prompt · 用户操作数据外置加载器 */\nwindow.__EXT_USER_DATA__ = ' + JSON.stringify(uObj) + ';\n';
     const curContent = fs.existsSync(USER_DATA_LOADER_FILE) ? fs.readFileSync(USER_DATA_LOADER_FILE, 'utf-8') : '';
     if (curContent !== nextContent) {
       atomicWriteText(USER_DATA_LOADER_FILE, nextContent);
     }
   } catch (e) {}
+}
+
+function ensureUserDataOnDisk() {
+  let udata = readJsonSafe(USER_DATA_FILE);
+  let createdFresh = false;
+  if (!udata || typeof udata !== 'object' || Array.isArray(udata)) {
+    udata = buildDefaultUserData();
+    createdFresh = true;
+    try {
+      writeJsonPretty(USER_DATA_FILE, udata);
+    } catch (e) {}
+  } else if (typeof udata.profileId !== 'string' || !udata.profileId.trim()) {
+    udata.profileId = generateUserDataProfileId();
+    try {
+      writeJsonPretty(USER_DATA_FILE, udata);
+    } catch (e) {}
+  }
+  writeUserDataLoaderFile(udata);
+  return { data: udata, createdFresh };
+}
+
+function syncUserDataLoaderFromDisk() {
+  return ensureUserDataOnDisk().data;
 }
 
 let _cachedTagCount = 0;
@@ -463,7 +589,7 @@ function cleanupRedundantTagFolders(validMajorIdsOpt = null) {
 function scanTagTree() {
   ensureDir(TAGS_DIR);
   const indexFile = path.join(TAGS_DIR, 'index.json');
-  const manifest = readJsonSafe(indexFile) || { version: '1.2', majors: [] };
+  const manifest = readJsonSafe(indexFile) || { version: '1.3', majors: [] };
   const majorOrderMap = new Map();
   (manifest.majors || []).forEach((m, idx) => majorOrderMap.set(m.id, m.order || idx + 1));
 
@@ -501,7 +627,7 @@ function scanTagTree() {
         level: 2,
         order: sData.order || subOrderMap.get(sData.id) || 999,
         file: `${mid}/${sf.name}`,
-        updatedAt: sData.updatedAt || new Date().toISOString(),
+        updatedAt: sData.updatedAt || '',
         children: Array.isArray(sData.children) ? sData.children : [],
         tags: Array.isArray(sData.tags) ? sData.tags : []
       });
@@ -515,7 +641,7 @@ function scanTagTree() {
       order: mData.order || majorOrderMap.get(mid) || 999,
       file: getMajorRelFile(mid),
       subDir: mid,
-      updatedAt: mData.updatedAt || new Date().toISOString(),
+      updatedAt: mData.updatedAt || '',
       children
     });
   }
@@ -526,10 +652,20 @@ function scanTagTree() {
 function syncTagLoaderJs(majors) {
   try {
     const loaderPath = path.join(TAGS_DIR, 'tags-loader.js');
+    const treeLine = 'window.__EXT_TAG_TREE__ = ' + JSON.stringify(majors) + ';';
+    if (fs.existsSync(loaderPath)) {
+      try {
+        const cur = fs.readFileSync(loaderPath, 'utf8');
+        const idx = cur.indexOf('window.__EXT_TAG_TREE__ = ');
+        if (idx >= 0 && cur.slice(idx).trim() === treeLine) {
+          return;
+        }
+      } catch (e) {}
+    }
     const ts = new Date().toISOString();
     atomicWriteText(
       loaderPath,
-      '/* External Tag Library Loader (auto-synced with tags/<major>/<major>_<sub>.json) */\nwindow.__EXT_TAG_TREE_TS__ = ' + JSON.stringify(ts) + ';\nwindow.__EXT_TAG_TREE__ = ' + JSON.stringify(majors) + ';\n'
+      '/* External Tag Library Loader (auto-synced with tags/<major>/<major>_<sub>.json) */\nwindow.__EXT_TAG_TREE_TS__ = ' + JSON.stringify(ts) + ';\n' + treeLine + '\n'
     );
   } catch (e) {}
 }
@@ -539,7 +675,8 @@ function syncManifest(majors) {
   syncTagLoaderJs(majors);
   const indexFile = path.join(TAGS_DIR, 'index.json');
   const manifest = {
-    version: '1.2',
+    schema: 'danbooru-prompt-external-tags-v2',
+    version: '1.3',
     type: 'tag_tree_manifest',
     updatedAt: new Date().toISOString(),
     majors: majors.map((m, idx) => ({
@@ -548,10 +685,12 @@ function syncManifest(majors) {
       icon: m.icon || '📁',
       order: m.order || idx + 1,
       file: getMajorRelFile(m.id),
-      subDir: m.id
+      subDir: m.id,
+      subCount: Array.isArray(m.children) ? m.children.length : 0,
+      tagCount: (m.children || []).reduce((s, c) => s + ((c.tags && c.tags.length) || 0), 0)
     }))
   };
-  writeJsonPretty(indexFile, manifest);
+  writeJsonPrettyIfChanged(indexFile, manifest);
 }
 
 function writeSubFile(majorId, sub) {
@@ -597,7 +736,7 @@ function writeSubFile(majorId, sub) {
     children: Array.isArray(sub.children) ? sub.children : [],
     tags: normTags
   };
-  writeJsonPretty(path.join(subDir, fileName), subObj);
+  writeJsonPrettyIfChanged(path.join(subDir, fileName), subObj);
   // 清理旧版未加前缀的同名文件（如 tags/character/base.json）
   const legacyPath = path.join(subDir, `${sid}.json`);
   if (fileName !== `${sid}.json` && fs.existsSync(legacyPath) && `${sid}.json` !== `${mid}.json`) {
@@ -633,7 +772,7 @@ function writeMajorFile(major, includeChildrenFiles = false) {
     updatedAt: now,
     children: childrenMeta
   };
-  writeJsonPretty(path.join(subDir, `${mid}.json`), majorObj);
+  writeJsonPrettyIfChanged(path.join(subDir, `${mid}.json`), majorObj);
   // 清理旧版根目录下遗留的 tags/<mid>.json
   const legacyTopMajor = path.join(TAGS_DIR, `${mid}.json`);
   if (fs.existsSync(legacyTopMajor)) {
@@ -775,7 +914,7 @@ function writeCharTreeAll(majors) {
         file: `${mid}/${sid}.json`,
         characters: chars
       };
-      writeJsonPretty(path.join(subDir, `${sid}.json`), sObj);
+      writeJsonPrettyIfChanged(path.join(subDir, `${sid}.json`), sObj);
       childrenMeta.push({ id: sid, name: sObj.name, order: sIdx + 1, count: chars.length, file: sObj.file });
     });
     const validCharSubFiles = new Set(childrenMeta.map(c => `${c.id}.json`));
@@ -795,7 +934,7 @@ function writeCharTreeAll(majors) {
       children: childrenMeta,
       count: totalCount
     };
-    writeJsonPretty(path.join(CHARS_DIR, `${mid}.json`), mObj);
+    writeJsonPrettyIfChanged(path.join(CHARS_DIR, `${mid}.json`), mObj);
     manifestMajors.push({ id: mid, name: mObj.name, icon: mObj.icon, order: idx + 1, file: mObj.file });
     manifestV2Majors.push({ id: mid, name: mObj.name, icon: mObj.icon, order: idx + 1, file: mObj.file, subCount: childrenMeta.length, count: totalCount });
   });
@@ -813,18 +952,18 @@ function writeCharTreeAll(majors) {
   try {
     atomicWriteText(
       path.join(CHARS_DIR, 'chars-loader.js'),
-      '/* Danbooru Prompt V1.2 · 外部角色文件夹 (tags/_characters_/) 同步加载器 */\nwindow.__EXT_CHAR_TREE__ = ' + JSON.stringify(scanCharTree()) + ';\n'
+      '/* Danbooru Prompt V1.3 · 外部角色文件夹 (tags/_characters_/) 同步加载器 */\nwindow.__EXT_CHAR_TREE__ = ' + JSON.stringify(scanCharTree()) + ';\n'
     );
   } catch (e) {}
-  writeJsonPretty(path.join(CHARS_DIR, 'index.json'), {
+  writeJsonPrettyIfChanged(path.join(CHARS_DIR, 'index.json'), {
     app: 'Danbooru Prompt',
-    version: '1.2',
+    version: '1.3',
     type: 'character_tree_manifest',
     majors: manifestMajors
   });
-  writeJsonPretty(path.join(CHARS_DIR, 'manifest.json'), {
+  writeJsonPrettyIfChanged(path.join(CHARS_DIR, 'manifest.json'), {
     schema: 'danbooru-prompt-external-characters-v2',
-    version: '1.2',
+    version: '1.3',
     updatedAt: nowIso,
     majors: manifestV2Majors
   });
@@ -843,7 +982,9 @@ const MIME_MAP = {
   '.jpeg': 'image/jpeg',
   '.webp': 'image/webp',
   '.gif': 'image/gif',
-  '.svg': 'image/svg+xml'
+  '.svg': 'image/svg+xml',
+  '.mp3': 'audio/mpeg',
+  '.wasm': 'application/wasm'
 };
 
 const LOCAL_HOST_RE = /^(127\.0\.0\.1|localhost|\[::1\])(:\d+)?$/i;
@@ -1370,7 +1511,7 @@ const server = http.createServer(async (req, res) => {
       const body = await readBody(req);
       const layoutObj = {
         app: 'Danbooru Prompt',
-        version: '1.2',
+        version: '1.3',
         type: 'layout_order',
         note: '仅影响页面大分类与小分类展示排序，不修改标签库数据文件',
         updatedAt: new Date().toISOString(),
@@ -1414,42 +1555,59 @@ const server = http.createServer(async (req, res) => {
     if (pathname === '/api/health' && req.method === 'GET') {
       const hasKey = !!(process.env.DEEPSEEK_API_KEY || process.env.OPENAI_API_KEY || process.env.LLM_API_KEY);
       const model = process.env.LLM_MODEL || 'deepseek-chat';
-      return sendJson(res, 200, { ok: true, version: '1.2', port: activeBoundPort, tags: _cachedTagCount, model, hasKey }, req);
+      return sendJson(res, 200, { ok: true, version: '1.3', port: activeBoundPort, tags: _cachedTagCount, model, hasKey }, req);
     }
 
     // 5.5 用户操作数据文件 user-data.json 读取与写入接口
     if ((pathname === '/api/userdata' || pathname === '/api/user-data') && req.method === 'GET') {
-      const udata = readJsonSafe(USER_DATA_FILE);
-      return sendJson(res, 200, { ok: !!udata, data: udata }, req);
+      const { data: udata, createdFresh } = await withWriteLock(() => ensureUserDataOnDisk());
+      return sendJson(res, 200, { ok: !!udata, createdFresh, data: udata }, req);
     }
 
     if ((pathname === '/api/userdata' || pathname === '/api/user-data') && req.method === 'POST') {
       const body = await readBody(req);
-      const uObj = {
-        app: 'Danbooru Prompt',
-        version: '1.2',
-        type: 'user_operation_data',
-        note: '保存用户的收藏、最近使用、提示词历史、存档、自定义词条、NSFW红底标记、随机组合规则与排序布局',
-        updatedAt: new Date().toISOString(),
-        ...body
-      };
-      delete uObj.undoStack;
-      delete uObj.redoStack;
-      delete uObj.tagTreeBackup;
+      let resultPayload = null;
       await withWriteLock(() => {
+        const existing = readJsonSafe(USER_DATA_FILE);
+        const incomingPid = (body && typeof body.profileId === 'string') ? body.profileId.trim() : '';
+        if (!existing || typeof existing !== 'object' || Array.isArray(existing)) {
+          const fresh = buildDefaultUserData();
+          writeJsonPretty(USER_DATA_FILE, fresh);
+          writeUserDataLoaderFile(fresh);
+          resultPayload = { ok: false, resetDetected: true, data: fresh };
+          return;
+        }
+        const existingPid = (typeof existing.profileId === 'string') ? existing.profileId.trim() : '';
+        if (existingPid && incomingPid && incomingPid !== existingPid) {
+          writeUserDataLoaderFile(existing);
+          resultPayload = { ok: false, resetDetected: true, data: existing };
+          return;
+        }
+        const uObj = {
+          app: 'Danbooru Prompt',
+          version: '1.3',
+          type: 'user_operation_data',
+          note: '保存用户的收藏、最近使用、提示词历史、存档、自定义词条、NSFW红底标记、随机组合规则与排序布局',
+          ...body,
+          profileId: existingPid || incomingPid || generateUserDataProfileId(),
+          freshReset: false,
+          updatedAt: new Date().toISOString()
+        };
+        delete uObj.undoStack;
+        delete uObj.redoStack;
+        delete uObj.tagTreeBackup;
         writeJsonPretty(USER_DATA_FILE, uObj);
-        try {
-          atomicWriteText(USER_DATA_LOADER_FILE, '/* Danbooru Prompt · 用户操作数据外置加载器 */\nwindow.__EXT_USER_DATA__ = ' + JSON.stringify(uObj) + ';\n');
-        } catch (e) {}
+        writeUserDataLoaderFile(uObj);
+        resultPayload = { ok: true, data: uObj };
       });
-      return sendJson(res, 200, { ok: true, data: uObj }, req);
+      return sendJson(res, 200, resultPayload, req);
     }
 
     // 5.8 V1.1 离线智能引擎与 ComfyUI 联动接口 (/api/offline/*)
     if (pathname === '/api/offline/meta' && req.method === 'GET') {
       await offlineRecInitPromise;
       const meta = readJsonSafe(path.join(TAGS_DIR, '_offline_db_', 'offline-meta.json')) || {};
-      return sendJson(res, 200, { ok: true, version: '1.2', meta, recEngine: offlineRecEngine.getStatus() }, req);
+      return sendJson(res, 200, { ok: true, version: '1.3', meta, recEngine: offlineRecEngine.getStatus() }, req);
     }
     if (pathname === '/api/offline/status' && req.method === 'GET') {
       await offlineRecInitPromise;
@@ -1684,10 +1842,11 @@ const server = http.createServer(async (req, res) => {
 
     // 6. 版本对比工具路由 (/diff) 与 动态模块化主页渲染 (/ 或 /danbooru_prompt.html，无需根目录下存在 html 文件)
     if (pathname === '/' || pathname === '/index.html' || pathname === '/danbooru_prompt.html') {
+      await withWriteLock(() => ensureUserDataOnDisk());
       const htmlOut = buildAppEntryHtml(activeBoundPort);
       const headers = applyCorsHeaders({
         'Content-Type': 'text/html; charset=utf-8',
-        'Cache-Control': 'no-cache',
+        'Cache-Control': 'no-store',
         'Vary': 'Accept-Encoding'
       }, req);
       if (req.method === 'HEAD') {
@@ -1714,6 +1873,9 @@ const server = http.createServer(async (req, res) => {
       res.writeHead(403, { 'Content-Type': 'text/plain; charset=utf-8' });
       return res.end('Forbidden');
     }
+    if (pathname === '/js/user-data-loader.js') {
+      await withWriteLock(() => ensureUserDataOnDisk());
+    }
     const filePath = path.resolve(__dirname, pathname.replace(/^\/+/, ''));
     if (!isInsideDir(__dirname, filePath)) {
       res.writeHead(403, { 'Content-Type': 'text/plain; charset=utf-8' });
@@ -1725,7 +1887,7 @@ const server = http.createServer(async (req, res) => {
       const acceptEncoding = req.headers['accept-encoding'] || '';
       const headers = applyCorsHeaders({
         'Content-Type': MIME_MAP[ext] || 'application/octet-stream',
-        'Cache-Control': 'no-cache',
+        'Cache-Control': pathname === '/js/user-data-loader.js' ? 'no-store' : 'no-cache',
         'Vary': 'Accept-Encoding'
       }, req);
       if (req.method === 'HEAD') {
@@ -1787,7 +1949,7 @@ function startServerWithRetry(portToTry, attempt = 1) {
       );
     } catch (e) {}
     console.log(`================================================================`);
-    console.log(`[Danbooru Prompt V1.2 本地模块化服务] 已启动: ${url}`);
+    console.log(`[Danbooru Prompt V1.3 本地模块化服务] 已启动: ${url}`);
     console.log(`[随机端口区间]: ${PORT_MIN} - ${PORT_MAX} (当前绑定端口: ${activeBoundPort})`);
     console.log(`[标签库存储目录]: ${TAGS_DIR}`);
     offlineRecInitPromise.then(() => {

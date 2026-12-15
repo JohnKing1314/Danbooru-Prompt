@@ -1,0 +1,115 @@
+/* ==========================================================================
+   Danbooru Prompt · Liquid Glass Switch (液态玻璃开关)
+   Visual & motion craft inspired by LeiBox / liquid-glass (MIT).
+   Powered by Rust WebAssembly (js/glass-switch-wasm.js) for real-time
+   analytical Snell-refraction lens rendering + coupled spring/drag physics,
+   with automatic Canvas2D/JS fallback and full Dark / Light theme support.
+   ========================================================================== */
+
+/* Visually hide enhanced native checkbox while keeping DOM id, checked & events 100% live */
+input[type="checkbox"].lgs-native-hidden {
+  position: absolute !important;
+  width: 1px !important;
+  height: 1px !important;
+  padding: 0 !important;
+  margin: -1px !important;
+  overflow: hidden !important;
+  clip: rect(0 0 0 0) !important;
+  clip-path: inset(50%) !important;
+  white-space: nowrap !important;
+  border: 0 !important;
+  pointer-events: none !important;
+  opacity: 0 !important;
+}
+
+/* Replace legacy flat .dp-switch-track cleanly without breaking parent label layout */
+.dp-switch.lgs-replaces-dp {
+  width: auto !important;
+  height: auto !important;
+  overflow: visible !important;
+}
+
+.dp-switch.lgs-replaces-dp .dp-switch-track {
+  display: none !important;
+}
+
+/* Ensure settings rows and inline toggle rows never clip the 1.55x swollen liquid glass lens */
+#modalSettings .set-row-toggle,
+.out-controls,
+.out-controls label.chk,
+.ai-switches,
+.ai-switches label.chk,
+.random-tools,
+.rand-sw-chip,
+.rs-sw-name-wrap {
+  overflow: visible !important;
+}
+
+.rand-switches-wrap {
+  overflow-x: auto !important;
+  overflow-y: hidden !important;
+}
+
+.out-controls label.chk,
+.ai-switches label.chk,
+label.chk.lgs-host-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+/* Interactive Liquid Glass Switch Control Host */
+.lgs-control {
+  position: relative;
+  display: inline-block;
+  flex: 0 0 auto;
+  vertical-align: middle;
+  border-radius: 9999px;
+  cursor: pointer;
+  user-select: none;
+  -webkit-user-select: none;
+  touch-action: none;
+  overflow: visible;
+  z-index: 2;
+  outline: none;
+}
+
+.lgs-control.is-active {
+  z-index: 25;
+}
+
+.lgs-control:focus-visible {
+  outline: 2px solid #3291FF;
+  outline-offset: 3px;
+}
+
+.lgs-control.is-disabled {
+  opacity: 0.42;
+  cursor: not-allowed;
+  pointer-events: none;
+}
+
+/* Oversized transparent canvas so the 1.55x swollen glass lens & shadow never clip */
+.lgs-canvas {
+  position: absolute;
+  pointer-events: none;
+  display: block;
+}
+
+/* Compact spacing harmony in main workspace right sidebar (.out-controls) */
+.out-controls {
+  gap: 14px;
+}
+
+.out-controls label.chk {
+  font-size: 12.5px;
+  font-weight: 500;
+}
+
+/* Randomizer switch chips harmony */
+.rand-sw-chip.lgs-host-label {
+  gap: 7px;
+  padding: 5px 10px 5px 8px;
+  min-height: 32px;
+  line-height: 1.2;
+}

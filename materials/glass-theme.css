@@ -180,7 +180,7 @@ body.light {
   background-image: var(--glass-bg-img) !important;
   background-size: cover !important;
   background-position: center center !important;
-  background-attachment: fixed !important;
+  background-attachment: scroll !important;
   color: var(--txt) !important;
   font-family: "Segoe UI Variable", "Segoe UI", "PingFang SC", "HarmonyOS Sans SC", "Microsoft YaHei", system-ui, -apple-system, sans-serif;
   -webkit-font-smoothing: antialiased;
@@ -255,7 +255,27 @@ body.light {
   background: var(--panel2);
   border: 1px solid var(--glass-border-strong);
   box-shadow: var(--glass-card-rim), 0 4px 14px rgba(0, 0, 0, 0.16);
+  cursor: pointer;
+  user-select: none;
+  -webkit-user-select: none;
+  -webkit-user-drag: none;
   transition: transform var(--glass-dur-fast) var(--glass-ease), border-color var(--glass-dur-fast) var(--glass-ease);
+}
+
+.brand .logo:hover {
+  border-color: var(--accent);
+  transform: scale(1.05);
+}
+
+.brand .logo:active {
+  transform: scale(0.95);
+}
+
+.brand .logo img {
+  pointer-events: none;
+  user-select: none;
+  -webkit-user-select: none;
+  -webkit-user-drag: none;
 }
 .brand:hover .logo {
   transform: scale(1.04);
@@ -419,7 +439,7 @@ html[data-theme="light"] .dp-nav-icon-btn {
 /* ==================== 3-Column Floating Islands + Smooth Right Drawer ==================== */
 .layout {
   display: grid !important;
-  grid-template-columns: clamp(192px, 15.5vw, 238px) minmax(0, 1fr) 0px !important;
+  grid-template-columns: clamp(218px, 16.8vw, 246px) minmax(0, 1fr) 0px !important;
   grid-template-rows: minmax(0, 1fr);
   column-gap: 0;
   flex: 1 1 0 !important;
@@ -430,10 +450,10 @@ html[data-theme="light"] .dp-nav-icon-btn {
 }
 
 .layout.right-open {
-  grid-template-columns: clamp(192px, 15.5vw, 238px) minmax(0, 1fr) clamp(320px, 27.5vw, 416px) !important;
+  grid-template-columns: clamp(218px, 16.8vw, 246px) minmax(0, 1fr) clamp(320px, 27.5vw, 416px) !important;
 }
 
-/* L1 Left Sidebar Glass Island */
+/* L1 Left Sidebar Glass Island (Symmetric Padding, Unified 4px Rhythm & Radii) */
 .sidebar,
 :root[data-theme="light"] .sidebar {
   position: relative;
@@ -449,23 +469,38 @@ html[data-theme="light"] .dp-nav-icon-btn {
   -webkit-backdrop-filter: var(--glass-backdrop);
   box-shadow: var(--glass-rim), var(--glass-island-shadow);
   overflow: hidden;
-  padding-top: 8px;
+  padding: 0 !important;
 }
 
 .cat-nav {
-  padding: 4px 8px 10px;
-  gap: 3px;
+  padding: 12px 10px !important;
+  gap: 4px !important;
+  scrollbar-width: thin;
+}
+
+.cat-nav::-webkit-scrollbar {
+  width: 4px;
+}
+
+.cat-nav::-webkit-scrollbar-thumb {
+  border-radius: 999px;
+  background: var(--line2);
 }
 
 .cat-item {
-  border-radius: 10px;
-  padding: 8px 10px;
+  border-radius: var(--glass-radius-ctrl) !important;
+  min-height: 38px;
+  padding: 8px 10px !important;
+  gap: 8px !important;
+  font-size: 13px !important;
+  line-height: 1.35;
   color: var(--txt);
-  opacity: 0.88;
+  opacity: 0.90;
+  box-sizing: border-box;
   transition:
     background-color var(--glass-dur-fast) var(--glass-ease),
     border-color var(--glass-dur-fast) var(--glass-ease),
-    transform var(--glass-dur-fast) var(--glass-ease),
+    box-shadow var(--glass-dur-fast) var(--glass-ease),
     opacity var(--glass-dur-fast) var(--glass-ease);
 }
 
@@ -473,18 +508,115 @@ html[data-theme="light"] .dp-nav-icon-btn {
   opacity: 1;
   background: var(--panel2);
   border-color: var(--line2);
-  transform: translateX(2px);
+  transform: none;
 }
 
 .cat-item.active {
   opacity: 1;
+  font-weight: 600;
   background: linear-gradient(135deg, var(--accent-soft), var(--accent2-soft));
   border-color: var(--accent);
   box-shadow: var(--glass-card-rim), 0 4px 12px var(--accent-soft);
 }
 
+.cat-item .ico {
+  width: 15px !important;
+  height: 15px;
+  flex: 0 0 15px !important;
+  font-size: 11.5px !important;
+  line-height: 1;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  opacity: 0.92;
+}
+
+.cat-item .nm {
+  font-size: inherit;
+  line-height: 1.35;
+}
+
 .cat-item .ct {
+  font-size: 11.5px !important;
+  line-height: 1;
   font-variant-numeric: tabular-nums;
+  opacity: 0.85;
+}
+
+.cat-item.char-root-btn .char-caret {
+  width: 12px;
+  height: 12px;
+  font-size: 10px !important;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  margin-left: auto;
+  margin-right: 2px;
+}
+
+/* Inter-group separation clearly looser than intra-group 4px gap */
+.cat-sep {
+  height: 1px;
+  background: var(--line);
+  margin: 12px 4px !important;
+  flex: 0 0 auto;
+}
+
+/* Expanded sub-navigation group */
+.char-subnav {
+  display: flex;
+  flex-direction: column;
+  gap: 4px !important;
+  margin: 4px 0 8px 8px !important;
+  padding: 2px 0 2px 8px !important;
+  border-left: 1.5px solid var(--line2) !important;
+}
+
+.cat-item.char-sub-item {
+  border-radius: var(--glass-radius-ctrl) !important;
+  min-height: 34px;
+  padding: 6px 8px !important;
+  gap: 8px !important;
+  font-size: 12.5px !important;
+  line-height: 1.35;
+}
+
+.cat-item.char-sub-item .ico {
+  width: 15px !important;
+  height: 15px;
+  flex: 0 0 15px !important;
+  font-size: 11px !important;
+}
+
+.cat-item.char-sub-item .drag-grip {
+  width: 14px;
+  flex: 0 0 14px;
+  font-size: 9.5px;
+  padding: 4px 2px;
+  margin: -4px -3px -4px -4px;
+  text-align: center;
+  border-radius: 4px;
+}
+
+.btn-add-major-inline {
+  margin-top: 4px !important;
+  min-height: 34px;
+  padding: 6px 8px !important;
+  border-radius: var(--glass-radius-ctrl) !important;
+  gap: 8px !important;
+  font-size: 12.5px !important;
+  line-height: 1.35;
+}
+
+.btn-add-major-inline > span:first-child {
+  width: 15px;
+  height: 15px;
+  flex: 0 0 15px;
+  font-size: 11.5px;
+  line-height: 1;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
 }
 
 /* Center Content Glass Frame (Always fills 100% vertical height!) */
@@ -644,6 +776,15 @@ html[data-theme="light"] .dp-nav-icon-btn {
 /* Offscreen perf boost on sub-sec-body while preserving sticky .sub-sec-head */
 .sub-section.expanded > .sub-sec-body {
   contain: layout style;
+  content-visibility: auto;
+  contain-intrinsic-size: auto 180px;
+}
+
+/* Suppress massive multi-frame CSS transition storms across thousands of chips during theme switch */
+html.dp-theme-switching *:not(#toast),
+html.dp-theme-switching *::before,
+html.dp-theme-switching *::after {
+  transition: none !important;
 }
 
 body:not([data-sticky-sub="0"]) .sub-section.expanded > .sub-sec-head {
@@ -702,28 +843,28 @@ body:not([data-sticky-sub="0"]) .sub-section.expanded > .sub-sec-head {
 }
 
 /* 4-Tier Safety Rating Polish */
-.chip.rating-g:not(.batch-sel):not(.locate-flash) {
+.chip.rating-g:not(.batch-sel) {
   background: rgba(56, 189, 248, 0.11) !important;
   border-color: rgba(56, 189, 248, 0.36) !important;
 }
-.chip.rating-g:not(.batch-sel):not(.locate-flash):hover {
+.chip.rating-g:not(.batch-sel):hover {
   background: rgba(56, 189, 248, 0.20) !important;
   border-color: #38bdf8 !important;
 }
-.chip.rating-g.on:not(.batch-sel):not(.locate-flash) {
+.chip.rating-g.on:not(.batch-sel) {
   background: linear-gradient(135deg, rgba(56, 189, 248, 0.34), rgba(45, 212, 191, 0.24)) !important;
   border-color: #38bdf8 !important;
 }
-:root[data-theme="light"] .chip.rating-g:not(.batch-sel):not(.locate-flash) {
+:root[data-theme="light"] .chip.rating-g:not(.batch-sel) {
   background: rgba(224, 242, 254, 0.82) !important;
   border-color: rgba(14, 165, 233, 0.48) !important;
   color: #0c4a6e !important;
 }
-:root[data-theme="light"] .chip.rating-g:not(.batch-sel):not(.locate-flash):hover {
+:root[data-theme="light"] .chip.rating-g:not(.batch-sel):hover {
   background: rgba(186, 230, 253, 0.90) !important;
   border-color: #0284c7 !important;
 }
-:root[data-theme="light"] .chip.rating-g.on:not(.batch-sel):not(.locate-flash) {
+:root[data-theme="light"] .chip.rating-g.on:not(.batch-sel) {
   background: linear-gradient(135deg, rgba(186, 230, 253, 0.95), rgba(153, 246, 228, 0.78)) !important;
   border-color: #0284c7 !important;
 }
@@ -772,12 +913,13 @@ body:not([data-sticky-sub="0"]) .sub-section.expanded > .sub-sec-head {
   box-shadow: 0 0 0 2px var(--accent2-soft) !important;
 }
 
-.char-big-card.locate-flash,
+.char-big-card.locate-flash {
+  outline: 2.5px solid #f8fafc !important;
+  outline-offset: 3px !important;
+}
 :root[data-theme="light"] .char-big-card.locate-flash {
-  border-color: #facc15 !important;
-  outline: 2.5px solid #facc15 !important;
-  outline-offset: 2px !important;
-  box-shadow: 0 0 18px rgba(250, 204, 21, 0.6) !important;
+  outline: 2.5px solid #0f172a !important;
+  outline-offset: 3px !important;
 }
 
 .cbc-prompt-pill {
@@ -941,7 +1083,7 @@ body.light .modal {
 html[data-theme="light"] .modal-card,
 body.light .modal-card {
   position: relative;
-  border-radius: 18px !important;
+  border-radius: var(--glass-radius-island) !important;
   border: 1px solid var(--glass-border-strong) !important;
   background: var(--glass-modal-bg) !important;
   color: var(--txt) !important;
@@ -1021,6 +1163,182 @@ body.light .modal-card {
 .modal-body {
   padding: 16px 18px;
   gap: 12px;
+}
+
+/* Settings Modal Unified Typography, Spacing, Radii & Switch Controls */
+#modalSettings .modal-card header {
+  padding: 14px 20px;
+  min-height: 56px;
+}
+
+#modalSettings .dp-modal-head-left {
+  gap: 8px;
+}
+
+#modalSettings .dp-modal-ico {
+  width: 20px;
+  height: 20px;
+  flex: 0 0 20px;
+  border-radius: 6px;
+}
+
+#modalSettings .modal-body.settings {
+  padding: 16px 20px 20px;
+  gap: 16px;
+}
+
+#modalSettings .set-group {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+#modalSettings .set-group-title {
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--muted);
+  padding: 0 4px;
+  line-height: 1.4;
+  letter-spacing: 0.02em;
+}
+
+#modalSettings .set-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  min-height: 60px;
+  padding: 12px 16px;
+  border-radius: 12px;
+  background: var(--panel);
+  border: 1px solid var(--line);
+  box-shadow: var(--glass-card-rim);
+  transition:
+    background-color var(--glass-dur-fast) var(--glass-ease),
+    border-color var(--glass-dur-fast) var(--glass-ease);
+}
+
+#modalSettings .set-row:hover {
+  border-color: var(--line2);
+  background: var(--panel2);
+}
+
+#modalSettings .set-row-toggle {
+  cursor: pointer;
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+#modalSettings .set-row > div:first-child {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+#modalSettings .set-row b {
+  font-size: 13.5px;
+  font-weight: 600;
+  line-height: 1.35;
+  color: var(--txt);
+}
+
+#modalSettings .set-row small {
+  font-size: 12px;
+  line-height: 1.45;
+  color: var(--muted);
+}
+
+#modalSettings .set-row select {
+  width: 158px !important;
+  min-width: 158px !important;
+  max-width: 158px !important;
+  height: auto !important;
+  min-height: 36px;
+  padding: 7px 12px !important;
+  border-radius: var(--glass-radius-ctrl) !important;
+  font-size: 13px;
+  line-height: 1.4;
+  cursor: pointer;
+}
+
+/* Accessible pill toggle switch (wraps native checkbox for full JS compatibility) */
+.dp-switch {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  flex: 0 0 auto;
+  width: 44px;
+  height: 24px;
+}
+
+.dp-switch input[type="checkbox"] {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  opacity: 0;
+  cursor: pointer;
+  z-index: 2;
+}
+
+.dp-switch-track {
+  position: relative;
+  display: block;
+  width: 44px;
+  height: 24px;
+  border-radius: 999px;
+  background: var(--field);
+  border: 1px solid var(--line2);
+  box-shadow: inset 0 1px 2px rgba(0, 0, 0, 0.24);
+  transition:
+    background-color 180ms var(--glass-ease),
+    border-color 180ms var(--glass-ease),
+    box-shadow 180ms var(--glass-ease);
+}
+
+.dp-switch-track::after {
+  content: "";
+  position: absolute;
+  top: 2px;
+  left: 2px;
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  background: var(--muted);
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.28);
+  transition:
+    transform 200ms var(--glass-ease),
+    background-color 180ms var(--glass-ease);
+}
+
+.dp-switch input[type="checkbox"]:checked + .dp-switch-track {
+  background: var(--accent);
+  border-color: var(--accent);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.28), 0 0 0 2px var(--accent-soft);
+}
+
+.dp-switch input[type="checkbox"]:checked + .dp-switch-track::after {
+  transform: translateX(20px);
+  background: #ffffff;
+}
+
+.dp-switch input[type="checkbox"]:focus-visible + .dp-switch-track {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+:root[data-theme="light"] .dp-switch-track {
+  background: #dce7f4;
+  border-color: rgba(15, 38, 68, 0.18);
+  box-shadow: inset 0 1px 2px rgba(15, 38, 68, 0.10);
+}
+
+:root[data-theme="light"] .dp-switch-track::after {
+  background: #ffffff;
+  box-shadow: 0 1px 3px rgba(15, 38, 68, 0.24);
 }
 
 /* Family 1: Unified Modal Forms, Inner Cards, Tabs & Danger Actions */
@@ -1469,8 +1787,8 @@ body.light .modal-card {
   box-shadow: var(--glass-rim), 0 10px 28px rgba(0, 0, 0, 0.24) !important;
 }
 
-/* Toast Glass Pill */
-.toast {
+/* Toast Glass Pill (optical layers & spring physics hosted by liquid-glass-button.css/.js) */
+.toast:not([data-lg-surface="toast"]) {
   border-radius: 999px !important;
   border: 1px solid var(--glass-border-strong) !important;
   background: var(--glass-pop-bg) !important;
@@ -1623,6 +1941,38 @@ body.light .modal-card {
   #modalRandomSettings .rs-v10-rule-table {
     table-layout: auto !important;
     min-width: 560px;
+  }
+}
+
+@media (max-width: 520px) {
+  #modalSettings .modal-body.settings {
+    padding: 14px 14px 16px;
+    gap: 14px;
+  }
+
+  #modalSettings .set-row {
+    min-height: 54px;
+    padding: 11px 12px;
+    gap: 10px;
+  }
+
+  #modalSettings .set-row b {
+    white-space: normal;
+  }
+
+  #modalSettings .set-row:not(.set-row-toggle) {
+    flex-wrap: wrap;
+    align-items: flex-start;
+  }
+
+  #modalSettings .set-row:not(.set-row-toggle) > div:first-child {
+    flex: 1 1 180px;
+  }
+
+  #modalSettings .set-row select {
+    width: 100% !important;
+    min-width: 0 !important;
+    max-width: 100% !important;
   }
 }
 

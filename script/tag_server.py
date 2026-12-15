@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 """
-Danbooru Prompt V1.2 · 本地同步服务 Python 标准库实现 (script/tag_server.py)
+Danbooru Prompt V1.3 · 本地同步服务 Python 标准库实现 (script/tag_server.py)
 零外部依赖，支持：
 1. 动态渲染模块化页面外壳 (通过 script/app_shell.py)
 2. 托管 tags/、tags/_characters_/、img/、js/、materials/、help.md、update.md、layout-order.json、user-data.json
@@ -67,6 +67,8 @@ MIME_MAP = {
     ".webp": "image/webp",
     ".gif": "image/gif",
     ".svg": "image/svg+xml",
+    ".mp3": "audio/mpeg",
+    ".wasm": "application/wasm",
 }
 
 WINDOWS_RESERVED_RE = re.compile(r"^(con|prn|aux|nul|com[1-9]|lpt[1-9])$", re.I)
@@ -76,7 +78,7 @@ ALLOWED_STATIC_ROOT_FILES = {
     "favicon.ico", "logo.ico", "logo_chibi.ico", "logo_dp.ico",
     "help.md", "update.md", "layout-order.json",
 }
-ALLOWED_STATIC_DIRS = {"js", "materials", "tags", "img", "libraries", "characters"}
+ALLOWED_STATIC_DIRS = {"js", "materials", "tags", "img", "libraries", "characters", "docs"}
 BLOCKED_STATIC_EXTS = {".sqlite", ".sqlite3", ".db", ".mjs", ".py", ".pyc", ".bat", ".cmd", ".sh", ".bak", ".tmp"}
 
 def is_windows_reserved_name(name):
@@ -201,6 +203,24 @@ def write_json_pretty(path, data):
     with WRITE_LOCK:
         atomic_write_text(path, json.dumps(data, ensure_ascii=False, indent=2) + "\n")
 
+def write_json_pretty_if_changed(path, data):
+    with WRITE_LOCK:
+        if os.path.exists(path):
+            try:
+                with open(path, "r", encoding="utf-8") as f:
+                    existing = json.load(f)
+                if isinstance(existing, dict) and isinstance(data, dict):
+                    cmp_old = dict(existing)
+                    cmp_new = dict(data)
+                    cmp_old.pop("updatedAt", None)
+                    cmp_new.pop("updatedAt", None)
+                    if cmp_old == cmp_new:
+                        return False
+            except Exception:
+                pass
+        atomic_write_text(path, json.dumps(data, ensure_ascii=False, indent=2) + "\n")
+        return True
+
 def get_img_subdir_rel(base_name):
     parts = str(base_name or "").lower().split("_")
     if len(parts) >= 2 and parts[0] in ("game", "anime", "vtuber", "custom"):
@@ -296,7 +316,7 @@ def scan_tag_tree():
                 "level": 2,
                 "order": s_data.get("order") or sub_order_map.get(s_data["id"], 999),
                 "file": f"{mid}/{sfn}",
-                "updatedAt": s_data.get("updatedAt") or datetime.now(timezone.utc).isoformat(),
+                "updatedAt": s_data.get("updatedAt") or "",
                 "children": s_data.get("children", []),
                 "tags": s_data.get("tags", []),
             })
@@ -309,7 +329,7 @@ def scan_tag_tree():
             "order": m_data.get("order") or major_order_map.get(mid, 999),
             "file": get_major_rel_file(mid),
             "subDir": mid,
-            "updatedAt": m_data.get("updatedAt") or datetime.now(timezone.utc).isoformat(),
+            "updatedAt": m_data.get("updatedAt") or "",
             "children": children,
         })
     majors.sort(key=lambda x: (x["order"], x["id"]))
@@ -323,20 +343,41 @@ def sync_manifest(majors):
     CACHED_TAG_COUNT = sum(len(s.get("tags", [])) for m in (majors or []) for s in m.get("children", []))
     with WRITE_LOCK:
         try:
-            js_txt = (
-                "/* External Tag Library Loader (auto-synced with tags/<major>/<major>_<sub>.json) */\n"
-                f"window.__EXT_TAG_TREE_TS__ = {json.dumps(now_iso)};\n"
-                f"window.__EXT_TAG_TREE__ = {json.dumps(majors, ensure_ascii=False)};\n"
-            )
-            atomic_write_text(os.path.join(TAGS_DIR, "tags-loader.js"), js_txt)
-            atomic_write_text(
-                os.path.join(ROOT_DIR, "js", "tag-fs-data.js"),
-                "/* Danbooru Prompt V1.2 · 外部标签树桥接器 */\nwindow.PG_TAG_FS_DATA = { version: 3, updatedAt: window.__EXT_TAG_TREE_TS__, majors: window.__EXT_TAG_TREE__ || [] };\n"
-            )
+            loader_path = os.path.join(TAGS_DIR, "tags-loader.js")
+            tree_line = "window.__EXT_TAG_TREE__ = " + json.dumps(majors, ensure_ascii=False, separators=(",", ":")) + ";"
+            need_write_loader = True
+            if os.path.isfile(loader_path):
+                try:
+                    with open(loader_path, "r", encoding="utf-8") as f:
+                        cur = f.read()
+                    idx = cur.find("window.__EXT_TAG_TREE__ = ")
+                    if idx >= 0 and cur[idx:].strip() == tree_line:
+                        need_write_loader = False
+                except Exception:
+                    pass
+            if need_write_loader:
+                js_txt = (
+                    "/* External Tag Library Loader (auto-synced with tags/<major>/<major>_<sub>.json) */\n"
+                    f"window.__EXT_TAG_TREE_TS__ = {json.dumps(now_iso)};\n"
+                    f"{tree_line}\n"
+                )
+                atomic_write_text(loader_path, js_txt)
+            bridge_path = os.path.join(ROOT_DIR, "js", "tag-fs-data.js")
+            bridge_txt = "/* Danbooru Prompt V1.3 · 外部标签树桥接器 (共享 tags/tags-loader.js 内存引用) */\nwindow.PG_TAG_FS_DATA = { version: 3, updatedAt: window.__EXT_TAG_TREE_TS__, majors: window.__EXT_TAG_TREE__ || [] };\n"
+            cur_bridge = ""
+            if os.path.isfile(bridge_path):
+                try:
+                    with open(bridge_path, "r", encoding="utf-8") as f:
+                        cur_bridge = f.read()
+                except Exception:
+                    pass
+            if cur_bridge.replace("\r\n", "\n") != bridge_txt:
+                atomic_write_text(bridge_path, bridge_txt)
         except Exception:
             pass
         manifest = {
-            "version": "1.2",
+            "schema": "danbooru-prompt-external-tags-v2",
+            "version": "1.3",
             "type": "tag_tree_manifest",
             "updatedAt": now_iso,
             "majors": [
@@ -347,11 +388,13 @@ def sync_manifest(majors):
                     "order": m.get("order", idx + 1),
                     "file": get_major_rel_file(m["id"]),
                     "subDir": m["id"],
+                    "subCount": len(m.get("children", [])),
+                    "tagCount": sum(len(s.get("tags", [])) for s in m.get("children", [])),
                 }
                 for idx, m in enumerate(majors)
             ],
         }
-        write_json_pretty(os.path.join(TAGS_DIR, "index.json"), manifest)
+        write_json_pretty_if_changed(os.path.join(TAGS_DIR, "index.json"), manifest)
         legacy_manifest = os.path.join(TAGS_DIR, "manifest.json")
         if os.path.isfile(legacy_manifest):
             try:
@@ -426,7 +469,7 @@ def write_sub_file(major_id, sub):
         "tags": tags_out,
     }
     with WRITE_LOCK:
-        write_json_pretty(os.path.join(sub_dir, sub_fn), payload)
+        write_json_pretty_if_changed(os.path.join(sub_dir, sub_fn), payload)
         legacy_path = os.path.join(sub_dir, f"{sid}.json")
         if sub_fn != f"{sid}.json" and f"{sid}.json" != f"{mid}.json" and os.path.exists(legacy_path):
             try:
@@ -463,7 +506,7 @@ def write_major_file(major, include_children=False):
         ],
     }
     with WRITE_LOCK:
-        write_json_pretty(os.path.join(sub_dir, f"{mid}.json"), payload)
+        write_json_pretty_if_changed(os.path.join(sub_dir, f"{mid}.json"), payload)
         legacy_top_major = os.path.join(TAGS_DIR, f"{mid}.json")
         if os.path.exists(legacy_top_major):
             try:
@@ -614,7 +657,7 @@ def write_char_tree_all(majors):
                     "file": f"{mid}/{sid}.json",
                     "characters": chars,
                 }
-                write_json_pretty(os.path.join(sub_dir, f"{sid}.json"), s_obj)
+                write_json_pretty_if_changed(os.path.join(sub_dir, f"{sid}.json"), s_obj)
                 children_meta.append({
                     "id": sid,
                     "name": s_obj["name"],
@@ -640,7 +683,7 @@ def write_char_tree_all(majors):
                 "children": children_meta,
                 "count": total_cnt,
             }
-            write_json_pretty(os.path.join(CHARS_DIR, f"{mid}.json"), m_obj)
+            write_json_pretty_if_changed(os.path.join(CHARS_DIR, f"{mid}.json"), m_obj)
             manifest_majors.append({"id": mid, "name": m_obj["name"], "icon": m_obj["icon"], "order": idx + 1, "file": m_obj["file"]})
             manifest_v2_majors.append({"id": mid, "name": m_obj["name"], "icon": m_obj["icon"], "order": idx + 1, "file": m_obj["file"], "subCount": len(children_meta), "count": total_cnt})
         for entry in os.listdir(CHARS_DIR):
@@ -656,38 +699,131 @@ def write_char_tree_all(majors):
         try:
             atomic_write_text(
                 os.path.join(CHARS_DIR, "chars-loader.js"),
-                "/* Danbooru Prompt V1.2 · 外部角色文件夹 (tags/_characters_/) 同步加载器 */\nwindow.__EXT_CHAR_TREE__ = " + json.dumps(scan_char_tree(), ensure_ascii=False) + ";\n"
+                "/* Danbooru Prompt V1.3 · 外部角色文件夹 (tags/_characters_/) 同步加载器 */\nwindow.__EXT_CHAR_TREE__ = " + json.dumps(scan_char_tree(), ensure_ascii=False) + ";\n"
             )
         except Exception:
             pass
-        write_json_pretty(os.path.join(CHARS_DIR, "index.json"), {
+        write_json_pretty_if_changed(os.path.join(CHARS_DIR, "index.json"), {
             "app": "Danbooru Prompt",
-            "version": "1.2",
+            "version": "1.3",
             "type": "character_tree_manifest",
             "majors": manifest_majors,
         })
-        write_json_pretty(os.path.join(CHARS_DIR, "manifest.json"), {
+        write_json_pretty_if_changed(os.path.join(CHARS_DIR, "manifest.json"), {
             "schema": "danbooru-prompt-external-characters-v2",
-            "version": "1.2",
+            "version": "1.3",
             "updatedAt": now_iso,
             "majors": manifest_v2_majors,
         })
 
-def sync_user_data_loader_from_disk():
-    udata = read_json_safe(USER_DATA_FILE)
-    if not isinstance(udata, dict):
-        return
+def generate_user_data_profile_id():
+    ts = int(time.time() * 1000)
+    rand_hex = f"{random.getrandbits(32):08x}"
+    return f"ud_{ts:x}_{rand_hex}"
+
+def build_default_user_data():
+    layout_obj = read_json_safe(LAYOUT_FILE)
+    u_obj = {
+        "app": "Danbooru Prompt",
+        "version": "1.3",
+        "type": "user_operation_data",
+        "note": "保存用户的收藏、最近使用、提示词历史、存档、自定义词条、NSFW红底标记、随机组合规则与排序布局",
+        "profileId": generate_user_data_profile_id(),
+        "freshReset": True,
+        "updatedAt": datetime.now(timezone.utc).isoformat(),
+        "nsfwCustomOn": [],
+        "nsfwCustomOff": [],
+        "favTags": [],
+        "recentTags": [],
+        "favChars": [],
+        "recentChars": [],
+        "recentCharTags": [],
+        "history": [],
+        "saves": [],
+        "deletedSaveIds": {},
+        "deletedHistorySigs": {},
+        "historyClearedAt": 0,
+        "custom": [],
+        "customCharCats": [],
+        "customTagCats": [],
+        "customTpls": [],
+        "deletedTplIds": [],
+        "seenNewTags": [],
+        "seenNewChars": [],
+        "sel": [],
+        "neg": [],
+        "chars": [],
+        "randCfg": {},
+        "ratingOverrides": {},
+        "customChars": [],
+        "charCustomSubs": [],
+        "charDeletedSubs": [],
+        "_custTagCatsInited": False,
+        "charDescMap": {},
+        "impStage": {"groups": []},
+        "settings": {
+            "settingsVersion": 3.6,
+            "theme": "dark",
+            "logoStyle": "chibi",
+            "syntax": "sd",
+            "escape": True,
+            "model": "anima",
+            "modelPrefix": False,
+            "stickySubHead": True,
+            "randomN": 8,
+            "randomNsfw": False,
+            "outLock": False,
+            "autosave": False,
+            "autoTr": True,
+            "soundFx": False,
+            "showZh": True,
+            "showNsfw": False,
+            "autoOrder": True,
+            "mossMode": False,
+            "rightSidebarOpen": True,
+            "online": True,
+            "forceOnline": False,
+        },
+    }
+    if isinstance(layout_obj, dict):
+        u_obj["layoutOrder"] = layout_obj
+    return u_obj
+
+def write_user_data_loader_file(u_obj):
     try:
-        with WRITE_LOCK:
-            next_txt = "/* Danbooru Prompt · 用户操作数据外置加载器 */\nwindow.__EXT_USER_DATA__ = " + json.dumps(udata, ensure_ascii=False) + ";\n"
-            cur_txt = ""
-            if os.path.isfile(USER_DATA_LOADER_FILE):
-                with open(USER_DATA_LOADER_FILE, "r", encoding="utf-8") as f:
-                    cur_txt = f.read()
-            if cur_txt != next_txt:
-                atomic_write_text(USER_DATA_LOADER_FILE, next_txt)
+        next_txt = "/* Danbooru Prompt · 用户操作数据外置加载器 */\nwindow.__EXT_USER_DATA__ = " + json.dumps(u_obj, ensure_ascii=False) + ";\n"
+        cur_txt = ""
+        if os.path.isfile(USER_DATA_LOADER_FILE):
+            with open(USER_DATA_LOADER_FILE, "r", encoding="utf-8") as f:
+                cur_txt = f.read()
+        if cur_txt != next_txt:
+            atomic_write_text(USER_DATA_LOADER_FILE, next_txt)
     except Exception:
         pass
+
+def ensure_user_data_on_disk():
+    with WRITE_LOCK:
+        udata = read_json_safe(USER_DATA_FILE)
+        created_fresh = False
+        if not isinstance(udata, dict):
+            udata = build_default_user_data()
+            created_fresh = True
+            try:
+                write_json_pretty(USER_DATA_FILE, udata)
+            except Exception:
+                pass
+        elif not isinstance(udata.get("profileId"), str) or not udata.get("profileId").strip():
+            udata["profileId"] = generate_user_data_profile_id()
+            try:
+                write_json_pretty(USER_DATA_FILE, udata)
+            except Exception:
+                pass
+        write_user_data_loader_file(udata)
+        return udata, created_fresh
+
+def sync_user_data_loader_from_disk():
+    udata, _ = ensure_user_data_on_disk()
+    return udata
 
 ACTIVE_PORT = 18177
 
@@ -723,15 +859,15 @@ def sync_libraries_loader():
                     k = str(x.get("key") or x.get("id") or "")
                     return (0, int(k[1:])) if (k.startswith("p") and k[1:].isdigit()) else (1, k)
                 items.sort(key=_pk)
-            write_json_pretty(os.path.join(sub_dir, "index.json"), {
-                "version": "1.2",
+            write_json_pretty_if_changed(os.path.join(sub_dir, "index.json"), {
+                "version": "1.3",
                 "kind": kind,
                 "count": len(items),
                 "items": [{"id": x.get("id") or x.get("key"), "name": x.get("name", ""), "file": (safe_lib_file_id(x.get("id") or x.get("key")) or "item") + ".json"} for x in items]
             })
             results[kind] = items
         loader_txt = (
-            "/* Danbooru Prompt V1.2 · Unified Libraries Loader (libraries/{random_schemes,templates,presets}) */\n"
+            "/* Danbooru Prompt V1.3 · Unified Libraries Loader (libraries/{random_schemes,templates,presets}) */\n"
             "window.__EXT_LIBRARIES_LOADED__ = true;\n"
             "window.__EXT_RANDOM_SCHEMES__ = " + json.dumps(results["random_schemes"], ensure_ascii=False) + ";\n"
             "window.__EXT_TEMPLATES__ = " + json.dumps(results["templates"], ensure_ascii=False) + ";\n"
@@ -992,7 +1128,7 @@ class TagServerHandler(BaseHTTPRequestHandler):
             model_name = os.environ.get("LLM_MODEL") or "deepseek-chat"
             return self._send_json(200, {
                 "ok": True,
-                "version": "1.2",
+                "version": "1.3",
                 "port": ACTIVE_PORT,
                 "tags": CACHED_TAG_COUNT,
                 "model": model_name,
@@ -1001,7 +1137,7 @@ class TagServerHandler(BaseHTTPRequestHandler):
 
         if pathname == "/api/offline/meta":
             meta = read_json_safe(os.path.join(TAGS_DIR, "_offline_db_", "offline-meta.json")) or {}
-            return self._send_json(200, {"ok": True, "version": "1.2", "meta": meta, "recEngine": OFFLINE_REC_ENGINE.get_status()})
+            return self._send_json(200, {"ok": True, "version": "1.3", "meta": meta, "recEngine": OFFLINE_REC_ENGINE.get_status()})
 
         if pathname == "/api/offline/status":
             st = OFFLINE_REC_ENGINE.get_status()
@@ -1031,8 +1167,8 @@ class TagServerHandler(BaseHTTPRequestHandler):
             return self._send_json(200, {"ok": bool(layout), "layout": layout})
 
         if pathname in ("/api/userdata", "/api/user-data"):
-            udata = read_json_safe(USER_DATA_FILE)
-            return self._send_json(200, {"ok": bool(udata), "data": udata})
+            udata, created_fresh = ensure_user_data_on_disk()
+            return self._send_json(200, {"ok": bool(udata), "createdFresh": created_fresh, "data": udata})
 
         if pathname == "/api/help":
             md = ""
@@ -1064,6 +1200,7 @@ class TagServerHandler(BaseHTTPRequestHandler):
             return self._send_json(404, {"ok": False, "error": "Unknown API endpoint"})
 
         if pathname in ("/", "/index.html", "/danbooru_prompt.html"):
+            ensure_user_data_on_disk()
             html_bytes = build_app_entry_html(ACTIVE_PORT).encode("utf-8")
             self.send_response(200)
             self.send_header("Content-Type", "text/html; charset=utf-8")
@@ -1076,6 +1213,9 @@ class TagServerHandler(BaseHTTPRequestHandler):
 
         if not is_allowed_static_path(pathname):
             return self._send_json(403, {"ok": False, "error": "Forbidden"})
+
+        if pathname == "/js/user-data-loader.js":
+            ensure_user_data_on_disk()
 
         # Serve static files from ROOT_DIR (also redirecting legacy /characters/ requests to /tags/_characters_/)
         rel = pathname.lstrip("/")
@@ -1369,7 +1509,7 @@ class TagServerHandler(BaseHTTPRequestHandler):
         if pathname == "/api/layout":
             layout_obj = {
                 "app": "Danbooru Prompt",
-                "version": "1.2",
+                "version": "1.3",
                 "type": "layout_order",
                 "note": "仅影响页面大分类与小分类展示排序，不修改标签库数据文件",
                 "updatedAt": datetime.now(timezone.utc).isoformat(),
@@ -1382,26 +1522,35 @@ class TagServerHandler(BaseHTTPRequestHandler):
             return self._send_json(200, {"ok": True, "layout": layout_obj})
 
         if pathname in ("/api/userdata", "/api/user-data"):
-            u_obj = {
-                "app": "Danbooru Prompt",
-                "version": "1.2",
-                "type": "user_operation_data",
-                "note": "保存用户的收藏、最近使用、提示词历史、存档、自定义词条、NSFW红底标记、随机组合规则与排序布局",
-                "updatedAt": datetime.now(timezone.utc).isoformat(),
-            }
-            if isinstance(body, dict):
-                u_obj.update(body)
-            for k in ("undoStack", "redoStack", "tagTreeBackup"):
-                u_obj.pop(k, None)
             with WRITE_LOCK:
+                existing = read_json_safe(USER_DATA_FILE)
+                incoming_pid = ""
+                if isinstance(body, dict) and isinstance(body.get("profileId"), str):
+                    incoming_pid = body.get("profileId").strip()
+                if not isinstance(existing, dict):
+                    fresh = build_default_user_data()
+                    write_json_pretty(USER_DATA_FILE, fresh)
+                    write_user_data_loader_file(fresh)
+                    return self._send_json(200, {"ok": False, "resetDetected": True, "data": fresh})
+                existing_pid = existing.get("profileId").strip() if isinstance(existing.get("profileId"), str) else ""
+                if existing_pid and incoming_pid and incoming_pid != existing_pid:
+                    write_user_data_loader_file(existing)
+                    return self._send_json(200, {"ok": False, "resetDetected": True, "data": existing})
+                u_obj = {
+                    "app": "Danbooru Prompt",
+                    "version": "1.3",
+                    "type": "user_operation_data",
+                    "note": "保存用户的收藏、最近使用、提示词历史、存档、自定义词条、NSFW红底标记、随机组合规则与排序布局",
+                }
+                if isinstance(body, dict):
+                    u_obj.update(body)
+                u_obj["profileId"] = existing_pid or incoming_pid or generate_user_data_profile_id()
+                u_obj["freshReset"] = False
+                u_obj["updatedAt"] = datetime.now(timezone.utc).isoformat()
+                for k in ("undoStack", "redoStack", "tagTreeBackup"):
+                    u_obj.pop(k, None)
                 write_json_pretty(USER_DATA_FILE, u_obj)
-                try:
-                    atomic_write_text(
-                        USER_DATA_LOADER_FILE,
-                        "/* Danbooru Prompt V1.2 · 用户操作数据外置加载器 */\nwindow.__EXT_USER_DATA__ = " + json.dumps(u_obj, ensure_ascii=False) + ";\n"
-                    )
-                except Exception:
-                    pass
+                write_user_data_loader_file(u_obj)
             return self._send_json(200, {"ok": True, "data": u_obj})
 
         if pathname == "/api/char-img":
@@ -1798,7 +1947,7 @@ def main():
 
     server = ThreadingHTTPServer(("127.0.0.1", ACTIVE_PORT), TagServerHandler)
     url = f"http://127.0.0.1:{ACTIVE_PORT}/"
-    print(f"[Danbooru Prompt V1.2 Python 本地模块化服务] 已启动: {url}")
+    print(f"[Danbooru Prompt V1.3 Python 本地模块化服务] 已启动: {url}")
     rec_st = OFFLINE_REC_ENGINE.get_status()
     if rec_st.get("sqliteAvailable"):
         sts = rec_st.get("stats") or {}

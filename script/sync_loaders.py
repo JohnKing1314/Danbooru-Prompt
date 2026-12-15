@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 """
-Danbooru Prompt V1.2 · 外部数据与 JS 加载器同步生成脚本 (script/sync_loaders.py)
+Danbooru Prompt V1.3 · 外部数据与 JS 加载器同步生成脚本 (script/sync_loaders.py)
 负责扫描 tags/、tags/_characters_/、user-data.json、help.md、update.md 并同步生成对应的 JS 加载器文件。
 """
 
@@ -20,6 +20,39 @@ JS_DIR = os.path.join(ROOT_DIR, "js")
 def safe_lib_file_id(raw_id):
     s = re.sub(r"[^a-zA-Z0-9_-]+", "_", str(raw_id or "")).strip("_")
     return s or f"item_{int(time.time())}"
+
+
+def write_json_pretty_if_changed(path, data):
+    if os.path.exists(path):
+        try:
+            with open(path, "r", encoding="utf-8") as f:
+                existing = json.load(f)
+            if isinstance(existing, dict) and isinstance(data, dict):
+                cmp_old = dict(existing)
+                cmp_new = dict(data)
+                cmp_old.pop("updatedAt", None)
+                cmp_new.pop("updatedAt", None)
+                if cmp_old == cmp_new:
+                    return False
+        except Exception:
+            pass
+    with open(path, "w", encoding="utf-8", newline="\n") as f:
+        json.dump(data, f, ensure_ascii=False, indent=2)
+        f.write("\n")
+    return True
+
+
+def write_text_if_changed(path, text):
+    if os.path.exists(path):
+        try:
+            with open(path, "r", encoding="utf-8") as f:
+                if f.read() == text:
+                    return False
+        except Exception:
+            pass
+    with open(path, "w", encoding="utf-8", newline="\n") as f:
+        f.write(text)
+    return True
 
 def scan_char_tree(reconcile_indexes=True):
     if not os.path.exists(CHARS_DIR):
@@ -95,12 +128,14 @@ def scan_char_tree(reconcile_indexes=True):
             {"id": m["id"], "name": m.get("name") or m["id"], "icon": m.get("icon") or "🎮", "order": i + 1, "file": m.get("file") or f"{m['id']}.json", "subCount": len(m.get("children", [])), "count": m.get("count", 0)}
             for i, m in enumerate(majors)
         ]
-        with open(os.path.join(CHARS_DIR, "index.json"), "w", encoding="utf-8") as wf:
-            json.dump({"app": "Danbooru Prompt", "version": "1.2", "type": "character_tree_manifest", "majors": index_majors}, wf, ensure_ascii=False, indent=2)
-            wf.write("\n")
-        with open(os.path.join(CHARS_DIR, "manifest.json"), "w", encoding="utf-8") as wf:
-            json.dump({"schema": "danbooru-prompt-external-characters-v2", "version": "1.2", "updatedAt": now_iso, "majors": manifest_majors}, wf, ensure_ascii=False, indent=2)
-            wf.write("\n")
+        write_json_pretty_if_changed(
+            os.path.join(CHARS_DIR, "index.json"),
+            {"app": "Danbooru Prompt", "version": "1.3", "type": "character_tree_manifest", "majors": index_majors},
+        )
+        write_json_pretty_if_changed(
+            os.path.join(CHARS_DIR, "manifest.json"),
+            {"schema": "danbooru-prompt-external-characters-v2", "version": "1.3", "updatedAt": now_iso, "majors": manifest_majors},
+        )
     return majors
 
 def sync_all_loaders():
@@ -176,11 +211,10 @@ def sync_all_loaders():
                 "name": s_data.get("name", sid),
                 "icon": s_data.get("icon", "•"),
                 "parentId": mid,
-                "parentName": m_data.get("name", mid),
                 "level": 2,
-                "order": s_idx + 1,
+                "order": s_data.get("order") or (s_idx + 1),
                 "file": f"{mid}/{sfn}",
-                "updatedAt": s_data.get("updatedAt", now_iso),
+                "updatedAt": s_data.get("updatedAt") or "",
                 "children": s_data.get("children", []) if isinstance(s_data.get("children"), list) else [],
                 "tags": s_data.get("tags", []) if isinstance(s_data.get("tags"), list) else [],
             })
@@ -189,16 +223,16 @@ def sync_all_loaders():
             "name": m_data.get("name", mid),
             "icon": m_data.get("icon", "📁"),
             "level": 1,
-            "order": m_idx + 1,
+            "order": m_data.get("order") or (m_idx + 1),
             "file": f"{mid}/{mid}.json",
             "subDir": mid,
-            "updatedAt": m_data.get("updatedAt", now_iso),
+            "updatedAt": m_data.get("updatedAt") or "",
             "children": children
         })
 
     manifest = {
         "schema": "danbooru-prompt-external-tags-v2",
-        "version": "1.2",
+        "version": "1.3",
         "type": "tag_tree_manifest",
         "updatedAt": now_iso,
         "majors": [
@@ -221,29 +255,40 @@ def sync_all_loaders():
             os.remove(legacy_manifest_path)
         except Exception:
             pass
-    with open(os.path.join(TAGS_DIR, "index.json"), "w", encoding="utf-8") as f:
-        json.dump(manifest, f, ensure_ascii=False, indent=2)
-        f.write("\n")
+    write_json_pretty_if_changed(os.path.join(TAGS_DIR, "index.json"), manifest)
 
-    tags_js = (
-        "/* Danbooru Prompt V1.2 · 外部标签文件夹 (tags/) 同步加载器 */\n"
-        f"window.__EXT_TAG_TREE_TS__ = {json.dumps(now_iso)};\n"
-        f"window.__EXT_TAG_TREE__ = {json.dumps(majors_tree, ensure_ascii=False)};\n"
+    loader_path = os.path.join(TAGS_DIR, "tags-loader.js")
+    tree_line = "window.__EXT_TAG_TREE__ = " + json.dumps(majors_tree, ensure_ascii=False, separators=(",", ":")) + ";"
+    need_write_loader = True
+    if os.path.isfile(loader_path):
+        try:
+            with open(loader_path, "r", encoding="utf-8") as f:
+                cur_loader = f.read()
+            idx = cur_loader.find("window.__EXT_TAG_TREE__ = ")
+            if idx >= 0 and cur_loader[idx:].strip() == tree_line:
+                need_write_loader = False
+        except Exception:
+            pass
+    if need_write_loader:
+        tags_js = (
+            "/* External Tag Library Loader (auto-synced with tags/<major>/<major>_<sub>.json) */\n"
+            f"window.__EXT_TAG_TREE_TS__ = {json.dumps(now_iso)};\n"
+            f"{tree_line}\n"
+        )
+        write_text_if_changed(loader_path, tags_js)
+    write_text_if_changed(
+        os.path.join(JS_DIR, "tag-fs-data.js"),
+        "/* Danbooru Prompt V1.3 · 外部标签树桥接器 (共享 tags/tags-loader.js 内存引用) */\nwindow.PG_TAG_FS_DATA = { version: 3, updatedAt: window.__EXT_TAG_TREE_TS__, majors: window.__EXT_TAG_TREE__ || [] };\n",
     )
-    with open(os.path.join(TAGS_DIR, "tags-loader.js"), "w", encoding="utf-8") as f:
-        f.write(tags_js)
-    with open(os.path.join(JS_DIR, "tag-fs-data.js"), "w", encoding="utf-8") as f:
-        f.write("/* Danbooru Prompt V1.2 · 外部标签树桥接器 (共享 tags/tags-loader.js 内存引用) */\nwindow.PG_TAG_FS_DATA = { version: 3, updatedAt: window.__EXT_TAG_TREE_TS__, majors: window.__EXT_TAG_TREE__ || [] };\n")
 
     # Sync characters in tags/_characters_/
     char_majors = scan_char_tree()
     if os.path.exists(CHARS_DIR):
         chars_js = (
-            "/* Danbooru Prompt V1.2 · 外部角色文件夹 (tags/_characters_/) 同步加载器 */\n"
+            "/* Danbooru Prompt V1.3 · 外部角色文件夹 (tags/_characters_/) 同步加载器 */\n"
             f"window.__EXT_CHAR_TREE__ = {json.dumps(char_majors, ensure_ascii=False)};\n"
         )
-        with open(os.path.join(CHARS_DIR, "chars-loader.js"), "w", encoding="utf-8") as f:
-            f.write(chars_js)
+        write_text_if_changed(os.path.join(CHARS_DIR, "chars-loader.js"), chars_js)
 
     # Sync img/img-loader.js
     img_dir = os.path.join(ROOT_DIR, "img")
@@ -257,31 +302,104 @@ def sync_all_loaders():
                 rel = os.path.relpath(os.path.join(dp, fn), ROOT_DIR).replace("\\", "/")
                 if base not in img_map or ext == ".png":
                     img_map[base] = rel
-    with open(os.path.join(img_dir, "img-loader.js"), "w", encoding="utf-8", newline="\n") as f:
-        f.write("/* Character Image Folder Index (auto-synced with img/*) */\nwindow.__EXT_CHAR_IMGS__ = " + json.dumps(img_map, ensure_ascii=False) + ";\n")
+    write_text_if_changed(
+        os.path.join(img_dir, "img-loader.js"),
+        "/* Character Image Folder Index (auto-synced with img/*) */\nwindow.__EXT_CHAR_IMGS__ = " + json.dumps(img_map, ensure_ascii=False, separators=(",", ":")) + ";\n",
+    )
 
-    # Sync user-data-loader.js
+    # Sync user-data-loader.js (if user-data.json was deleted, regenerate clean default loader instead of keeping stale cache)
     ud_path = os.path.join(ROOT_DIR, "user-data.json")
     if os.path.exists(ud_path):
         with open(ud_path, "r", encoding="utf-8") as f:
             ud = json.load(f)
-        with open(os.path.join(JS_DIR, "user-data-loader.js"), "w", encoding="utf-8") as f:
-            f.write("/* Danbooru Prompt V1.2 · 用户操作数据外置加载器 */\nwindow.__EXT_USER_DATA__ = " + json.dumps(ud, ensure_ascii=False) + ";\n")
+    else:
+        ud = {
+            "app": "Danbooru Prompt",
+            "version": "1.3",
+            "type": "user_operation_data",
+            "note": "保存用户的收藏、最近使用、提示词历史、存档、自定义词条、NSFW红底标记、随机组合规则与排序布局",
+            "profileId": f"ud_{int(time.time() * 1000):x}_clean",
+            "freshReset": True,
+            "updatedAt": now_iso,
+            "nsfwCustomOn": [],
+            "nsfwCustomOff": [],
+            "favTags": [],
+            "recentTags": [],
+            "favChars": [],
+            "recentChars": [],
+            "recentCharTags": [],
+            "history": [],
+            "saves": [],
+            "deletedSaveIds": {},
+            "deletedHistorySigs": {},
+            "historyClearedAt": 0,
+            "custom": [],
+            "customCharCats": [],
+            "customTagCats": [],
+            "customTpls": [],
+            "deletedTplIds": [],
+            "seenNewTags": [],
+            "seenNewChars": [],
+            "sel": [],
+            "neg": [],
+            "chars": [],
+            "randCfg": {},
+            "ratingOverrides": {},
+            "customChars": [],
+            "charCustomSubs": [],
+            "charDeletedSubs": [],
+            "_custTagCatsInited": False,
+            "charDescMap": {},
+            "impStage": {"groups": []},
+            "settings": {
+                "settingsVersion": 3.6,
+                "theme": "dark",
+                "logoStyle": "chibi",
+                "syntax": "sd",
+                "escape": True,
+                "model": "anima",
+                "modelPrefix": False,
+                "stickySubHead": True,
+                "randomN": 8,
+                "randomNsfw": False,
+                "outLock": False,
+                "autosave": False,
+                "autoTr": True,
+                "soundFx": False,
+                "showZh": True,
+                "showNsfw": False,
+                "autoOrder": True,
+                "mossMode": False,
+                "rightSidebarOpen": True,
+                "online": True,
+                "forceOnline": False,
+            },
+        }
+        if isinstance(layout, dict) and layout:
+            ud["layoutOrder"] = layout
+    write_text_if_changed(
+        os.path.join(JS_DIR, "user-data-loader.js"),
+        "/* Danbooru Prompt V1.3 · 用户操作数据外置加载器 */\nwindow.__EXT_USER_DATA__ = " + json.dumps(ud, ensure_ascii=False) + ";\n",
+    )
 
     # Sync help-loader.js and changelog-loader.js
     help_path = os.path.join(ROOT_DIR, "help.md")
     if os.path.exists(help_path):
         with open(help_path, "r", encoding="utf-8") as f:
             help_md = f.read()
-        with open(os.path.join(JS_DIR, "help-loader.js"), "w", encoding="utf-8") as f:
-            f.write("/* Danbooru Prompt V1.2 · 使用帮助文档 (help.md) 外置加载器 */\nwindow.__DEFAULT_HELP_MD__ = " + json.dumps(help_md, ensure_ascii=False) + ";\n")
+        write_text_if_changed(
+            os.path.join(JS_DIR, "help-loader.js"),
+            "/* Danbooru Prompt V1.3 · 使用帮助文档 (help.md) 外置加载器 */\nwindow.__DEFAULT_HELP_MD__ = " + json.dumps(help_md, ensure_ascii=False) + ";\n",
+        )
 
     cl_path = os.path.join(ROOT_DIR, "update.md")
     if os.path.exists(cl_path):
         with open(cl_path, "r", encoding="utf-8") as f:
             cl_md = f.read()
-        with open(os.path.join(JS_DIR, "changelog-loader.js"), "w", encoding="utf-8") as f:
-            f.write("/* Danbooru Prompt V1.2 · 更新日志 (update.md) 外置加载器 */\nwindow.__DEFAULT_CHANGELOG_MD__ = " + json.dumps(cl_md, ensure_ascii=False) + ";\n")
+        write_text_if_changed(
+            os.path.join(JS_DIR, "changelog-loader.js"),
+            "/* Danbooru Prompt V1.3 · 更新日志 (update.md) 外置加载器 */\nwindow.__DEFAULT_CHANGELOG_MD__ = " + json.dumps(cl_md, ensure_ascii=False) + ";\n",
+        )
 
     total_chars = sum(sum(len(s.get("characters", [])) for s in cm.get("children", [])) for cm in char_majors)
     
@@ -306,20 +424,21 @@ def sync_all_loaders():
                 k = str(x.get("key") or x.get("id") or "")
                 return (0, int(k[1:])) if (k.startswith("p") and k[1:].isdigit()) else (1, k)
             items.sort(key=_pk)
-        with open(os.path.join(sub_dir, "index.json"), "w", encoding="utf-8") as f:
-            json.dump({
-                "version": "1.2",
-                "kind": kind,
-                "count": len(items),
-                "items": [{"id": x.get("id") or x.get("key"), "name": x.get("name", ""), "file": safe_lib_file_id(x.get("id") or x.get("key")) + ".json"} for x in items]
-            }, f, ensure_ascii=False, indent=2)
+        write_json_pretty_if_changed(os.path.join(sub_dir, "index.json"), {
+            "version": "1.3",
+            "kind": kind,
+            "count": len(items),
+            "items": [{"id": x.get("id") or x.get("key"), "name": x.get("name", ""), "file": safe_lib_file_id(x.get("id") or x.get("key")) + ".json"} for x in items]
+        })
         lib_results[kind] = items
-    with open(os.path.join(lib_root, "libraries-loader.js"), "w", encoding="utf-8") as f:
-        f.write("/* Danbooru Prompt V1.2 · Unified Libraries Loader (libraries/{random_schemes,templates,presets}) */\n")
-        f.write("window.__EXT_LIBRARIES_LOADED__ = true;\n")
-        f.write("window.__EXT_RANDOM_SCHEMES__ = " + json.dumps(lib_results["random_schemes"], ensure_ascii=False) + ";\n")
-        f.write("window.__EXT_TEMPLATES__ = " + json.dumps(lib_results["templates"], ensure_ascii=False) + ";\n")
-        f.write("window.__EXT_PRESETS__ = " + json.dumps(lib_results["presets"], ensure_ascii=False) + ";\n")
+    lib_loader_txt = (
+        "/* Danbooru Prompt V1.3 · Unified Libraries Loader (libraries/{random_schemes,templates,presets}) */\n"
+        "window.__EXT_LIBRARIES_LOADED__ = true;\n"
+        "window.__EXT_RANDOM_SCHEMES__ = " + json.dumps(lib_results["random_schemes"], ensure_ascii=False) + ";\n"
+        "window.__EXT_TEMPLATES__ = " + json.dumps(lib_results["templates"], ensure_ascii=False) + ";\n"
+        "window.__EXT_PRESETS__ = " + json.dumps(lib_results["presets"], ensure_ascii=False) + ";\n"
+    )
+    write_text_if_changed(os.path.join(lib_root, "libraries-loader.js"), lib_loader_txt)
     print(f"[sync_loaders] Synced {len(majors_tree)} tag majors and {len(char_majors)} character majors ({total_chars} characters).")
 
 if __name__ == "__main__":

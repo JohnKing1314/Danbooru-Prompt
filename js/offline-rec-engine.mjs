@@ -1,6 +1,6 @@
 /**
- * Danbooru Prompt V1.2 · 全量离线共现与画师推荐 SQLite 引擎 (Node.js 原生 node:sqlite 实现)
- * 要求 Node.js >= 22.5 (本机已验证 Node 24 原生支持)；在旧版 Node 下自动安全降级，不抛出致命错误。
+ * Danbooru Prompt V1.3 · 全量离线共现与画师推荐 SQLite 引擎 (Node.js 原生 node:sqlite 实现)
+ * 要求 Node.js >= 22.13 (支持原生 node:sqlite)；在旧版 Node 下自动安全降级，不抛出致命错误。
  */
 import fs from 'node:fs';
 import path from 'node:path';

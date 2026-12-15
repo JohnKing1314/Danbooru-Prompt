@@ -1,0 +1,627 @@
+/* ==========================================================================
+   Danbooru Prompt · Liquid Glass Dropdown Menu (液态玻璃下拉菜单)
+   Visual & motion craft inspired by LeiBox / liquid-glass (MIT).
+   Powered by Rust WebAssembly (js/glass-menu-wasm.js) for coupled spring
+   kinematics, liquid neck geometry, gliding highlight pill & SDF optical rim,
+   with automatic pure-JS fallback and seamless Dark / Light theme adaptation.
+   ========================================================================== */
+
+/* Visually hide enhanced native <select> while keeping DOM id, value & events 100% live */
+select.lgm-native-hidden {
+  position: absolute !important;
+  width: 1px !important;
+  height: 1px !important;
+  padding: 0 !important;
+  margin: -1px !important;
+  overflow: hidden !important;
+  clip: rect(0 0 0 0) !important;
+  clip-path: inset(50%) !important;
+  white-space: nowrap !important;
+  border: 0 !important;
+  pointer-events: none !important;
+  opacity: 0 !important;
+}
+
+/* ==================== Trigger Wrapper & Crystal Glass Pill ==================== */
+.lgm-wrap {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  vertical-align: middle;
+  flex-shrink: 0;
+}
+
+.lgm-wrap.lgm-fill {
+  flex: 1 1 auto;
+  min-width: 0;
+  width: 100%;
+}
+
+.lgm-trigger {
+  --lgm-trig-sx: 1;
+  --lgm-trig-sy: 1;
+  --lgm-trig-ty: 0px;
+  --lgm-caret-deg: 0deg;
+  --lgm-radius: 9999px;
+
+  /* Dark theme crystal glass tokens (clear optical center blending into dark navy) */
+  --lgm-bg-top: rgba(255, 255, 255, 0.072);
+  --lgm-bg-mid: rgba(148, 197, 255, 0.022);
+  --lgm-bg-bot: rgba(186, 224, 255, 0.048);
+  --lgm-ink: #eef5ff;
+  --lgm-caret-ink: rgba(214, 232, 255, 0.78);
+  --lgm-border-hi: rgba(214, 236, 255, 0.36);
+  --lgm-border-mid: rgba(148, 197, 255, 0.13);
+  --lgm-border-lo: rgba(186, 230, 255, 0.22);
+  --lgm-inner-rim: rgba(2, 8, 23, 0.26);
+  --lgm-caustic: rgba(186, 230, 255, 0.14);
+  --lgm-shadow: 0 2px 6px rgba(2, 6, 23, 0.24), 0 6px 16px rgba(2, 6, 23, 0.18);
+
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  width: 100%;
+  min-height: 36px;
+  padding: 6px 11px 6px 13px;
+  isolation: isolate;
+  overflow: hidden;
+  border: none !important;
+  border-radius: var(--lgm-radius) !important;
+  background: linear-gradient(
+    180deg,
+    var(--lgm-bg-top) 0%,
+    var(--lgm-bg-mid) 50%,
+    var(--lgm-bg-bot) 100%
+  ) !important;
+  color: var(--lgm-ink) !important;
+  font-family: inherit;
+  font-size: 13px;
+  font-weight: 600;
+  line-height: 1.25;
+  letter-spacing: 0.01em;
+  text-align: left;
+  white-space: nowrap;
+  cursor: pointer;
+  user-select: none;
+  -webkit-user-select: none;
+  -webkit-backdrop-filter: blur(12px) saturate(150%);
+  backdrop-filter: blur(12px) saturate(150%);
+  box-shadow:
+    inset 0 1px 0 0 rgba(255, 255, 255, 0.24),
+    inset 0 -1px 1.5px 0 var(--lgm-caustic),
+    inset 0 0 0 1px var(--lgm-inner-rim),
+    var(--lgm-shadow) !important;
+  transform: translate3d(0, var(--lgm-trig-ty), 0) scale(var(--lgm-trig-sx), var(--lgm-trig-sy));
+  will-change: transform;
+  transition:
+    filter 180ms ease,
+    box-shadow 220ms cubic-bezier(0.22, 1, 0.36, 1),
+    color 180ms ease;
+}
+
+/* Razor-thin top glass specular reflection */
+.lgm-trigger::before {
+  content: "";
+  position: absolute;
+  inset: 1px 5px auto 5px;
+  height: 44%;
+  border-radius: calc(var(--lgm-radius) - 1px) calc(var(--lgm-radius) - 1px) 50% 50% / 999px 999px 36% 36%;
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.13) 0%, rgba(255, 255, 255, 0) 62%);
+  pointer-events: none;
+  z-index: 0;
+}
+
+/* Bowed Fresnel optical border rim */
+.lgm-trigger::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  padding: 1.1px;
+  background: linear-gradient(
+    148deg,
+    var(--lgm-border-hi) 0%,
+    var(--lgm-border-mid) 36%,
+    var(--lgm-border-mid) 68%,
+    var(--lgm-border-lo) 100%
+  );
+  -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+  -webkit-mask-composite: xor;
+  mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+  mask-composite: exclude;
+  pointer-events: none;
+  z-index: 2;
+}
+
+.lgm-trigger:hover {
+  filter: brightness(1.07) saturate(1.06);
+}
+
+.lgm-trigger:focus-visible {
+  outline: 2px solid rgba(56, 189, 248, 0.88);
+  outline-offset: 2px;
+}
+
+.lgm-trigger[aria-expanded="true"] {
+  --lgm-bg-top: rgba(56, 189, 248, 0.20);
+  --lgm-bg-mid: rgba(56, 189, 248, 0.08);
+  --lgm-bg-bot: rgba(56, 189, 248, 0.14);
+  --lgm-border-hi: rgba(186, 230, 253, 0.72);
+  --lgm-border-lo: rgba(56, 189, 248, 0.44);
+  box-shadow:
+    inset 0 1px 0 0 rgba(224, 242, 254, 0.42),
+    inset 0 -1px 2px 0 rgba(56, 189, 248, 0.24),
+    0 0 0 1px rgba(56, 189, 248, 0.24),
+    0 6px 18px rgba(2, 6, 23, 0.30) !important;
+}
+
+.lgm-trigger:disabled {
+  opacity: 0.46;
+  cursor: not-allowed;
+}
+
+.lgm-label {
+  position: relative;
+  z-index: 1;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  flex: 1 1 auto;
+  min-width: 0;
+}
+
+.lgm-caret {
+  position: relative;
+  z-index: 1;
+  flex: 0 0 auto;
+  width: 14px;
+  height: 14px;
+  color: var(--lgm-caret-ink);
+  transform: rotate(var(--lgm-caret-deg));
+  will-change: transform;
+  opacity: 0.88;
+}
+
+/* Size & shape variants */
+.lgm-wrap.lgm-size-sm .lgm-trigger {
+  min-height: 30px;
+  height: 30px;
+  padding: 0 10px 0 12px;
+  font-size: 12px;
+  gap: 6px;
+}
+
+.lgm-wrap.lgm-shape-rounded .lgm-trigger {
+  --lgm-radius: 13px;
+}
+
+/* Specific placements */
+.content-tools .lgm-wrap[data-lgm-for="selTagSort"] {
+  min-width: 122px;
+}
+
+#modalSettings .set-row .lgm-wrap {
+  width: 162px;
+  min-width: 162px;
+  max-width: 162px;
+}
+
+.lay-bar .lgm-wrap[data-lgm-for="laySize"] {
+  min-width: 124px;
+}
+
+.lay-bar .lgm-wrap[data-lgm-for="layTpl"] {
+  min-width: 118px;
+}
+
+#modalTplEdit .edit-row .lgm-wrap {
+  width: 100%;
+  min-width: 120px;
+}
+
+/* Light Theme Trigger */
+:root[data-theme="light"] .lgm-trigger {
+  --lgm-bg-top: rgba(255, 255, 255, 0.72);
+  --lgm-bg-mid: rgba(242, 248, 255, 0.42);
+  --lgm-bg-bot: rgba(255, 251, 246, 0.56);
+  --lgm-ink: #0f172a;
+  --lgm-caret-ink: rgba(15, 23, 42, 0.62);
+  --lgm-border-hi: rgba(255, 255, 255, 0.96);
+  --lgm-border-mid: rgba(15, 38, 68, 0.13);
+  --lgm-border-lo: rgba(255, 255, 255, 0.82);
+  --lgm-inner-rim: rgba(15, 38, 68, 0.08);
+  --lgm-caustic: rgba(255, 244, 232, 0.50);
+  --lgm-shadow: 0 2px 6px rgba(15, 38, 68, 0.07), 0 6px 14px rgba(15, 38, 68, 0.08);
+}
+
+:root[data-theme="light"] .lgm-trigger::before {
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.52) 0%, rgba(255, 255, 255, 0) 64%);
+}
+
+:root[data-theme="light"] .lgm-trigger[aria-expanded="true"] {
+  --lgm-bg-top: rgba(224, 242, 254, 0.84);
+  --lgm-bg-mid: rgba(240, 249, 255, 0.64);
+  --lgm-bg-bot: rgba(224, 242, 254, 0.74);
+  --lgm-border-hi: rgba(14, 165, 233, 0.56);
+  --lgm-border-lo: rgba(56, 189, 248, 0.42);
+  box-shadow:
+    inset 0 1px 0 0 rgba(255, 255, 255, 0.92),
+    0 0 0 1px rgba(14, 165, 233, 0.22),
+    0 6px 16px rgba(14, 165, 233, 0.14) !important;
+}
+
+/* ==================== Floating Liquid Glass Dropdown Portal ==================== */
+.lgm-portal {
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 10060;
+  pointer-events: none;
+}
+
+.lgm-portal[hidden] {
+  display: none !important;
+}
+
+.lgm-neck {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  pointer-events: none;
+  overflow: visible;
+  z-index: 0;
+}
+
+.lgm-neck path {
+  fill: rgba(22, 30, 48, 0.56);
+  stroke: none;
+}
+
+:root[data-theme="light"] .lgm-neck path {
+  fill: rgba(255, 255, 255, 0.68);
+  stroke: none;
+}
+
+.lgm-panel {
+  --lgm-panel-bg: linear-gradient(
+    180deg,
+    rgba(22, 28, 44, 0.76) 0%,
+    rgba(14, 19, 32, 0.84) 100%
+  );
+  --lgm-panel-ink: #f1f5f9;
+  --lgm-panel-muted: rgba(203, 213, 225, 0.70);
+  --lgm-panel-sep: rgba(255, 255, 255, 0.13);
+  --lgm-panel-shadow:
+    0 18px 44px rgba(2, 6, 23, 0.48),
+    0 5px 14px rgba(2, 6, 23, 0.28),
+    inset 0 0 0 0.75px rgba(214, 236, 255, 0.14);
+  --lgm-check-ink: #38bdf8;
+  --lgm-danger-ink: #f87171;
+
+  position: relative;
+  min-width: 168px;
+  max-width: min(320px, calc(100vw - 20px));
+  max-height: min(340px, calc(100vh - 32px));
+  padding: 6px;
+  border-radius: 20px;
+  background: var(--lgm-panel-bg);
+  color: var(--lgm-panel-ink);
+  -webkit-backdrop-filter: blur(22px) saturate(170%);
+  backdrop-filter: blur(22px) saturate(170%);
+  box-shadow: var(--lgm-panel-shadow);
+  isolation: isolate;
+  overflow: hidden;
+  pointer-events: auto;
+  will-change: transform, opacity;
+  box-sizing: border-box;
+}
+
+:root[data-theme="light"] .lgm-panel {
+  --lgm-panel-bg: linear-gradient(
+    180deg,
+    rgba(255, 255, 255, 0.84) 0%,
+    rgba(246, 250, 255, 0.78) 100%
+  );
+  --lgm-panel-ink: #171717;
+  --lgm-panel-muted: rgba(51, 65, 85, 0.72);
+  --lgm-panel-sep: rgba(15, 23, 42, 0.10);
+  --lgm-panel-shadow:
+    0 18px 42px rgba(15, 23, 42, 0.14),
+    0 4px 12px rgba(15, 23, 42, 0.07),
+    inset 0 0 0 0.75px rgba(15, 23, 42, 0.09);
+  --lgm-check-ink: #0284c7;
+  --lgm-danger-ink: #dc2626;
+}
+
+/* Rust Wasm SDF optical glass bezel & Fresnel rim overlay */
+.lgm-optics {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  border-radius: inherit;
+  pointer-events: none;
+  z-index: 4;
+}
+
+/* Scrollable item viewport inside panel (hide transient scrollbar on short menus during spring stagger) */
+.lgm-list {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  max-height: min(326px, calc(100vh - 44px));
+  overflow-y: auto;
+  overflow-x: hidden;
+  scrollbar-width: none;
+}
+
+.lgm-list::-webkit-scrollbar {
+  display: none;
+}
+
+/* Single floating spring-gliding highlight pill (tracks hovered / focused item) */
+.lgm-pill {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 36px;
+  border-radius: 14px;
+  background: rgba(255, 255, 255, 0.115);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.14),
+    0 1px 4px rgba(2, 6, 23, 0.16);
+  pointer-events: none;
+  z-index: 0;
+  opacity: 0;
+  transform-origin: center center;
+  will-change: transform, opacity, height;
+}
+
+:root[data-theme="light"] .lgm-pill {
+  background: rgba(15, 23, 42, 0.072);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.65),
+    0 1px 3px rgba(15, 23, 42, 0.04);
+}
+
+/* Menu Item */
+.lgm-item {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  width: 100%;
+  min-height: 36px;
+  padding: 7px 12px;
+  border: 0;
+  border-radius: 14px;
+  background: transparent;
+  color: var(--lgm-panel-ink);
+  font-family: inherit;
+  font-size: 13.5px;
+  font-weight: 500;
+  line-height: 1.3;
+  text-align: left;
+  white-space: nowrap;
+  cursor: pointer;
+  outline: none;
+  user-select: none;
+  -webkit-user-select: none;
+  box-sizing: border-box;
+  will-change: transform, opacity;
+  transition: color 140ms ease;
+}
+
+.lgm-item-text {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  flex: 1 1 auto;
+}
+
+.lgm-item.is-selected {
+  font-weight: 600;
+}
+
+.lgm-item.is-disabled {
+  opacity: 0.42;
+  cursor: not-allowed;
+}
+
+.lgm-item.is-danger {
+  color: var(--lgm-danger-ink);
+}
+
+.lgm-check {
+  flex: 0 0 auto;
+  width: 15px;
+  height: 15px;
+  color: var(--lgm-check-ink);
+  opacity: 0;
+  transform: scale(0.7);
+  transition: opacity 160ms ease, transform 200ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.lgm-item.is-selected .lgm-check {
+  opacity: 1;
+  transform: scale(1);
+}
+
+.lgm-sep {
+  height: 1px;
+  margin: 4px 10px;
+  background: var(--lgm-panel-sep);
+  flex-shrink: 0;
+}
+
+/* ==================== Enhanced Global Right-Click Context Menu (#ctxMenu) ==================== */
+#ctxMenu.lgm-ctx-host {
+  min-width: 188px !important;
+  padding: 6px !important;
+  border: none !important;
+  border-radius: 20px !important;
+  background: linear-gradient(
+    180deg,
+    rgba(22, 28, 44, 0.78) 0%,
+    rgba(13, 18, 30, 0.86) 100%
+  ) !important;
+  color: #f1f5f9 !important;
+  -webkit-backdrop-filter: blur(22px) saturate(170%) !important;
+  backdrop-filter: blur(22px) saturate(170%) !important;
+  box-shadow:
+    0 20px 46px rgba(2, 6, 23, 0.50),
+    0 5px 14px rgba(2, 6, 23, 0.30),
+    inset 0 0 0 0.75px rgba(214, 236, 255, 0.14) !important;
+  isolation: isolate;
+  overflow: hidden;
+  gap: 2px !important;
+  will-change: transform, opacity;
+}
+
+:root[data-theme="light"] #ctxMenu.lgm-ctx-host {
+  background: linear-gradient(
+    180deg,
+    rgba(255, 255, 255, 0.86) 0%,
+    rgba(246, 250, 255, 0.80) 100%
+  ) !important;
+  color: #171717 !important;
+  box-shadow:
+    0 20px 44px rgba(15, 23, 42, 0.15),
+    0 4px 12px rgba(15, 23, 42, 0.08),
+    inset 0 0 0 0.75px rgba(15, 23, 42, 0.09) !important;
+}
+
+#ctxMenu.lgm-ctx-host .lgm-ctx-pill {
+  position: absolute;
+  top: 0;
+  left: 6px;
+  right: 6px;
+  height: 34px;
+  border-radius: 13px;
+  background: rgba(255, 255, 255, 0.115);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.14);
+  pointer-events: none;
+  z-index: 1;
+  opacity: 0;
+  transform-origin: center center;
+  will-change: transform, opacity, height;
+}
+
+:root[data-theme="light"] #ctxMenu.lgm-ctx-host .lgm-ctx-pill {
+  background: rgba(15, 23, 42, 0.072);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.65);
+}
+
+#ctxMenu.lgm-ctx-host .ctx-menu-head,
+#ctxMenu.lgm-ctx-host .ctx-head {
+  position: relative;
+  z-index: 2;
+  padding: 6px 12px 7px !important;
+  margin-bottom: 3px !important;
+  font-size: 11.5px !important;
+  font-weight: 600;
+  color: rgba(203, 213, 225, 0.78) !important;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.12) !important;
+  max-width: 240px !important;
+}
+
+:root[data-theme="light"] #ctxMenu.lgm-ctx-host .ctx-menu-head,
+:root[data-theme="light"] #ctxMenu.lgm-ctx-host .ctx-head {
+  color: rgba(51, 65, 85, 0.78) !important;
+  border-bottom-color: rgba(15, 23, 42, 0.09) !important;
+}
+
+#ctxMenu.lgm-ctx-host .ctx-menu-sep {
+  position: relative;
+  z-index: 2;
+  height: 1px;
+  margin: 4px 10px !important;
+  background: rgba(255, 255, 255, 0.13) !important;
+  opacity: 1 !important;
+}
+
+:root[data-theme="light"] #ctxMenu.lgm-ctx-host .ctx-menu-sep {
+  background: rgba(15, 23, 42, 0.10) !important;
+}
+
+#ctxMenu.lgm-ctx-host > button {
+  position: relative;
+  z-index: 2;
+  min-height: 34px;
+  padding: 7px 12px !important;
+  border-radius: 13px !important;
+  background: transparent !important;
+  font-size: 13px !important;
+  font-weight: 500;
+  color: #f1f5f9 !important;
+  transition: color 140ms ease !important;
+}
+
+#ctxMenu.lgm-ctx-host > button:hover {
+  background: transparent !important;
+  color: #ffffff !important;
+}
+
+#ctxMenu.lgm-ctx-host .ctx-rate-row {
+  position: relative;
+  z-index: 2;
+}
+
+#ctxMenu.lgm-ctx-host .ctx-rate-row button {
+  position: relative;
+  z-index: 2;
+  border-radius: 9999px !important;
+  transition: transform 140ms ease, background-color 140ms ease !important;
+}
+
+#ctxMenu.lgm-ctx-host .ctx-rate-row button:hover {
+  background: rgba(255, 255, 255, 0.14) !important;
+  transform: scale(1.12);
+}
+
+:root[data-theme="light"] #ctxMenu.lgm-ctx-host .ctx-rate-row button:hover {
+  background: rgba(15, 23, 42, 0.09) !important;
+}
+
+#ctxMenu.lgm-ctx-host > button.danger,
+#ctxMenu.lgm-ctx-host > button.danger:hover {
+  background: transparent !important;
+  color: #f87171 !important;
+}
+
+#ctxMenu.lgm-ctx-host > button.accent,
+#ctxMenu.lgm-ctx-host > button.accent:hover {
+  background: transparent !important;
+  color: #a5b4fc !important;
+}
+
+:root[data-theme="light"] #ctxMenu.lgm-ctx-host > button:not(.danger):not(.accent) {
+  color: #171717 !important;
+}
+
+:root[data-theme="light"] #ctxMenu.lgm-ctx-host > button.danger,
+:root[data-theme="light"] #ctxMenu.lgm-ctx-host > button.danger:hover {
+  color: #dc2626 !important;
+}
+
+:root[data-theme="light"] #ctxMenu.lgm-ctx-host > button.accent,
+:root[data-theme="light"] #ctxMenu.lgm-ctx-host > button.accent:hover {
+  color: #4338ca !important;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .lgm-trigger,
+  .lgm-panel,
+  .lgm-pill,
+  .lgm-item,
+  #ctxMenu.lgm-ctx-host {
+    transition: none !important;
+  }
+}

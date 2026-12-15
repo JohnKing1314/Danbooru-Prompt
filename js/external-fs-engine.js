@@ -4,6 +4,45 @@
 
   const IS_FILE_EPHEMERAL = (typeof location !== 'undefined' && location.protocol === 'file:');
   const HISTORY_LS_KEY = 'pg_history_v120';
+  const PROFILE_ID_LS_KEY = 'dp_user_data_profile_id';
+  const USER_DATA_RESET_LS_KEYS = [
+    'pg_forge_v120', 'pg_history_v120', 'pg_saves_v120',
+    'pg_deleted_saves_v120', 'pg_deleted_history_v120',
+    'dp_user_data_v120', 'dp_user_data_v121',
+    'dp_layout_order_v120', 'dp_layout_order_v121',
+    'pg_custom_v1', 'pg_imp_stage_v25', 'pg_imp_stage_v23',
+    'pg_theme', 'pg_logo_style', 'pg_sound_fx'
+  ];
+
+  function safeGetSavedProfileId() {
+    try { return String(localStorage.getItem(PROFILE_ID_LS_KEY) || ''); } catch (e) { return ''; }
+  }
+  function saveUserDataProfileId(pid) {
+    if (!pid) return;
+    try { localStorage.setItem(PROFILE_ID_LS_KEY, String(pid)); } catch (e) {}
+  }
+  function clearStaleUserDataLocalStorage() {
+    USER_DATA_RESET_LS_KEYS.forEach(k => {
+      try { localStorage.removeItem(k); } catch (e) {}
+    });
+  }
+  function reconcileUserDataProfileReset(uData) {
+    if (!uData || typeof uData !== 'object') return false;
+    const extPid = (typeof uData.profileId === 'string') ? uData.profileId.trim() : '';
+    if (!extPid) return false;
+    const savedPid = safeGetSavedProfileId();
+    const shouldReset = (!!savedPid && savedPid !== extPid) || (!savedPid && uData.freshReset === true);
+    if (shouldReset) {
+      clearStaleUserDataLocalStorage();
+      saveUserDataProfileId(extPid);
+      return true;
+    }
+    if (!savedPid) {
+      saveUserDataProfileId(extPid);
+    }
+    return false;
+  }
+  reconcileUserDataProfileReset(window.__EXT_USER_DATA__);
   if (IS_FILE_EPHEMERAL) {
     try {
       // 首次切换为纯 HTML 无状态模式时，先将旧存储中的历史记录迁移至独立 key，再清理除历史记录与存档外的所有本地残留
@@ -36,7 +75,7 @@
       [
         'pg_forge_v120', 'dp_user_data_v120', 'dp_user_data_v121', 'dp_tag_tree_mirror_v120', 'dp_tag_tree_mirror_v121',
         'dp_char_tree_mirror_v120', 'dp_char_tree_mirror_v121', 'dp_layout_order_v120', 'dp_layout_order_v121',
-        'pg_custom_v1', 'pg_imp_stage_v25', 'pg_imp_stage_v23', 'pg_theme', 'pg_logo_style',
+        'pg_custom_v1', 'pg_imp_stage_v25', 'pg_imp_stage_v23', 'pg_theme', 'pg_logo_style', 'pg_sound_fx',
         'pg_glass_pack', 'pg_glass_strength',
         'pg_tr_mem_v1', 'pg_ai_cfg_v2', 'pg_ai_cfg_v1', 'pg_token_usage_v1'
       ].forEach(k => { try { localStorage.removeItem(k); } catch (e) {} });
@@ -152,6 +191,7 @@
         return;
       }
       const s = document.createElement('script');
+      s.async = true;
       const isHttp = typeof location !== 'undefined' && /^https?:$/.test(location.protocol);
       const isLargeOfflineDb = cleanKey.indexOf('tags/_offline_db_/') === 0;
       s.src = (isHttp && !isLargeOfflineDb) ? (src + (src.indexOf('?') >= 0 ? '&' : '?') + '_t=' + Date.now()) : src;
@@ -238,9 +278,26 @@
     return Object.fromEntries(entries.slice(0, limit || 300));
   }
 
+  const OFFLINE_DB_MANIFEST = {
+    alias: { src: 'tags/_offline_db_/alias-loader.js', globalVar: '__EXT_ALIAS_MAP__' },
+    fullDict: { src: 'tags/_offline_db_/full-dict-loader.js', globalVar: '__EXT_FULL_DICT__' },
+    artist: { src: 'tags/_offline_db_/artist-loader.js', globalVar: '__EXT_ARTIST_DB__' },
+    cooc: { src: 'tags/_offline_db_/cooc-loader.js', globalVar: '__EXT_COOC_TOP25__' }
+  };
+
+  function runWhenIdle(fn, timeoutMs) {
+    if (typeof window !== 'undefined' && typeof window.requestIdleCallback === 'function') {
+      return window.requestIdleCallback(() => fn(), { timeout: timeoutMs || 1800 });
+    }
+    return setTimeout(fn, Math.min(timeoutMs || 600, 600));
+  }
+
   const engine = {
     mode: 'subfolder',
     serverBase: '',
+    coreDataReady: Array.isArray(window.__EXT_TAG_TREE__) && window.__EXT_TAG_TREE__.length > 0,
+    _offlineBgScheduled: false,
+    _offlineDbListeners: [],
     majors: [],
     charMajors: [],
     layoutOrder: null,
@@ -372,8 +429,63 @@
       }
     },
 
-    async bootExternalData() {
+    onOfflineDbLoaded(listener) {
+      if (typeof listener === 'function' && this._offlineDbListeners.indexOf(listener) < 0) {
+        this._offlineDbListeners.push(listener);
+      }
+    },
+
+    ensureOfflineDbLoaded(names, onDone) {
+      const list = Array.isArray(names) ? names : [names];
+      const jobs = list.map(name => {
+        const entry = OFFLINE_DB_MANIFEST[name];
+        if (!entry) return Promise.resolve(false);
+        if (window[entry.globalVar]) return Promise.resolve(true);
+        return loadExternalScript(entry.src).then(ok => {
+          const ready = !!(ok && window[entry.globalVar]);
+          if (ready) {
+            this._offlineDbListeners.forEach(fn => {
+              try { fn(name); } catch (e) {}
+            });
+          }
+          return ready;
+        });
+      });
+      const all = Promise.all(jobs).then(results => results.every(Boolean));
+      if (typeof onDone === 'function') {
+        all.then(ok => { try { onDone(ok); } catch (e) {} });
+      }
+      return all;
+    },
+
+    scheduleOfflineDbBackgroundLoad(onEachLoaded) {
+      if (typeof onEachLoaded === 'function') {
+        this.onOfflineDbLoaded(onEachLoaded);
+      }
+      if (this._offlineBgScheduled) return;
+      this._offlineBgScheduled = true;
       const isHttp = typeof location !== 'undefined' && /^https?:$/.test(location.protocol);
+      // 串行空闲加载 46MB 离线扩展词库，避免同时抢占主线程；HTTP 服务模式下推荐接口由 SQLite 托管，artist/cooc 仅回退时按需加载
+      const queue = isHttp ? ['alias', 'fullDict'] : ['alias', 'fullDict', 'artist', 'cooc'];
+      let idx = 0;
+      const step = () => {
+        if (idx >= queue.length) return;
+        const name = queue[idx++];
+        const entry = OFFLINE_DB_MANIFEST[name];
+        if (entry && window[entry.globalVar]) {
+          step();
+          return;
+        }
+        runWhenIdle(() => {
+          this.ensureOfflineDbLoaded(name).then(() => {
+            setTimeout(step, 350);
+          });
+        }, 1600);
+      };
+      setTimeout(step, 450);
+    },
+
+    async bootExternalData() {
       let loadedAny = false;
       const optLoad = (src, globalVar) => {
         if (window[globalVar]) return Promise.resolve(false);
@@ -382,27 +494,18 @@
           return ok;
         });
       };
+      // 第三级加载：仅加载首屏核心标签树、角色库、角色图片与轻量配置，不阻塞等待 46MB 离线扩展词库
       const tasks = [
         optLoad('tags/aux-loader.js', 'PG_MODELS'),
         optLoad('tags/tags-loader.js', '__EXT_TAG_TREE__'),
         optLoad('tags/_characters_/chars-loader.js', '__EXT_CHAR_TREE__'),
         optLoad('img/img-loader.js', '__EXT_CHAR_IMGS__'),
-        optLoad('tags/_offline_db_/alias-loader.js', '__EXT_ALIAS_MAP__'),
-        optLoad('tags/_offline_db_/full-dict-loader.js', '__EXT_FULL_DICT__'),
         optLoad('js/help-loader.js', '__DEFAULT_HELP_MD__'),
         optLoad('js/changelog-loader.js', '__DEFAULT_CHANGELOG_MD__'),
         optLoad('materials/materials-loader.js', '__EXT_MATERIALS__'),
         optLoad('libraries/libraries-loader.js', '__EXT_LIBRARIES_LOADED__'),
         optLoad('js/user-data-loader.js', '__EXT_USER_DATA__')
       ];
-      // 在本地 HTTP 服务模式下，cooc-loader.js (9.5MB) 由 SQLite 推荐接口或按需兜底加载接管，
-      // artist-loader.js (8.8MB) 由 HTML 外壳 <script async> 异步加载，不再在启动期重复强刷注入。
-      if (!isHttp) {
-        tasks.push(optLoad('tags/_offline_db_/cooc-loader.js', '__EXT_COOC_TOP25__'));
-        tasks.push(optLoad('tags/_offline_db_/artist-loader.js', '__EXT_ARTIST_DB__'));
-      } else if (!window.__EXT_ARTIST_DB__ && !findExistingScriptEl('tags/_offline_db_/artist-loader.js')) {
-        tasks.push(optLoad('tags/_offline_db_/artist-loader.js', '__EXT_ARTIST_DB__'));
-      }
       await Promise.all(tasks);
       if (!IS_FILE_EPHEMERAL) {
         if (!Array.isArray(window.__EXT_TAG_TREE__)) {
@@ -425,7 +528,11 @@
             if (ru.ok) {
               const uo = await ru.json();
               if (uo && typeof uo === 'object') {
+                const wasReset = reconcileUserDataProfileReset(uo);
                 window.__EXT_USER_DATA__ = uo;
+                if (wasReset) {
+                  this.handleExternalUserDataReset(uo);
+                }
                 loadedAny = true;
               }
             }
@@ -439,6 +546,7 @@
           }
         } catch (e) {}
       }
+      this.coreDataReady = true;
       if (loadedAny || !Array.isArray(this.majors) || !this.majors.length) {
         this.initSync();
       }
@@ -606,20 +714,22 @@
       }
 
       this.majors = baseTree;
-      if (!this.majors.some(m => m && m.id === 'negative')) {
-        this.majors.push({
-          id: 'negative',
-          name: '负面提示词',
-          icon: '⛔',
-          level: 1,
-          order: 99,
-          file: 'negative/negative.json',
-          subDir: 'negative',
-          updatedAt: new Date().toISOString(),
-          children: []
-        });
+      if (this.coreDataReady || this.majors.length > 0) {
+        if (!this.majors.some(m => m && m.id === 'negative')) {
+          this.majors.push({
+            id: 'negative',
+            name: '负面提示词',
+            icon: '⛔',
+            level: 1,
+            order: 99,
+            file: 'negative/negative.json',
+            subDir: 'negative',
+            updatedAt: new Date().toISOString(),
+            children: []
+          });
+        }
+        this.cleanupRedundantInTree();
       }
-      this.cleanupRedundantInTree();
       window.PG_TAGS = flattenTreeToPgTags(this.majors);
 
       let baseCharTree = Array.isArray(window.__EXT_CHAR_TREE__) ? cloneObj(window.__EXT_CHAR_TREE__) : [];
@@ -817,7 +927,8 @@
           '/* External Tag Library Loader (auto-synced with tags/<major>/<major>_<sub>.json) */\nwindow.__EXT_TAG_TREE_TS__ = ' + JSON.stringify(ts) + ';\nwindow.__EXT_TAG_TREE__ = ' + JSON.stringify(this.majors) + ';\n'
         );
         const manifest = {
-          version: '1.2',
+          schema: 'danbooru-prompt-external-tags-v2',
+          version: '1.3',
           type: 'tag_tree_manifest',
           updatedAt: ts,
           majors: this.majors.map((m, idx) => ({
@@ -826,7 +937,9 @@
             icon: m.icon || '📁',
             order: m.order || idx + 1,
             file: `${m.id}/${m.id}.json`,
-            subDir: m.id
+            subDir: m.id,
+            subCount: Array.isArray(m.children) ? m.children.length : 0,
+            tagCount: (m.children || []).reduce((s, c) => s + ((c.tags && c.tags.length) || 0), 0)
           }))
         };
         await this.writeTextViaDirHandle('tags/index.json', JSON.stringify(manifest, null, 2) + '\n');
@@ -921,19 +1034,19 @@
         }
         await this.writeTextViaDirHandle('tags/_characters_/index.json', JSON.stringify({
           app: 'Danbooru Prompt',
-          version: '1.2',
+          version: '1.3',
           type: 'character_tree_manifest',
           majors: manifestMajors
         }, null, 2) + '\n');
         await this.writeTextViaDirHandle('tags/_characters_/manifest.json', JSON.stringify({
           schema: 'danbooru-prompt-external-characters-v2',
-          version: '1.2',
+          version: '1.3',
           updatedAt: ts,
           majors: manifestV2Majors
         }, null, 2) + '\n');
         await this.writeTextViaDirHandle(
           'tags/_characters_/chars-loader.js',
-          '/* Danbooru Prompt V1.2 · 外部角色文件夹 (tags/_characters_/) 同步加载器 */\nwindow.__EXT_CHAR_TREE__ = ' + JSON.stringify(this.charMajors || []) + ';\n'
+          '/* Danbooru Prompt V1.3 · 外部角色文件夹 (tags/_characters_/) 同步加载器 */\nwindow.__EXT_CHAR_TREE__ = ' + JSON.stringify(this.charMajors || []) + ';\n'
         );
         return true;
       } catch (e) {
@@ -963,11 +1076,30 @@
       }
     },
 
+    handleExternalUserDataReset(freshData) {
+      const clean = (freshData && typeof freshData === 'object') ? cloneObj(freshData) : {};
+      clearStaleUserDataLocalStorage();
+      if (clean.profileId) saveUserDataProfileId(clean.profileId);
+      this.userData = clean;
+      window.__EXT_USER_DATA__ = clean;
+      if (clean.layoutOrder && typeof clean.layoutOrder === 'object') {
+        this.layoutOrder = cloneObj(clean.layoutOrder);
+      }
+      if (typeof window.__ON_USER_DATA_RESET__ === 'function') {
+        try { window.__ON_USER_DATA_RESET__(clean); } catch (e) {}
+      }
+    },
+
     async persistUserData(uData) {
       if (!uData || typeof uData !== 'object') return;
       if (IS_FILE_EPHEMERAL && !this.dirHandle) return { ok: false, mode: 'ephemeral' };
+      const curProfileId = (this.userData && typeof this.userData.profileId === 'string' && this.userData.profileId.trim())
+        || (window.__EXT_USER_DATA__ && typeof window.__EXT_USER_DATA__.profileId === 'string' && window.__EXT_USER_DATA__.profileId.trim())
+        || safeGetSavedProfileId();
       const payload = {
         ...uData,
+        ...(curProfileId ? { profileId: curProfileId } : {}),
+        freshReset: false,
         layoutOrder: this.layoutOrder,
         updatedAt: new Date().toISOString()
       };
@@ -994,6 +1126,18 @@
               body: JSON.stringify(payload)
             });
             if (r.ok) {
+              const j = await r.json().catch(() => null);
+              if (j && j.resetDetected && j.data) {
+                this.mode = 'server-fs';
+                this.serverBase = base;
+                this.handleExternalUserDataReset(j.data);
+                return { ok: false, resetDetected: true, mode: 'server-fs', data: j.data };
+              }
+              if (j && j.data && typeof j.data === 'object') {
+                this.userData = j.data;
+                window.__EXT_USER_DATA__ = j.data;
+                if (j.data.profileId) saveUserDataProfileId(j.data.profileId);
+              }
               this.mode = 'server-fs';
               this.serverBase = base;
               return { ok: true, mode: 'server-fs' };
@@ -1213,17 +1357,25 @@
             const d = await r.json();
             const uData = (d && d.data && typeof d.data === 'object') ? d.data : {};
             this.serverBase = base;
+            const resetDetected = reconcileUserDataProfileReset(uData);
+            if (resetDetected) {
+              this.handleExternalUserDataReset(uData);
+              return { ok: true, resetDetected: true, base, data: uData };
+            }
             this.userData = uData;
             window.__EXT_USER_DATA__ = uData;
-            return { ok: true, base, data: uData };
+            return { ok: true, resetDetected: false, base, data: uData };
           }
         } catch (e) {}
       }
-      return { ok: false, base: this.serverBase || '', data: this.userData || window.__EXT_USER_DATA__ || null };
+      return { ok: false, resetDetected: false, base: this.serverBase || '', data: this.userData || window.__EXT_USER_DATA__ || null };
     },
 
     async syncUserDataPatch(patchBuilder) {
       const live = await this.fetchLiveUserData();
+      if (live && live.resetDetected) {
+        return { ok: false, resetDetected: true, data: live.data };
+      }
       const baseData = (live && live.data && typeof live.data === 'object')
         ? cloneObj(live.data)
         : cloneObj(this.userData || window.__EXT_USER_DATA__ || {});
@@ -1231,6 +1383,11 @@
         ? patchBuilder(baseData)
         : { ...baseData, ...(patchBuilder || {}) };
       if (!merged || typeof merged !== 'object') return { ok: false };
+      const curPid = (baseData && typeof baseData.profileId === 'string' && baseData.profileId.trim())
+        || (merged.profileId && String(merged.profileId).trim())
+        || safeGetSavedProfileId();
+      if (curPid) merged.profileId = curPid;
+      merged.freshReset = false;
       merged.updatedAt = new Date().toISOString();
       delete merged.undoStack;
       delete merged.redoStack;
@@ -1243,7 +1400,7 @@
       if (this.dirHandle) {
         try {
           await this.writeTextViaDirHandle('user-data.json', JSON.stringify(merged, null, 2) + '\n');
-          await this.writeTextViaDirHandle('js/user-data-loader.js', '/* Danbooru Prompt V1.2 · 用户操作数据外置加载器 */\nwindow.__EXT_USER_DATA__ = ' + JSON.stringify(merged) + ';\n');
+          await this.writeTextViaDirHandle('js/user-data-loader.js', '/* Danbooru Prompt V1.3 · 用户操作数据外置加载器 */\nwindow.__EXT_USER_DATA__ = ' + JSON.stringify(merged) + ';\n');
         } catch (e) {}
       }
       const candidates = this.getServerBases();
@@ -1256,11 +1413,17 @@
           });
           if (r.ok) {
             const j = await r.json().catch(() => null);
+            if (j && j.resetDetected && j.data) {
+              this.serverBase = base;
+              this.handleExternalUserDataReset(j.data);
+              return { ok: false, resetDetected: true, mode: 'server-fs', base, data: j.data };
+            }
             const saved = (j && j.data && typeof j.data === 'object') ? j.data : merged;
             this.serverBase = base;
             if (IS_FILE_EPHEMERAL) this.mode = 'server-sync';
             this.userData = saved;
             window.__EXT_USER_DATA__ = saved;
+            if (saved.profileId) saveUserDataProfileId(saved.profileId);
             return { ok: true, mode: 'server-fs', base, data: saved };
           }
         } catch (e) {}
@@ -1274,7 +1437,7 @@
         if (live && live.ok) {
           this.mode = 'server-sync';
           this.serverBase = live.base;
-          return { ok: true, mode: 'ephemeral-server', base: live.base, userData: live.data };
+          return { ok: true, mode: 'ephemeral-server', base: live.base, userData: live.data, resetDetected: !!live.resetDetected };
         }
         return { ok: false, mode: 'ephemeral' };
       }
@@ -1338,16 +1501,23 @@
                   }
                 }
               } catch (e3) {}
+              let resetDetected = false;
               try {
                 const ru = await fetch(base + '/api/userdata', { cache: 'no-store' });
                 if (ru.ok) {
                   const du = await ru.json();
                   if (du && du.ok && du.data) {
-                    this.userData = du.data;
+                    resetDetected = reconcileUserDataProfileReset(du.data);
+                    if (resetDetected) {
+                      this.handleExternalUserDataReset(du.data);
+                    } else {
+                      this.userData = du.data;
+                      window.__EXT_USER_DATA__ = du.data;
+                    }
                   }
                 }
               } catch (e4) {}
-              return { ok: true, mode: 'server-fs', base };
+              return { ok: true, mode: 'server-fs', base, resetDetected };
             }
           }
         } catch (e) { /* try next */ }

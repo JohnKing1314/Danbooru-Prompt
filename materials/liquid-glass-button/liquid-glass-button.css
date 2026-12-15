@@ -1,0 +1,992 @@
+/* ==========================================================================
+   Danbooru Prompt · Liquid Glass Button Unified Base (液态玻璃按钮统一底座)
+   Inspired by LeiBox / liquid-glass (MIT):
+   - Ultra-clear optical center that blends seamlessly into Dark & Light themes
+   - Single shared CSS + damped-spring physics core for any button via [data-lg-btn]
+   - Covers topbar, toolbar, and all toolbar modal buttons (static & dynamic)
+   ========================================================================== */
+
+:where([data-lg-btn]) {
+  --lg-tx: 0px;
+  --lg-ty: 0px;
+  --lg-sx: 1;
+  --lg-sy: 1;
+  --lg-px: 50%;
+  --lg-py: 35%;
+  --lg-light-mix: 0;
+  --lg-press: 0;
+  --lg-glow: 0;
+  --lg-radius: 9999px;
+
+  /* Default clear glass tokens (Dark theme: crystal clear center blending into dark navy) */
+  --lg-bg-top: rgba(255, 255, 255, 0.068);
+  --lg-bg-mid: rgba(148, 197, 255, 0.018);
+  --lg-bg-bot: rgba(186, 224, 255, 0.042);
+  --lg-ink: #edf4ff;
+  --lg-text-shadow: 0 1px 2px rgba(2, 6, 23, 0.28);
+  --lg-border-hi: rgba(214, 236, 255, 0.34);
+  --lg-border-mid: rgba(148, 197, 255, 0.11);
+  --lg-border-lo: rgba(186, 230, 255, 0.20);
+  --lg-inner-rim: rgba(2, 8, 23, 0.24);
+  --lg-caustic: rgba(186, 230, 255, 0.13);
+  --lg-shadow-near: rgba(2, 6, 23, 0.24);
+  --lg-shadow-far: rgba(2, 6, 23, 0.18);
+  --lg-spec-rest: 0.015;
+  --lg-dome-top: 0.11;
+
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  isolation: isolate;
+  overflow: hidden;
+  border: none !important;
+  border-radius: var(--lg-radius) !important;
+  color: var(--lg-ink) !important;
+  text-shadow: var(--lg-text-shadow);
+  font-weight: 600;
+  letter-spacing: 0.01em;
+  line-height: 1.2;
+  white-space: nowrap;
+  cursor: pointer;
+  user-select: none;
+  -webkit-user-select: none;
+  touch-action: manipulation;
+
+  /* Ultra-clean crystal glass body + pointer-tracked specular pulse */
+  background:
+    radial-gradient(
+      110% 95% at var(--lg-px) var(--lg-py),
+      rgba(255, 255, 255, calc(var(--lg-spec-rest) + var(--lg-light-mix) * 0.14 + var(--lg-glow) * 0.26)) 0%,
+      rgba(255, 255, 255, 0) 60%
+    ),
+    linear-gradient(
+      180deg,
+      var(--lg-bg-top) 0%,
+      var(--lg-bg-mid) 48%,
+      var(--lg-bg-bot) 100%
+    ) !important;
+
+  -webkit-backdrop-filter: blur(10px) saturate(145%);
+  backdrop-filter: blur(10px) saturate(145%);
+
+  /* Subtle top specular lip + warm/cool caustic + soft ambient elevation */
+  box-shadow:
+    inset 0 1px 0 0 rgba(255, 255, 255, calc(0.20 + var(--lg-light-mix) * 0.22)),
+    inset 0 -1px 1.5px 0 var(--lg-caustic),
+    inset 0 0 0 1px var(--lg-inner-rim),
+    0 2px 5px var(--lg-shadow-near),
+    0 calc(5px + var(--lg-press) * 5px) calc(14px + var(--lg-press) * 8px) var(--lg-shadow-far) !important;
+
+  transform: translate3d(var(--lg-tx), var(--lg-ty), 0) scale(var(--lg-sx), var(--lg-sy)) !important;
+  will-change: transform;
+  transition:
+    color 180ms ease,
+    filter 180ms ease,
+    box-shadow 220ms cubic-bezier(0.22, 1, 0.36, 1) !important;
+}
+
+/* Razor-thin top specular dome reflection (no milky haze across button center) */
+:where([data-lg-btn])::before {
+  content: "";
+  position: absolute;
+  inset: 1px 4px auto 4px;
+  height: 44%;
+  border-radius: calc(var(--lg-radius) - 1px) calc(var(--lg-radius) - 1px) 50% 50% / 999px 999px 36% 36%;
+  background: linear-gradient(
+    180deg,
+    rgba(255, 255, 255, calc(var(--lg-dome-top) + var(--lg-light-mix) * 0.10)) 0%,
+    rgba(255, 255, 255, 0) 58%
+  );
+  pointer-events: none;
+  z-index: 0;
+}
+
+/* Fresnel bowed bezel rim highlight + pointer-following rim shine */
+:where([data-lg-btn])::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  padding: 1.15px;
+  background:
+    radial-gradient(
+      88% 125% at var(--lg-px) var(--lg-py),
+      rgba(255, 255, 255, calc(0.22 + var(--lg-light-mix) * 0.48 + var(--lg-glow) * 0.36)) 0%,
+      rgba(255, 255, 255, 0) 64%
+    ),
+    linear-gradient(
+      148deg,
+      var(--lg-border-hi) 0%,
+      var(--lg-border-mid) 36%,
+      var(--lg-border-mid) 68%,
+      var(--lg-border-lo) 100%
+    );
+  -webkit-mask:
+    linear-gradient(#fff 0 0) content-box,
+    linear-gradient(#fff 0 0);
+  -webkit-mask-composite: xor;
+  mask:
+    linear-gradient(#fff 0 0) content-box,
+    linear-gradient(#fff 0 0);
+  mask-composite: exclude;
+  pointer-events: none;
+  z-index: 2;
+}
+
+[data-lg-btn] > :not(input[type="file"]) {
+  position: relative;
+  z-index: 1;
+}
+
+[data-lg-btn] > input[type="file"] {
+  z-index: 3;
+}
+
+[data-lg-btn]:hover {
+  filter: brightness(1.06) saturate(1.05) !important;
+}
+
+[data-lg-btn]:active {
+  filter: brightness(1.10) saturate(1.08) !important;
+}
+
+[data-lg-btn]:focus-visible {
+  outline: 2px solid rgba(56, 189, 248, 0.85);
+  outline-offset: 2px;
+}
+
+[data-lg-btn]:disabled,
+[data-lg-btn][aria-disabled="true"] {
+  opacity: 0.46 !important;
+  cursor: not-allowed !important;
+  filter: grayscale(0.22) !important;
+}
+
+/* ==================== Size Variants ==================== */
+[data-lg-btn][data-lg-size="sm"] {
+  min-height: 29px;
+  padding: 4px 11px !important;
+  font-size: 12px !important;
+}
+
+[data-lg-btn][data-lg-size="md"] {
+  min-height: 36px;
+  padding: 7px 15px !important;
+  font-size: 13px !important;
+}
+
+[data-lg-btn][data-lg-size="lg"] {
+  min-height: 46px;
+  padding: 10px 22px !important;
+  font-size: 14px !important;
+}
+
+[data-lg-btn][data-lg-size="xl"] {
+  min-height: 58px;
+  padding: 14px 28px !important;
+  font-size: 16px !important;
+}
+
+/* ==================== Shape Variants ==================== */
+[data-lg-btn][data-lg-shape="rounded"] {
+  --lg-radius: 12px;
+}
+
+/* ==================== Light Theme Clear Glass (Airy Crystal Blending into Glacial Light) ==================== */
+:root[data-theme="light"] [data-lg-btn="clear"],
+:root[data-theme="light"] [data-lg-btn][data-lg-material="clear"] {
+  --lg-bg-top: rgba(255, 255, 255, 0.56);
+  --lg-bg-mid: rgba(235, 245, 255, 0.20);
+  --lg-bg-bot: rgba(255, 248, 242, 0.34);
+  --lg-ink: #0f172a;
+  --lg-text-shadow: 0 1px 0 rgba(255, 255, 255, 0.72);
+  --lg-border-hi: rgba(255, 255, 255, 0.94);
+  --lg-border-mid: rgba(15, 38, 68, 0.11);
+  --lg-border-lo: rgba(255, 255, 255, 0.78);
+  --lg-inner-rim: rgba(15, 38, 68, 0.06);
+  --lg-caustic: rgba(255, 236, 222, 0.45);
+  --lg-shadow-near: rgba(15, 38, 68, 0.07);
+  --lg-shadow-far: rgba(15, 38, 68, 0.08);
+  --lg-spec-rest: 0.03;
+  --lg-dome-top: 0.38;
+}
+
+/* ==================== Active Tab / Selected Pill State ==================== */
+[data-lg-btn].active,
+[data-lg-btn].on {
+  --lg-bg-top: rgba(56, 189, 248, 0.28);
+  --lg-bg-mid: rgba(14, 165, 233, 0.16);
+  --lg-bg-bot: rgba(45, 212, 191, 0.22);
+  --lg-border-hi: rgba(125, 211, 252, 0.78);
+  --lg-border-mid: rgba(56, 189, 248, 0.36);
+  --lg-border-lo: rgba(94, 234, 212, 0.56);
+  --lg-ink: #ffffff;
+}
+
+:root[data-theme="light"] [data-lg-btn].active,
+:root[data-theme="light"] [data-lg-btn].on {
+  --lg-bg-top: rgba(2, 132, 199, 0.18);
+  --lg-bg-mid: rgba(14, 165, 233, 0.10);
+  --lg-bg-bot: rgba(13, 148, 136, 0.14);
+  --lg-border-hi: rgba(2, 132, 199, 0.52);
+  --lg-border-mid: rgba(2, 132, 199, 0.24);
+  --lg-border-lo: rgba(13, 148, 136, 0.36);
+  --lg-ink: #0369a1;
+  --lg-text-shadow: 0 1px 0 rgba(255, 255, 255, 0.75);
+}
+
+/* ==================== Tinted Liquid Glass Material Presets ==================== */
+[data-lg-btn="tinted"],
+[data-lg-btn][data-lg-material="tinted"] {
+  --lg-ink: #ffffff;
+  --lg-text-shadow: 0 1px 2px rgba(2, 6, 23, 0.32);
+  --lg-border-hi: rgba(255, 255, 255, 0.68);
+  --lg-border-mid: rgba(255, 255, 255, 0.20);
+  --lg-border-lo: rgba(255, 240, 228, 0.38);
+  --lg-inner-rim: rgba(15, 23, 42, 0.16);
+  --lg-caustic: rgba(255, 238, 224, 0.26);
+  --lg-spec-rest: 0.05;
+  --lg-dome-top: 0.24;
+}
+
+/* Indigo / Primary Violet-Blue */
+[data-lg-btn][data-lg-tone="indigo"] {
+  --lg-bg-top: rgba(118, 126, 248, 0.76);
+  --lg-bg-mid: rgba(99, 102, 241, 0.64);
+  --lg-bg-bot: rgba(124, 77, 230, 0.78);
+  --lg-shadow-near: rgba(79, 70, 229, 0.22);
+  --lg-shadow-far: rgba(67, 56, 202, 0.28);
+}
+
+/* Amber / Warm Coral */
+[data-lg-btn][data-lg-tone="amber"] {
+  --lg-bg-top: rgba(251, 178, 52, 0.78);
+  --lg-bg-mid: rgba(245, 134, 24, 0.66);
+  --lg-bg-bot: rgba(234, 88, 12, 0.78);
+  --lg-shadow-near: rgba(217, 119, 6, 0.22);
+  --lg-shadow-far: rgba(194, 65, 12, 0.28);
+}
+
+/* Rose / Crimson Pink */
+[data-lg-btn][data-lg-tone="rose"] {
+  --lg-bg-top: rgba(248, 104, 152, 0.78);
+  --lg-bg-mid: rgba(244, 63, 94, 0.66);
+  --lg-bg-bot: rgba(219, 39, 119, 0.78);
+  --lg-shadow-near: rgba(225, 29, 72, 0.22);
+  --lg-shadow-far: rgba(190, 24, 93, 0.28);
+}
+
+/* Sky / Glacial Primary Cyan-Blue */
+[data-lg-btn][data-lg-tone="sky"] {
+  --lg-bg-top: rgba(56, 189, 248, 0.78);
+  --lg-bg-mid: rgba(14, 165, 233, 0.66);
+  --lg-bg-bot: rgba(2, 132, 199, 0.80);
+  --lg-shadow-near: rgba(2, 132, 199, 0.22);
+  --lg-shadow-far: rgba(3, 105, 161, 0.28);
+}
+
+/* Emerald / Mint Jade */
+[data-lg-btn][data-lg-tone="emerald"] {
+  --lg-bg-top: rgba(52, 211, 153, 0.76);
+  --lg-bg-mid: rgba(16, 185, 129, 0.64);
+  --lg-bg-bot: rgba(5, 150, 105, 0.78);
+  --lg-shadow-near: rgba(5, 150, 105, 0.22);
+  --lg-shadow-far: rgba(4, 120, 87, 0.28);
+}
+
+/* Violet / Download Accent */
+[data-lg-btn][data-lg-tone="violet"] {
+  --lg-bg-top: rgba(156, 130, 255, 0.78);
+  --lg-bg-mid: rgba(124, 92, 255, 0.66);
+  --lg-bg-bot: rgba(109, 40, 217, 0.78);
+  --lg-shadow-near: rgba(109, 40, 217, 0.22);
+  --lg-shadow-far: rgba(91, 33, 182, 0.28);
+}
+
+/* Slate / Neutral Tinted */
+[data-lg-btn][data-lg-tone="slate"] {
+  --lg-bg-top: rgba(124, 142, 168, 0.70);
+  --lg-bg-mid: rgba(100, 116, 139, 0.58);
+  --lg-bg-bot: rgba(71, 85, 105, 0.72);
+  --lg-shadow-near: rgba(30, 41, 59, 0.20);
+  --lg-shadow-far: rgba(15, 23, 42, 0.26);
+}
+
+/* Light theme tinted shadow refinement */
+:root[data-theme="light"] [data-lg-btn="tinted"],
+:root[data-theme="light"] [data-lg-btn][data-lg-material="tinted"] {
+  --lg-inner-rim: rgba(15, 23, 42, 0.10);
+  --lg-border-hi: rgba(255, 255, 255, 0.84);
+  --lg-border-lo: rgba(255, 255, 255, 0.48);
+}
+
+/* ==================== Topbar & Toolbar Unified Liquid Glass Adaptation ==================== */
+html .topbar [data-lg-btn].dp-nav-pill,
+html .topbar [data-lg-btn].dp-nav-icon-btn,
+html .topbar #btnSettings[data-lg-btn].dp-nav-icon-btn,
+html .topbar [data-lg-btn].mobile-nav-btn {
+  --lg-radius: 9999px;
+  border: none !important;
+  border-radius: 9999px !important;
+  color: var(--lg-ink) !important;
+  text-shadow: var(--lg-text-shadow);
+  background:
+    radial-gradient(
+      110% 95% at var(--lg-px) var(--lg-py),
+      rgba(255, 255, 255, calc(var(--lg-spec-rest) + var(--lg-light-mix) * 0.14 + var(--lg-glow) * 0.26)) 0%,
+      rgba(255, 255, 255, 0) 60%
+    ),
+    linear-gradient(
+      180deg,
+      var(--lg-bg-top) 0%,
+      var(--lg-bg-mid) 48%,
+      var(--lg-bg-bot) 100%
+    ) !important;
+  -webkit-backdrop-filter: blur(10px) saturate(145%) !important;
+  backdrop-filter: blur(10px) saturate(145%) !important;
+  box-shadow:
+    inset 0 1px 0 0 rgba(255, 255, 255, calc(0.20 + var(--lg-light-mix) * 0.22)),
+    inset 0 -1px 1.5px 0 var(--lg-caustic),
+    inset 0 0 0 1px var(--lg-inner-rim),
+    0 2px 5px var(--lg-shadow-near),
+    0 calc(5px + var(--lg-press) * 5px) calc(14px + var(--lg-press) * 8px) var(--lg-shadow-far) !important;
+  transform: translate3d(var(--lg-tx), var(--lg-ty), 0) scale(var(--lg-sx), var(--lg-sy)) !important;
+  transition:
+    color 180ms ease,
+    filter 180ms ease,
+    box-shadow 220ms cubic-bezier(0.22, 1, 0.36, 1) !important;
+}
+
+html .topbar [data-lg-btn].dp-nav-pill {
+  height: 34px !important;
+  padding: 4px 12px 4px 6px !important;
+  gap: 6px !important;
+  font-size: 12.5px !important;
+}
+
+html .topbar .topbar-right [data-lg-btn].dp-nav-pill {
+  height: 35px !important;
+}
+
+html .topbar [data-lg-btn].dp-nav-icon-btn,
+html .topbar #btnSettings[data-lg-btn].dp-nav-icon-btn {
+  width: 35px !important;
+  min-width: 35px !important;
+  flex: 0 0 35px !important;
+  height: 35px !important;
+  padding: 0 !important;
+}
+
+html .topbar [data-lg-btn].dp-nav-pill .dp-btn-ico,
+html .topbar [data-lg-btn].dp-nav-icon-btn .dp-btn-ico {
+  border-radius: 9999px !important;
+}
+
+html .topbar [data-lg-btn].dp-nav-pill:hover,
+html .topbar [data-lg-btn].dp-nav-icon-btn:hover,
+html .topbar #btnSettings[data-lg-btn].dp-nav-icon-btn:hover,
+html .topbar [data-lg-btn].mobile-nav-btn:hover,
+html[data-theme="light"] .topbar [data-lg-btn].dp-nav-pill:hover,
+html[data-theme="light"] .topbar [data-lg-btn].dp-nav-icon-btn:hover,
+html[data-theme="light"] .topbar #btnSettings[data-lg-btn].dp-nav-icon-btn:hover,
+html[data-theme="light"] .topbar [data-lg-btn].mobile-nav-btn:hover {
+  transform: translate3d(var(--lg-tx), var(--lg-ty), 0) scale(var(--lg-sx), var(--lg-sy)) !important;
+  border: none !important;
+  color: var(--lg-ink) !important;
+  background:
+    radial-gradient(
+      110% 95% at var(--lg-px) var(--lg-py),
+      rgba(255, 255, 255, calc(var(--lg-spec-rest) + var(--lg-light-mix) * 0.16 + var(--lg-glow) * 0.28)) 0%,
+      rgba(255, 255, 255, 0) 62%
+    ),
+    linear-gradient(
+      180deg,
+      var(--lg-bg-top) 0%,
+      var(--lg-bg-mid) 48%,
+      var(--lg-bg-bot) 100%
+    ) !important;
+  box-shadow:
+    inset 0 1px 0 0 rgba(255, 255, 255, calc(0.28 + var(--lg-light-mix) * 0.24)),
+    inset 0 -1px 1.5px 0 var(--lg-caustic),
+    inset 0 0 0 1px var(--lg-inner-rim),
+    0 3px 8px var(--lg-shadow-near),
+    0 calc(6px + var(--lg-press) * 5px) calc(16px + var(--lg-press) * 8px) color-mix(in srgb, var(--pill-border, var(--lg-shadow-far)) 38%, var(--lg-shadow-far)) !important;
+}
+
+html .topbar [data-lg-btn].dp-nav-pill:active,
+html .topbar [data-lg-btn].dp-nav-icon-btn:active,
+html .topbar #btnSettings[data-lg-btn].dp-nav-icon-btn:active,
+html .topbar [data-lg-btn].mobile-nav-btn:active,
+html[data-theme="light"] .topbar [data-lg-btn].dp-nav-pill:active,
+html[data-theme="light"] .topbar [data-lg-btn].dp-nav-icon-btn:active,
+html[data-theme="light"] .topbar #btnSettings[data-lg-btn].dp-nav-icon-btn:active,
+html[data-theme="light"] .topbar [data-lg-btn].mobile-nav-btn:active {
+  transform: translate3d(var(--lg-tx), var(--lg-ty), 0) scale(var(--lg-sx), var(--lg-sy)) !important;
+}
+
+html[data-theme="light"] .topbar [data-lg-btn].dp-nav-pill,
+html[data-theme="light"] .topbar [data-lg-btn].dp-nav-icon-btn,
+html[data-theme="light"] .topbar #btnSettings[data-lg-btn].dp-nav-icon-btn,
+html[data-theme="light"] .topbar [data-lg-btn].mobile-nav-btn {
+  --lg-bg-top: rgba(255, 255, 255, 0.56);
+  --lg-bg-mid: rgba(235, 245, 255, 0.20);
+  --lg-bg-bot: rgba(255, 248, 242, 0.34);
+  --lg-ink: #0f172a;
+  --lg-text-shadow: 0 1px 0 rgba(255, 255, 255, 0.72);
+  --lg-border-hi: rgba(255, 255, 255, 0.94);
+  --lg-border-mid: rgba(15, 38, 68, 0.11);
+  --lg-border-lo: rgba(255, 255, 255, 0.78);
+  --lg-inner-rim: rgba(15, 38, 68, 0.06);
+  --lg-caustic: rgba(255, 236, 222, 0.45);
+  --lg-shadow-near: rgba(15, 38, 68, 0.07);
+  --lg-shadow-far: rgba(15, 38, 68, 0.08);
+  --lg-spec-rest: 0.03;
+  --lg-dome-top: 0.38;
+}
+
+.topbar .logo-subbar.topbar-actions {
+  gap: 8px;
+  padding-top: 8px;
+}
+
+/* ==================== Toolbar Modal Internal Buttons Adaptation ==================== */
+html .modal-card [data-lg-btn],
+html[data-theme="light"] .modal-card [data-lg-btn] {
+  border: none !important;
+  border-radius: var(--lg-radius) !important;
+  color: var(--lg-ink) !important;
+  text-shadow: var(--lg-text-shadow);
+  background:
+    radial-gradient(
+      110% 95% at var(--lg-px) var(--lg-py),
+      rgba(255, 255, 255, calc(var(--lg-spec-rest) + var(--lg-light-mix) * 0.14 + var(--lg-glow) * 0.26)) 0%,
+      rgba(255, 255, 255, 0) 60%
+    ),
+    linear-gradient(
+      180deg,
+      var(--lg-bg-top) 0%,
+      var(--lg-bg-mid) 48%,
+      var(--lg-bg-bot) 100%
+    ) !important;
+  box-shadow:
+    inset 0 1px 0 0 rgba(255, 255, 255, calc(0.20 + var(--lg-light-mix) * 0.22)),
+    inset 0 -1px 1.5px 0 var(--lg-caustic),
+    inset 0 0 0 1px var(--lg-inner-rim),
+    0 2px 5px var(--lg-shadow-near),
+    0 calc(5px + var(--lg-press) * 5px) calc(14px + var(--lg-press) * 8px) var(--lg-shadow-far) !important;
+  transform: translate3d(var(--lg-tx), var(--lg-ty), 0) scale(var(--lg-sx), var(--lg-sy)) !important;
+  transition:
+    color 180ms ease,
+    filter 180ms ease,
+    box-shadow 220ms cubic-bezier(0.22, 1, 0.36, 1) !important;
+}
+
+html .modal-card [data-lg-btn]:hover,
+html .modal-card [data-lg-btn]:active,
+html[data-theme="light"] .modal-card [data-lg-btn]:hover,
+html[data-theme="light"] .modal-card [data-lg-btn]:active {
+  transform: translate3d(var(--lg-tx), var(--lg-ty), 0) scale(var(--lg-sx), var(--lg-sy)) !important;
+  border: none !important;
+  color: var(--lg-ink) !important;
+}
+
+/* Modal header close button: clean circular crystal orb */
+html .modal-card header button.icon.close[data-lg-btn],
+html[data-theme="light"] .modal-card header button.icon.close[data-lg-btn] {
+  width: 32px !important;
+  height: 32px !important;
+  min-width: 32px !important;
+  min-height: 32px !important;
+  padding: 0 !important;
+  flex: 0 0 32px !important;
+  font-size: 16px !important;
+  line-height: 1 !important;
+}
+
+/* Modal standard ghost / primary buttons: unified height & vertical centering */
+html .modal-card button.ghost[data-lg-btn]:not(.mini):not(.gt-swap-btn),
+html .modal-card button.primary[data-lg-btn]:not(.mini),
+html[data-theme="light"] .modal-card button.ghost[data-lg-btn]:not(.mini):not(.gt-swap-btn),
+html[data-theme="light"] .modal-card button.primary[data-lg-btn]:not(.mini) {
+  min-height: 35px;
+  padding: 7px 14px !important;
+  line-height: 1.2 !important;
+}
+
+/* Modal danger buttons: rose tinted glass with crisp contrast (beats glass-theme light/hover overrides) */
+html .modal-card button.danger[data-lg-btn="tinted"],
+html .modal-card button.ghost.danger[data-lg-btn="tinted"],
+html .modal-card button.mini.danger[data-lg-btn="tinted"],
+html .modal-card button.ghost.danger[data-lg-btn="tinted"]:hover,
+html .modal-card button.mini.danger[data-lg-btn="tinted"]:hover,
+:root[data-theme="light"] .modal-card button.danger[data-lg-btn="tinted"],
+:root[data-theme="light"] .modal-card button.ghost.danger[data-lg-btn="tinted"],
+:root[data-theme="light"] .modal-card button.mini.danger[data-lg-btn="tinted"],
+:root[data-theme="light"] .modal-card button.ghost.danger[data-lg-btn="tinted"]:hover,
+:root[data-theme="light"] .modal-card button.mini.danger[data-lg-btn="tinted"]:hover {
+  color: #ffffff !important;
+  text-shadow: 0 1px 2px rgba(2, 6, 23, 0.34) !important;
+}
+
+/* Modal active tab buttons (beats glass-theme .active overrides) */
+:root .modal-card .tabs button.active[data-lg-btn],
+:root .modal-card .pcat.active[data-lg-btn],
+:root .modal-card .rs-top-btn.active[data-lg-btn],
+:root .modal-card .gt-lang-tab.active[data-lg-btn],
+:root[data-theme="light"] .modal-card .tabs button.active[data-lg-btn],
+:root[data-theme="light"] .modal-card .pcat.active[data-lg-btn],
+:root[data-theme="light"] .modal-card .rs-top-btn.active[data-lg-btn],
+:root[data-theme="light"] .modal-card .gt-lang-tab.active[data-lg-btn] {
+  color: var(--lg-ink) !important;
+  border: none !important;
+}
+
+/* Modal mini buttons: keep compact padding and never force height overflow */
+html .modal-card button.mini[data-lg-btn],
+html[data-theme="light"] .modal-card button.mini[data-lg-btn] {
+  min-height: 28px;
+  padding: 4px 10px !important;
+  font-size: 12px !important;
+  line-height: 1.2 !important;
+}
+
+/* Modal tab & swap buttons */
+html .modal-card .gt-lang-tab[data-lg-btn],
+html .modal-card .rs-top-btn[data-lg-btn],
+html .modal-card .pcat[data-lg-btn] {
+  min-height: 31px;
+  padding: 5px 12px !important;
+  font-size: 12.5px !important;
+}
+
+html .modal-card .gt-swap-btn[data-lg-btn] {
+  width: 34px !important;
+  height: 34px !important;
+  min-width: 34px !important;
+  padding: 0 !important;
+}
+
+/* ==================== Parse Modal Footer Alignment Bug Fix ==================== */
+.modal-card footer {
+  flex-wrap: wrap;
+  align-items: center;
+}
+
+.modal-card footer button[data-lg-btn] {
+  flex-shrink: 0;
+  white-space: nowrap;
+}
+
+#modalParse footer.parse-modal-footer {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: space-between !important;
+  flex-wrap: wrap !important;
+  gap: 10px 14px !important;
+}
+
+#modalParse #parseFootHint {
+  flex: 1 1 220px;
+  min-width: 0;
+  margin-right: 0 !important;
+  line-height: 1.45;
+}
+
+#modalParse .parse-foot-actions {
+  display: inline-flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 8px;
+  flex-wrap: nowrap;
+  flex-shrink: 0;
+  margin-left: auto;
+}
+
+#modalParse .parse-foot-actions > button {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  height: 36px !important;
+  min-height: 36px !important;
+  padding: 0 14px !important;
+  line-height: 1 !important;
+  flex-shrink: 0 !important;
+  white-space: nowrap !important;
+}
+
+/* ==================== Tomato Pilot Layout Fine-Tuning ==================== */
+#modalTomato .tomato-button-group {
+  gap: 10px;
+  padding: 4px 2px;
+}
+
+#modalTomato .tomato-image-actions {
+  gap: 7px;
+  padding-top: 2px;
+}
+
+/* ==================== Bottom Operation Info (Toast) Liquid Glass Surface ==================== */
+/* Shares the exact --lg-* optical architecture & spring physics core as toolbar buttons,
+ * tuned with higher frost readability, glowing glacial Fresnel bevel, and buoyant entrance. */
+.toast[data-lg-surface="toast"] {
+  --lg-tx: 0px;
+  --lg-ty: 16px;
+  --lg-sx: 0.94;
+  --lg-sy: 0.94;
+  --lg-px: 50%;
+  --lg-py: 26%;
+  --lg-light-mix: 0;
+  --lg-press: 0;
+  --lg-glow: 0;
+  --lg-radius: 22px;
+
+  /* Smoked crystal glass tuned for legibility over dense tag grids (Dark theme) */
+  --lg-bg-top: rgba(34, 52, 88, 0.74);
+  --lg-bg-mid: rgba(15, 25, 46, 0.58);
+  --lg-bg-bot: rgba(22, 38, 68, 0.70);
+  --lg-ink: #f1f7ff;
+  --lg-text-shadow: 0 1px 2px rgba(2, 6, 23, 0.42);
+  --lg-border-hi: rgba(208, 238, 255, 0.54);
+  --lg-border-mid: rgba(125, 211, 252, 0.18);
+  --lg-border-lo: rgba(165, 235, 255, 0.34);
+  --lg-inner-rim: rgba(2, 8, 23, 0.34);
+  --lg-caustic: rgba(125, 211, 252, 0.22);
+  --lg-shadow-near: rgba(2, 6, 23, 0.32);
+  --lg-shadow-far: rgba(2, 8, 26, 0.36);
+  --lg-spec-rest: 0.04;
+  --lg-dome-top: 0.16;
+
+  position: fixed !important;
+  left: 50% !important;
+  bottom: 30px !important;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  max-width: min(90vw, 560px);
+  padding: 10px 20px !important;
+  isolation: isolate;
+  overflow: hidden;
+  border: none !important;
+  border-radius: var(--lg-radius) !important;
+  color: var(--lg-ink) !important;
+  text-shadow: var(--lg-text-shadow);
+  font-size: 13px !important;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+  line-height: 1.4;
+  text-align: center;
+  white-space: normal;
+  pointer-events: none !important;
+  user-select: none;
+
+  background:
+    radial-gradient(
+      95% 115% at var(--lg-px) var(--lg-py),
+      rgba(255, 255, 255, calc(var(--lg-spec-rest) + var(--lg-light-mix) * 0.16 + var(--lg-glow) * 0.24)) 0%,
+      rgba(186, 230, 255, 0) 62%
+    ),
+    linear-gradient(
+      180deg,
+      var(--lg-bg-top) 0%,
+      var(--lg-bg-mid) 50%,
+      var(--lg-bg-bot) 100%
+    ) !important;
+
+  -webkit-backdrop-filter: blur(18px) saturate(165%) !important;
+  backdrop-filter: blur(18px) saturate(165%) !important;
+
+  box-shadow:
+    inset 0 1px 0 0 rgba(255, 255, 255, calc(0.24 + var(--lg-light-mix) * 0.22 + var(--lg-glow) * 0.18)),
+    inset 0 -1.5px 2px 0 var(--lg-caustic),
+    inset 0 0 0 1px var(--lg-inner-rim),
+    0 4px 12px var(--lg-shadow-near),
+    0 14px 34px var(--lg-shadow-far) !important;
+
+  opacity: 0;
+  visibility: hidden;
+  transform: translate3d(calc(-50% + var(--lg-tx)), var(--lg-ty), 0) scale(var(--lg-sx), var(--lg-sy)) !important;
+  will-change: auto;
+  transition: opacity 210ms cubic-bezier(0.22, 1, 0.36, 1), visibility 0ms linear 220ms !important;
+  z-index: 10080;
+}
+
+.toast[data-lg-surface="toast"].show {
+  opacity: 1;
+  visibility: visible;
+  will-change: transform, opacity;
+  transition: opacity 210ms cubic-bezier(0.22, 1, 0.36, 1), visibility 0ms linear 0ms !important;
+}
+
+.toast[data-lg-surface="toast"]::before {
+  content: "";
+  position: absolute;
+  inset: 1px 8px auto 8px;
+  height: 46%;
+  border-radius: 999px 999px 50% 50% / 999px 999px 38% 38%;
+  background: linear-gradient(
+    180deg,
+    rgba(255, 255, 255, calc(var(--lg-dome-top) + var(--lg-glow) * 0.14)) 0%,
+    rgba(255, 255, 255, 0) 62%
+  );
+  pointer-events: none;
+  z-index: 0;
+}
+
+.toast[data-lg-surface="toast"]::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  padding: 1.25px;
+  background:
+    radial-gradient(
+      68% 145% at var(--lg-px) var(--lg-py),
+      rgba(255, 255, 255, calc(0.28 + var(--lg-light-mix) * 0.34 + var(--lg-glow) * 0.56)) 0%,
+      rgba(186, 230, 255, 0) 66%
+    ),
+    linear-gradient(
+      148deg,
+      var(--lg-border-hi) 0%,
+      var(--lg-border-mid) 38%,
+      var(--lg-border-mid) 68%,
+      var(--lg-border-lo) 100%
+    );
+  -webkit-mask:
+    linear-gradient(#fff 0 0) content-box,
+    linear-gradient(#fff 0 0);
+  -webkit-mask-composite: xor;
+  mask:
+    linear-gradient(#fff 0 0) content-box,
+    linear-gradient(#fff 0 0);
+  mask-composite: exclude;
+  pointer-events: none;
+  z-index: 2;
+}
+
+.toast[data-lg-surface="toast"] .toast-txt {
+  position: relative;
+  z-index: 1;
+  overflow-wrap: anywhere;
+  word-break: break-word;
+}
+
+/* Light Theme Toast Crystal Glass */
+:root[data-theme="light"] .toast[data-lg-surface="toast"],
+html[data-theme="light"] .toast[data-lg-surface="toast"],
+body.light .toast[data-lg-surface="toast"] {
+  --lg-bg-top: rgba(255, 255, 255, 0.84);
+  --lg-bg-mid: rgba(235, 246, 255, 0.64);
+  --lg-bg-bot: rgba(248, 252, 255, 0.78);
+  --lg-ink: #0f172a;
+  --lg-text-shadow: 0 1px 0 rgba(255, 255, 255, 0.85);
+  --lg-border-hi: rgba(255, 255, 255, 0.98);
+  --lg-border-mid: rgba(14, 116, 144, 0.14);
+  --lg-border-lo: rgba(255, 255, 255, 0.88);
+  --lg-inner-rim: rgba(15, 38, 68, 0.08);
+  --lg-caustic: rgba(56, 189, 248, 0.20);
+  --lg-shadow-near: rgba(15, 38, 68, 0.10);
+  --lg-shadow-far: rgba(15, 38, 68, 0.14);
+  --lg-spec-rest: 0.06;
+  --lg-dome-top: 0.44;
+}
+
+/* Respect Reduced Motion */
+/* ==================== Middle Toolbar & Batch Action Bar Unified Liquid Glass ==================== */
+.content-tools > [data-lg-btn] {
+  min-height: 30px !important;
+  height: 30px !important;
+  padding: 0 12px !important;
+  font-size: 12px !important;
+  line-height: 1.2 !important;
+  --lg-radius: 9999px;
+}
+
+#batchActionBar.batch-action-bar {
+  margin: 0 16px 8px;
+  padding: 8px 12px !important;
+  border-radius: 16px !important;
+  border: 1px solid rgba(186, 224, 255, 0.16) !important;
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.055) 0%, rgba(148, 197, 255, 0.025) 100%) !important;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.14), 0 6px 18px rgba(2, 6, 23, 0.22) !important;
+  justify-content: flex-start !important;
+  gap: 8px !important;
+}
+
+:root[data-theme="light"] #batchActionBar.batch-action-bar {
+  border-color: rgba(15, 38, 68, 0.10) !important;
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.68) 0%, rgba(238, 246, 255, 0.44) 100%) !important;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.88), 0 6px 16px rgba(15, 38, 68, 0.07) !important;
+}
+
+#batchActionBar .bab-right {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 7px !important;
+}
+
+#batchActionBar .bab-stat {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  height: 30px;
+  padding: 0 11px;
+  border-radius: 9999px;
+  font-size: 12px;
+  font-weight: 600;
+  color: rgba(214, 236, 255, 0.90);
+  background: rgba(56, 189, 248, 0.12);
+  border: 1px solid rgba(125, 211, 252, 0.22);
+  flex-shrink: 0;
+}
+
+:root[data-theme="light"] #batchActionBar .bab-stat {
+  color: #0369a1;
+  background: rgba(14, 165, 233, 0.10);
+  border-color: rgba(14, 165, 233, 0.22);
+}
+
+#batchActionBar [data-lg-btn] {
+  min-height: 30px !important;
+  height: 30px !important;
+  padding: 0 12px !important;
+  font-size: 12px !important;
+  line-height: 1.2 !important;
+  --lg-radius: 9999px;
+}
+
+#batchActionBar .lgm-wrap[data-lgm-for="batchRating"] {
+  min-width: 78px;
+}
+
+#batchActionBar .lgm-wrap[data-lgm-for="batchRating"] .lgm-trigger {
+  min-height: 30px;
+  height: 30px;
+  padding: 0 10px 0 12px;
+  font-size: 12px;
+  gap: 5px;
+}
+
+/* ==================== Reverse Parse Selection Bar & Selectable Pills ==================== */
+#parseSelBar.parse-sel-bar {
+  display: flex;
+  align-items: center;
+  flex-wrap: nowrap;
+  gap: 7px;
+  padding: 6px 10px;
+  border-radius: 14px;
+  border: 1px solid rgba(186, 224, 255, 0.16);
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.055) 0%, rgba(148, 197, 255, 0.025) 100%);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.14);
+  overflow-x: auto;
+  overflow-y: hidden;
+  scrollbar-width: none;
+  -webkit-overflow-scrolling: touch;
+  overscroll-behavior-x: contain;
+  touch-action: pan-x;
+}
+#parseSelBar.parse-sel-bar::-webkit-scrollbar {
+  display: none;
+}
+#parseSelBar.parse-sel-bar > * {
+  flex: 0 0 auto;
+}
+
+#parseSelBar.parse-sel-bar[hidden] {
+  display: none !important;
+}
+
+:root[data-theme="light"] #parseSelBar.parse-sel-bar {
+  border-color: rgba(15, 38, 68, 0.10);
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.72) 0%, rgba(238, 246, 255, 0.46) 100%);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.88);
+}
+
+#parseSelBar .bab-stat {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  height: 28px;
+  padding: 0 10px;
+  border-radius: 9999px;
+  font-size: 12px;
+  font-weight: 600;
+  color: rgba(214, 236, 255, 0.92);
+  background: rgba(56, 189, 248, 0.14);
+  border: 1px solid rgba(125, 211, 252, 0.24);
+}
+
+:root[data-theme="light"] #parseSelBar .bab-stat {
+  color: #0369a1;
+  background: rgba(14, 165, 233, 0.10);
+  border-color: rgba(14, 165, 233, 0.22);
+}
+
+#parseSelBar [data-lg-btn] {
+  min-height: 28px !important;
+  height: 28px !important;
+  padding: 0 11px !important;
+  font-size: 12px !important;
+  --lg-radius: 9999px;
+}
+
+#parseChips.parse-chips-box {
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+#parseChips .pill.parse-selectable {
+  cursor: pointer;
+  user-select: none;
+  -webkit-user-select: none;
+  transition: border-color 140ms ease, background 140ms ease, box-shadow 140ms ease, transform 120ms ease;
+}
+
+#parseChips .pill.parse-selectable:hover {
+  border-color: rgba(56, 189, 248, 0.55);
+}
+
+#parseChips .pill.parse-selectable.batch-sel {
+  outline: 2px solid #22d3ee !important;
+  outline-offset: 0 !important;
+  background: linear-gradient(135deg, rgba(34, 211, 238, 0.34), rgba(124, 92, 255, 0.32)) !important;
+  border-color: #22d3ee !important;
+  color: #ffffff !important;
+  box-shadow: 0 0 0 1.5px #22d3ee inset, 0 0 12px rgba(34, 211, 238, 0.42) !important;
+}
+
+#parseChips .pill.parse-selectable.batch-sel .zh {
+  color: rgba(240, 249, 255, 0.90) !important;
+}
+
+:root[data-theme="light"] #parseChips .pill.parse-selectable.batch-sel {
+  outline: 2px solid #0284c7 !important;
+  background: linear-gradient(135deg, #bae6fd, #ddd6fe) !important;
+  border-color: #0284c7 !important;
+  color: #0f172a !important;
+  box-shadow: 0 0 0 1.5px #0284c7 inset, 0 2px 10px rgba(2, 132, 199, 0.30) !important;
+}
+
+:root[data-theme="light"] #parseChips .pill.parse-selectable.batch-sel .zh {
+  color: #1e293b !important;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :where([data-lg-btn]),
+  html .topbar [data-lg-btn],
+  html .modal-card [data-lg-btn] {
+    transform: none !important;
+    transition: background-color 150ms ease, filter 150ms ease, box-shadow 150ms ease !important;
+  }
+  .toast[data-lg-surface="toast"] {
+    transform: translate3d(-50%, 0, 0) !important;
+    transition: opacity 150ms ease, visibility 0ms linear 160ms !important;
+  }
+  .toast[data-lg-surface="toast"].show {
+    transition: opacity 150ms ease, visibility 0ms linear 0ms !important;
+  }
+}

@@ -6,7 +6,7 @@
   "level": 2,
   "order": 19,
   "file": "outfit_group/outfit_group_accessory.json",
-  "updatedAt": "2026-12-09T04:42:33.155Z",
+  "updatedAt": "2026-12-09T12:03:04.740Z",
   "children": [],
   "tags": [
     {
@@ -3157,6 +3157,16 @@
       "rating": "g",
       "nsfw": false,
       "isPhrase": true
+    },
+    {
+      "en": "clitoris chain",
+      "zh": "阴蒂链",
+      "desc": "阴蒂穿孔并以链条相连的装饰",
+      "kw": "阴蒂链条,阴蒂链饰,阴蒂环链,阴蒂穿环链",
+      "count": 178,
+      "rating": "q",
+      "nsfw": true,
+      "isNew": true
     }
   ]
 }

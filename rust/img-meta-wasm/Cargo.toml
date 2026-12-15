@@ -1,0 +1,15 @@
+[package]
+name = "img-meta-wasm"
+version = "0.2.0"
+edition = "2024"
+description = "PNG (tEXt/iTXt/zTXt + RFC 1950/1951 inflate with Adler-32), JPEG EXIF, and WebP EXIF binary parser in WebAssembly"
+
+[lib]
+crate-type = ["cdylib"]
+
+[profile.release]
+opt-level = 3
+lto = true
+codegen-units = 1
+panic = "abort"
+strip = true

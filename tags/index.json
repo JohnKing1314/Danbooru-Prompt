@@ -1,8 +1,8 @@
 {
   "schema": "danbooru-prompt-external-tags-v2",
-  "version": "1.2",
+  "version": "1.3",
   "type": "tag_tree_manifest",
-  "updatedAt": "2026-12-09T06:10:20.000Z",
+  "updatedAt": "2026-12-14T16:11:25.716Z",
   "majors": [
     {
       "id": "style_group",
@@ -32,7 +32,7 @@
       "file": "outfit_group/outfit_group.json",
       "subDir": "outfit_group",
       "subCount": 22,
-      "tagCount": 5010
+      "tagCount": 5011
     },
     {
       "id": "action_group",
